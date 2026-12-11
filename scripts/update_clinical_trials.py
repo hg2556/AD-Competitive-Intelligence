@@ -1,1 +1,114 @@
+import json
+import urllib.request
+import urllib.parse
+from pathlib import Path
+from datetime import datetime, timezone
 
+BASE_URL = "https://clinicaltrials.gov/api/v2/studies"
+
+params = {
+    "query.cond": "Alzheimer Disease",
+    "pageSize": 100,
+    "format": "json"
+}
+
+trials = {}
+
+while True:
+    url = BASE_URL + "?" + urllib.parse.urlencode(params)
+
+    with urllib.request.urlopen(url, timeout=60) as response:
+        data = json.load(response)
+
+    for study in data.get("studies", []):
+        protocol = study.get("protocolSection", {})
+        identity = protocol.get("identificationModule", {})
+        status = protocol.get("statusModule", {})
+        design = protocol.get("designModule", {})
+        sponsor = protocol.get("sponsorCollaboratorsModule", {})
+        arms = protocol.get("armsInterventionsModule", {})
+
+        if design.get("studyType") != "INTERVENTIONAL":
+            continue
+
+        interventions = [
+            i.get("name", "")
+            for i in arms.get("interventions", [])
+            if i.get("type") in ["DRUG", "BIOLOGICAL", "GENETIC"]
+        ]
+
+        if not interventions:
+            continue
+
+        nct_id = identity.get("nctId")
+        if not nct_id:
+            continue
+
+        trials[nct_id] = {
+            "nct_id": nct_id,
+            "title": identity.get("briefTitle"),
+            "company": sponsor.get("leadSponsor", {}).get("name"),
+            "phase": design.get("phases", []),
+            "status": status.get("overallStatus"),
+            "interventions": interventions,
+            "primary_completion": status.get(
+                "primaryCompletionDateStruct", {}
+            ),
+            "last_update": status.get(
+                "lastUpdatePostDateStruct", {}
+            ).get("date"),
+            "source": f"https://clinicaltrials.gov/study/{nct_id}"
+        }
+
+    token = data.get("nextPageToken")
+
+    if not token:
+        break
+
+    params["pageToken"] = token
+
+path = Path("data")
+path.mkdir(exist_ok=True)
+
+output = path / "clinical_trials.json"
+previous = {}
+
+if output.exists():
+    old = json.loads(output.read_text())
+    previous = {t["nct_id"]: t for t in old.get("trials", [])}
+
+changes = []
+
+for nct_id, trial in trials.items():
+    if nct_id not in previous:
+        changes.append({
+            "nct_id": nct_id,
+            "type": "Newly tracked trial"
+        })
+    else:
+        for field in ["phase", "status", "primary_completion"]:
+            if trial[field] != previous[nct_id].get(field):
+                changes.append({
+                    "nct_id": nct_id,
+                    "field": field,
+                    "old": previous[nct_id].get(field),
+                    "new": trial[field]
+                })
+
+if not trials:
+    raise RuntimeError("No records retrieved; refusing to overwrite.")
+
+timestamp = datetime.now(timezone.utc).isoformat()
+
+output.write_text(json.dumps({
+    "last_updated": timestamp,
+    "total_trials": len(trials),
+    "trials": list(trials.values())
+}, indent=2))
+
+(path / "latest_changes.json").write_text(json.dumps({
+    "checked_at": timestamp,
+    "changes": changes
+}, indent=2))
+
+print(f"Retrieved {len(trials)} trials; {len(changes)} changes.")
