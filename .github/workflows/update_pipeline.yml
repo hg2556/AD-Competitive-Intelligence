@@ -56,6 +56,10 @@ jobs:
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/update_sec.py
+     
+      - name: Update company announcements
+        continue-on-error: true
+        run: python scripts/update_companies.py
 
       - name: Save database updates
         run: |
