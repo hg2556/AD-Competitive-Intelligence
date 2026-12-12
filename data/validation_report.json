@@ -1,0 +1,34 @@
+{
+  "last_updated": "2026-12-12T20:40:18.461038+00:00",
+  "records": [],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "source_health": {
+    "clinical_trials.json": {
+      "status": "available",
+      "count": 1743,
+      "source_date": "2026-12-12T20:39:35.380821+00:00"
+    },
+    "normalized_entities.json": {
+      "status": "available",
+      "count": 197,
+      "source_date": "2026-12-12T20:40:11.829348+00:00"
+    },
+    "pipeline_update_queue.json": {
+      "status": "available",
+      "count": 197,
+      "source_date": "2026-12-12T20:40:11.951501+00:00"
+    },
+    "target_network.json": {
+      "status": "available",
+      "count": 470,
+      "source_date": "2026-12-12T20:40:12.149439+00:00"
+    },
+    "standardized_clinical_results.json": {
+      "status": "available",
+      "count": 41,
+      "source_date": "2026-12-12T20:40:12.018639+00:00"
+    }
+  }
+}

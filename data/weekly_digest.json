@@ -1,0 +1,62 @@
+{
+  "last_updated": "2026-12-12T20:40:12.274362+00:00",
+  "records": [
+    {
+      "id": "fb719b174a357b77b7b57b13",
+      "category": "Deal lead",
+      "date": "2026-12-12T18:56:00.883177+00:00",
+      "title": "SEC filing — potential AD transaction",
+      "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "f23d524278ebc076b78ddcbf",
+        "company": "Prothena",
+        "title": "SEC filing — potential AD transaction",
+        "date": "2026-10-29",
+        "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm",
+        "source_type": "SEC filing",
+        "categories": [
+          "Potential licensing / option"
+        ],
+        "possible_programs": [
+          {
+            "program_id": "AD-0055",
+            "candidate": "BMS-986446 (PRX005)"
+          }
+        ],
+        "amount_mentions": [],
+        "stage_mentions": [],
+        "evidence_excerpt": "vance PRX019 further in the clinic. In May 2024, a subsidiary of the Company entered into an exclusive global license agreement for PRX019 with Bristol Myers Squibb (the “ PRX019 Global License Agreement ”) to develop, manufacture and commercialize antibody products globally targeting a  entered into an exclusive global license agreement for PRX019 with Bristol Myers Squibb (the “ PRX019 Global License Agreement ”) to develop, manufacture and commercialize antibody products globally targeting a specified target (including PRX019, and collectively, “ Licensed Products ”",
+        "review_status": "Pending review",
+        "verified_deal_value": null,
+        "verified_stage_at_deal": null,
+        "first_detected": "2026-12-12T18:56:00.883177+00:00",
+        "method": "Keyword screening; amounts and stages are unassigned mentions"
+      }
+    }
+  ],
+  "source_health": {
+    "company_news.json": {
+      "status": "available",
+      "count": 0,
+      "source_date": "2026-12-12T20:40:03.059180+00:00"
+    },
+    "deal_intelligence.json": {
+      "status": "available",
+      "count": 1,
+      "source_date": "2026-12-12T20:40:03.374032+00:00"
+    },
+    "pipeline_history.json": {
+      "status": "available",
+      "count": 197,
+      "source_date": "2026-12-12T20:40:12.211393+00:00"
+    },
+    "alerts.json": {
+      "status": "available",
+      "count": 0,
+      "source_date": "2026-12-12T20:40:03.250974+00:00"
+    }
+  },
+  "window_start": "2026-12-05T20:40:12.274396+00:00",
+  "note": "Rolling seven days; dates may represent detection rather than event occurrence; no notification delivery"
+}

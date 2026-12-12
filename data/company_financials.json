@@ -1,0 +1,519 @@
+{
+  "last_updated": "2026-12-12T20:40:12.332896+00:00",
+  "records": [
+    {
+      "id": "875045",
+      "company": "Biogen",
+      "ticker": "BIIB",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875045.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2019-12-31",
+          "val": 2913700000,
+          "accn": "0000875045-20-000005",
+          "fy": 2019,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2020-02-06",
+          "frame": "CY2019Q4I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 1735200000,
+          "accn": "0000875045-26-000096",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-28"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2013-01-01",
+          "end": "2013-03-31",
+          "val": 284340000,
+          "accn": "0000875045-13-000018",
+          "fy": 2013,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2013-04-25",
+          "frame": "CY2013Q1"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "59478",
+      "company": "Eli Lilly",
+      "ticker": "LLY",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2026-09-30",
+          "val": 4885000000,
+          "accn": "0000059478-26-000108",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3I"
+        },
+        "ShortTermBorrowings": {
+          "end": "2014-03-31",
+          "val": 1000000000,
+          "accn": "0000059478-14-000078",
+          "fy": 2013,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2014-02-19",
+          "frame": "CY2014Q1I"
+        },
+        "LongTermDebtCurrent": {
+          "end": "2013-12-31",
+          "val": 1012600000,
+          "accn": "0000059478-14-000078",
+          "fy": 2013,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2014-02-19",
+          "frame": "CY2013Q4I"
+        },
+        "LongTermDebtNoncurrent": {
+          "end": "2026-09-30",
+          "val": 46986000000,
+          "accn": "0000059478-26-000108",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29",
+          "frame": "CY2026Q3I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 27420000000,
+          "accn": "0000059478-26-000108",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-29"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2023-01-01",
+          "end": "2023-06-30",
+          "val": 4341600000,
+          "accn": "0000059478-23-000221",
+          "fy": 2023,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2023-08-08"
+        },
+        "OperatingExpenses": {
+          "start": "2019-10-01",
+          "end": "2019-12-31",
+          "val": 3279500000,
+          "accn": "0000059478-20-000057",
+          "fy": 2019,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2020-02-19",
+          "frame": "CY2019Q4"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "1114448",
+      "company": "Novartis",
+      "ticker": "NVS",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001114448.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {},
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "1653087",
+      "company": "Alector",
+      "ticker": "ALEC",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001653087.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2026-09-30",
+          "val": 75472000,
+          "accn": "0001193125-26-449871",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3I"
+        },
+        "ShortTermBorrowings": {
+          "end": "2026-03-31",
+          "val": 1480000,
+          "accn": "0001193125-26-211981",
+          "fy": 2026,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2026-05-07",
+          "frame": "CY2026Q1I"
+        },
+        "LongTermDebtCurrent": {
+          "end": "2026-09-30",
+          "val": 0,
+          "accn": "0001193125-26-449871",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3I"
+        },
+        "LongTermDebtNoncurrent": {
+          "end": "2026-09-30",
+          "val": 0,
+          "accn": "0001193125-26-449871",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": -108184000,
+          "accn": "0001193125-26-449871",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 67351000,
+          "accn": "0001193125-26-449871",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        },
+        "OperatingExpenses": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 92703000,
+          "accn": "0001193125-26-449871",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "1576885",
+      "company": "Acumen Pharmaceuticals",
+      "ticker": "ABOS",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001576885.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2026-09-30",
+          "val": 53075000,
+          "accn": "0001628280-26-067276",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-26",
+          "frame": "CY2026Q3I"
+        },
+        "ShortTermBorrowings": {
+          "end": "2026-09-30",
+          "val": 20404000,
+          "accn": "0001628280-26-067276",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-26",
+          "frame": "CY2026Q3I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": -68856000,
+          "accn": "0001628280-26-067276",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-26"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 65406000,
+          "accn": "0001628280-26-067276",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-26"
+        },
+        "OperatingExpenses": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 79518000,
+          "accn": "0001628280-26-067276",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-26"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "1559053",
+      "company": "Prothena",
+      "ticker": "PRTA",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2026-09-30",
+          "val": 271368000,
+          "accn": "0001559053-26-000031",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": -8135000,
+          "accn": "0001559053-26-000031",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 29852000,
+          "accn": "0001559053-26-000031",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        },
+        "OperatingExpenses": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 62601000,
+          "accn": "0001559053-26-000031",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "874015",
+      "company": "Ionis Pharmaceuticals",
+      "ticker": "IONS",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874015.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2026-09-30",
+          "val": 296303000,
+          "accn": "0000874015-26-000271",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "frame": "CY2026Q3I"
+        },
+        "LongTermDebtCurrent": {
+          "end": "2025-12-31",
+          "val": 432120000,
+          "accn": "0000874015-26-000115",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-26",
+          "frame": "CY2025Q4I"
+        },
+        "LongTermDebtNoncurrent": {
+          "end": "2025-12-31",
+          "val": 1327999000,
+          "accn": "0000874015-26-000115",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-26",
+          "frame": "CY2025Q4I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": -406705000,
+          "accn": "0000874015-26-000271",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-09"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "val": 915619000,
+          "accn": "0000874015-26-000115",
+          "fy": 2025,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-02-26",
+          "frame": "CY2025"
+        },
+        "OperatingExpenses": {
+          "start": "2018-01-01",
+          "end": "2018-12-31",
+          "val": 661046000,
+          "accn": "0000874015-19-000045",
+          "fy": 2018,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2019-03-01",
+          "frame": "CY2018"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "1455365",
+      "company": "Cognition Therapeutics",
+      "ticker": "CGTX",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001455365.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2026-09-30",
+          "val": 30758000,
+          "accn": "0001104659-26-122988",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": -11854000,
+          "accn": "0001104659-26-122988",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 16341000,
+          "accn": "0001104659-26-122988",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        },
+        "OperatingExpenses": {
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "val": 23932000,
+          "accn": "0001104659-26-122988",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-05"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "1314052",
+      "company": "Anavex Life Sciences",
+      "ticker": "AVXL",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001314052.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "end": "2026-06-30",
+          "val": 118326000,
+          "accn": "0001731122-26-001167",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-08-28",
+          "frame": "CY2026Q2I"
+        },
+        "LongTermDebtNoncurrent": {
+          "end": "2016-06-30",
+          "val": 345,
+          "accn": "0001615774-16-006697",
+          "fy": 2016,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2016-08-11",
+          "frame": "CY2016Q2I"
+        },
+        "NetCashProvidedByUsedInOperatingActivities": {
+          "start": "2025-10-01",
+          "end": "2026-06-30",
+          "val": -20687000,
+          "accn": "0001731122-26-001167",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-08-28"
+        },
+        "ResearchAndDevelopmentExpense": {
+          "start": "2025-10-01",
+          "end": "2026-03-31",
+          "val": 8849000,
+          "accn": "0001731122-26-001166",
+          "fy": 2026,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2026-08-28"
+        },
+        "OperatingExpenses": {
+          "start": "2025-10-01",
+          "end": "2026-06-30",
+          "val": 6529000,
+          "accn": "0001731122-26-001167",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-08-28"
+        }
+      },
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    },
+    {
+      "id": "1121404",
+      "company": "Sanofi",
+      "ticker": "SNY",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121404.json",
+      "checked_at": "2026-12-12T20:40:12.332896+00:00",
+      "reported_facts": {},
+      "review_status": "Verify reporting periods; no inferred cash runway"
+    }
+  ],
+  "errors": [],
+  "note": "Selected US-GAAP issuers only; values may have different reporting periods"
+}

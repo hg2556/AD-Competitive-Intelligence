@@ -1,0 +1,4733 @@
+{
+  "last_updated": "2026-12-12T20:40:12.149439+00:00",
+  "records": [
+    {
+      "id": "AD-0001",
+      "label": "Masitinib",
+      "kind": "drug"
+    },
+    {
+      "id": "target:microglia kinases",
+      "label": "Microglia / kinases",
+      "kind": "target"
+    },
+    {
+      "id": "company:ab science",
+      "label": "AB Science",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0002",
+      "label": "Gonadorelin",
+      "kind": "drug"
+    },
+    {
+      "id": "target:gnrh lh",
+      "label": "GnRH / LH",
+      "kind": "target"
+    },
+    {
+      "id": "company:academic investigator",
+      "label": "Academic investigator",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0003",
+      "label": "ACP-204",
+      "kind": "drug"
+    },
+    {
+      "id": "target:5 ht2a",
+      "label": "5-HT2A",
+      "kind": "target"
+    },
+    {
+      "id": "company:acadia pharmaceuticals",
+      "label": "Acadia Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0004",
+      "label": "Valiltramiprosate (ALZ-801)",
+      "kind": "drug"
+    },
+    {
+      "id": "target:amyloid beta oligomers",
+      "label": "Amyloid-beta oligomers",
+      "kind": "target"
+    },
+    {
+      "id": "company:alzheon",
+      "label": "Alzheon",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0005",
+      "label": "Buntanetap",
+      "kind": "drug"
+    },
+    {
+      "id": "target:app tau alpha synuclein",
+      "label": "APP / tau / alpha-synuclein",
+      "kind": "target"
+    },
+    {
+      "id": "company:annovis bio",
+      "label": "Annovis Bio",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0006",
+      "label": "AR1001",
+      "kind": "drug"
+    },
+    {
+      "id": "target:pde5 synapses",
+      "label": "PDE5 / synapses",
+      "kind": "target"
+    },
+    {
+      "id": "company:aribio",
+      "label": "AriBio",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0007",
+      "label": "Latrepirdine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:histamine monoamines",
+      "label": "Histamine / monoamines",
+      "kind": "target"
+    },
+    {
+      "id": "company:bigespas ltd",
+      "label": "Bigespas LTD",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0008",
+      "label": "KarXT (xanomeline/trospium)",
+      "kind": "drug"
+    },
+    {
+      "id": "target:m1 m4 muscarinic",
+      "label": "M1/M4 muscarinic",
+      "kind": "target"
+    },
+    {
+      "id": "company:bristol myers squibb",
+      "label": "Bristol Myers Squibb",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0009",
+      "label": "KarXT + KarX-EC",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0010",
+      "label": "Tricaprilin",
+      "kind": "drug"
+    },
+    {
+      "id": "target:ketone metabolism",
+      "label": "Ketone metabolism",
+      "kind": "target"
+    },
+    {
+      "id": "company:cerecin",
+      "label": "Cerecin",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0011",
+      "label": "Metformin",
+      "kind": "drug"
+    },
+    {
+      "id": "target:insulin signaling",
+      "label": "Insulin signaling",
+      "kind": "target"
+    },
+    {
+      "id": "company:columbia university",
+      "label": "Columbia University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0012",
+      "label": "Etalanetug + lecanemab",
+      "kind": "drug"
+    },
+    {
+      "id": "target:tau amyloid beta",
+      "label": "Tau + amyloid-beta",
+      "kind": "target"
+    },
+    {
+      "id": "company:eisai biogen",
+      "label": "Eisai / Biogen",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0013",
+      "label": "Lecanemab",
+      "kind": "drug"
+    },
+    {
+      "id": "target:amyloid beta",
+      "label": "Amyloid-beta",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0014",
+      "label": "Donanemab",
+      "kind": "drug"
+    },
+    {
+      "id": "company:eli lilly",
+      "label": "Eli Lilly",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0015",
+      "label": "Remternetug",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0016",
+      "label": "Solanezumab",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0017",
+      "label": "Rotigotine + rivastigmine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:dopamine acetylcholine",
+      "label": "Dopamine / acetylcholine",
+      "kind": "target"
+    },
+    {
+      "id": "company:fondazione santa lucia",
+      "label": "Fondazione Santa Lucia",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0018",
+      "label": "Donepezil",
+      "kind": "drug"
+    },
+    {
+      "id": "target:acetylcholinesterase",
+      "label": "Acetylcholinesterase",
+      "kind": "target"
+    },
+    {
+      "id": "company:generic drug academically studied",
+      "label": "Generic drug (academically studied)",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0019",
+      "label": "Levetiracetam",
+      "kind": "drug"
+    },
+    {
+      "id": "target:sv2a",
+      "label": "SV2A",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0020",
+      "label": "Guanfacine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:alpha 2 adrenergic",
+      "label": "Alpha-2 adrenergic",
+      "kind": "target"
+    },
+    {
+      "id": "company:imperial college london",
+      "label": "Imperial College London",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0021",
+      "label": "Escitalopram",
+      "kind": "drug"
+    },
+    {
+      "id": "target:serotonin",
+      "label": "Serotonin",
+      "kind": "target"
+    },
+    {
+      "id": "company:johns hopkins university",
+      "label": "Johns Hopkins University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0022",
+      "label": "Nilotinib",
+      "kind": "drug"
+    },
+    {
+      "id": "target:kinases autophagy",
+      "label": "Kinases / autophagy",
+      "kind": "target"
+    },
+    {
+      "id": "company:keiferx",
+      "label": "KeifeRx",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0023",
+      "label": "MLC901",
+      "kind": "drug"
+    },
+    {
+      "id": "target:multi target",
+      "label": "Multi-target",
+      "kind": "target"
+    },
+    {
+      "id": "company:moleac",
+      "label": "Moleac",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0024",
+      "label": "Piromelatine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:melatonin serotonin",
+      "label": "Melatonin / serotonin",
+      "kind": "target"
+    },
+    {
+      "id": "company:neurim pharmaceuticals",
+      "label": "Neurim Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0025",
+      "label": "Semaglutide",
+      "kind": "drug"
+    },
+    {
+      "id": "target:glp 1 receptor",
+      "label": "GLP-1 receptor",
+      "kind": "target"
+    },
+    {
+      "id": "company:novo nordisk",
+      "label": "Novo Nordisk",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0026",
+      "label": "Gantenerumab",
+      "kind": "drug"
+    },
+    {
+      "id": "company:roche",
+      "label": "Roche",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0027",
+      "label": "RG6289",
+      "kind": "drug"
+    },
+    {
+      "id": "target:gamma secretase",
+      "label": "Gamma-secretase",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0028",
+      "label": "RG6289 + donanemab",
+      "kind": "drug"
+    },
+    {
+      "id": "target:gamma secretase amyloid beta",
+      "label": "Gamma-secretase + amyloid-beta",
+      "kind": "target"
+    },
+    {
+      "id": "company:roche eli lilly",
+      "label": "Roche / Eli Lilly",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0029",
+      "label": "Trontinemab",
+      "kind": "drug"
+    },
+    {
+      "id": "target:amyloid beta tfr",
+      "label": "Amyloid-beta + TfR",
+      "kind": "target"
+    },
+    {
+      "id": "company:roche genentech",
+      "label": "Roche / Genentech",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0030",
+      "label": "Tertomotide",
+      "kind": "drug"
+    },
+    {
+      "id": "target:telomerase peptide",
+      "label": "Telomerase peptide",
+      "kind": "target"
+    },
+    {
+      "id": "company:samsung pharmaceutical",
+      "label": "Samsung Pharmaceutical",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0031",
+      "label": "Wujia Yizhi",
+      "kind": "drug"
+    },
+    {
+      "id": "company:sichuan jishengtang pharma",
+      "label": "Sichuan Jishengtang Pharma",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0032",
+      "label": "Nabilone",
+      "kind": "drug"
+    },
+    {
+      "id": "target:cb1 cb2",
+      "label": "CB1 / CB2",
+      "kind": "target"
+    },
+    {
+      "id": "company:sunnybrook research",
+      "label": "Sunnybrook Research",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0033",
+      "label": "Masupirdine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:5 ht6",
+      "label": "5-HT6",
+      "kind": "target"
+    },
+    {
+      "id": "company:suven life sciences",
+      "label": "Suven Life Sciences",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0034",
+      "label": "T3D-959",
+      "kind": "drug"
+    },
+    {
+      "id": "target:ppar delta gamma",
+      "label": "PPAR-delta / gamma",
+      "kind": "target"
+    },
+    {
+      "id": "company:t3d therapeutics",
+      "label": "T3D Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0035",
+      "label": "Caffeine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:adenosine",
+      "label": "Adenosine",
+      "kind": "target"
+    },
+    {
+      "id": "company:university hospital lille",
+      "label": "University Hospital Lille",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0036",
+      "label": "Huperzine A",
+      "kind": "drug"
+    },
+    {
+      "id": "company:wanbangde pharmaceutical",
+      "label": "Wanbangde Pharmaceutical",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0037",
+      "label": "ACI-24.060",
+      "kind": "drug"
+    },
+    {
+      "id": "company:ac immune",
+      "label": "AC Immune",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0038",
+      "label": "Aldesleukin",
+      "kind": "drug"
+    },
+    {
+      "id": "target:il 2 tregs",
+      "label": "IL-2 / Tregs",
+      "kind": "target"
+    },
+    {
+      "id": "company:academic consortium",
+      "label": "Academic consortium",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0039",
+      "label": "Semaglutide + candesartan + vitamins",
+      "kind": "drug"
+    },
+    {
+      "id": "target:glp 1 angiotensin",
+      "label": "GLP-1 / angiotensin",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0040",
+      "label": "Losartan + amlodipine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:angiotensin calcium channel",
+      "label": "Angiotensin / calcium channel",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0041",
+      "label": "Ozanimod",
+      "kind": "drug"
+    },
+    {
+      "id": "target:s1p receptors",
+      "label": "S1P receptors",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0042",
+      "label": "Rifaximin",
+      "kind": "drug"
+    },
+    {
+      "id": "target:gut microbiome",
+      "label": "Gut microbiome",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0043",
+      "label": "Emestedastat (Xanamem)",
+      "kind": "drug"
+    },
+    {
+      "id": "target:11 hsd1",
+      "label": "11β-HSD1",
+      "kind": "target"
+    },
+    {
+      "id": "company:actinogen medical",
+      "label": "Actinogen Medical",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0044",
+      "label": "Sabirnetug (ACU193)",
+      "kind": "drug"
+    },
+    {
+      "id": "company:acumen pharmaceuticals",
+      "label": "Acumen Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0045",
+      "label": "Benfotiamine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:thiamine metabolism",
+      "label": "Thiamine metabolism",
+      "kind": "target"
+    },
+    {
+      "id": "company:adcs academic",
+      "label": "ADCS / academic",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0046",
+      "label": "Aluminum hydroxide",
+      "kind": "drug"
+    },
+    {
+      "id": "target:innate immunity",
+      "label": "Innate immunity",
+      "kind": "target"
+    },
+    {
+      "id": "company:advantage therapeutics",
+      "label": "ADvantage Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0047",
+      "label": "ARO-MAPT",
+      "kind": "drug"
+    },
+    {
+      "id": "target:mapt tau",
+      "label": "MAPT / tau",
+      "kind": "target"
+    },
+    {
+      "id": "company:arrowhead pharmaceuticals",
+      "label": "Arrowhead Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0048",
+      "label": "AADvac1",
+      "kind": "drug"
+    },
+    {
+      "id": "target:tau",
+      "label": "Tau",
+      "kind": "target"
+    },
+    {
+      "id": "company:axon neuroscience",
+      "label": "Axon Neuroscience",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0049",
+      "label": "AADvac1 + AAmAb",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0050",
+      "label": "BEY2153",
+      "kind": "drug"
+    },
+    {
+      "id": "target:amyloid beta tau",
+      "label": "Amyloid-beta / tau",
+      "kind": "target"
+    },
+    {
+      "id": "company:beyondbio",
+      "label": "BeyondBio",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0051",
+      "label": "BIIB080 (diranersen)",
+      "kind": "drug"
+    },
+    {
+      "id": "company:biogen ionis",
+      "label": "Biogen / Ionis",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0052",
+      "label": "MIB-626",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nad metabolism",
+      "label": "NAD metabolism",
+      "kind": "target"
+    },
+    {
+      "id": "company:brigham and women s hospital",
+      "label": "Brigham and Women's Hospital",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0053",
+      "label": "BMS-986368",
+      "kind": "drug"
+    },
+    {
+      "id": "target:faah magl",
+      "label": "FAAH / MAGL",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0054",
+      "label": "KarXT + lecanemab",
+      "kind": "drug"
+    },
+    {
+      "id": "target:muscarinic amyloid beta",
+      "label": "Muscarinic + amyloid-beta",
+      "kind": "target"
+    },
+    {
+      "id": "company:bristol myers squibb eisai",
+      "label": "Bristol Myers Squibb / Eisai",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0055",
+      "label": "BMS-986446 (PRX005)",
+      "kind": "drug"
+    },
+    {
+      "id": "target:tau mtbr",
+      "label": "Tau MTBR",
+      "kind": "target"
+    },
+    {
+      "id": "company:bristol myers squibb prothena",
+      "label": "Bristol Myers Squibb / Prothena",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0056",
+      "label": "DAOIB + AO",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nmda oxidative stress",
+      "label": "NMDA / oxidative stress",
+      "kind": "target"
+    },
+    {
+      "id": "company:chang gung memorial hospital",
+      "label": "Chang Gung Memorial Hospital",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0057",
+      "label": "Zervimesine (CT1812)",
+      "kind": "drug"
+    },
+    {
+      "id": "target:sigma 2 tmem97",
+      "label": "Sigma-2 / TMEM97",
+      "kind": "target"
+    },
+    {
+      "id": "company:cognition therapeutics",
+      "label": "Cognition Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0058",
+      "label": "Daridorexant",
+      "kind": "drug"
+    },
+    {
+      "id": "target:orexin ox1 ox2",
+      "label": "Orexin OX1/OX2",
+      "kind": "target"
+    },
+    {
+      "id": "company:douglas mental health institute",
+      "label": "Douglas Mental Health Institute",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0059",
+      "label": "Mevidalen",
+      "kind": "drug"
+    },
+    {
+      "id": "target:dopamine d1",
+      "label": "Dopamine D1",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0060",
+      "label": "Enrupatinib",
+      "kind": "drug"
+    },
+    {
+      "id": "target:csf1r",
+      "label": "CSF1R",
+      "kind": "target"
+    },
+    {
+      "id": "company:elixiron immunotherapeutics",
+      "label": "Elixiron Immunotherapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0061",
+      "label": "EX039",
+      "kind": "drug"
+    },
+    {
+      "id": "target:dao nmda",
+      "label": "DAO / NMDA",
+      "kind": "target"
+    },
+    {
+      "id": "company:excelsior",
+      "label": "Excelsior",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0062",
+      "label": "Astragalus",
+      "kind": "drug"
+    },
+    {
+      "id": "company:fujian medical university",
+      "label": "Fujian Medical University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0063",
+      "label": "Memantine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nmda receptor",
+      "label": "NMDA receptor",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0064",
+      "label": "AL101",
+      "kind": "drug"
+    },
+    {
+      "id": "target:sortilin progranulin",
+      "label": "Sortilin / progranulin",
+      "kind": "target"
+    },
+    {
+      "id": "company:gsk alector",
+      "label": "GSK / Alector",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0065",
+      "label": "Fasudil",
+      "kind": "drug"
+    },
+    {
+      "id": "target:rho kinase blood flow",
+      "label": "Rho kinase / blood flow",
+      "kind": "target"
+    },
+    {
+      "id": "company:helse stavanger hf",
+      "label": "Helse Stavanger HF",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0066",
+      "label": "SHR-1707",
+      "kind": "drug"
+    },
+    {
+      "id": "company:hengrui pharmaceuticals",
+      "label": "Hengrui Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0067",
+      "label": "IGC-AD1",
+      "kind": "drug"
+    },
+    {
+      "id": "target:cb1",
+      "label": "CB1",
+      "kind": "target"
+    },
+    {
+      "id": "company:igc pharma",
+      "label": "IGC Pharma",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0068",
+      "label": "Tadalafil",
+      "kind": "drug"
+    },
+    {
+      "id": "target:pde5",
+      "label": "PDE5",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0069",
+      "label": "Nicotinic acid",
+      "kind": "drug"
+    },
+    {
+      "id": "target:hcar2 microglia",
+      "label": "HCAR2 / microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:indiana university",
+      "label": "Indiana University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0070",
+      "label": "XPro1595",
+      "kind": "drug"
+    },
+    {
+      "id": "target:soluble tnf",
+      "label": "Soluble TNF",
+      "kind": "target"
+    },
+    {
+      "id": "company:inmune bio",
+      "label": "INmune Bio",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0071",
+      "label": "ITI-1284",
+      "kind": "drug"
+    },
+    {
+      "id": "target:5 ht2a dopamine",
+      "label": "5-HT2A / dopamine",
+      "kind": "target"
+    },
+    {
+      "id": "company:intra cellular therapies j j",
+      "label": "Intra-Cellular Therapies / J&J",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0072",
+      "label": "IVL3003",
+      "kind": "drug"
+    },
+    {
+      "id": "company:inventage lab",
+      "label": "Inventage Lab",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0073",
+      "label": "CORT108297",
+      "kind": "drug"
+    },
+    {
+      "id": "target:glucocorticoid receptor",
+      "label": "Glucocorticoid receptor",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0074",
+      "label": "Trazodone",
+      "kind": "drug"
+    },
+    {
+      "id": "target:serotonin sleep",
+      "label": "Serotonin / sleep",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0075",
+      "label": "Posdinemab",
+      "kind": "drug"
+    },
+    {
+      "id": "company:johnson johnson",
+      "label": "Johnson & Johnson",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0076",
+      "label": "JNJ-64042056 (ACI-35.030)",
+      "kind": "drug"
+    },
+    {
+      "id": "target:phosphorylated tau",
+      "label": "Phosphorylated tau",
+      "kind": "target"
+    },
+    {
+      "id": "company:johnson johnson ac immune",
+      "label": "Johnson & Johnson / AC Immune",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0077",
+      "label": "LHP588",
+      "kind": "drug"
+    },
+    {
+      "id": "target:p gingivalis gingipains",
+      "label": "P. gingivalis gingipains",
+      "kind": "target"
+    },
+    {
+      "id": "company:lighthouse pharmaceuticals",
+      "label": "Lighthouse Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0078",
+      "label": "ML-007C-MA",
+      "kind": "drug"
+    },
+    {
+      "id": "company:maplight therapeutics",
+      "label": "MapLight Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0079",
+      "label": "Baricitinib",
+      "kind": "drug"
+    },
+    {
+      "id": "target:jak cytokines",
+      "label": "JAK / cytokines",
+      "kind": "target"
+    },
+    {
+      "id": "company:mass general hospital",
+      "label": "Mass General Hospital",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0080",
+      "label": "Parthenolide + ipriflavone",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0081",
+      "label": "Dimethyl fumarate",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nrf2 nlrp3",
+      "label": "Nrf2 / NLRP3",
+      "kind": "target"
+    },
+    {
+      "id": "company:medical university of lodz",
+      "label": "Medical University of Lodz",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0082",
+      "label": "MK-1167",
+      "kind": "drug"
+    },
+    {
+      "id": "target:undisclosed",
+      "label": "Undisclosed",
+      "kind": "target"
+    },
+    {
+      "id": "company:merck",
+      "label": "Merck",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0083",
+      "label": "MK-2214",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0084",
+      "label": "2-HOBA",
+      "kind": "drug"
+    },
+    {
+      "id": "target:oxidative stress",
+      "label": "Oxidative stress",
+      "kind": "target"
+    },
+    {
+      "id": "company:mti biotech",
+      "label": "MTI Biotech",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0085",
+      "label": "Tisolagiline",
+      "kind": "drug"
+    },
+    {
+      "id": "target:mao b",
+      "label": "MAO-B",
+      "kind": "target"
+    },
+    {
+      "id": "company:neurobiogen",
+      "label": "NeuroBiogen",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0086",
+      "label": "Ciprofloxacin + celecoxib",
+      "kind": "drug"
+    },
+    {
+      "id": "target:neuroinflammation",
+      "label": "Neuroinflammation",
+      "kind": "target"
+    },
+    {
+      "id": "company:neurosense therapeutics",
+      "label": "NeuroSense Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0087",
+      "label": "NTRX-07",
+      "kind": "drug"
+    },
+    {
+      "id": "target:cb2 microglia",
+      "label": "CB2 / microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:neurotherapia",
+      "label": "NeuroTherapia",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0088",
+      "label": "Polypill",
+      "kind": "drug"
+    },
+    {
+      "id": "company:noah pharmaceuticals",
+      "label": "Noah Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0089",
+      "label": "Exercised plasma",
+      "kind": "drug"
+    },
+    {
+      "id": "target:circulating factors",
+      "label": "Circulating factors",
+      "kind": "target"
+    },
+    {
+      "id": "company:norwegian university of science tech",
+      "label": "Norwegian University of Science & Tech",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0090",
+      "label": "VHB937",
+      "kind": "drug"
+    },
+    {
+      "id": "target:trem2",
+      "label": "TREM2",
+      "kind": "target"
+    },
+    {
+      "id": "company:novartis",
+      "label": "Novartis",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0091",
+      "label": "NSC001",
+      "kind": "drug"
+    },
+    {
+      "id": "target:m1 muscarinic",
+      "label": "M1 muscarinic",
+      "kind": "target"
+    },
+    {
+      "id": "company:nsc therapeutics",
+      "label": "NSC Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0092",
+      "label": "NSC001 + trospium",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0093",
+      "label": "ONO-2020",
+      "kind": "drug"
+    },
+    {
+      "id": "target:epigenetic regulators",
+      "label": "Epigenetic regulators",
+      "kind": "target"
+    },
+    {
+      "id": "company:ono pharmaceutical",
+      "label": "Ono Pharmaceutical",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0094",
+      "label": "Contraloid acetate",
+      "kind": "drug"
+    },
+    {
+      "id": "company:prinnovation",
+      "label": "PRInnovation",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0095",
+      "label": "RO7269162",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0096",
+      "label": "Edaravone",
+      "kind": "drug"
+    },
+    {
+      "id": "target:free radicals",
+      "label": "Free radicals",
+      "kind": "target"
+    },
+    {
+      "id": "company:shanghai auzone biological",
+      "label": "Shanghai Auzone Biological",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0097",
+      "label": "SPG302",
+      "kind": "drug"
+    },
+    {
+      "id": "target:synaptic spines fascin",
+      "label": "Synaptic spines / fascin",
+      "kind": "target"
+    },
+    {
+      "id": "company:spinogenix",
+      "label": "Spinogenix",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0098",
+      "label": "Lenalidomide",
+      "kind": "drug"
+    },
+    {
+      "id": "target:immune cytokines",
+      "label": "Immune cytokines",
+      "kind": "target"
+    },
+    {
+      "id": "company:st joseph s phoenix",
+      "label": "St Joseph's Phoenix",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0099",
+      "label": "Siponimod",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0100",
+      "label": "Bumetanide",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nkcc1 apoe4",
+      "label": "NKCC1 / APOE4",
+      "kind": "target"
+    },
+    {
+      "id": "company:stanford university",
+      "label": "Stanford University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0101",
+      "label": "Methylphenidate + iTBS",
+      "kind": "drug"
+    },
+    {
+      "id": "target:catecholamines",
+      "label": "Catecholamines",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0102",
+      "label": "Sodium pentaborate pentahydrate",
+      "kind": "drug"
+    },
+    {
+      "id": "company:tabriz university",
+      "label": "Tabriz University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0103",
+      "label": "Dexmedetomidine",
+      "kind": "drug"
+    },
+    {
+      "id": "company:teikoku pharma",
+      "label": "Teikoku Pharma",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0104",
+      "label": "Foralumab",
+      "kind": "drug"
+    },
+    {
+      "id": "target:cd3 t cells",
+      "label": "CD3 / T cells",
+      "kind": "target"
+    },
+    {
+      "id": "company:tiziana life sciences academia",
+      "label": "Tiziana Life Sciences / academia",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0105",
+      "label": "Senicapoc",
+      "kind": "drug"
+    },
+    {
+      "id": "target:kca3 1 microglia",
+      "label": "KCa3.1 / microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:uc davis",
+      "label": "UC Davis",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0106",
+      "label": "Brivaracetam",
+      "kind": "drug"
+    },
+    {
+      "id": "company:ucla",
+      "label": "UCLA",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0107",
+      "label": "Brexanolone",
+      "kind": "drug"
+    },
+    {
+      "id": "target:gaba a",
+      "label": "GABA-A",
+      "kind": "target"
+    },
+    {
+      "id": "company:university of arizona",
+      "label": "University of Arizona",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0108",
+      "label": "Sargramostim",
+      "kind": "drug"
+    },
+    {
+      "id": "target:gm csf microglia",
+      "label": "GM-CSF / microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:university of colorado",
+      "label": "University of Colorado",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0109",
+      "label": "Cannabidiol",
+      "kind": "drug"
+    },
+    {
+      "id": "target:cannabinoid receptors",
+      "label": "Cannabinoid receptors",
+      "kind": "target"
+    },
+    {
+      "id": "company:university of colorado sunnybrook",
+      "label": "University of Colorado / Sunnybrook",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0110",
+      "label": "Sirolimus",
+      "kind": "drug"
+    },
+    {
+      "id": "target:mtor",
+      "label": "mTOR",
+      "kind": "target"
+    },
+    {
+      "id": "company:ut health san antonio",
+      "label": "UT Health San Antonio",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0111",
+      "label": "VY7523",
+      "kind": "drug"
+    },
+    {
+      "id": "company:voyager therapeutics",
+      "label": "Voyager Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0112",
+      "label": "Lemborexant",
+      "kind": "drug"
+    },
+    {
+      "id": "company:washington university",
+      "label": "Washington University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0113",
+      "label": "Suvorexant",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0114",
+      "label": "Dasatinib + quercetin",
+      "kind": "drug"
+    },
+    {
+      "id": "target:senescence kinases",
+      "label": "Senescence / kinases",
+      "kind": "target"
+    },
+    {
+      "id": "company:washington university mayo clinic",
+      "label": "Washington University / Mayo Clinic",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0115",
+      "label": "Leuprolide",
+      "kind": "drug"
+    },
+    {
+      "id": "company:weill cornell medicine",
+      "label": "Weill Cornell Medicine",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0116",
+      "label": "RQC",
+      "kind": "drug"
+    },
+    {
+      "id": "company:zaparackas and knepper ltd",
+      "label": "Zaparackas and Knepper LTD",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0117",
+      "label": "J4",
+      "kind": "drug"
+    },
+    {
+      "id": "target:synaptic excitability",
+      "label": "Synaptic excitability",
+      "kind": "target"
+    },
+    {
+      "id": "company:academia sinica",
+      "label": "Academia Sinica",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0118",
+      "label": "BCG vaccine",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0119",
+      "label": "Choline",
+      "kind": "drug"
+    },
+    {
+      "id": "target:phospholipid metabolism",
+      "label": "Phospholipid metabolism",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0120",
+      "label": "ADEL-Y01",
+      "kind": "drug"
+    },
+    {
+      "id": "company:adel pharma",
+      "label": "ADEL Pharma",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0121",
+      "label": "AK152",
+      "kind": "drug"
+    },
+    {
+      "id": "target:amyloid beta bbb",
+      "label": "Amyloid-beta + BBB",
+      "kind": "target"
+    },
+    {
+      "id": "company:akeso",
+      "label": "Akeso",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0122",
+      "label": "ALN-5288",
+      "kind": "drug"
+    },
+    {
+      "id": "company:alnylam pharmaceuticals",
+      "label": "Alnylam Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0123",
+      "label": "Mivelsiran",
+      "kind": "drug"
+    },
+    {
+      "id": "target:app",
+      "label": "APP",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0124",
+      "label": "AS-S603",
+      "kind": "drug"
+    },
+    {
+      "id": "target:a tau aggregates",
+      "label": "Aβ / tau aggregates",
+      "kind": "target"
+    },
+    {
+      "id": "company:amyloid solution",
+      "label": "Amyloid Solution",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0125",
+      "label": "BnH-015B",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nmda bdnf",
+      "label": "NMDA / BDNF",
+      "kind": "target"
+    },
+    {
+      "id": "company:bnh research",
+      "label": "BnH Research",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0126",
+      "label": "Emtricitabine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:line 1 nlrp3",
+      "label": "LINE-1 / NLRP3",
+      "kind": "target"
+    },
+    {
+      "id": "company:butler hospital",
+      "label": "Butler Hospital",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0127",
+      "label": "LY3954068",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0128",
+      "label": "LY4006895",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0129",
+      "label": "Xenon",
+      "kind": "drug"
+    },
+    {
+      "id": "target:microglia",
+      "label": "Microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:general biophysics",
+      "label": "General Biophysics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0130",
+      "label": "Phenserine",
+      "kind": "drug"
+    },
+    {
+      "id": "target:app acetylcholinesterase",
+      "label": "APP / acetylcholinesterase",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0131",
+      "label": "AV-1959D",
+      "kind": "drug"
+    },
+    {
+      "id": "company:institute for molecular medicine",
+      "label": "Institute for Molecular Medicine",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0132",
+      "label": "AV-1980R",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0133",
+      "label": "ION269",
+      "kind": "drug"
+    },
+    {
+      "id": "company:ionis pharmaceuticals",
+      "label": "Ionis Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0134",
+      "label": "Psilocybin",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0135",
+      "label": "CM383",
+      "kind": "drug"
+    },
+    {
+      "id": "company:keymed biosciences",
+      "label": "Keymed Biosciences",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0136",
+      "label": "KS101",
+      "kind": "drug"
+    },
+    {
+      "id": "target:klotho",
+      "label": "Klotho",
+      "kind": "target"
+    },
+    {
+      "id": "company:klotho sciences",
+      "label": "Klotho Sciences",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0137",
+      "label": "LX1001",
+      "kind": "drug"
+    },
+    {
+      "id": "target:apoe4 apoe2",
+      "label": "APOE4 / APOE2",
+      "kind": "target"
+    },
+    {
+      "id": "company:lexeo therapeutics",
+      "label": "Lexeo Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0138",
+      "label": "LY03017",
+      "kind": "drug"
+    },
+    {
+      "id": "target:5 ht2a 5 ht2c",
+      "label": "5-HT2A / 5-HT2C",
+      "kind": "target"
+    },
+    {
+      "id": "company:luye pharma",
+      "label": "Luye Pharma",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0139",
+      "label": "Nicotinamide riboside",
+      "kind": "drug"
+    },
+    {
+      "id": "company:mclean hospital",
+      "label": "McLean Hospital",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0140",
+      "label": "Emtricitabine + tenofovir alafenamide",
+      "kind": "drug"
+    },
+    {
+      "id": "company:national university hospital singapore",
+      "label": "National University Hospital Singapore",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0141",
+      "label": "NPT 2042",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nkcc1",
+      "label": "NKCC1",
+      "kind": "target"
+    },
+    {
+      "id": "company:neuropro therapeutics",
+      "label": "NeuroPro Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0142",
+      "label": "NIO752",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0143",
+      "label": "AV-1959R",
+      "kind": "drug"
+    },
+    {
+      "id": "company:nuravax",
+      "label": "Nuravax",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0144",
+      "label": "DUVAX",
+      "kind": "drug"
+    },
+    {
+      "id": "target:amyloid tau inflammation",
+      "label": "Amyloid / tau inflammation",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0145",
+      "label": "CpG1018",
+      "kind": "drug"
+    },
+    {
+      "id": "target:tlr microglia",
+      "label": "TLR / microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:nyu langone health",
+      "label": "NYU Langone Health",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0146",
+      "label": "OLX-07010",
+      "kind": "drug"
+    },
+    {
+      "id": "company:oligomerix",
+      "label": "Oligomerix",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0147",
+      "label": "Centella asiatica",
+      "kind": "drug"
+    },
+    {
+      "id": "company:oregon health science university",
+      "label": "Oregon Health & Science University",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0148",
+      "label": "Plasma exchange",
+      "kind": "drug"
+    },
+    {
+      "id": "target:circulating inflammation",
+      "label": "Circulating inflammation",
+      "kind": "target"
+    },
+    {
+      "id": "company:oslo university hospital",
+      "label": "Oslo University Hospital",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0149",
+      "label": "Leucettinib-21",
+      "kind": "drug"
+    },
+    {
+      "id": "target:dyrk1a tau",
+      "label": "DYRK1A / tau",
+      "kind": "target"
+    },
+    {
+      "id": "company:perha pharmaceuticals",
+      "label": "Perha Pharmaceuticals",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0150",
+      "label": "DDN-A-0101",
+      "kind": "drug"
+    },
+    {
+      "id": "company:pharmacobio",
+      "label": "Pharmacobio",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0151",
+      "label": "PMN310",
+      "kind": "drug"
+    },
+    {
+      "id": "company:promis neurosciences",
+      "label": "ProMIS Neurosciences",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0152",
+      "label": "Recombinant human serum albumin",
+      "kind": "drug"
+    },
+    {
+      "id": "company:protgen",
+      "label": "Protgen",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0153",
+      "label": "REM0045392",
+      "kind": "drug"
+    },
+    {
+      "id": "target:septin tau",
+      "label": "Septin / tau",
+      "kind": "target"
+    },
+    {
+      "id": "company:remynd",
+      "label": "reMYND",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0154",
+      "label": "RO7812653",
+      "kind": "drug"
+    },
+    {
+      "id": "target:apoe",
+      "label": "APOE",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0155",
+      "label": "HHT201",
+      "kind": "drug"
+    },
+    {
+      "id": "company:shanghai synergy pharmaceutical",
+      "label": "Shanghai Synergy Pharmaceutical",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0156",
+      "label": "THN391",
+      "kind": "drug"
+    },
+    {
+      "id": "target:fibrin microglia",
+      "label": "Fibrin / microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:therini bio",
+      "label": "Therini Bio",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0157",
+      "label": "AAV2-BDNF",
+      "kind": "drug"
+    },
+    {
+      "id": "target:bdnf",
+      "label": "BDNF",
+      "kind": "target"
+    },
+    {
+      "id": "company:university of california san diego",
+      "label": "University of California San Diego",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0158",
+      "label": "Probiotics",
+      "kind": "drug"
+    },
+    {
+      "id": "company:university of nicosia",
+      "label": "University of Nicosia",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0159",
+      "label": "AL002",
+      "kind": "drug"
+    },
+    {
+      "id": "target:trem2 microglia",
+      "label": "TREM2 / microglia",
+      "kind": "target"
+    },
+    {
+      "id": "company:alector abbvie",
+      "label": "Alector / AbbVie",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0160",
+      "label": "ALZ-507",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0161",
+      "label": "DNL628",
+      "kind": "drug"
+    },
+    {
+      "id": "company:denali therapeutics",
+      "label": "Denali Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0162",
+      "label": "Obicetrapib",
+      "kind": "drug"
+    },
+    {
+      "id": "target:cetp lipids",
+      "label": "CETP / lipids",
+      "kind": "target"
+    },
+    {
+      "id": "company:newamsterdam pharma",
+      "label": "NewAmsterdam Pharma",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0163",
+      "label": "RG6434",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nlrp3 inflammasome",
+      "label": "NLRP3 inflammasome",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0164",
+      "label": "SAR448851",
+      "kind": "drug"
+    },
+    {
+      "id": "company:sanofi",
+      "label": "Sanofi",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0165",
+      "label": "VY1706",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0166",
+      "label": "Acumen EBD AβO program",
+      "kind": "drug"
+    },
+    {
+      "id": "target:a oligomers bbb",
+      "label": "Aβ oligomers + BBB",
+      "kind": "target"
+    },
+    {
+      "id": "company:acumen pharmaceuticals jcr pharma",
+      "label": "Acumen Pharmaceuticals / JCR Pharma",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0167",
+      "label": "AEL-YO4",
+      "kind": "drug"
+    },
+    {
+      "id": "target:apoe4",
+      "label": "APOE4",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0168",
+      "label": "ADP065-ABC",
+      "kind": "drug"
+    },
+    {
+      "id": "target:nlrp3",
+      "label": "NLRP3",
+      "kind": "target"
+    },
+    {
+      "id": "company:alector",
+      "label": "Alector",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0169",
+      "label": "AL137",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0170",
+      "label": "AL164",
+      "kind": "drug"
+    },
+    {
+      "id": "target:mapt tau tfr",
+      "label": "MAPT / tau + TfR",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0171",
+      "label": "ALZ-201",
+      "kind": "drug"
+    },
+    {
+      "id": "company:alzinova",
+      "label": "Alzinova",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0172",
+      "label": "APOE siRNA program",
+      "kind": "drug"
+    },
+    {
+      "id": "company:atalanta therapeutics",
+      "label": "Atalanta Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0173",
+      "label": "AD-1801",
+      "kind": "drug"
+    },
+    {
+      "id": "company:bioarctic",
+      "label": "BioArctic",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0174",
+      "label": "ND-BT8226",
+      "kind": "drug"
+    },
+    {
+      "id": "target:neurodegenerative targets",
+      "label": "Neurodegenerative targets",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0175",
+      "label": "BAN1503",
+      "kind": "drug"
+    },
+    {
+      "id": "company:bioarctic bms",
+      "label": "BioArctic / BMS",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0176",
+      "label": "BAN2803",
+      "kind": "drug"
+    },
+    {
+      "id": "company:bioarctic bristol myers squibb",
+      "label": "BioArctic / Bristol Myers Squibb",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0177",
+      "label": "BAN2802",
+      "kind": "drug"
+    },
+    {
+      "id": "company:bioarctic eisai",
+      "label": "BioArctic / Eisai",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0178",
+      "label": "CLRI-002/003",
+      "kind": "drug"
+    },
+    {
+      "id": "company:clairigene",
+      "label": "CLAIRIgene",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0179",
+      "label": "DNL921",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0180",
+      "label": "APOE4-to-APOE2 editing",
+      "kind": "drug"
+    },
+    {
+      "id": "company:editas medicine",
+      "label": "Editas Medicine",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0181",
+      "label": "7C11",
+      "kind": "drug"
+    },
+    {
+      "id": "target:apoe hspg",
+      "label": "APOE / HSPG",
+      "kind": "target"
+    },
+    {
+      "id": "company:epoch biotech",
+      "label": "Epoch Biotech",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0182",
+      "label": "GABAergic cell program",
+      "kind": "drug"
+    },
+    {
+      "id": "target:gabaergic neuron loss",
+      "label": "GABAergic neuron loss",
+      "kind": "target"
+    },
+    {
+      "id": "company:gabaeron",
+      "label": "GABAeron",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0183",
+      "label": "HT-4253",
+      "kind": "drug"
+    },
+    {
+      "id": "target:lrrk2 rab10",
+      "label": "LRRK2 / RAB10",
+      "kind": "target"
+    },
+    {
+      "id": "company:halia therapeutics",
+      "label": "Halia Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0184",
+      "label": "INV-25",
+      "kind": "drug"
+    },
+    {
+      "id": "target:lxr",
+      "label": "LXR",
+      "kind": "target"
+    },
+    {
+      "id": "company:innovimmune",
+      "label": "Innovimmune",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0185",
+      "label": "APOE ASO program",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0186",
+      "label": "Kisbee Disc",
+      "kind": "drug"
+    },
+    {
+      "id": "target:apoe lipidation",
+      "label": "APOE lipidation",
+      "kind": "target"
+    },
+    {
+      "id": "company:kisbee therapeutics",
+      "label": "Kisbee Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0187",
+      "label": "LX1020",
+      "kind": "drug"
+    },
+    {
+      "id": "AD-0188",
+      "label": "LX1021",
+      "kind": "drug"
+    },
+    {
+      "id": "target:apoe2 christchurch",
+      "label": "APOE2 Christchurch",
+      "kind": "target"
+    },
+    {
+      "id": "AD-0189",
+      "label": "ApoE4 LYTAC",
+      "kind": "drug"
+    },
+    {
+      "id": "company:lycia therapeutics",
+      "label": "Lycia Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0190",
+      "label": "NC181",
+      "kind": "drug"
+    },
+    {
+      "id": "company:nextcure",
+      "label": "NextCure",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0191",
+      "label": "ApoE4 degrader",
+      "kind": "drug"
+    },
+    {
+      "id": "company:origami therapeutics",
+      "label": "Origami Therapeutics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0192",
+      "label": "PRX012-TfR",
+      "kind": "drug"
+    },
+    {
+      "id": "company:prothena",
+      "label": "Prothena",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0193",
+      "label": "ABCA1 agonist research",
+      "kind": "drug"
+    },
+    {
+      "id": "target:abca1 lipids",
+      "label": "ABCA1 / lipids",
+      "kind": "target"
+    },
+    {
+      "id": "company:ramo",
+      "label": "RAMO",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0194",
+      "label": "RZ-003",
+      "kind": "drug"
+    },
+    {
+      "id": "company:rznomics",
+      "label": "Rznomics",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0195",
+      "label": "SNP234 / BBB-shuttle Aβ program",
+      "kind": "drug"
+    },
+    {
+      "id": "company:scineuro pharmaceuticals novartis",
+      "label": "SciNeuro Pharmaceuticals / Novartis",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0196",
+      "label": "APOE4 transcription program",
+      "kind": "drug"
+    },
+    {
+      "id": "target:apoe4 synapses",
+      "label": "APOE4 / synapses",
+      "kind": "target"
+    },
+    {
+      "id": "company:selonterra",
+      "label": "Selonterra",
+      "kind": "company"
+    },
+    {
+      "id": "AD-0197",
+      "label": "AMT-240",
+      "kind": "drug"
+    },
+    {
+      "id": "company:uniqure",
+      "label": "uniQure",
+      "kind": "company"
+    }
+  ],
+  "edges": [
+    {
+      "source": "AD-0001",
+      "target": "target:microglia kinases",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0001",
+      "target": "company:ab science",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0002",
+      "target": "target:gnrh lh",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0002",
+      "target": "company:academic investigator",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0003",
+      "target": "target:5 ht2a",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0003",
+      "target": "company:acadia pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0004",
+      "target": "target:amyloid beta oligomers",
+      "relationship": "recorded_target",
+      "evidence": "https://alzheon.com/"
+    },
+    {
+      "source": "AD-0004",
+      "target": "company:alzheon",
+      "relationship": "recorded_developer",
+      "evidence": "https://alzheon.com/"
+    },
+    {
+      "source": "AD-0005",
+      "target": "target:app tau alpha synuclein",
+      "relationship": "recorded_target",
+      "evidence": "https://www.annovisbio.com/pipeline"
+    },
+    {
+      "source": "AD-0005",
+      "target": "company:annovis bio",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.annovisbio.com/pipeline"
+    },
+    {
+      "source": "AD-0006",
+      "target": "target:pde5 synapses",
+      "relationship": "recorded_target",
+      "evidence": "https://beingpatient.com/trials-update-october-2026/"
+    },
+    {
+      "source": "AD-0006",
+      "target": "company:aribio",
+      "relationship": "recorded_developer",
+      "evidence": "https://beingpatient.com/trials-update-october-2026/"
+    },
+    {
+      "source": "AD-0007",
+      "target": "target:histamine monoamines",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0007",
+      "target": "company:bigespas ltd",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0008",
+      "target": "target:m1 m4 muscarinic",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0008",
+      "target": "company:bristol myers squibb",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0009",
+      "target": "target:m1 m4 muscarinic",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0009",
+      "target": "company:bristol myers squibb",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0010",
+      "target": "target:ketone metabolism",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0010",
+      "target": "company:cerecin",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0011",
+      "target": "target:insulin signaling",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0011",
+      "target": "company:columbia university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0012",
+      "target": "target:tau amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0012",
+      "target": "company:eisai biogen",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0013",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://investors.biogen.com/news-releases/news-release-details/new-five-year-lecanemab-data-clarity-ad-study-long-term"
+    },
+    {
+      "source": "AD-0013",
+      "target": "company:eisai biogen",
+      "relationship": "recorded_developer",
+      "evidence": "https://investors.biogen.com/news-releases/news-release-details/new-five-year-lecanemab-data-clarity-ad-study-long-term"
+    },
+    {
+      "source": "AD-0014",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71345"
+    },
+    {
+      "source": "AD-0014",
+      "target": "company:eli lilly",
+      "relationship": "recorded_developer",
+      "evidence": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71345"
+    },
+    {
+      "source": "AD-0015",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://trials.lilly.com/en-US/trial/548297"
+    },
+    {
+      "source": "AD-0015",
+      "target": "company:eli lilly",
+      "relationship": "recorded_developer",
+      "evidence": "https://trials.lilly.com/en-US/trial/548297"
+    },
+    {
+      "source": "AD-0016",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0016",
+      "target": "company:eli lilly",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0017",
+      "target": "target:dopamine acetylcholine",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0017",
+      "target": "company:fondazione santa lucia",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0018",
+      "target": "target:acetylcholinesterase",
+      "relationship": "recorded_target",
+      "evidence": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71345"
+    },
+    {
+      "source": "AD-0018",
+      "target": "company:generic drug academically studied",
+      "relationship": "recorded_developer",
+      "evidence": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71345"
+    },
+    {
+      "source": "AD-0019",
+      "target": "target:sv2a",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0019",
+      "target": "company:generic drug academically studied",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0020",
+      "target": "target:alpha 2 adrenergic",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0020",
+      "target": "company:imperial college london",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0021",
+      "target": "target:serotonin",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0021",
+      "target": "company:johns hopkins university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0022",
+      "target": "target:kinases autophagy",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0022",
+      "target": "company:keiferx",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0023",
+      "target": "target:multi target",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0023",
+      "target": "company:moleac",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0024",
+      "target": "target:melatonin serotonin",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0024",
+      "target": "company:neurim pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0025",
+      "target": "target:glp 1 receptor",
+      "relationship": "recorded_target",
+      "evidence": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916462&trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "source": "AD-0025",
+      "target": "company:novo nordisk",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916462&trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "source": "AD-0026",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0026",
+      "target": "company:roche",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0027",
+      "target": "target:gamma secretase",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0027",
+      "target": "company:roche",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0028",
+      "target": "target:gamma secretase amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0028",
+      "target": "company:roche eli lilly",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0029",
+      "target": "target:amyloid beta tfr",
+      "relationship": "recorded_target",
+      "evidence": "https://www.roche.com/media/releases/med-cor-2026-11-10"
+    },
+    {
+      "source": "AD-0029",
+      "target": "company:roche genentech",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.roche.com/media/releases/med-cor-2026-11-10"
+    },
+    {
+      "source": "AD-0030",
+      "target": "target:telomerase peptide",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0030",
+      "target": "company:samsung pharmaceutical",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0031",
+      "target": "target:multi target",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0031",
+      "target": "company:sichuan jishengtang pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0032",
+      "target": "target:cb1 cb2",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0032",
+      "target": "company:sunnybrook research",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0033",
+      "target": "target:5 ht6",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0033",
+      "target": "company:suven life sciences",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0034",
+      "target": "target:ppar delta gamma",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0034",
+      "target": "company:t3d therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0035",
+      "target": "target:adenosine",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0035",
+      "target": "company:university hospital lille",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0036",
+      "target": "target:acetylcholinesterase",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0036",
+      "target": "company:wanbangde pharmaceutical",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0037",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0037",
+      "target": "company:ac immune",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0038",
+      "target": "target:il 2 tregs",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0038",
+      "target": "company:academic consortium",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0039",
+      "target": "target:glp 1 angiotensin",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0039",
+      "target": "company:academic consortium",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0040",
+      "target": "target:angiotensin calcium channel",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0040",
+      "target": "company:academic investigator",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0041",
+      "target": "target:s1p receptors",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0041",
+      "target": "company:academic investigator",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0042",
+      "target": "target:gut microbiome",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0042",
+      "target": "company:academic investigator",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0043",
+      "target": "target:11 hsd1",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0043",
+      "target": "company:actinogen medical",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0044",
+      "target": "target:amyloid beta oligomers",
+      "relationship": "recorded_target",
+      "evidence": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2/"
+    },
+    {
+      "source": "AD-0044",
+      "target": "company:acumen pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2/"
+    },
+    {
+      "source": "AD-0045",
+      "target": "target:thiamine metabolism",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0045",
+      "target": "company:adcs academic",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0046",
+      "target": "target:innate immunity",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0046",
+      "target": "company:advantage therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0047",
+      "target": "target:mapt tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0047",
+      "target": "company:arrowhead pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0048",
+      "target": "target:tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0048",
+      "target": "company:axon neuroscience",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0049",
+      "target": "target:tau amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0049",
+      "target": "company:axon neuroscience",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0050",
+      "target": "target:amyloid beta tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0050",
+      "target": "company:beyondbio",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0051",
+      "target": "target:mapt tau",
+      "relationship": "recorded_target",
+      "evidence": "https://www.alz.org/news/2026/phase-2-results-celia-clinical-trial-tau-targeting-therapy-diranersen"
+    },
+    {
+      "source": "AD-0051",
+      "target": "company:biogen ionis",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.alz.org/news/2026/phase-2-results-celia-clinical-trial-tau-targeting-therapy-diranersen"
+    },
+    {
+      "source": "AD-0052",
+      "target": "target:nad metabolism",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0052",
+      "target": "company:brigham and women s hospital",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0053",
+      "target": "target:faah magl",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0053",
+      "target": "company:bristol myers squibb",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0054",
+      "target": "target:muscarinic amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0054",
+      "target": "company:bristol myers squibb eisai",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0055",
+      "target": "target:tau mtbr",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+    },
+    {
+      "source": "AD-0055",
+      "target": "company:bristol myers squibb prothena",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+    },
+    {
+      "source": "AD-0056",
+      "target": "target:nmda oxidative stress",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0056",
+      "target": "company:chang gung memorial hospital",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0057",
+      "target": "target:sigma 2 tmem97",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0057",
+      "target": "company:cognition therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0058",
+      "target": "target:orexin ox1 ox2",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0058",
+      "target": "company:douglas mental health institute",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0059",
+      "target": "target:dopamine d1",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0059",
+      "target": "company:eli lilly",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0060",
+      "target": "target:csf1r",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0060",
+      "target": "company:elixiron immunotherapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0061",
+      "target": "target:dao nmda",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0061",
+      "target": "company:excelsior",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0062",
+      "target": "target:multi target",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0062",
+      "target": "company:fujian medical university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0063",
+      "target": "target:nmda receptor",
+      "relationship": "recorded_target",
+      "evidence": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71345"
+    },
+    {
+      "source": "AD-0063",
+      "target": "company:generic drug academically studied",
+      "relationship": "recorded_developer",
+      "evidence": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71345"
+    },
+    {
+      "source": "AD-0064",
+      "target": "target:sortilin progranulin",
+      "relationship": "recorded_target",
+      "evidence": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart"
+    },
+    {
+      "source": "AD-0064",
+      "target": "company:gsk alector",
+      "relationship": "recorded_developer",
+      "evidence": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart"
+    },
+    {
+      "source": "AD-0065",
+      "target": "target:rho kinase blood flow",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0065",
+      "target": "company:helse stavanger hf",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0066",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0066",
+      "target": "company:hengrui pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0067",
+      "target": "target:cb1",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0067",
+      "target": "company:igc pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0068",
+      "target": "target:pde5",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0068",
+      "target": "company:imperial college london",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0069",
+      "target": "target:hcar2 microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0069",
+      "target": "company:indiana university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0070",
+      "target": "target:soluble tnf",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0070",
+      "target": "company:inmune bio",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0071",
+      "target": "target:5 ht2a dopamine",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0071",
+      "target": "company:intra cellular therapies j j",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0072",
+      "target": "target:acetylcholinesterase",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0072",
+      "target": "company:inventage lab",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0073",
+      "target": "target:glucocorticoid receptor",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0073",
+      "target": "company:johns hopkins university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0074",
+      "target": "target:serotonin sleep",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0074",
+      "target": "company:johns hopkins university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0075",
+      "target": "target:tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0075",
+      "target": "company:johnson johnson",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0076",
+      "target": "target:phosphorylated tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0076",
+      "target": "company:johnson johnson ac immune",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0077",
+      "target": "target:p gingivalis gingipains",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0077",
+      "target": "company:lighthouse pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0078",
+      "target": "target:m1 m4 muscarinic",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0078",
+      "target": "company:maplight therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0079",
+      "target": "target:jak cytokines",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0079",
+      "target": "company:mass general hospital",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0080",
+      "target": "target:multi target",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0080",
+      "target": "company:mass general hospital",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0081",
+      "target": "target:nrf2 nlrp3",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0081",
+      "target": "company:medical university of lodz",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0082",
+      "target": "target:undisclosed",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0082",
+      "target": "company:merck",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0083",
+      "target": "target:tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0083",
+      "target": "company:merck",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0084",
+      "target": "target:oxidative stress",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0084",
+      "target": "company:mti biotech",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0085",
+      "target": "target:mao b",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0085",
+      "target": "company:neurobiogen",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0086",
+      "target": "target:neuroinflammation",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0086",
+      "target": "company:neurosense therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0087",
+      "target": "target:cb2 microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0087",
+      "target": "company:neurotherapia",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0088",
+      "target": "target:undisclosed",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0088",
+      "target": "company:noah pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0089",
+      "target": "target:circulating factors",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0089",
+      "target": "company:norwegian university of science tech",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0090",
+      "target": "target:trem2",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0090",
+      "target": "company:novartis",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0091",
+      "target": "target:m1 muscarinic",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0091",
+      "target": "company:nsc therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0092",
+      "target": "target:m1 muscarinic",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0092",
+      "target": "company:nsc therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0093",
+      "target": "target:epigenetic regulators",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0093",
+      "target": "company:ono pharmaceutical",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0094",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0094",
+      "target": "company:prinnovation",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0095",
+      "target": "target:gamma secretase",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0095",
+      "target": "company:roche",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0096",
+      "target": "target:free radicals",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0096",
+      "target": "company:shanghai auzone biological",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0097",
+      "target": "target:synaptic spines fascin",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0097",
+      "target": "company:spinogenix",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0098",
+      "target": "target:immune cytokines",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0098",
+      "target": "company:st joseph s phoenix",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0099",
+      "target": "target:s1p receptors",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0099",
+      "target": "company:st joseph s phoenix",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0100",
+      "target": "target:nkcc1 apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0100",
+      "target": "company:stanford university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0101",
+      "target": "target:catecholamines",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0101",
+      "target": "company:sunnybrook research",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0102",
+      "target": "target:multi target",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0102",
+      "target": "company:tabriz university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0103",
+      "target": "target:alpha 2 adrenergic",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0103",
+      "target": "company:teikoku pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0104",
+      "target": "target:cd3 t cells",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0104",
+      "target": "company:tiziana life sciences academia",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0105",
+      "target": "target:kca3 1 microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0105",
+      "target": "company:uc davis",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0106",
+      "target": "target:sv2a",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0106",
+      "target": "company:ucla",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0107",
+      "target": "target:gaba a",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0107",
+      "target": "company:university of arizona",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0108",
+      "target": "target:gm csf microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0108",
+      "target": "company:university of colorado",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0109",
+      "target": "target:cannabinoid receptors",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0109",
+      "target": "company:university of colorado sunnybrook",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0110",
+      "target": "target:mtor",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0110",
+      "target": "company:ut health san antonio",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0111",
+      "target": "target:tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0111",
+      "target": "company:voyager therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0112",
+      "target": "target:orexin ox1 ox2",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0112",
+      "target": "company:washington university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0113",
+      "target": "target:orexin ox1 ox2",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0113",
+      "target": "company:washington university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0114",
+      "target": "target:senescence kinases",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0114",
+      "target": "company:washington university mayo clinic",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0115",
+      "target": "target:gnrh lh",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0115",
+      "target": "company:weill cornell medicine",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0116",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0116",
+      "target": "company:zaparackas and knepper ltd",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0117",
+      "target": "target:synaptic excitability",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0117",
+      "target": "company:academia sinica",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0118",
+      "target": "target:innate immunity",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0118",
+      "target": "company:academic investigator",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0119",
+      "target": "target:phospholipid metabolism",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0119",
+      "target": "company:academic investigator",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0120",
+      "target": "target:tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0120",
+      "target": "company:adel pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0121",
+      "target": "target:amyloid beta bbb",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0121",
+      "target": "company:akeso",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0122",
+      "target": "target:mapt tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0122",
+      "target": "company:alnylam pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0123",
+      "target": "target:app",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0123",
+      "target": "company:alnylam pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0124",
+      "target": "target:a tau aggregates",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0124",
+      "target": "company:amyloid solution",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0125",
+      "target": "target:nmda bdnf",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0125",
+      "target": "company:bnh research",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0126",
+      "target": "target:line 1 nlrp3",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0126",
+      "target": "company:butler hospital",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0127",
+      "target": "target:undisclosed",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0127",
+      "target": "company:eli lilly",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0128",
+      "target": "target:undisclosed",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0128",
+      "target": "company:eli lilly",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0129",
+      "target": "target:microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0129",
+      "target": "company:general biophysics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0130",
+      "target": "target:app acetylcholinesterase",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0130",
+      "target": "company:helse stavanger hf",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0131",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0131",
+      "target": "company:institute for molecular medicine",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0132",
+      "target": "target:tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0132",
+      "target": "company:institute for molecular medicine",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0133",
+      "target": "target:app",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0133",
+      "target": "company:ionis pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0134",
+      "target": "target:5 ht2a",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0134",
+      "target": "company:johns hopkins university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0135",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0135",
+      "target": "company:keymed biosciences",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0136",
+      "target": "target:klotho",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0136",
+      "target": "company:klotho sciences",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0137",
+      "target": "target:apoe4 apoe2",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0137",
+      "target": "company:lexeo therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0138",
+      "target": "target:5 ht2a 5 ht2c",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0138",
+      "target": "company:luye pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0139",
+      "target": "target:nad metabolism",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0139",
+      "target": "company:mclean hospital",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0140",
+      "target": "target:line 1 nlrp3",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0140",
+      "target": "company:national university hospital singapore",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0141",
+      "target": "target:nkcc1",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0141",
+      "target": "company:neuropro therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0142",
+      "target": "target:mapt tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0142",
+      "target": "company:novartis",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0143",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0143",
+      "target": "company:nuravax",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0144",
+      "target": "target:amyloid tau inflammation",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0144",
+      "target": "company:nuravax",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0145",
+      "target": "target:tlr microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0145",
+      "target": "company:nyu langone health",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0146",
+      "target": "target:tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0146",
+      "target": "company:oligomerix",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0147",
+      "target": "target:oxidative stress",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0147",
+      "target": "company:oregon health science university",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0148",
+      "target": "target:circulating inflammation",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0148",
+      "target": "company:oslo university hospital",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0149",
+      "target": "target:dyrk1a tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0149",
+      "target": "company:perha pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0150",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0150",
+      "target": "company:pharmacobio",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0151",
+      "target": "target:amyloid beta oligomers",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0151",
+      "target": "company:promis neurosciences",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0152",
+      "target": "target:oxidative stress",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0152",
+      "target": "company:protgen",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0153",
+      "target": "target:septin tau",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0153",
+      "target": "company:remynd",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0154",
+      "target": "target:apoe",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0154",
+      "target": "company:roche",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0155",
+      "target": "target:acetylcholinesterase",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0155",
+      "target": "company:shanghai synergy pharmaceutical",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0156",
+      "target": "target:fibrin microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0156",
+      "target": "company:therini bio",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0157",
+      "target": "target:bdnf",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0157",
+      "target": "company:university of california san diego",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0158",
+      "target": "target:gut microbiome",
+      "relationship": "recorded_target",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0158",
+      "target": "company:university of nicosia",
+      "relationship": "recorded_developer",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/"
+    },
+    {
+      "source": "AD-0159",
+      "target": "target:trem2 microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526338052/alec-20260630.htm"
+    },
+    {
+      "source": "AD-0159",
+      "target": "company:alector abbvie",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526338052/alec-20260630.htm"
+    },
+    {
+      "source": "AD-0160",
+      "target": "target:amyloid beta oligomers",
+      "relationship": "recorded_target",
+      "evidence": "https://alzheon.com/science/pipeline/"
+    },
+    {
+      "source": "AD-0160",
+      "target": "company:alzheon",
+      "relationship": "recorded_developer",
+      "evidence": "https://alzheon.com/science/pipeline/"
+    },
+    {
+      "source": "AD-0161",
+      "target": "target:mapt tau",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000062/ex991pressreleaseq12026.htm"
+    },
+    {
+      "source": "AD-0161",
+      "target": "company:denali therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000062/ex991pressreleaseq12026.htm"
+    },
+    {
+      "source": "AD-0162",
+      "target": "target:cetp lipids",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526406063/nams-ex99_1.htm"
+    },
+    {
+      "source": "AD-0162",
+      "target": "company:newamsterdam pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526406063/nams-ex99_1.htm"
+    },
+    {
+      "source": "AD-0163",
+      "target": "target:nlrp3 inflammasome",
+      "relationship": "recorded_target",
+      "evidence": "https://www.alzheimer-europe.org/news/roche-launches-phase-ii-tarbela-ad-trial-nlrp3-inhibitor-ad?language_content_entity=en"
+    },
+    {
+      "source": "AD-0163",
+      "target": "company:roche genentech",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.alzheimer-europe.org/news/roche-launches-phase-ii-tarbela-ad-trial-nlrp3-inhibitor-ad?language_content_entity=en"
+    },
+    {
+      "source": "AD-0164",
+      "target": "target:trem2 microglia",
+      "relationship": "recorded_target",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/42873892/"
+    },
+    {
+      "source": "AD-0164",
+      "target": "company:sanofi",
+      "relationship": "recorded_developer",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/42873892/"
+    },
+    {
+      "source": "AD-0165",
+      "target": "target:mapt tau",
+      "relationship": "recorded_target",
+      "evidence": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-third-quarter-2026-financial-and-operating"
+    },
+    {
+      "source": "AD-0165",
+      "target": "company:voyager therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-third-quarter-2026-financial-and-operating"
+    },
+    {
+      "source": "AD-0166",
+      "target": "target:a oligomers bbb",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0166",
+      "target": "company:acumen pharmaceuticals jcr pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0167",
+      "target": "target:apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0167",
+      "target": "company:adel pharma",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0168",
+      "target": "target:nlrp3",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm"
+    },
+    {
+      "source": "AD-0168",
+      "target": "company:alector",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm"
+    },
+    {
+      "source": "AD-0169",
+      "target": "target:amyloid beta tfr",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm"
+    },
+    {
+      "source": "AD-0169",
+      "target": "company:alector",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm"
+    },
+    {
+      "source": "AD-0170",
+      "target": "target:mapt tau tfr",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm"
+    },
+    {
+      "source": "AD-0170",
+      "target": "company:alector",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm"
+    },
+    {
+      "source": "AD-0171",
+      "target": "target:amyloid beta oligomers",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0171",
+      "target": "company:alzinova",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0172",
+      "target": "target:apoe",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0172",
+      "target": "company:atalanta therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0173",
+      "target": "target:apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0173",
+      "target": "company:bioarctic",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0174",
+      "target": "target:neurodegenerative targets",
+      "relationship": "recorded_target",
+      "evidence": "https://www.bioarctic.com/en/research-strategy/pipeline/"
+    },
+    {
+      "source": "AD-0174",
+      "target": "company:bioarctic",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.bioarctic.com/en/research-strategy/pipeline/"
+    },
+    {
+      "source": "AD-0175",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0175",
+      "target": "company:bioarctic bms",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0176",
+      "target": "target:amyloid beta bbb",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0176",
+      "target": "company:bioarctic bristol myers squibb",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0177",
+      "target": "target:amyloid beta tfr",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0177",
+      "target": "company:bioarctic eisai",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0178",
+      "target": "target:apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0178",
+      "target": "company:clairigene",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0179",
+      "target": "target:amyloid beta",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0179",
+      "target": "company:denali therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm"
+    },
+    {
+      "source": "AD-0180",
+      "target": "target:apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0180",
+      "target": "company:editas medicine",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0181",
+      "target": "target:apoe hspg",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0181",
+      "target": "company:epoch biotech",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0182",
+      "target": "target:gabaergic neuron loss",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0182",
+      "target": "company:gabaeron",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0183",
+      "target": "target:lrrk2 rab10",
+      "relationship": "recorded_target",
+      "evidence": "https://haliatx.com/halia-therapeutics-pipeline"
+    },
+    {
+      "source": "AD-0183",
+      "target": "company:halia therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://haliatx.com/halia-therapeutics-pipeline"
+    },
+    {
+      "source": "AD-0184",
+      "target": "target:lxr",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0184",
+      "target": "company:innovimmune",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0185",
+      "target": "target:apoe",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0185",
+      "target": "company:ionis pharmaceuticals",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0186",
+      "target": "target:apoe lipidation",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0186",
+      "target": "company:kisbee therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0187",
+      "target": "target:apoe4 apoe2",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0187",
+      "target": "company:lexeo therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0188",
+      "target": "target:apoe2 christchurch",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0188",
+      "target": "company:lexeo therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0189",
+      "target": "target:apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0189",
+      "target": "company:lycia therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0190",
+      "target": "target:apoe",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0190",
+      "target": "company:nextcure",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0191",
+      "target": "target:apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0191",
+      "target": "company:origami therapeutics",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0192",
+      "target": "target:amyloid beta tfr",
+      "relationship": "recorded_target",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+    },
+    {
+      "source": "AD-0192",
+      "target": "company:prothena",
+      "relationship": "recorded_developer",
+      "evidence": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm"
+    },
+    {
+      "source": "AD-0193",
+      "target": "target:abca1 lipids",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0193",
+      "target": "company:ramo",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0194",
+      "target": "target:apoe4",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0194",
+      "target": "company:rznomics",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0195",
+      "target": "target:amyloid beta bbb",
+      "relationship": "recorded_target",
+      "evidence": "https://scineuro.com/scineuro-and-novartis-enter-into-a-licensing-and-collaboration-agreement-for-next-generation-therapeutics-to-treat-alzheimers-disease/"
+    },
+    {
+      "source": "AD-0195",
+      "target": "company:scineuro pharmaceuticals novartis",
+      "relationship": "recorded_developer",
+      "evidence": "https://scineuro.com/scineuro-and-novartis-enter-into-a-licensing-and-collaboration-agreement-for-next-generation-therapeutics-to-treat-alzheimers-disease/"
+    },
+    {
+      "source": "AD-0196",
+      "target": "target:apoe4 synapses",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0196",
+      "target": "company:selonterra",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0197",
+      "target": "target:apoe4 apoe2",
+      "relationship": "recorded_target",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0197",
+      "target": "company:uniqure",
+      "relationship": "recorded_developer",
+      "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    }
+  ],
+  "source_health": {
+    "normalized_entities.json": {
+      "status": "available",
+      "count": 197,
+      "source_date": "2026-12-12T20:40:11.829348+00:00"
+    },
+    "fite_intelligence.json": {
+      "status": "available",
+      "count": 0,
+      "source_date": "2026-12-12T20:40:03.430066+00:00"
+    }
+  }
+}
