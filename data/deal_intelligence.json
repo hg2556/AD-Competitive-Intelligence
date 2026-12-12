@@ -1,0 +1,73 @@
+{
+  "last_updated": "2026-12-12T18:56:00.883177+00:00",
+  "total_records": 1,
+  "new_records": 1,
+  "records": [
+    {
+      "id": "f23d524278ebc076b78ddcbf",
+      "company": "Prothena",
+      "title": "SEC filing — potential AD transaction",
+      "date": "2026-10-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm",
+      "source_type": "SEC filing",
+      "categories": [
+        "Potential licensing / option"
+      ],
+      "possible_programs": [
+        {
+          "program_id": "AD-0055",
+          "candidate": "BMS-986446 (PRX005)"
+        }
+      ],
+      "amount_mentions": [],
+      "stage_mentions": [],
+      "evidence_excerpt": "vance PRX019 further in the clinic. In May 2024, a subsidiary of the Company entered into an exclusive global license agreement for PRX019 with Bristol Myers Squibb (the “ PRX019 Global License Agreement ”) to develop, manufacture and commercialize antibody products globally targeting a  entered into an exclusive global license agreement for PRX019 with Bristol Myers Squibb (the “ PRX019 Global License Agreement ”) to develop, manufacture and commercialize antibody products globally targeting a specified target (including PRX019, and collectively, “ Licensed Products ”",
+      "review_status": "Pending review",
+      "verified_deal_value": null,
+      "verified_stage_at_deal": null,
+      "first_detected": "2026-12-12T18:56:00.883177+00:00",
+      "method": "Keyword screening; amounts and stages are unassigned mentions"
+    }
+  ],
+  "screened_sec_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+    "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
+    "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/a6kcoverpagepressreleaseq3.htm",
+    "https://www.sec.gov/Archives/edgar/data/1121404/000119312526431012/d104191d6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1121404/000119312526473314/d130092d6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1121404/000119312526479101/d168002d6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/d98484d6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1121404/000119312526492860/d203112d6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001351/e8011_8-k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001392/e8035_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001395/e8038_8-k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1455365/000110465926117948/tm2628101d1_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1455365/000110465926122952/tm2629072d1_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1455365/000110465926136050/tm2631520d1_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm",
+    "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/prta-20261105.htm",
+    "https://www.sec.gov/Archives/edgar/data/1576885/000162828026067129/abos-20261026.htm",
+    "https://www.sec.gov/Archives/edgar/data/1576885/000162828026068425/abos-20261030.htm",
+    "https://www.sec.gov/Archives/edgar/data/1576885/000162828026070987/abos-20261101.htm",
+    "https://www.sec.gov/Archives/edgar/data/1576885/000162828026075994/abos-20261123.htm",
+    "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449813/alec-20261105.htm",
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm",
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+    "https://www.sec.gov/Archives/edgar/data/874015/000114036126040388/ef20084189_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/874015/000114036126040631/ef20084325_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/874015/000114036126042598/ef20085128_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/ef20087508_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm"
+  ],
+  "source_health": {
+    "company_news_available": true,
+    "sec_filings_available": true,
+    "sec_fetch_enabled": true,
+    "sec_attempted": 30,
+    "sec_successful": 30,
+    "errors": []
+  },
+  "limitations": "Company headlines and selected recent SEC primary documents only; not complete deal coverage. No exhibit retrieval. Review all amounts, dates, counterparties, AD relevance and stage at transaction before publication."
+}
