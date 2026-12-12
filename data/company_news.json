@@ -1,13 +1,12 @@
 {
-  "last_checked": "2026-12-12T18:56:00.473302+00:00",
+  "last_checked": "2026-12-12T18:59:49.503793+00:00",
   "total_articles": 0,
   "new_articles": 0,
   "source_status": [
     {
       "company": "Eli Lilly",
-      "status": "Success",
-      "items_retrieved": 10,
-      "relevant_items": 0
+      "status": "Collection failed",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "company": "Biogen",
