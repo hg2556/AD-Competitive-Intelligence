@@ -1,14 +1,474 @@
 [
   {
-    "company": "Eli Lilly",
-    "rss": "https://investor.lilly.com/rss/news-releases.xml?items=10",
-    "source_page": "https://investor.lilly.com/rss-news-feeds",
+    "company": "AB Science",
+    "rss": null,
+    "source_page": "",
     "keywords": [
       "Alzheimer",
-      "donanemab",
-      "remternetug",
-      "Kisunla",
+      "Alzheimer’s",
+      "amyloid",
       "tau"
+    ],
+    "canonical_company": "AB Science",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "AbbVie",
+    "rss": null,
+    "source_page": "https://investors.abbvie.com/",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "AbbVie",
+    "pipeline_url": "https://www.abbvie.com/science/pipeline.html",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.abbvie.com/science/pipeline.html"
+    ]
+  },
+  {
+    "company": "AC Immune",
+    "rss": null,
+    "source_page": "https://ir.acimmune.com/",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "AC Immune",
+    "pipeline_url": "https://www.acimmune.com/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.acimmune.com/pipeline/"
+    ]
+  },
+  {
+    "company": "Acadia Pharmaceuticals",
+    "rss": null,
+    "source_page": "https://ir.acadia.com/",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Acadia Pharmaceuticals",
+    "pipeline_url": "https://acadia.com/en-us/pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://acadia.com/en-us/pipeline"
+    ]
+  },
+  {
+    "company": "Actinogen Medical",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Actinogen Medical",
+    "pipeline_url": "https://actinogen.com.au/clinical-development-pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://actinogen.com.au/clinical-development-pipeline/"
+    ]
+  },
+  {
+    "company": "Acumen Pharmaceuticals",
+    "rss": null,
+    "source_page": "https://investors.acumenpharm.com/news-events/news-releases/",
+    "keywords": [
+      "Alzheimer",
+      "sabirnetug",
+      "ACU193",
+      "ACU301",
+      "ACU401",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Acumen Pharmaceuticals",
+    "pipeline_url": "https://acumenpharm.com/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "official news index found in web search; HTML collection not enabled by this configuration alone",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://acumenpharm.com/pipeline/",
+      "https://investors.acumenpharm.com/news-events/news-releases/"
+    ]
+  },
+  {
+    "company": "ADEL Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "ADEL Pharma",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "ADvantage Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "ADvantage Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "Akeso",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Akeso",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "Alector",
+    "rss": null,
+    "source_page": "https://investors.alector.com/news-events/news-releases",
+    "keywords": [
+      "Alzheimer",
+      "TREM2",
+      "AL002",
+      "progranulin",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Alector",
+    "pipeline_url": "https://alector.com/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://alector.com/pipeline/"
+    ]
+  },
+  {
+    "company": "Alnylam Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Alnylam Pharmaceuticals",
+    "pipeline_url": "https://www.alnylam.com/alnylam-rnai-pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.alnylam.com/alnylam-rnai-pipeline"
+    ]
+  },
+  {
+    "company": "Alzheon",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Alzheon",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://alzheon.com/"
+    ]
+  },
+  {
+    "company": "Alzinova",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Alzinova",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.alzinova.com/"
+    ]
+  },
+  {
+    "company": "Amyloid Solution",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Amyloid Solution",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "Annovis Bio",
+    "rss": null,
+    "source_page": "https://www.annovisbio.com/",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Annovis Bio",
+    "pipeline_url": "https://www.annovisbio.com/pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.annovisbio.com/pipeline"
+    ]
+  },
+  {
+    "company": "AriBio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "AriBio",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "Arrowhead Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Arrowhead Pharmaceuticals",
+    "pipeline_url": "https://arrowheadpharma.com/en-us/pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://arrowheadpharma.com/en-us/pipeline"
+    ]
+  },
+  {
+    "company": "Atalanta Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Atalanta Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "Axon Neuroscience",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Axon Neuroscience",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "BeyondBio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "BeyondBio",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "Bigespas LTD",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Bigespas LTD",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "BioArctic",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "BioArctic",
+    "pipeline_url": "https://www.bioarctic.com/our-science-and-research/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.bioarctic.com/our-science-and-research/pipeline/"
     ]
   },
   {
@@ -19,190 +479,20 @@
       "Alzheimer",
       "lecanemab",
       "diranersen",
-      "tau"
-    ]
-  },
-  {
-    "company": "Alector",
-    "rss": null,
-    "source_page": "https://investors.alector.com/news-events/news-releases",
-    "keywords": [
-      "Alzheimer",
-      "TREM2",
-      "AL002",
-      "progranulin"
-    ]
-  },
-  {
-    "company": "Acumen Pharmaceuticals",
-    "rss": null,
-    "source_page": "https://investors.acumenpharm.com/news-events/news-releases",
-    "keywords": [
-      "Alzheimer",
-      "sabirnetug",
-      "ACU193",
-      "ACU301",
-      "ACU401"
-    ]
-  },
-  {
-    "company": "AB Science",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "AbbVie",
-    "rss": null,
-    "source_page": "https://investors.abbvie.com/",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "AC Immune",
-    "rss": null,
-    "source_page": "https://ir.acimmune.com/",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Acadia Pharmaceuticals",
-    "rss": null,
-    "source_page": "https://ir.acadia.com/",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Actinogen Medical",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "ADEL Pharma",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "ADvantage Therapeutics",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Akeso",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Alnylam Pharmaceuticals",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Alzheon",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Alzinova",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Amyloid Solution",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Annovis Bio",
-    "rss": null,
-    "source_page": "https://www.annovisbio.com/",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "AriBio",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Arrowhead Pharmaceuticals",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Atalanta Therapeutics",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Axon Neuroscience",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "BeyondBio",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "Bigespas LTD",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
-    ]
-  },
-  {
-    "company": "BioArctic",
-    "rss": null,
-    "source_page": "",
-    "keywords": [
-      "Alzheimer"
+      "tau",
+      "Alzheimer’s",
+      "amyloid"
+    ],
+    "canonical_company": "Biogen",
+    "pipeline_url": "https://www.biogen.com/science-and-innovation/pipeline.html",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.biogen.com/science-and-innovation/pipeline.html"
     ]
   },
   {
@@ -210,47 +500,122 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Bristol Myers Squibb",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": [],
+    "relationship_note": "alias retained for compatibility; not a distinct company"
   },
   {
     "company": "BnH Research",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "BnH Research",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Bristol Myers Squibb",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Bristol Myers Squibb",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Cerecin",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Cerecin",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "CLAIRIgene",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "CLAIRIgene",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Cognition Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Cognition Therapeutics",
+    "pipeline_url": "https://cogrx.com/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://cogrx.com/pipeline/"
     ]
   },
   {
@@ -258,7 +623,21 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Denali Therapeutics",
+    "pipeline_url": "https://www.denalitherapeutics.com/product-and-pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.denalitherapeutics.com/product-and-pipeline/"
     ]
   },
   {
@@ -266,15 +645,66 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Editas Medicine",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Eisai",
     "rss": null,
     "source_page": "https://www.eisai.com/ir/",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Eisai",
+    "pipeline_url": "https://us.eisai.com/our-science/global-pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://us.eisai.com/our-science/global-pipeline"
+    ]
+  },
+  {
+    "company": "Eli Lilly",
+    "rss": "https://investor.lilly.com/rss/news-releases.xml?items=10",
+    "source_page": "https://investor.lilly.com/rss-news-feeds",
+    "keywords": [
+      "Alzheimer",
+      "donanemab",
+      "remternetug",
+      "Kisunla",
+      "tau",
+      "Alzheimer’s",
+      "amyloid"
+    ],
+    "canonical_company": "Eli Lilly",
+    "pipeline_url": "https://www.lilly.com/science/research-development/pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "inherited; feed retrieval not tested",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.lilly.com/science/research-development/pipeline"
     ]
   },
   {
@@ -282,95 +712,241 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Elixiron Immunotherapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Epoch Biotech",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Epoch Biotech",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Excelsior",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Excelsior",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "GABAeron",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "GABAeron",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Genentech",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Genentech",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "General Biophysics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "General Biophysics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "GSK",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "GSK",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Halia Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Halia Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Helse Stavanger HF",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Helse Stavanger HF",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Hengrui Pharmaceuticals",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Hengrui Pharmaceuticals",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "IGC Pharma",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "IGC Pharma",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "INmune Bio",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "INmune Bio",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.inmunebio.com/index.php/about-us"
     ]
   },
   {
@@ -378,39 +954,102 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Innovimmune",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Intra-Cellular Therapies",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Intra-Cellular Therapies",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Inventage Lab",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Inventage Lab",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Ionis",
     "rss": null,
     "source_page": "https://ir.ionis.com/",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Ionis Pharmaceuticals",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": [],
+    "relationship_note": "alias retained for compatibility; not a distinct company"
   },
   {
     "company": "Ionis Pharmaceuticals",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Ionis Pharmaceuticals",
+    "pipeline_url": "https://neurology.ionis.com/our-pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://neurology.ionis.com/our-pipeline"
     ]
   },
   {
@@ -418,63 +1057,162 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Johnson & Johnson",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": [],
+    "relationship_note": "alias retained for compatibility; not a distinct company"
   },
   {
     "company": "JCR Pharma",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "JCR Pharma",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Johnson & Johnson",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Johnson & Johnson",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "KeifeRx",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "KeifeRx",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Keymed Biosciences",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Keymed Biosciences",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Kisbee Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Kisbee Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Klotho Sciences",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Klotho Sciences",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Lexeo Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Lexeo Therapeutics",
+    "pipeline_url": "https://www.lexeotx.com/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.lexeotx.com/pipeline/"
     ]
   },
   {
@@ -482,127 +1220,321 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Lighthouse Pharmaceuticals",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Luye Pharma",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Luye Pharma",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Lycia Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Lycia Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "MapLight Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "MapLight Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Merck",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Merck",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Moleac",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Moleac",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "MTI Biotech",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "MTI Biotech",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Neurim Pharmaceuticals",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Neurim Pharmaceuticals",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "NeuroBiogen",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "NeuroBiogen",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "NeuroPro Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "NeuroPro Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "NeuroSense Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "NeuroSense Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "NeuroTherapia",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "NeuroTherapia",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "NewAmsterdam Pharma",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "NewAmsterdam Pharma",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "NextCure",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "NextCure",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Noah Pharmaceuticals",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Noah Pharmaceuticals",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Novartis",
     "rss": null,
     "source_page": "https://www.novartis.com/investors",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Novartis",
+    "pipeline_url": "https://www.novartis.com/research-development/novartis-pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.novartis.com/research-development/novartis-pipeline"
     ]
   },
   {
@@ -610,79 +1542,201 @@
     "rss": null,
     "source_page": "https://www.novonordisk.com/investors.html",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Novo Nordisk",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "NSC Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "NSC Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Nuravax",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Nuravax",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Oligomerix",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Oligomerix",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Ono Pharmaceutical",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Ono Pharmaceutical",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Origami Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Origami Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Perha Pharmaceuticals",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Perha Pharmaceuticals",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Pharmacobio",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Pharmacobio",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "PRInnovation",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "PRInnovation",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "ProMIS Neurosciences",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "ProMIS Neurosciences",
+    "pipeline_url": "https://www.promisneurosciences.com/pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.promisneurosciences.com/pipeline"
     ]
   },
   {
@@ -690,15 +1744,41 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Protgen",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Prothena",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Prothena",
+    "pipeline_url": "https://www.prothena.com/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.prothena.com/pipeline/"
     ]
   },
   {
@@ -706,23 +1786,61 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "RAMO",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "reMYND",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "reMYND",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Roche",
     "rss": null,
     "source_page": "https://www.roche.com/investors",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Roche",
+    "pipeline_url": "https://www.roche.com/solutions/pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.roche.com/solutions/pipeline"
     ]
   },
   {
@@ -730,23 +1848,61 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Rznomics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Samsung Pharmaceutical",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Samsung Pharmaceutical",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Sanofi",
     "rss": null,
     "source_page": "https://www.sanofi.com/en/investors",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Sanofi",
+    "pipeline_url": "https://www.sanofi.com/en/our-science/our-pipeline",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "inherited; not reverified",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.sanofi.com/en/our-science/our-pipeline"
     ]
   },
   {
@@ -754,47 +1910,121 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "SciNeuro Pharmaceuticals",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Selonterra",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Selonterra",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Shanghai Auzone Biological",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Shanghai Auzone Biological",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Shanghai Synergy Pharmaceutical",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Shanghai Synergy Pharmaceutical",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Sichuan Jishengtang Pharma",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Sichuan Jishengtang Pharma",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Spinogenix",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Spinogenix",
+    "pipeline_url": "https://spinogenix.com/pipeline/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://spinogenix.com/pipeline/"
     ]
   },
   {
@@ -802,31 +2032,81 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Suven Life Sciences",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "T3D Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "T3D Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Teikoku Pharma",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Teikoku Pharma",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Therini Bio",
     "rss": null,
-    "source_page": "",
+    "source_page": "https://www.therinibio.com/news/",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Therini Bio",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "official news index found in web search; HTML collection not enabled by this configuration alone",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.therinibio.com/news/"
     ]
   },
   {
@@ -834,15 +2114,41 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "uniQure",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Voyager Therapeutics",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Voyager Therapeutics",
+    "pipeline_url": "https://www.voyagertherapeutics.com/pipeline-overview/",
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.voyagertherapeutics.com/pipeline-overview/"
     ]
   },
   {
@@ -850,15 +2156,472 @@
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
-    ]
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Wanbangde Pharmaceutical",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
   },
   {
     "company": "Zaparackas and Knepper LTD",
     "rss": null,
     "source_page": "",
     "keywords": [
-      "Alzheimer"
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Zaparackas and Knepper LTD",
+    "pipeline_url": null,
+    "directory_origin": "existing tracker",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": null,
+    "evidence_urls": []
+  },
+  {
+    "company": "AgeneBio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "AgeneBio",
+    "pipeline_url": "https://agenebio.com/pipeline/",
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://agenebio.com/pipeline/"
     ]
+  },
+  {
+    "company": "Aliada Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Aliada Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://news.abbvie.com/2024-12-11-AbbVie-Completes-Acquisition-of-Aliada-Therapeutics"
+    ],
+    "relationship_note": "AbbVie acquisition completed December 2024 per official announcement",
+    "parent_company": "AbbVie"
+  },
+  {
+    "company": "Allyx Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Allyx Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://research.nih.gov/research/ongoing-AD-trials"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Alpha Cognition",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Alpha Cognition",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.alphacognition.com/corporate/about-aci/"
+    ]
+  },
+  {
+    "company": "AltPep Corporation",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "AltPep Corporation",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021413/abos-20251231.htm"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "AlzeCure Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "AlzeCure Pharma",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.alzecurepharma.se/en/alzecure-pharma-publishes-updated-company-presentation-following-the-eli-lilly-and-quantumcell-agreements/"
+    ]
+  },
+  {
+    "company": "Anavex Life Sciences",
+    "rss": null,
+    "source_page": "https://anavex.com/category/news/",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Anavex Life Sciences",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "official news index found in web search; HTML collection not enabled by this configuration alone",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://anavex.com/category/news/",
+      "https://anavex.com/news/anavex-provides-corporate-update-announces-completion-of-clinical-conduct-of-adme-and-ddi-clinical-studies/"
+    ]
+  },
+  {
+    "company": "APRINOIA Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "APRINOIA Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://assetmemo.bio/disease/alzheimer-s-disease"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Araclon Biotech",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Araclon Biotech",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://assetmemo.bio/disease/alzheimer-s-disease"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Artery Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Artery Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://assetmemo.bio/disease/alzheimer-s-disease"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Axsome Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Axsome Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://assetmemo.bio/disease/alzheimer-s-disease"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Beijing Joekai Biotechnology",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Beijing Joekai Biotechnology",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://assetmemo.bio/disease/alzheimer-s-disease"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "BioVie",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "BioVie",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://assetmemo.bio/disease/alzheimer-s-disease"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Cenna Biosciences",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Cenna Biosciences",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://research.nih.gov/research/ongoing-AD-trials"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Grifols",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Grifols",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021413/abos-20251231.htm"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Korsana Biosciences",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Korsana Biosciences",
+    "pipeline_url": "https://korsana.com/pipeline/",
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://korsana.com/pipeline/"
+    ]
+  },
+  {
+    "company": "Neurimmune",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Neurimmune",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021413/abos-20251231.htm"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
+  },
+  {
+    "company": "Priavoid",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Priavoid",
+    "pipeline_url": "https://priavoid.com/pipeline/",
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "official pipeline page found in web search; runner fetch untested",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://priavoid.com/pipeline/"
+    ]
+  },
+  {
+    "company": "Wavebreak Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer",
+      "Alzheimer’s",
+      "amyloid",
+      "tau"
+    ],
+    "canonical_company": "Wavebreak Therapeutics",
+    "pipeline_url": null,
+    "directory_origin": "new discovery",
+    "ad_development_status": "requires independent program-level verification",
+    "pipeline_verification": "not verified",
+    "source_page_verification": "not configured",
+    "rss_verification": "not configured",
+    "verification_date": "2026-12-12",
+    "evidence_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021413/abos-20251231.htm"
+    ],
+    "discovery_status": "AD-related discovery lead; verify current development and official sources"
   }
 ]
