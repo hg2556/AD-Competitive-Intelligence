@@ -40,10 +40,10 @@ jobs:
 
       - name: Update clinical trials
         run: python scripts/update_clinical_trials.py
-     
+        
       - name: Discover global AD companies
         continue-on-error: true
-        run: python scripts/discover_companies.py   
+        run: python scripts/discover_companies.py
     
       - name: Update PubMed publications
         continue-on-error: true
@@ -83,10 +83,40 @@ jobs:
 
       - name: Build integrated drug and clinical intelligence
         run: python scripts/build_integrated.py
-      
-      - name: Discover global AD companies
+
+        
+      - name: Normalize AD entities
+        run: python scripts/normalize_entities.py
+
+      - name: Monitor configured company pipelines
+        run: python scripts/update_company_pipelines.py
+
+      - name: Build pipeline verification queue
+        run: python scripts/revalidate_pipeline.py
+
+      - name: Standardize clinical results
+        run: python scripts/extract_clinical_results.py
+
+      - name: Prepare FITE scientific review packets
+        run: python scripts/analyze_moa.py
+
+      - name: Build target relationship network
+        run: python scripts/build_target_network.py
+
+      - name: Track historical pipeline changes
+        run: python scripts/build_history.py
+
+      - name: Build rolling weekly intelligence digest
+        run: python scripts/build_weekly_digest.py
+
+      - name: Update company financial intelligence
         continue-on-error: true
-        run: python scripts/discover_companies.py
+        env:
+          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
+        run: python scripts/update_financials.py
+
+      - name: Validate AD database before publication
+        run: python scripts/validate_database.py
       
       - name: Save database updates
         run: |
