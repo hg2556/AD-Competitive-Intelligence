@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T23:28:01.362797+00:00",
+  "last_updated": "2026-12-12T23:31:53.066894+00:00",
   "total_records": 15,
   "records": [
     {
@@ -9,6 +9,7 @@
       "source_type": "Company announcement",
       "company": "Therini Bio",
       "date": "2024-05-08",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Preclinical lead"
       ],
@@ -16,21 +17,73 @@
         "AD-0156"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
-      "id": "9f7929c54f458c6e42f5",
-      "title": "Priavoid Presents Preclinical Proof-of-Concept for PRI-101 Demonstrating α-synuclein Aggregate Disassembly at AD/PD™ 2026",
-      "source": "https://priavoid.com/2026/03/19/priavoid-presents-preclinical-poc-for-pri-101-at-adpd2026",
+      "id": "df42abdfce3a48648db8",
+      "title": "Voyager Therapeutics Reports Third Quarter 2023 Financial and Operating Results",
+      "source": "https://www.voyagertherapeutics.com/2023/11/06/voyager-therapeutics-reports-third-quarter-2023-financial-and-operating-results",
       "source_type": "Company announcement",
-      "company": "Priavoid",
-      "date": "2026-03-19",
+      "company": "Voyager Therapeutics",
+      "date": "2023-11-07",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "a34e677674710e3a37db",
+      "title": "Voyager Therapeutics Reports Second Quarter 2023 Financial and Operating Results",
+      "source": "https://www.voyagertherapeutics.com/2023/08/03/voyager-therapeutics-reports-second-quarter-2023-financial-and-operating-results",
+      "source_type": "Company announcement",
+      "company": "Voyager Therapeutics",
+      "date": "2023-08-03",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Preclinical lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "c0a78070aab5d4a4b39a",
+      "title": "AAIC 2026",
+      "source": "https://priavoid.com/2026/07/02/aaic-2026",
+      "source_type": "Company announcement",
+      "company": "Priavoid",
+      "date": "2026-07-02",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Preclinical lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "afa4c3dd21f0caddd44d",
+      "title": "BIO International Convention",
+      "source": "https://priavoid.com/2026/04/27/bio-international-convention",
+      "source_type": "Company announcement",
+      "company": "Priavoid",
+      "date": "2026-04-27",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Preclinical lead",
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "185c87775b5e0c36a013",
@@ -39,40 +92,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 11",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "6e2847d5b1448117b57f",
-      "title": "Multiscale electrophysiological profiling of brain organoids in neurological disease.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43166585/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 10",
-      "categories": [
-        "Preclinical lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "19bbc59c9da7f99dd60a",
-      "title": "Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43158529/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 9",
-      "categories": [
-        "Preclinical lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "12b7562f9b57d80c0187",
@@ -81,12 +108,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "3b0a7b835bec09c2d565",
@@ -95,26 +124,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "fdcd31a8fa59bc256017",
-      "title": "Itaconate restrains microgliosis to limit neuropathology across multiple mouse models of brain injury and neurodegeneration.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43138411/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec",
-      "categories": [
-        "Preclinical lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "efca9f195fa281ccd433",
@@ -123,12 +140,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 3",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "66faa48a93fe855b96ce",
@@ -137,12 +156,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 2",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "8ac988598cee74903a6e",
@@ -151,12 +172,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 2",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "de0d1b6a34571a955815",
@@ -165,12 +188,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 1",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "17dee820662de618ebde",
@@ -179,12 +204,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "2a6220a941deb8250ce9",
@@ -193,12 +220,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "740bfeb4240ce4a6722a",
@@ -207,31 +236,33 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec",
+      "first_detected": null,
       "categories": [
         "Preclinical lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     }
   ],
   "coverage": [
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-12T23:26:48.138671+00:00",
+      "timestamp": "2026-12-12T23:30:54.249349+00:00",
       "count": 1743
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-12T23:27:11.014879+00:00",
+      "timestamp": "2026-12-12T23:31:11.670987+00:00",
       "count": 507
     },
     {
-      "source": "Company RSS",
+      "source": "Company announcements",
       "file": "company_news.json",
-      "timestamp": "2026-12-12T23:27:18.761709+00:00",
+      "timestamp": "2026-12-12T23:31:20.769175+00:00",
       "count": 101,
       "details": [
         {
@@ -3061,23 +3092,197 @@
           "source": "https://anavex.com/category/news/",
           "attempts": [
             {
-              "url": "https://anavex.com/category/news/",
-              "method": "HTML index",
-              "status": "Collection failed",
-              "error": "robots.txt unavailable"
+              "url": "https://anavex.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
             },
             {
-              "url": "https://anavex.com/sitemap.xml",
+              "url": "https://anavex.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/category/news/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://anavex.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://anavex.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/investors",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 5
+            },
+            {
+              "url": "https://anavex.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://anavex.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/news",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 97
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap-posts-post-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap-posts-page-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap-posts-condition-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap.xml",
               "method": "sitemap",
-              "status": "Collection failed",
-              "error": "robots.txt unavailable"
+              "status": "Success",
+              "items_retrieved": 8
+            },
+            {
+              "url": "https://anavex.com/news/anavex-autophagy-autism-alzheimers-blarcamesine",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-blarcamesine-eu-regulatory-update-alzheimers",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-blarcamesine-brain-volume-alzheimers-adpd-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-blarcamesine-autophagy-alzheimers",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-joins-access-ad-a-major-initiative-funded-by-the-european-commission-through-the-clinical-evaluation-of-blarcamesine-as-part-of-a-precision-medicine-approach-in-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-receives-fda-feedback-on-alzheimers-disease-program",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-provides-update-on-regulatory-review-in-the-eu-for-blarcamesine-to-treat-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-to-present-oral-blarcamesine-data-at-the-18th-clinical-trials-on-alzheimers-disease-ctad-conference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-provides-regulatory-update-on-blarcamesine-for-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-continued-long-term-benefit-from-oral-blarcamesine-compared-to-decline-observed-in-the-alzheimers-disease-neuroimaging-initiative-adni-control-group",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-presentation-at-the-35th-alzheimer-europe-conference-connecting-science-and-communities-the-future-of-dementia-care",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-publication-of-oral-blarcamesine-describing-a-new-class-of-clinical-precision-medicine-from-phase-iib-iii-alzheimers-disease-trial",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-oral-blarcamesine-cognitive-resilience-results-approximating-normal-aging-in-new-precision-medicine-clinical-data-from-phase-iib-iii-alzheimers-disease-trial",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-new-publication-in-medical-journal-blarcamesine-prevented-cognitive-impairment-in-animal-model-of-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-positive-precision-medicine-results-from-up-to-4-years-of-oral-blarcamesine-treatment-in-phase-iib-iii-open-label-extension-trial-in-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-presentation-at-9th-international-conference-on-alzheimers-disease-and-related-disorders-in-the-middle-east",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-positive-up-to-4-years-oral-blarcamesine-results-from-phase-iib-iii-open-label-extension-trial-in-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-peer-reviewed-publication-of-oral-blarcamesine-phase-iib-iii-data-in-the-journal-of-prevention-of-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
             }
           ],
-          "items_retrieved": 0,
-          "relevant_items": 0,
-          "candidate_links": 0,
-          "budget_remaining": 36,
-          "status": "No article/feed retrieval confirmed"
+          "items_retrieved": 48,
+          "relevant_items": 20,
+          "candidate_links": 87,
+          "budget_remaining": 9,
+          "status": "Success"
         },
         {
           "company": "APRINOIA Therapeutics",
@@ -3338,20 +3543,54 @@
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-12T23:27:13.624229+00:00",
+      "timestamp": "2026-12-12T23:31:15.899608+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-12T23:27:18.618956+00:00",
+      "timestamp": "2026-12-12T23:31:20.598565+00:00",
       "count": 2189
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-12T23:28:01.322333+00:00",
+      "timestamp": "2026-12-12T23:31:53.028261+00:00",
       "count": 67
     }
-  ]
+  ],
+  "source_health": {
+    "clinical_trials.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:30:54.249349+00:00"
+    },
+    "company_news.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:20.769175+00:00"
+    },
+    "pubmed.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:11.670987+00:00"
+    },
+    "moa_failure_intelligence.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:28:01.362797+00:00"
+    },
+    "alerts.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:28:01.362797+00:00"
+    },
+    "fda.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:15.899608+00:00"
+    },
+    "sec_filings.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:20.598565+00:00"
+    },
+    "review_queue.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:53.028261+00:00"
+    }
+  }
 }

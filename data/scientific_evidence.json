@@ -1,7 +1,78 @@
 {
-  "last_updated": "2026-12-12T23:28:01.362797+00:00",
-  "total_records": 61,
+  "last_updated": "2026-12-12T23:31:53.066894+00:00",
+  "total_records": 57,
   "records": [
+    {
+      "id": "4500ec34264465795747",
+      "title": "Acadia Pharmaceuticals Reports Third Quarter 2026 Financial Results",
+      "source": "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "source_type": "Company announcement",
+      "company": "Acadia Pharmaceuticals",
+      "date": null,
+      "first_detected": "2026-12-12T22:23:41.628687+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "ad3bee4e634d987a832d",
+      "title": "Annovis Announces Partnership with Weave Bio, AI Regulatory Platform, in Preparation of NDA for Buntanetap in Alzheimer’s Disease",
+      "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": null,
+      "first_detected": "2026-12-12T22:23:41.628687+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential corporate event"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "1390013582986254042c",
+      "title": "Annovis to Host Corporate Update Webinar on September 2, 2026",
+      "source": "https://www.annovisbio.com/press-release/annovis-to-host-corporate-update-webinar-on-september-2-2026",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": null,
+      "first_detected": "2026-12-12T22:23:41.628687+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "05f4efc2a7d1efd7251d",
+      "title": "Annovis Provides Corporate Updates and Second Quarter 2026 Financial Results",
+      "source": "https://www.annovisbio.com/press-release/annovis-provides-corporate-updates-and-second-quarter-2026-financial-results",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": null,
+      "first_detected": "2026-12-12T22:23:41.628687+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
     {
       "id": "590029e0a36efd2b0a26",
       "title": "Therini Bio Announces First Patient Dosed in Phase 1b Trial of THN391 in Alzheimer’s Disease",
@@ -9,6 +80,7 @@
       "source_type": "Company announcement",
       "company": "Therini Bio",
       "date": "2025-07-29",
+      "first_detected": "2026-12-12T22:23:41.628687+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -16,7 +88,8 @@
         "AD-0156"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "0e587a2f8eb1040b522b",
@@ -25,6 +98,7 @@
       "source_type": "Company announcement",
       "company": "Therini Bio",
       "date": "2023-05-15",
+      "first_detected": "2026-12-12T22:23:41.628687+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -32,7 +106,25 @@
         "AD-0156"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "8e84fc86f03dac967f2f",
+      "title": "Anavex Receives FDA Clearance of its IND Application for Blarcamesine in Fragile X Syndrome",
+      "source": "https://anavex.com/news/anavex-receives-fda-clearance-of-its-ind-application-for-blarcamesine-in-fragile-x-syndrome/",
+      "source_type": "Company announcement",
+      "company": "Anavex Life Sciences",
+      "date": "2026-10-15",
+      "first_detected": "2026-12-12T22:23:41.628687+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "41e9efc41dcad59682bb",
@@ -41,12 +133,15 @@
       "source_type": "Company announcement",
       "company": "Acadia Pharmaceuticals",
       "date": "2026-11-17",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Potential clinical failure"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "ee04490d0961948d0883",
@@ -55,12 +150,47 @@
       "source_type": "Company announcement",
       "company": "Acadia Pharmaceuticals",
       "date": "2026-11-09",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Mechanistic evidence lead",
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "219ca939dee3dd8acddd",
+      "title": "Acadia Pharmaceuticals Reports Third Quarter 2026 Financial Results",
+      "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-reports-third-quarter-2026-financial-results",
+      "source_type": "Company announcement",
+      "company": "Acadia Pharmaceuticals",
+      "date": "2026-11-04",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "79960ec82ab45bb020db",
+      "title": "Acadia Pharmaceuticals Reports First Quarter 2026 Financial Results and Reaffirms 2026 Financial Guidance",
+      "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-reports-first-quarter-2026-financial-results-and-reaffirms-2026-financial-guidance",
+      "source_type": "Company announcement",
+      "company": "Acadia Pharmaceuticals",
+      "date": "2026-05-06",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "36111812eec8d95603d8",
@@ -69,12 +199,15 @@
       "source_type": "Company announcement",
       "company": "Acadia Pharmaceuticals",
       "date": "2026-09-24",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Potential clinical failure"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "03ae6ff6ef78b89567b4",
@@ -83,6 +216,7 @@
       "source_type": "Company announcement",
       "company": "Annovis Bio",
       "date": "2026-07-07",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -90,7 +224,44 @@
         "AD-0005"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "f27644d4d7916fb11af4",
+      "title": "Annovis Secures U.S. Patent for Buntanetap in the Prevention and Treatment of Neurological Injuries Caused by Brain Infections",
+      "source": "https://www.annovisbio.com/press-release/annovis-secures-u-s-patent-for-buntanetap-in-the-prevention-and-treatment-of-neurological-injuries-caused-by-brain-infections",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2026-04-02",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "2c4251732b6203c5eca2",
+      "title": "Annovis Publishes Historical Review of Buntanetap in The Scientist",
+      "source": "https://www.annovisbio.com/press-release/annovis-publishes-historical-review-of-buntanetap-in-the-scientist",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2026-03-31",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "4f552a263f2b13e1f7c6",
@@ -99,6 +270,7 @@
       "source_type": "Company announcement",
       "company": "Annovis Bio",
       "date": "2026-02-12",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -106,7 +278,8 @@
         "AD-0005"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "289106ee832d1ad4e412",
@@ -115,12 +288,35 @@
       "source_type": "Company announcement",
       "company": "Annovis Bio",
       "date": "2025-11-17",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Mechanistic evidence lead"
+        "Mechanistic evidence lead",
+        "Clinical evidence lead"
       ],
-      "possible_program_ids": [],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "b9284c287b3733dbdad8",
+      "title": "Annovis Bio’s Buntanetap Found Safe and Effective in High-Risk Alzheimer's Patients",
+      "source": "https://www.annovisbio.com/press-release/annovis-bios-buntanetap-found-safe-and-effective-in-high-risk-alzheimers-patients",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2024-06-11",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "a8fc4c6744c7bacd562a",
@@ -129,6 +325,7 @@
       "source_type": "Company announcement",
       "company": "Annovis Bio",
       "date": "2023-06-20",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -136,7 +333,44 @@
         "AD-0005"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "b27b567716ce1eb88a9e",
+      "title": "Annovis Reports Peer-Reviewed Publication Highlighting Pharmacokinetics of Novel Crystal Buntanetap",
+      "source": "https://www.annovisbio.com/press-release/annovis-reports-peer-reviewed-publication-highlighting-pharmacokinetics-of-novel-crystal-buntanetap",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2025-09-16",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "c84deffc5cce6bc6625e",
+      "title": "Annovis Completes Full Patent Transfer to Crystal Buntanetap",
+      "source": "https://www.annovisbio.com/press-release/annovis-completes-full-patent-transfer-to-crystal-buntanetap",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2025-08-07",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "198cc49cc947a3a654fa",
@@ -145,6 +379,7 @@
       "source_type": "Company announcement",
       "company": "Annovis Bio",
       "date": "2025-02-05",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -152,7 +387,62 @@
         "AD-0005"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "9590ddc36111f3639460",
+      "title": "Annovis Bio Announces New Data from Phase III Parkinson’s Study Highlighting Improvements in Unified Parkinson's Disease Rating Scale (MDS-UPDRS) and Cognition after Treatment with Buntanetap",
+      "source": "https://www.annovisbio.com/press-release/annovis-bio-announces-new-data-from-phase-iii-parkinsons-study-highlighting-improvements-in-unified-parkinsons-disease-rating-scale-mds-updrs-and-cognition-after-treatment-with-buntanetap",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2024-07-02",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "db1ab7f1a98736b61bf1",
+      "title": "Annovis Files Three New Patents for Combination Therapies Involving Buntanetap, Trulicity, and Viagra",
+      "source": "https://www.annovisbio.com/press-release/annovis-files-three-new-patents-for-combination-therapies-involving-buntanetap-trulicity-and-viagra",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2024-09-30",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "b2afbf7173ceb1af96cf",
+      "title": "Annovis Announces Unblinding of the Buntanetap Phase III Data in Parkinson’s Disease",
+      "source": "https://www.annovisbio.com/press-release/annovis-announces-unblinding-of-the-buntanetap-phase-iii-data-in-parkinsons-disease",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2024-05-09",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "51abd7a522950959df1c",
@@ -161,6 +451,7 @@
       "source_type": "Company announcement",
       "company": "Annovis Bio",
       "date": "2023-02-08",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -168,7 +459,8 @@
         "AD-0005"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "c3baf3809584dc2fade5",
@@ -177,6 +469,7 @@
       "source_type": "Company announcement",
       "company": "Annovis Bio",
       "date": "2022-10-06",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead",
         "Potential regulatory event"
@@ -185,7 +478,62 @@
         "AD-0005"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "1b26f0fa32824d092a26",
+      "title": "Annovis Bio Announces Filing of Patent Covering the Administration of Buntanetap and Its Analogues for the Treatment of Mental Illnesses",
+      "source": "https://www.annovisbio.com/press-release/annovis-bio-announces-filing-of-patent-covering-the-administration-of-buntanetap-and-its-analogues-for-the-treatment-of-mental-illnesses",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2023-02-01",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "6743147c5d2c1cbeeacc",
+      "title": "Annovis Bio Announces Issuance of U.S. Patent Covering the Use of Lead Drug Candidate, Buntanetap, for Prevention or Treatment of Disease States Due to Metal Dis-Homeostasis in Healthy or Sick Humans",
+      "source": "https://www.annovisbio.com/press-release/annovis-bio-announces-issuance-of-u-s-patent-covering-the-use-of-lead-drug-candidate-buntanetap-for-prevention-or-treatment-of-disease-states-due-to-metal-dis-homeostasis-in-healthy-or-sick-humans",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2023-04-27",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "ce9eb5c5e9d534c85d75",
+      "title": "Annovis Bio Announces Last Patient Last Visit in the Phase II/III Study of Buntanetap in Alzheimer’s Disease",
+      "source": "https://www.annovisbio.com/press-release/annovis-bio-announces-last-patient-last-visit-in-the-phase-ii-iii-study-of-buntanetap-in-alzheimers-disease",
+      "source_type": "Company announcement",
+      "company": "Annovis Bio",
+      "date": "2024-02-14",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0005"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "cbba69a8cf7417cf33d2",
@@ -194,6 +542,7 @@
       "source_type": "Company announcement",
       "company": "Cognition Therapeutics",
       "date": "2026-10-22",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead",
         "Potential regulatory event"
@@ -202,7 +551,8 @@
         "AD-0057"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "52b7132c5b1f8ef4c6d2",
@@ -211,6 +561,7 @@
       "source_type": "Company announcement",
       "company": "Cognition Therapeutics",
       "date": "2026-09-29",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead",
         "Potential regulatory event"
@@ -219,21 +570,8 @@
         "AD-0057"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "431a2f33c5bc1808c8f3",
-      "title": "Cognition Therapeutics Announces CTAD Poster Highlighting Screening Efficiencies with p-Tau217 in the Ongoing Phase 2 START Study | Cognition Therapeutics, Inc.",
-      "source": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-ctad-poster-highlighting-screening-efficiencies-with-p-tau217-in-the-ongoing-phase-2-start-study",
-      "source_type": "Company announcement",
-      "company": "Cognition Therapeutics",
-      "date": "2026-11-17",
-      "categories": [
-        "Clinical evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "0e1032837c680224b075",
@@ -242,6 +580,7 @@
       "source_type": "Company announcement",
       "company": "ProMIS Neurosciences",
       "date": "2026-07-28",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Mechanistic evidence lead",
         "Clinical evidence lead"
@@ -250,7 +589,8 @@
         "AD-0151"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "eeb9408ee5fe0ef70f74",
@@ -259,6 +599,7 @@
       "source_type": "Company announcement",
       "company": "ProMIS Neurosciences",
       "date": "2026-07-28",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Mechanistic evidence lead",
         "Clinical evidence lead"
@@ -267,7 +608,8 @@
         "AD-0151"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "dcf4b1193033af72320f",
@@ -276,12 +618,14 @@
       "source_type": "Company announcement",
       "company": "ProMIS Neurosciences",
       "date": "2026-11-12",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "fce52cde3fca36489b3f",
@@ -290,6 +634,7 @@
       "source_type": "Company announcement",
       "company": "Therini Bio",
       "date": "2026-05-27",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -297,7 +642,8 @@
         "AD-0156"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "c1848f6cc13dc0c7b6d3",
@@ -306,6 +652,7 @@
       "source_type": "Company announcement",
       "company": "Therini Bio",
       "date": "2025-04-29",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -313,7 +660,8 @@
         "AD-0156"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "7199952597aff976b611",
@@ -322,6 +670,7 @@
       "source_type": "Company announcement",
       "company": "Therini Bio",
       "date": "2023-10-24",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
@@ -329,7 +678,8 @@
         "AD-0156"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "b4b0cc140e980da7db1d",
@@ -338,12 +688,14 @@
       "source_type": "Company announcement",
       "company": "Anavex Life Sciences",
       "date": "2025-11-26",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "8d65df8a9563dc1a9fb2",
@@ -352,12 +704,15 @@
       "source_type": "Company announcement",
       "company": "Priavoid",
       "date": "2026-11-17",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Potential clinical failure"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "df0d1f6fc0d67ee7037d",
@@ -366,12 +721,31 @@
       "source_type": "Company announcement",
       "company": "Priavoid",
       "date": "2026-11-16",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "afa4c3dd21f0caddd44d",
+      "title": "BIO International Convention",
+      "source": "https://priavoid.com/2026/04/27/bio-international-convention",
+      "source_type": "Company announcement",
+      "company": "Priavoid",
+      "date": "2026-04-27",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
+      "categories": [
+        "Preclinical lead",
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "02007c8661f391a4640b",
@@ -380,12 +754,14 @@
       "source_type": "Company announcement",
       "company": "Priavoid",
       "date": "2026-03-17",
+      "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
         "Clinical evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "55772ebed9751c9ac4b8",
@@ -394,26 +770,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2027 Feb 28",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "b2dbd0f7d2def6c7366f",
-      "title": "Regulation mechanisms of Aβ(1-42) protofibrils by chlorin e6 at two temperatures: A molecular dynamics simulation study.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43044322/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2027 Feb",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "07cf5cf45a31920d3cca",
@@ -422,12 +786,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2027 Jan 10",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "f08d80f6f4c83bd68cf0",
@@ -436,26 +802,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2027 Jan",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "0d061594fd5570ea75e7",
-      "title": "Advanced strategies for drug delivery across the blood-brain barrier: biological, computational, and theoretical perspectives.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43164969/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 10",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "f92b622647cefc3d62d5",
@@ -464,12 +818,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 10",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "099dcae94aa0f286585d",
@@ -478,13 +834,15 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 10",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead",
         "Clinical evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "cc2263b875f6d88fa21b",
@@ -493,40 +851,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 9",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "1e139d618a37e7252e66",
-      "title": "Gut microbial metabolites in brain homeostasis: Mechanisms, disease relevance, and therapeutic translation.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43160287/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 9",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "e3b351127e4e0072a54c",
-      "title": "APOE ε4-associated systemic immune endophenotype in amyotrophic lateral sclerosis: a longitudinal proteomic biomarker study.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43159808/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 9",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "035e50af13fd32ea5cf5",
@@ -535,12 +867,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 9",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "fcaafe7e55d74919dac4",
@@ -549,82 +883,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 8",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "397fc118d913da3e52c7",
-      "title": "Artificial intelligence in neuropsychiatric genomics: Biomarker discovery and risk prediction.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43148709/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 7",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "9f2ac2f2f6944c09039c",
-      "title": "Decoding the Neuroimmune Interface: Emerging Mechanisms Linking Chronic Neuroinflammation to Cognitive Decline Across Neurodegenerative Disorders.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43147460/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 7",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "9450084722a67e7200d3",
-      "title": "Sleep-related neuronal alterations induced by blue light exposure from digital screens-mechanisms, consequences and therapeutic perspectives.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43146159/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 6",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "80d5031fa600c2e375cf",
-      "title": "Mechanisms and Translational Prospects of the Transfer RNA-Derived Small RNA-Regulated MAPK Signaling Axis in Human Diseases: A Narrative Review.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43140265/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 5",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "8c01024eda369f847187",
-      "title": "REMD Simulations Suggest a Compensation Mechanism via Regional β-Sheet Redistributions in hIAPP-Tau R3 Cross-Seeding.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43140274/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 4",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "ff9aa48a30c93721004a",
@@ -633,26 +899,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 4",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "4254a22ad1a83915b797",
-      "title": "N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43138918/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 4",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "da26c8692c04b7ed1b99",
@@ -661,40 +915,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 3",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "547aac5f6fc6de7491d6",
-      "title": "VCP-regulated proteostasis: mechanisms and therapeutic perspectives in neurodegenerative diseases.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43132231/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 3",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "dfa2f518ce904f903e99",
-      "title": "Angiotensin Signaling in Astrocytes: Mechanisms, Disease Relevance, and Therapeutic Potential.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43130918/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 3",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "3a2e022fec19a357483b",
@@ -703,12 +931,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 3",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "d0eb8b8c076361ea647c",
@@ -717,68 +947,14 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec 2",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "16d5fde52be372e48c2b",
-      "title": "Intermittent fasting as a therapeutic strategy for cognitive impairment: From molecular mechanisms to clinical applications.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43126217/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 2",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "a0da618bfe444b43f57d",
-      "title": "Brain Capillaries in Neurodegenerative Diseases: Hypotheses, Mechanisms, and Human Imaging Findings.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43123477/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 2",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "a839a297bc9c78a75b53",
-      "title": "Metal complexes targeting amyloidogenic proteins in neurodegeneration: shared mechanisms and therapeutic opportunities.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43163218/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 1",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "0952f2ff6ba6de80006c",
-      "title": "The HMGB1/JAK/STAT3 Axis in Neurological Diseases: Mechanisms and Therapeutic Perspectives.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43145660/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     },
     {
       "id": "4ef0b0f4098b47e2107a",
@@ -787,6 +963,7 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec",
+      "first_detected": null,
       "categories": [
         "Mechanistic evidence lead"
       ],
@@ -794,49 +971,8 @@
         "AD-0014"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "136e66a3aaf72aa5f98b",
-      "title": "Chronic kidney disease as a natural model of accelerated cognitive ageing: mechanisms and novel therapeutic directions.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43121302/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "2969d63c6feb1bfef3b6",
-      "title": "Porphyromonas gingivalis and the oral-brain axis: Periodontal pathogenesis, neuroinvasive mechanisms, and neurodegenerative sequelae.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43119101/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 1",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "ed7a38d4e3e592583775",
-      "title": "Retinal biomarkers and dementia risk: A review of evidence across the 14 Lancet modifiable risk factors for dementia.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43116425/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 1",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
     },
     {
       "id": "784898ed13fa47d08085",
@@ -845,54 +981,48 @@
       "source_type": "PubMed",
       "company": null,
       "date": "2026 Dec",
+      "first_detected": null,
       "categories": [
         "Clinical evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "21dcfc6eceb28c11d7cb",
-      "title": "Neuroprotective Mechanisms and Therapeutic Prospects of Ursodeoxycholic Acid and Tauroursodeoxycholic Acid in Neurodegenerative Diseases.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43176490/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 5",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "488cd1cf2db13eb88133",
-      "title": "GLP-1 and GLP-1 Receptor Signaling in the Central Nervous System: Mechanisms and Therapeutic Translation.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43176470/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 4",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
-    },
-    {
-      "id": "3a09e118590b87f01ada",
-      "title": "Vitamin D in Neurodegenerative Diseases: Molecular Mechanisms, Neuroprotective Potential, and Clinical Evidence.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43176389/",
-      "source_type": "PubMed",
-      "company": null,
-      "date": "2026 Dec 3",
-      "categories": [
-        "Mechanistic evidence lead"
-      ],
-      "possible_program_ids": [],
-      "review_status": "Pending scientific review",
-      "method": "Title keyword screening; possible exact-name matches only"
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     }
-  ]
+  ],
+  "source_health": {
+    "clinical_trials.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:30:54.249349+00:00"
+    },
+    "company_news.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:20.769175+00:00"
+    },
+    "pubmed.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:11.670987+00:00"
+    },
+    "moa_failure_intelligence.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:28:01.362797+00:00"
+    },
+    "alerts.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:28:01.362797+00:00"
+    },
+    "fda.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:15.899608+00:00"
+    },
+    "sec_filings.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:20.598565+00:00"
+    },
+    "review_queue.json": {
+      "status": "available",
+      "timestamp": "2026-12-12T23:31:53.028261+00:00"
+    }
+  }
 }
