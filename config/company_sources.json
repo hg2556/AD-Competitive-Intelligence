@@ -3,24 +3,862 @@
     "company": "Eli Lilly",
     "rss": "https://investor.lilly.com/rss/news-releases.xml?items=10",
     "source_page": "https://investor.lilly.com/rss-news-feeds",
-    "keywords": ["Alzheimer", "donanemab", "remternetug", "Kisunla", "tau"]
+    "keywords": [
+      "Alzheimer",
+      "donanemab",
+      "remternetug",
+      "Kisunla",
+      "tau"
+    ]
   },
   {
     "company": "Biogen",
     "rss": null,
     "source_page": "https://investors.biogen.com/news/news-releases",
-    "keywords": ["Alzheimer", "lecanemab", "diranersen", "tau"]
+    "keywords": [
+      "Alzheimer",
+      "lecanemab",
+      "diranersen",
+      "tau"
+    ]
   },
   {
     "company": "Alector",
     "rss": null,
     "source_page": "https://investors.alector.com/news-events/news-releases",
-    "keywords": ["Alzheimer", "TREM2", "AL002", "progranulin"]
+    "keywords": [
+      "Alzheimer",
+      "TREM2",
+      "AL002",
+      "progranulin"
+    ]
   },
   {
     "company": "Acumen Pharmaceuticals",
     "rss": null,
     "source_page": "https://investors.acumenpharm.com/news-events/news-releases",
-    "keywords": ["Alzheimer", "sabirnetug", "ACU193", "ACU301", "ACU401"]
+    "keywords": [
+      "Alzheimer",
+      "sabirnetug",
+      "ACU193",
+      "ACU301",
+      "ACU401"
+    ]
+  },
+  {
+    "company": "AB Science",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "AbbVie",
+    "rss": null,
+    "source_page": "https://investors.abbvie.com/",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "AC Immune",
+    "rss": null,
+    "source_page": "https://ir.acimmune.com/",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Acadia Pharmaceuticals",
+    "rss": null,
+    "source_page": "https://ir.acadia.com/",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Actinogen Medical",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "ADEL Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "ADvantage Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Akeso",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Alnylam Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Alzheon",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Alzinova",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Amyloid Solution",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Annovis Bio",
+    "rss": null,
+    "source_page": "https://www.annovisbio.com/",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "AriBio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Arrowhead Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Atalanta Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Axon Neuroscience",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "BeyondBio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Bigespas LTD",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "BioArctic",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "BMS",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "BnH Research",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Bristol Myers Squibb",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Cerecin",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "CLAIRIgene",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Cognition Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Denali Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Editas Medicine",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Eisai",
+    "rss": null,
+    "source_page": "https://www.eisai.com/ir/",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Elixiron Immunotherapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Epoch Biotech",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Excelsior",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "GABAeron",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Genentech",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "General Biophysics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "GSK",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Halia Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Helse Stavanger HF",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Hengrui Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "IGC Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "INmune Bio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Innovimmune",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Intra-Cellular Therapies",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Inventage Lab",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Ionis",
+    "rss": null,
+    "source_page": "https://ir.ionis.com/",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Ionis Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "J&J",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "JCR Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Johnson & Johnson",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "KeifeRx",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Keymed Biosciences",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Kisbee Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Klotho Sciences",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Lexeo Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Lighthouse Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Luye Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Lycia Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "MapLight Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Merck",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Moleac",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "MTI Biotech",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Neurim Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "NeuroBiogen",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "NeuroPro Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "NeuroSense Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "NeuroTherapia",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "NewAmsterdam Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "NextCure",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Noah Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Novartis",
+    "rss": null,
+    "source_page": "https://www.novartis.com/investors",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Novo Nordisk",
+    "rss": null,
+    "source_page": "https://www.novonordisk.com/investors.html",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "NSC Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Nuravax",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Oligomerix",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Ono Pharmaceutical",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Origami Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Perha Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Pharmacobio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "PRInnovation",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "ProMIS Neurosciences",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Protgen",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Prothena",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "RAMO",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "reMYND",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Roche",
+    "rss": null,
+    "source_page": "https://www.roche.com/investors",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Rznomics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Samsung Pharmaceutical",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Sanofi",
+    "rss": null,
+    "source_page": "https://www.sanofi.com/en/investors",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "SciNeuro Pharmaceuticals",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Selonterra",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Shanghai Auzone Biological",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Shanghai Synergy Pharmaceutical",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Sichuan Jishengtang Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Spinogenix",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Suven Life Sciences",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "T3D Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Teikoku Pharma",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Therini Bio",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "uniQure",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Voyager Therapeutics",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Wanbangde Pharmaceutical",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
+  },
+  {
+    "company": "Zaparackas and Knepper LTD",
+    "rss": null,
+    "source_page": "",
+    "keywords": [
+      "Alzheimer"
+    ]
   }
 ]
