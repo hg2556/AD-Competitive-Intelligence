@@ -16,7 +16,7 @@
     "Unverified": 484,
     "Curated — revalidation required": 14
   },
-  "last_updated": "2026-12-12T22:46:42.686237+00:00",
+  "last_updated": "2026-12-12T23:01:49.040682+00:00",
   "total_records": 501,
   "registry_pages": 44,
   "qualifying_trials": 1743,
@@ -2543,13 +2543,14 @@
       ],
       "listing_status": "Needs verification",
       "ticker": null,
-      "official_source": null,
+      "official_source": "https://investors.alnylam.com/press-releases",
       "rss": null,
       "country": "Not verified",
       "configured": true,
       "pipeline_url": "https://www.alnylam.com/alnylam-rnai-pipeline",
       "evidence_urls": [
-        "https://www.alnylam.com/alnylam-rnai-pipeline"
+        "https://www.alnylam.com/alnylam-rnai-pipeline",
+        "https://investors.alnylam.com/press-releases"
       ],
       "verification_date": "2026-12-12",
       "configured_names": [
@@ -2580,7 +2581,7 @@
       "registry_trial_count": 5,
       "ongoing_trial_count": 3,
       "coverage": "Curated + registry",
-      "news_monitoring": "Official source needed",
+      "news_monitoring": "Manual source review",
       "review_status": "Verify legal identity, ownership and current AD program status",
       "registry_roles": [
         "Lead sponsor"
@@ -2604,6 +2605,9 @@
         },
         {
           "source": "https://www.alnylam.com/alnylam-rnai-pipeline"
+        },
+        {
+          "source": "https://investors.alnylam.com/press-releases"
         }
       ]
     },
@@ -7610,7 +7614,7 @@
       "registry_names": [],
       "listing_status": "Public listed",
       "ticker": "BIOA B (Nasdaq Stockholm)",
-      "official_source": null,
+      "official_source": "https://www.bioarctic.com/media/press-releases/",
       "rss": null,
       "listing_evidence": "https://www.bioarctic.com/investors/",
       "listing_evidence_date": "2026-12-12",
@@ -7618,7 +7622,8 @@
       "configured": true,
       "pipeline_url": "https://www.bioarctic.com/our-science-and-research/pipeline/",
       "evidence_urls": [
-        "https://www.bioarctic.com/our-science-and-research/pipeline/"
+        "https://www.bioarctic.com/our-science-and-research/pipeline/",
+        "https://www.bioarctic.com/media/press-releases/"
       ],
       "verification_date": "2026-12-12",
       "configured_names": [
@@ -7679,7 +7684,7 @@
       "registry_trial_count": 0,
       "ongoing_trial_count": 0,
       "coverage": "Curated / configured",
-      "news_monitoring": "Official source needed",
+      "news_monitoring": "Manual source review",
       "review_status": "Verify legal identity, ownership and current AD program status",
       "registry_roles": [],
       "lead_sponsor_trial_count": 0,
@@ -7716,6 +7721,9 @@
         },
         {
           "source": "https://www.bioarctic.com/our-science-and-research/pipeline/"
+        },
+        {
+          "source": "https://www.bioarctic.com/media/press-releases/"
         }
       ]
     },
@@ -11252,13 +11260,14 @@
       ],
       "listing_status": "Needs verification",
       "ticker": null,
-      "official_source": null,
+      "official_source": "https://ir.cogrx.com/press-releases/",
       "rss": null,
       "country": "Not verified",
       "configured": true,
       "pipeline_url": "https://cogrx.com/pipeline/",
       "evidence_urls": [
-        "https://cogrx.com/pipeline/"
+        "https://cogrx.com/pipeline/",
+        "https://ir.cogrx.com/press-releases/"
       ],
       "verification_date": "2026-12-12",
       "configured_names": [
@@ -11279,7 +11288,7 @@
       "registry_trial_count": 9,
       "ongoing_trial_count": 1,
       "coverage": "Curated + registry",
-      "news_monitoring": "Official source needed",
+      "news_monitoring": "Manual source review",
       "review_status": "Verify legal identity, ownership and current AD program status",
       "registry_roles": [
         "Lead sponsor"
@@ -11298,6 +11307,9 @@
         },
         {
           "source": "https://cogrx.com/pipeline/"
+        },
+        {
+          "source": "https://ir.cogrx.com/press-releases/"
         }
       ]
     },
@@ -11982,13 +11994,14 @@
       "registry_names": [],
       "listing_status": "Needs verification",
       "ticker": null,
-      "official_source": null,
+      "official_source": "https://investors.denalitherapeutics.com/",
       "rss": null,
       "country": "Not verified",
       "configured": true,
       "pipeline_url": "https://www.denalitherapeutics.com/product-and-pipeline/",
       "evidence_urls": [
-        "https://www.denalitherapeutics.com/product-and-pipeline/"
+        "https://www.denalitherapeutics.com/product-and-pipeline/",
+        "https://investors.denalitherapeutics.com/"
       ],
       "verification_date": "2026-12-12",
       "configured_names": [
@@ -12019,7 +12032,7 @@
       "registry_trial_count": 0,
       "ongoing_trial_count": 0,
       "coverage": "Curated / configured",
-      "news_monitoring": "Official source needed",
+      "news_monitoring": "Manual source review",
       "review_status": "Verify legal identity, ownership and current AD program status",
       "registry_roles": [],
       "lead_sponsor_trial_count": 0,
@@ -12041,6 +12054,9 @@
         },
         {
           "source": "https://www.denalitherapeutics.com/product-and-pipeline/"
+        },
+        {
+          "source": "https://investors.denalitherapeutics.com/"
         }
       ]
     },
@@ -32678,13 +32694,14 @@
       "registry_names": [],
       "listing_status": "Needs verification",
       "ticker": null,
-      "official_source": null,
+      "official_source": "https://ir.prothena.com/investors/press-releases/default.aspx",
       "rss": null,
       "country": "Not verified",
       "configured": true,
       "pipeline_url": "https://www.prothena.com/pipeline/",
       "evidence_urls": [
-        "https://www.prothena.com/pipeline/"
+        "https://www.prothena.com/pipeline/",
+        "https://ir.prothena.com/investors/press-releases/default.aspx"
       ],
       "verification_date": "2026-12-12",
       "configured_names": [
@@ -32715,7 +32732,7 @@
       "registry_trial_count": 0,
       "ongoing_trial_count": 0,
       "coverage": "Curated / configured",
-      "news_monitoring": "Official source needed",
+      "news_monitoring": "Manual source review",
       "review_status": "Verify legal identity, ownership and current AD program status",
       "registry_roles": [],
       "lead_sponsor_trial_count": 0,
@@ -32737,6 +32754,9 @@
         },
         {
           "source": "https://www.prothena.com/pipeline/"
+        },
+        {
+          "source": "https://ir.prothena.com/investors/press-releases/default.aspx"
         }
       ]
     },

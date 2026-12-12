@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-12T22:47:19.889954+00:00",
-  "total_records": 13,
+  "last_updated": "2026-12-12T23:02:56.843853+00:00",
+  "total_records": 15,
   "records": [
+    {
+      "id": "380a19989f0d9258aca1",
+      "title": "Therini Bio Announces Positive Preclinical Data Supporting the Development of THN391 in Neurodegenerative Ocular Diseases",
+      "source": "https://www.therinibio.com/therini-bio-announces-positive-preclinical-data-supporting-the-development-of-thn391-in-neurodegenerative-ocular-diseases",
+      "source_type": "Company announcement",
+      "company": "Therini Bio",
+      "date": "2024-05-08",
+      "categories": [
+        "Preclinical lead"
+      ],
+      "possible_program_ids": [
+        "AD-0156"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title keyword screening; possible exact-name matches only"
+    },
+    {
+      "id": "9f7929c54f458c6e42f5",
+      "title": "Priavoid Presents Preclinical Proof-of-Concept for PRI-101 Demonstrating α-synuclein Aggregate Disassembly at AD/PD™ 2026",
+      "source": "https://priavoid.com/2026/03/19/priavoid-presents-preclinical-poc-for-pri-101-at-adpd2026",
+      "source_type": "Company announcement",
+      "company": "Priavoid",
+      "date": "2026-03-19",
+      "categories": [
+        "Preclinical lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title keyword screening; possible exact-name matches only"
+    },
     {
       "id": "185c87775b5e0c36a013",
       "title": "Deciphering Alzheimer's Disease Pathogenesis: An Integrated Assessment of Preclinical Modelling Strategies.",
@@ -189,20 +219,20 @@
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-12T22:46:42.406400+00:00",
+      "timestamp": "2026-12-12T23:01:48.932213+00:00",
       "count": 1743
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-12T22:47:01.312570+00:00",
+      "timestamp": "2026-12-12T23:02:12.309295+00:00",
       "count": 507
     },
     {
       "source": "Company RSS",
       "file": "company_news.json",
-      "timestamp": "2026-12-12T22:47:10.526600+00:00",
-      "count": 8,
+      "timestamp": "2026-12-12T23:02:20.800742+00:00",
+      "count": 101,
       "details": [
         {
           "company": "AB Science",
@@ -210,6 +240,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -221,10 +253,24 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://investors.abbvie.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.abbvie.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 35,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -236,10 +282,42 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://ir.acimmune.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.acimmune.com/post-sitemap1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.acimmune.com/page-sitemap1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.acimmune.com/category-sitemap1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.acimmune.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 4
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 32,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -247,29 +325,190 @@
           "source": "https://ir.acadia.com/",
           "attempts": [
             {
-              "url": "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+              "url": "https://ir.acadia.com/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/media/news-releases",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.acadia.com/Sitemap.ashx",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://acadia.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 725
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-appoints-anna-windle-phd-as-evp-chief-science-officer-and-head-of-rd",
               "method": "article",
               "status": "Success",
               "items_retrieved": 1
             },
             {
-              "url": "https://ir.acadia.com/",
-              "method": "HTML index",
+              "url": "https://acadia.com/en-us/media/perspectives/acadia-stories/a-summer-of-growth-my-internship-at-acadia",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/perspectives/employee-spotlights/learning-growing-and-finding-my-place-in-biopharma",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/perspectives/employee-spotlights/long-term-care-is-a-special-place-to-make-a-difference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/perspectives/employee-spotlights/the-purpose-that-drives-me-forward",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/perspectives/patient-stories/innovation-treating-diseases",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/perspectives/patient-stories/taking-the-next-step-sherri-brady-on-parenting-advocacy-and-her-family-s-rett-syndrome-journey",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-presents-additional-phase-2-radiant-study-results-evaluating-remlifanserin-for-the-treatment-of-alzheimers-disease-psychosis-at-the-2026-clinical-trials-on-alzheimers-disease-ctad-conference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-enters-exclusive-distribution-agreement-with-kyorin-pharmaceutical-for-daybue-stix-trofinetide-in-japan",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-comments-on-federal-circuit-oral-argument-in-nuplazid-formulation-patent-appeal",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-present-remlifanserin-data-at-the-2026-clinical-trials-on-alzheimers-disease-ctad-conference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-reports-third-quarter-2026-financial-results",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-participate-in-the-ubs-global-biopharma-conference-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-announce-third-quarter-2026-financial-results-on-november-4-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-reports-first-quarter-2026-financial-results-and-reaffirms-2026-financial-guidance",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/perspectives/acadia-stories/celebrating-juneteenth-and-our-commitment-to-dei",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-announces-allowance-of-u-s--patent-covering-weight-banded-dosing-of-trofinetide-extending-u-s--patent-protections-to-march-2041",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-announces-phase-3-enabling-topline-results-from-phase-2-radiant-study-of-remlifanserin-for-the-treatment-of-alzheimers-disease-psychosis-adp",
+              "method": "article",
               "status": "Success",
               "items_retrieved": 1
             }
           ],
-          "items_retrieved": 1,
-          "relevant_items": 1,
+          "items_retrieved": 18,
+          "relevant_items": 11,
+          "candidate_links": 722,
+          "budget_remaining": 13,
           "status": "Success"
         },
         {
           "company": "Actinogen Medical",
           "source": "https://actinogen.com.au/clinical-development-pipeline/",
-          "attempts": [],
+          "attempts": [
+            {
+              "url": "https://actinogen.com.au/clinical-development-pipeline/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 11
+            },
+            {
+              "url": "https://actinogen.com.au/wp-sitemap-posts-post-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://actinogen.com.au/wp-sitemap-posts-page-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://actinogen.com.au/wp-sitemap-posts-analyst-report-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://actinogen.com.au/wp-sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 6
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 31,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Acumen Pharmaceuticals",
@@ -280,10 +519,42 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://investors.acumenpharm.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://acumenpharm.com/post-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://acumenpharm.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://acumenpharm.com/attachment-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://acumenpharm.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 10
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 32,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -292,6 +563,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -300,6 +573,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -308,6 +583,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -319,19 +596,132 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://investors.alector.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://alector.com/post-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://alector.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://alector.com/candidates-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://alector.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 4
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 32,
           "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Alnylam Pharmaceuticals",
-          "source": "https://www.alnylam.com/alnylam-rnai-pipeline",
-          "attempts": [],
-          "items_retrieved": 0,
-          "relevant_items": 0,
-          "status": "Manual review required"
+          "source": "https://investors.alnylam.com/press-releases",
+          "attempts": [
+            {
+              "url": "https://investors.alnylam.com/press-releases",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://investors.alnylam.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.alnylam.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=fd186d14-7823-49b4-9bb4-aa614b901262",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=ff0e09d4-127b-477e-9005-f45212120189",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=10d98b15-1f66-4478-a56b-acc5dfc93feb",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=4b211104-afdd-4ba6-a070-afd9ef5e5738",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=65c2d0ab-27cd-42a0-a174-728416129efe",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=8a334aaa-0522-4bf4-b987-cc9cecff7e01",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=9c2bef0e-5a0c-4de0-a0a0-8796a377774c",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=672e7907-201f-4d4c-8c4e-93190d543ae8",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://investors.alnylam.com/press-release?id=0ea5d557-9f90-444e-9c30-3edf5dbdfe68",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            }
+          ],
+          "items_retrieved": 10,
+          "relevant_items": 3,
+          "candidate_links": 10,
+          "budget_remaining": 23,
+          "status": "Success"
         },
         {
           "company": "Alzheon",
@@ -339,6 +729,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -347,6 +739,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -355,6 +749,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -362,32 +758,130 @@
           "source": "https://www.annovisbio.com/",
           "attempts": [
             {
-              "url": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://www.annovisbio.com/press-release/annovis-to-host-corporate-update-webinar-on-september-2-2026",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://www.annovisbio.com/press-release/annovis-provides-corporate-updates-and-second-quarter-2026-financial-results",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
               "url": "https://www.annovisbio.com/",
               "method": "HTML index",
               "status": "Success",
-              "items_retrieved": 3
+              "items_retrieved": 4
+            },
+            {
+              "url": "https://www.annovisbio.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 202
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-reaches-full-enrollment-in-pivotal-phase-3-trial-of-buntanetap-for-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-secures-u-s-patent-for-buntanetap-in-the-prevention-and-treatment-of-neurological-injuries-caused-by-brain-infections",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-publishes-historical-review-of-buntanetap-in-the-scientist",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-secures-dsmb-approval-to-advance-pivotal-phase-3-trial-of-buntanetap-in-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-reports-new-biomarker-data-linking-amyloid-co-pathology-to-accelerated-cognitive-decline-in-parkinsons-patients",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bios-buntanetap-found-safe-and-effective-in-high-risk-alzheimers-patients",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bio-receives-excellent-safety-rating-and-positive-recommendation-to-continue-phase-iii-trial-of-buntanetap-for-parkinsons-disease-patients-from-the-independent-data-and-safety-monitoring-board-dsmb",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-reports-peer-reviewed-publication-highlighting-pharmacokinetics-of-novel-crystal-buntanetap",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-completes-full-patent-transfer-to-crystal-buntanetap",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-announces-first-patients-entered-into-pivotal-phase-3-study-of-buntanetap-for-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bio-announces-new-data-from-phase-iii-parkinsons-study-highlighting-improvements-in-unified-parkinsons-disease-rating-scale-mds-updrs-and-cognition-after-treatment-with-buntanetap",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-files-three-new-patents-for-combination-therapies-involving-buntanetap-trulicity-and-viagra",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-announces-unblinding-of-the-buntanetap-phase-iii-data-in-parkinsons-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bio-announces-approval-for-european-union-clinical-trial-sites-for-the-phase-3-study-of-buntanetap-for-the-treatment-of-parkinsons-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bio-announces-fda-authorization-to-proceed-with-phase-2-3-trial-for-buntanetap-in-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bio-announces-filing-of-patent-covering-the-administration-of-buntanetap-and-its-analogues-for-the-treatment-of-mental-illnesses",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bio-announces-issuance-of-u-s-patent-covering-the-use-of-lead-drug-candidate-buntanetap-for-prevention-or-treatment-of-disease-states-due-to-metal-dis-homeostasis-in-healthy-or-sick-humans",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-bio-announces-last-patient-last-visit-in-the-phase-ii-iii-study-of-buntanetap-in-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
             }
           ],
-          "items_retrieved": 3,
-          "relevant_items": 3,
+          "items_retrieved": 18,
+          "relevant_items": 18,
+          "candidate_links": 203,
+          "budget_remaining": 16,
           "status": "Success"
         },
         {
@@ -396,15 +890,152 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Arrowhead Pharmaceuticals",
           "source": "https://arrowheadpharma.com/en-us/pipeline",
-          "attempts": [],
-          "items_retrieved": 0,
-          "relevant_items": 0,
-          "status": "Manual review required"
+          "attempts": [
+            {
+              "url": "https://arrowheadpharma.com/en-us/pipeline",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 620
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://arrowheadpharma.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-announces-aro-mapt-interim-phase-12a",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-host-webinar-interim-clinical-data",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-initiates-phase-12a-study-aro-mapt",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-requests-regulatory-clearance-0",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-present-new-data-upcoming-world",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-reports-inducement-grants-under-33",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-participate-upcoming-investor-1",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-plozasiran-data-highlighting",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-refinances-existing-credit-facility",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-webcast-2026-fiscal-year-end-results",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-present-important-clinical-data",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/adults-living-familial-chylomicronaemia-syndrome-fcs-england-and",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-granted-entry-fda-star-pilot-program",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-announces-interim-topline-clinical",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-participate-upcoming-september-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-phase-3-shasta-3-and-shasta-4",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            }
+          ],
+          "items_retrieved": 7,
+          "relevant_items": 1,
+          "candidate_links": 620,
+          "budget_remaining": 15,
+          "status": "Success"
         },
         {
           "company": "Atalanta Therapeutics",
@@ -412,6 +1043,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -420,6 +1053,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -428,6 +1063,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -436,15 +1073,32 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "BioArctic",
-          "source": "https://www.bioarctic.com/our-science-and-research/pipeline/",
-          "attempts": [],
+          "source": "https://www.bioarctic.com/media/press-releases/",
+          "attempts": [
+            {
+              "url": "https://www.bioarctic.com/media/press-releases/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.bioarctic.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 34,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Biogen",
@@ -455,10 +1109,24 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://investors.biogen.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.biogen.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 35,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -467,6 +1135,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -475,6 +1145,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -483,6 +1155,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -491,6 +1165,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -499,23 +1175,205 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Cognition Therapeutics",
-          "source": "https://cogrx.com/pipeline/",
-          "attempts": [],
-          "items_retrieved": 0,
-          "relevant_items": 0,
-          "status": "Manual review required"
+          "source": "https://ir.cogrx.com/press-releases/",
+          "attempts": [
+            {
+              "url": "https://ir.cogrx.com/press-releases/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 7
+            },
+            {
+              "url": "https://ir.cogrx.com/press-releases?sf_paged=2",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 7
+            },
+            {
+              "url": "https://ir.cogrx.com/press-releases?sf_paged=3",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 7
+            },
+            {
+              "url": "https://cogrx.com/sitemap_index.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://cogrx.com/sitemap_index.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 404: Not Found"
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-alignment-with-fda-on-pivotal-phase-3-trial-of-zervimesine-ct1812-in-dementia-with-lewy-bodies",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-issuance-of-composition-of-matter-patent-extending-protection-for-zervimesine-ct1812-through-2045",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-schedules-a-type-c-meeting-with-fda-to-align-on-endpoints-for-phase-3-trial-of-zervimesine-ct1812-in-dlb",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-aligns-on-key-aspects-of-pivotal-study-for-zervimesine-ct1812-in-dlb-psychosis-following-receipt-of-fda-meeting-minutes",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-new-composition-of-matter-patent-extending-patent-protection-for-lead-candidate-zervimesine-ct1812-through-2045",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-completes-meeting-with-fda-for-zervimesine-ct1812-in-dementia-with-lewy-bodies-with-psychosis",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-receives-second-philanthropic-donation-to-extend-ongoing-expanded-access-program-for-zervimesine-ct1812-in-dementia-with-lewy-bodies",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-presents-evidence-of-zervimesines-impact-on-neuropsychiatric-symptoms-of-dementia-with-lewy-bodies-at-ad-pd-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-ctad-poster-highlighting-screening-efficiencies-with-p-tau217-in-the-ongoing-phase-2-start-study",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-invited-to-participate-in-2026-jefferies-global-healthcare-conference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-reports-financial-results-for-the-third-quarter-2026-and-provides-business-update",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-to-host-third-quarter-2026-financial-results-and-business-update-call-on-november-5-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-to-present-at-h-c-wainwright-global-investment-conference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-reports-financial-results-for-the-second-quarter-2026-and-provides-business-update",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-participating-in-fireside-chat-at-b-riley-securities-mind-muscle-vision-summit",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-participating-in-upcoming-investor-conferences",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-reports-financial-results-for-the-first-quarter-2026-and-provides-business-update",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-to-present-at-needham-virtual-healthcare-conference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            }
+          ],
+          "items_retrieved": 18,
+          "relevant_items": 18,
+          "candidate_links": 21,
+          "budget_remaining": 13,
+          "status": "Success"
         },
         {
           "company": "Denali Therapeutics",
-          "source": "https://www.denalitherapeutics.com/product-and-pipeline/",
-          "attempts": [],
+          "source": "https://investors.denalitherapeutics.com/",
+          "attempts": [
+            {
+              "url": "https://investors.denalitherapeutics.com/",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://investors.denalitherapeutics.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.denalitherapeutics.com/post-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.denalitherapeutics.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.denalitherapeutics.com/team-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.denalitherapeutics.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 4
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 32,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Editas Medicine",
@@ -523,6 +1381,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -534,10 +1394,24 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.eisai.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://us.eisai.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 30
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 35,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -555,10 +1429,24 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://investor.lilly.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.lilly.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 35,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -567,6 +1455,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -575,6 +1465,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -583,6 +1475,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -591,6 +1485,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -599,6 +1495,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -607,6 +1505,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -615,6 +1515,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -623,6 +1525,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -631,6 +1535,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -639,6 +1545,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -647,6 +1555,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -655,6 +1565,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -663,6 +1575,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -671,6 +1585,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -679,6 +1595,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -690,19 +1608,42 @@
               "method": "HTML index",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://ir.ionis.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Ionis Pharmaceuticals",
           "source": "https://neurology.ionis.com/our-pipeline",
-          "attempts": [],
+          "attempts": [
+            {
+              "url": "https://neurology.ionis.com/our-pipeline",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://neurology.ionis.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 34,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "J&J",
@@ -710,6 +1651,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -718,6 +1661,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -726,6 +1671,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -734,6 +1681,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -742,6 +1691,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -750,6 +1701,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -758,15 +1711,50 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Lexeo Therapeutics",
           "source": "https://www.lexeotx.com/pipeline/",
-          "attempts": [],
+          "attempts": [
+            {
+              "url": "https://www.lexeotx.com/pipeline/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.lexeotx.com/post-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.lexeotx.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.lexeotx.com/programs-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.lexeotx.com/sitemap_index.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 4
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 31,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Lighthouse Pharmaceuticals",
@@ -774,6 +1762,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -782,6 +1772,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -790,6 +1782,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -798,6 +1792,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -806,6 +1802,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -814,6 +1812,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -822,6 +1822,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -830,6 +1832,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -838,6 +1842,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -846,6 +1852,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -854,6 +1862,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -862,6 +1872,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -870,6 +1882,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -878,6 +1892,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -886,6 +1902,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -893,62 +1911,142 @@
           "source": "https://www.novartis.com/investors",
           "attempts": [
             {
-              "url": "https://www.novartis.com/news/stories/patient-perspectives",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://www.novartis.com/sites/novartis_com/files/2025-12-novartis-social-impact-sustainability.pdf",
-              "method": "article",
-              "status": "Collection failed",
-              "error": "Response exceeds size limit"
-            },
-            {
-              "url": "https://www.novartis.com/sites/novartis_com/files/2024-12-novartis-impact-sustainability.pdf",
-              "method": "article",
-              "status": "Collection failed",
-              "error": "Response exceeds size limit"
-            },
-            {
-              "url": "https://www.novartis.com/sites/novartis_com/files/2023-11-novartis-investor-impact-health-equity.pdf",
-              "method": "article",
-              "status": "Collection failed",
-              "error": "Response exceeds size limit"
-            },
-            {
-              "url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://www.novartis.com/news/media-releases/novartis-projects-5-cc1-sales-cagr-through-2031-and-sustained-mid-single-digit-growth-over-long-term",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://www.novartis.com/news/stay-up-to-date",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
               "url": "https://www.novartis.com/investors",
               "method": "HTML index",
               "status": "Success",
               "items_retrieved": 8
+            },
+            {
+              "url": "https://www.novartis.com/investors/reporting-and-transparency-hub/esg-rating-performance",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/investors/reporting-and-transparency-hub/public-policy",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 1772
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-ash-and-sabcs",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-cosentyx-becomes-first-and-only-fda-approved-anti-il-17-biologic-people-polymyalgia-rheumatica-pmr",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-positive-chmp-opinion-cosentyx-adolescents-aged-12-hidradenitis-suppurativa-hs",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/new-long-term-rhapsido-remibrutinib-phase-iii-data-show-sustained-efficacy-through-week-52-chronic-inducible-urticaria-cindu",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-two-year-data-acr-show-further-improvements-sjogrens-disease-activity",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-ranks-first-place-2026-access-medicine-index",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-verzeichnete-im-dritten-quartal-steigerungen-der-umsatze-und-der-kerngewinnmarge-prognose-fur-das-operative-kernergebnis-im-geschaftsjahr-erhoht",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/kisqali-shows-clinically-meaningful-overall-survival-broadest-hrher2-early-breast-cancer-population-high-risk-recurrence",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-remibrutinib-delivered-comprehensive-disease-control-phase-iii-rms-trials-proven-robust-safety-profile",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-european-commission-approval-cosentyx-polymyalgia-rheumatica-pmr",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-advances-multiple-sclerosis-innovation-late-breaking-remibrutinib-and-broad-portfolio-data-mstoronto2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-receives-fda-approval-first-treatment-symptomatic-dermographism-sd-expanding-its-use-beyond-chronic-spontaneous-urticaria-csu",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/europe-losing-pharma-investment-race-comeback-within-reach-open-letter-from-chairs-astrazeneca-boehringer-ingelheim-chiesi-group-ipsen-gsk-novo-novartis-roche-and-sanofi",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-positive-chmp-opinion-cosentyx-polymyalgia-rheumatica-pmr",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-delpacibart-etedesiran-del-desiran-phase-iii-harbor-study-treatment-myotonic-dystrophy-type-1-dm1",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-announces-lpahorizon-phase-iii-topline-results-pelacarsen-patients-elevated-lpa-and-established-cardiovascular-disease-cvd",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-remibrutinib-high-efficacy-oral-btk-inhibitor-significantly-reduces-relapse-rates-and-shows-favorable-safety-profile-phase-iii-rms-trials",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
             }
           ],
-          "items_retrieved": 5,
+          "items_retrieved": 18,
           "relevant_items": 0,
+          "candidate_links": 1774,
+          "budget_remaining": 14,
           "status": "Success"
         },
         {
@@ -960,10 +2058,30 @@
               "method": "HTML index",
               "status": "Success",
               "items_retrieved": 0
+            },
+            {
+              "url": "https://www.novonordisk.com/investors/investor-highlights.html",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.novonordisk.com/investors/annual-report.html",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.novonordisk.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 32,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -972,6 +2090,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -980,6 +2100,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -988,6 +2110,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -996,6 +2120,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1004,6 +2130,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1012,6 +2140,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1020,6 +2150,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1028,15 +2160,86 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "ProMIS Neurosciences",
           "source": "https://www.promisneurosciences.com/pipeline",
-          "attempts": [],
-          "items_retrieved": 0,
-          "relevant_items": 0,
-          "status": "Manual review required"
+          "attempts": [
+            {
+              "url": "https://www.promisneurosciences.com/news-media/press-releases/rss",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://www.promisneurosciences.com/pipeline",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors/news-events/press-releases/rss",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 3
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors/news-events/press-releases/rss",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors/news-events",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 2
+            },
+            {
+              "url": "https://www.promisneurosciences.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/279/promis-neurosciences-announces-third-quarter-2026-financial",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/278/promis-neurosciences-to-participate-in-upcoming-conferences",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/277/promis-neurosciences-to-report-third-quarter-2026-financial",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            }
+          ],
+          "items_retrieved": 34,
+          "relevant_items": 9,
+          "candidate_links": 4,
+          "budget_remaining": 26,
+          "status": "Success"
         },
         {
           "company": "Protgen",
@@ -1044,15 +2247,68 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Prothena",
-          "source": "https://www.prothena.com/pipeline/",
-          "attempts": [],
+          "source": "https://ir.prothena.com/investors/press-releases/default.aspx",
+          "attempts": [
+            {
+              "url": "https://ir.prothena.com/investors/press-releases/default.aspx",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://ir.prothena.com/investors/events-and-presentations/default.aspx",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://ir.prothena.com/investors/stock-information/default.aspx",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://ir.prothena.com/Sitemap.ashx",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.prothena.com/post-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.prothena.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.prothena.com/attachment-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.prothena.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 5
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 28,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "RAMO",
@@ -1060,6 +2316,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1068,6 +2326,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1079,10 +2339,36 @@
               "method": "HTML index",
               "status": "Success",
               "items_retrieved": 0
+            },
+            {
+              "url": "https://www.roche.com/investors/updates",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.roche.com/investors/events",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.roche.com/sitemap-0.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.roche.com/sitemap-index.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 1
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 31,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -1091,6 +2377,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1099,6 +2387,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1109,12 +2399,158 @@
               "url": "https://www.sanofi.com/en/investors",
               "method": "HTML index",
               "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/investors/news-events",
+              "method": "HTML index",
+              "status": "Success",
               "items_retrieved": 0
+            },
+            {
+              "url": "https://www.sanofi.com/assets/sitemap.en.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 735
+            },
+            {
+              "url": "https://www.sanofi.com/assets/sitemap.fr.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 734
+            },
+            {
+              "url": "https://www.sanofi.com/assets/sitemap.subareas.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.sanofi.com/sitemap-index.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 53
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-12-15-06-00-00-2144970",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-11-30-05-45-00-2136061",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-11-18-06-15-00-2128828",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-11-02-06-15-00-2118122",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-11-02-06-00-00-2118110",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-10-29-06-30-00-2116519",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-10-26-12-00-00-2114216",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-09-28-13-30-00-2099966",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-09-21-12-25-00-2096500",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-08-17-05-00-00-2078993",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-07-31-11-00-00-2071010",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-07-30-06-15-00-2070026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-06-16-10-00-00-2048583",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-06-11-05-00-00-2046612",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-06-03-16-00-00-2043122",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-06-02-10-47-38-2042068",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-06-02-05-00-00-2041884",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.sanofi.com/en/media-room/press-releases/2020/2020-05-29-20-01-00-2041137",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
             }
           ],
-          "items_retrieved": 0,
+          "items_retrieved": 18,
           "relevant_items": 0,
-          "status": "No article/feed retrieval confirmed"
+          "candidate_links": 1469,
+          "budget_remaining": 11,
+          "status": "Success"
         },
         {
           "company": "SciNeuro Pharmaceuticals",
@@ -1122,6 +2558,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1130,6 +2568,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1138,6 +2578,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1146,6 +2588,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1154,15 +2598,206 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Spinogenix",
           "source": "https://spinogenix.com/pipeline/",
-          "attempts": [],
+          "attempts": [
+            {
+              "url": "https://spinogenix.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/pipeline/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 4
+            },
+            {
+              "url": "https://spinogenix.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/media",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 85
+            },
+            {
+              "url": "https://spinogenix.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/media/press-releases",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 85
+            },
+            {
+              "url": "https://spinogenix.com/press_release-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/blog-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://spinogenix.com/sitemap_index.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-positive-first-cohort-results-from-phase-2a-trial-evaluating-spg302-for-alzheimers-disease",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-presents-topline-phase-2a-clinical-trial-results-for-spg302-a-first-in-class-als-treatment",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-reports-positive-data-on-alzheimers-patients-who-continued-treatment-with-tazbentetol-for-up-to-84-weeks",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-reports-evidence-of-rapid-sustained-cognitiveimprovement-in-alzheimers-patients-from-phase-2a-trial-of",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-world-health-organization-approval-oftazbentetol-as-international-non-proprietary-name-for-spg302",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-publication-of-preclinical-study-demonstrating-neuroprotective-effects-of-spg302-in-a-model-of-glaucoma",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-full-enrollment-in-its-phase-2-trial-evaluating-spg302-as-a-first-in-class-synaptic-regenerative-therapy-for-alzheimers-disease",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenixs-spg302-the-first-synaptic-regenerative-therapy-to-treat-als-granted-orphan-drug-designation-by-the-european-medicines-agency",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-fda-authorized-expanded-access-programfor-spg302-the-first-synaptic-regenerative-therapy-to-treat-als",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-open-enrollment-for-phase-2-us-trial-following-fda-clearance-of-ind-application-for-spg302-the-first-synaptic-regenerative-therapy-for-schizophrenia",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-launch-of-a-phase-2-clinical-trial-evaluating-spg302-for-the-treatment-of-schizophrenia",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-open-enrollment-for-phase-2-study-evaluating-spg302-for-the-treatment-of-alzheimers-disease",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-approval-from-the-australia-human-research-ethics-committee-to-initiate-a-phase-2-human-clinical-trial-of-spg302-for-the-treatment-of-alzheimers-disease",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-fda-clearance-of-ind-application-for-spg302-a-novel-therapy-for-the-treatment-of-als",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-announces-second-grant-award-from-u-s-department-of-defense-to-further-advance-spg302-the-first-synaptic-regenerative-drug-to-treat-amyotrophic-lateral-sclerosis-als",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-awarded-3-million-nih-grant-to-support-continued-development-of-spg302-the-first-synaptic-regenerative-therapeutic-for-alzheimers-disease",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-receives-approval-from-the-australia-human-research-ethics-committee-to-initiate-a-phase-1-human-clinical-trial-of-spg302-a-novel-regenerative-drug-for-the-treatment-of-amyotrophic-lateral",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://spinogenix.com/press-release/spinogenix-granted-fda-orphan-drug-designation-for-spg302-for-the-treatment-of-amyotrophic-lateral-sclerosis",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 42,
+          "budget_remaining": 9,
+          "status": "Success"
         },
         {
           "company": "Suven Life Sciences",
@@ -1170,6 +2805,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1178,6 +2815,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1186,6 +2825,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1205,26 +2846,40 @@
               "items_retrieved": 0
             },
             {
-              "url": "https://www.therinibio.com/wp-content/uploads/2024/05/Therini-Financial-Conflict-of-Interest-Policy.pdf",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://www.therinibio.com/wp-content/uploads/2022/02/Therini-Financial-Conflict-of-Interest-FCOI-Policy-FINAL-9-23-21.pdf",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
               "url": "https://www.therinibio.com/news/",
               "method": "HTML index",
               "status": "Success",
               "items_retrieved": 2
+            },
+            {
+              "url": "https://www.therinibio.com/post-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.therinibio.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.therinibio.com/category-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.therinibio.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 3
             }
           ],
-          "items_retrieved": 12,
-          "relevant_items": 2,
+          "items_retrieved": 10,
+          "relevant_items": 6,
+          "candidate_links": 0,
+          "budget_remaining": 29,
           "status": "Success"
         },
         {
@@ -1233,15 +2888,62 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Voyager Therapeutics",
           "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
-          "attempts": [],
-          "items_retrieved": 0,
-          "relevant_items": 0,
-          "status": "Manual review required"
+          "attempts": [
+            {
+              "url": "https://www.voyagertherapeutics.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://www.voyagertherapeutics.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.voyagertherapeutics.com/pipeline-overview/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 3
+            },
+            {
+              "url": "https://www.voyagertherapeutics.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.voyagertherapeutics.com/category-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.voyagertherapeutics.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 2
+            },
+            {
+              "url": "https://www.voyagertherapeutics.com/sitemap.rss",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            }
+          ],
+          "items_retrieved": 10,
+          "relevant_items": 2,
+          "candidate_links": 0,
+          "budget_remaining": 29,
+          "status": "Success"
         },
         {
           "company": "Wanbangde Pharmaceutical",
@@ -1249,6 +2951,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1257,15 +2961,50 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "AgeneBio",
           "source": "https://agenebio.com/pipeline/",
-          "attempts": [],
+          "attempts": [
+            {
+              "url": "https://agenebio.com/pipeline/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://agenebio.com/post-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://agenebio.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://agenebio.com/ads-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://agenebio.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 4
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 31,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Aliada Therapeutics",
@@ -1273,6 +3012,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1281,6 +3022,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1289,6 +3032,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1297,6 +3042,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1305,6 +3052,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1324,80 +3073,184 @@
               "items_retrieved": 0
             },
             {
-              "url": "https://anavex.com/category/news/feed/",
+              "url": "https://anavex.com/category/news/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://anavex.com/feed/",
               "method": "discovered feed",
               "status": "Success",
               "items_retrieved": 10
             },
             {
-              "url": "https://anavex.com/news/anavex-provides-corporate-update-announces-completion-of-clinical-conduct-of-adme-and-ddi-clinical-studies/",
-              "method": "article",
+              "url": "https://anavex.com/comments/feed/",
+              "method": "discovered feed",
               "status": "Success",
-              "items_retrieved": 1
+              "items_retrieved": 0
             },
             {
-              "url": "https://anavex.com/news/anavex-receives-fda-clearance-of-its-ind-application-for-blarcamesine-in-fragile-x-syndrome/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/leading-independent-proxy-advisory-firm-iss-recommends-stockholders-vote-for-all-six-of-anavexs-highly-qualified-director-nominees-2/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/leading-independent-proxy-advisory-firm-iss-recommends-stockholders-vote-for-all-six-of-anavexs-highly-qualified-director-nominees/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/anavex-life-sciences-to-host-investor-call-on-wednesday-september-9-2026-at-400-pm-et/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/anavex-life-sciences-regains-compliance-with-nasdaq-periodic-filing-requirement/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/anavex-life-sciences-reports-third-fiscal-quarter-2026-financial-results-and-business-update/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/anavex-life-sciences-mails-letter-to-stockholders-reinforcing-relevant-experience-of-all-six-director-nominees/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/anavex-life-sciences-highlights-highly-qualified-board-and-decisive-actions-to-create-long-term-value-for-stockholders/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/news/anavex-life-sciences-announces-plans-to-refresh-board-to-continue-overseeing-critical-progress-and-stockholder-value-creation/",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://anavex.com/category/news/",
+              "url": "https://anavex.com/investors",
               "method": "HTML index",
               "status": "Success",
+              "items_retrieved": 5
+            },
+            {
+              "url": "https://anavex.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
               "items_retrieved": 10
+            },
+            {
+              "url": "https://anavex.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/news",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 97
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap-posts-post-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap-posts-page-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap-posts-condition-1.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/wp-sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 8
+            },
+            {
+              "url": "https://anavex.com/news/anavex-autophagy-autism-alzheimers-blarcamesine",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-blarcamesine-eu-regulatory-update-alzheimers",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-blarcamesine-brain-volume-alzheimers-adpd-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-blarcamesine-autophagy-alzheimers",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-joins-access-ad-a-major-initiative-funded-by-the-european-commission-through-the-clinical-evaluation-of-blarcamesine-as-part-of-a-precision-medicine-approach-in-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-receives-fda-feedback-on-alzheimers-disease-program",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-provides-update-on-regulatory-review-in-the-eu-for-blarcamesine-to-treat-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-to-present-oral-blarcamesine-data-at-the-18th-clinical-trials-on-alzheimers-disease-ctad-conference",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-provides-regulatory-update-on-blarcamesine-for-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-continued-long-term-benefit-from-oral-blarcamesine-compared-to-decline-observed-in-the-alzheimers-disease-neuroimaging-initiative-adni-control-group",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-presentation-at-the-35th-alzheimer-europe-conference-connecting-science-and-communities-the-future-of-dementia-care",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-publication-of-oral-blarcamesine-describing-a-new-class-of-clinical-precision-medicine-from-phase-iib-iii-alzheimers-disease-trial",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-oral-blarcamesine-cognitive-resilience-results-approximating-normal-aging-in-new-precision-medicine-clinical-data-from-phase-iib-iii-alzheimers-disease-trial",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-new-publication-in-medical-journal-blarcamesine-prevented-cognitive-impairment-in-animal-model-of-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-positive-precision-medicine-results-from-up-to-4-years-of-oral-blarcamesine-treatment-in-phase-iib-iii-open-label-extension-trial-in-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-presentation-at-9th-international-conference-on-alzheimers-disease-and-related-disorders-in-the-middle-east",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-positive-up-to-4-years-oral-blarcamesine-results-from-phase-iib-iii-open-label-extension-trial-in-early-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-peer-reviewed-publication-of-oral-blarcamesine-phase-iib-iii-data-in-the-journal-of-prevention-of-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
             }
           ],
-          "items_retrieved": 30,
-          "relevant_items": 2,
+          "items_retrieved": 48,
+          "relevant_items": 20,
+          "candidate_links": 87,
+          "budget_remaining": 9,
           "status": "Success"
         },
         {
@@ -1406,6 +3259,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1414,6 +3269,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1422,6 +3279,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1430,6 +3289,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1438,6 +3299,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1446,6 +3309,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1454,6 +3319,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
@@ -1462,15 +3329,56 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Korsana Biosciences",
           "source": "https://korsana.com/pipeline/",
-          "attempts": [],
+          "attempts": [
+            {
+              "url": "https://korsana.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://korsana.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://korsana.com/pipeline/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://korsana.com/press_release-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://korsana.com/page-sitemap.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://korsana.com/sitemap_index.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 2
+            }
+          ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "status": "Manual review required"
+          "candidate_links": 0,
+          "budget_remaining": 30,
+          "status": "Success"
         },
         {
           "company": "Neurimmune",
@@ -1478,15 +3386,116 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         },
         {
           "company": "Priavoid",
           "source": "https://priavoid.com/pipeline/",
-          "attempts": [],
-          "items_retrieved": 0,
-          "relevant_items": 0,
-          "status": "Manual review required"
+          "attempts": [
+            {
+              "url": "https://priavoid.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://priavoid.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://priavoid.com/pipeline/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://priavoid.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://priavoid.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://priavoid.com/media",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 21
+            },
+            {
+              "url": "https://priavoid.com/sitemap.xml",
+              "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://priavoid.com/category/press-release",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://priavoid.com/2026/11/17/priavoid-announces-topline-phase-2-data-for-oral-all-d-peptide-pri-002-in-alzheimers-disease-at-ctad-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://priavoid.com/2026/03/19/priavoid-presents-preclinical-poc-for-pri-101-at-adpd2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://priavoid.com/2026/03/17/priavoid-presents-initial-phase-2-data-suggesting-favorable-safety-profile-for-alzheimers-candidate-at-adpd2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://priavoid.com/2026/12/04/37th-international-symposium-on-als-mnd",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://priavoid.com/wp-content/uploads/2026/12/Priavoid_ALS-MND-2026-Website-Event-Image.webp",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://priavoid.com/2026/11/16/clinical-trials-on-alzheimers-disease-ct",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://priavoid.com/wp-content/uploads/2026/11/Priavoid_CTAD-Website-Event-Image.webp",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://priavoid.com/2026/09/22/the-leuven-protein-aggregation-meeting-2026-cloned",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            }
+          ],
+          "items_retrieved": 26,
+          "relevant_items": 9,
+          "candidate_links": 9,
+          "budget_remaining": 22,
+          "status": "Success"
         },
         {
           "company": "Wavebreak Therapeutics",
@@ -1494,6 +3503,8 @@
           "attempts": [],
           "items_retrieved": 0,
           "relevant_items": 0,
+          "candidate_links": 0,
+          "budget_remaining": 36,
           "status": "Manual review required"
         }
       ]
@@ -1501,20 +3512,20 @@
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-12T22:47:05.451057+00:00",
+      "timestamp": "2026-12-12T23:02:15.575860+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-12T22:47:10.408907+00:00",
+      "timestamp": "2026-12-12T23:02:20.636010+00:00",
       "count": 2189
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-12T22:47:19.858648+00:00",
-      "count": 48
+      "timestamp": "2026-12-12T23:02:56.800385+00:00",
+      "count": 67
     }
   ]
 }

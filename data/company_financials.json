@@ -1,23 +1,13 @@
 {
-  "last_updated": "2026-12-12T22:47:56.947733+00:00",
+  "last_updated": "2026-12-12T23:03:43.653020+00:00",
   "records": [
     {
       "id": "875045",
       "company": "Biogen",
       "ticker": "BIIB",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875045.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
-        "CashAndCashEquivalentsAtCarryingValue": {
-          "end": "2019-12-31",
-          "val": 2913700000,
-          "accn": "0000875045-20-000005",
-          "fy": 2019,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2020-02-06",
-          "frame": "CY2019Q4I"
-        },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2026-01-01",
           "end": "2026-09-30",
@@ -26,28 +16,107 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-10-28"
-        },
-        "ResearchAndDevelopmentExpense": {
-          "start": "2013-01-01",
-          "end": "2013-03-31",
-          "val": 284340000,
-          "accn": "0000875045-13-000018",
-          "fy": 2013,
-          "fp": "Q1",
-          "form": "10-Q",
-          "filed": "2013-04-25",
-          "frame": "CY2013Q1"
+          "filed": "2026-10-28",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-09-30",
+          "facts": {},
+          "missing_metrics": [
+            "CashAndCashEquivalentsAtCarryingValue",
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings",
+            "ShortTermInvestments"
+          ]
+        },
+        "annual": {
+          "end": "2025-12-31",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 2204600000,
+              "accn": "0000875045-26-000013",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-06",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": [
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        },
+        "quarter": {
+          "end": "2026-09-30",
+          "facts": {},
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities",
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 1735200000,
+              "accn": "0000875045-26-000096",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-28",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": [
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-09-30",
+        "filed": "2026-10-28",
+        "accn": "0000875045-26-000096"
+      },
+      "warnings": [
+        "CashAndCashEquivalentsAtCarryingValue unavailable for current reporting period; not zero",
+        "LongTermDebtCurrent unavailable for current reporting period; not zero",
+        "LongTermDebtNoncurrent unavailable for current reporting period; not zero",
+        "OperatingExpenses unavailable for current reporting period; not zero",
+        "ResearchAndDevelopmentExpense unavailable for current reporting period; not zero",
+        "ShortTermBorrowings unavailable for current reporting period; not zero",
+        "ShortTermInvestments unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0000875045.json"
     },
     {
       "id": "59478",
       "company": "Eli Lilly",
       "ticker": "LLY",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -57,27 +126,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-10-29",
-          "frame": "CY2026Q3I"
-        },
-        "ShortTermBorrowings": {
-          "end": "2014-03-31",
-          "val": 1000000000,
-          "accn": "0000059478-14-000078",
-          "fy": 2013,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2014-02-19",
-          "frame": "CY2014Q1I"
-        },
-        "LongTermDebtCurrent": {
-          "end": "2013-12-31",
-          "val": 1012600000,
-          "accn": "0000059478-14-000078",
-          "fy": 2013,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2014-02-19",
-          "frame": "CY2013Q4I"
+          "frame": "CY2026Q3I",
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "LongTermDebtNoncurrent": {
           "end": "2026-09-30",
@@ -87,7 +140,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-10-29",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "LongTermDebtNoncurrent",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2026-01-01",
@@ -97,47 +154,148 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-10-29"
-        },
-        "ResearchAndDevelopmentExpense": {
-          "start": "2023-01-01",
-          "end": "2023-06-30",
-          "val": 4341600000,
-          "accn": "0000059478-23-000221",
-          "fy": 2023,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2023-08-08"
-        },
-        "OperatingExpenses": {
-          "start": "2019-10-01",
-          "end": "2019-12-31",
-          "val": 3279500000,
-          "accn": "0000059478-20-000057",
-          "fy": 2019,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2020-02-19",
-          "frame": "CY2019Q4"
+          "filed": "2026-10-29",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-09-30",
+          "facts": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "end": "2026-09-30",
+              "val": 4885000000,
+              "accn": "0000059478-26-000108",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-29",
+              "frame": "CY2026Q3I",
+              "concept": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            },
+            "LongTermDebtNoncurrent": {
+              "end": "2026-09-30",
+              "val": 46986000000,
+              "accn": "0000059478-26-000108",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-29",
+              "frame": "CY2026Q3I",
+              "concept": "LongTermDebtNoncurrent",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            }
+          },
+          "missing_metrics": [
+            "LongTermDebtCurrent",
+            "ShortTermBorrowings",
+            "ShortTermInvestments"
+          ]
+        },
+        "annual": {
+          "end": "2025-12-31",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 16813000000,
+              "accn": "0000059478-26-000013",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": [
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        },
+        "quarter": {
+          "end": "2026-09-30",
+          "facts": {},
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities",
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 27420000000,
+              "accn": "0000059478-26-000108",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-29",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": [
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "accn": "0000059478-26-000108"
+      },
+      "warnings": [
+        "LongTermDebtCurrent unavailable for current reporting period; not zero",
+        "OperatingExpenses unavailable for current reporting period; not zero",
+        "ResearchAndDevelopmentExpense unavailable for current reporting period; not zero",
+        "ShortTermBorrowings unavailable for current reporting period; not zero",
+        "ShortTermInvestments unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0000059478.json"
     },
     {
       "id": "1114448",
       "company": "Novartis",
       "ticker": "NVS",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001114448.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {},
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {},
+      "latest_report": null,
+      "warnings": [
+        "No supported periodic filing"
+      ],
+      "review_status": "No current supported financial facts",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0001114448.json"
     },
     {
       "id": "1653087",
       "company": "Alector",
       "ticker": "ALEC",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001653087.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -147,17 +305,25 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-11-05",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
-        "ShortTermBorrowings": {
-          "end": "2026-03-31",
-          "val": 1480000,
-          "accn": "0001193125-26-211981",
+        "ShortTermInvestments": {
+          "end": "2026-09-30",
+          "val": 63225000,
+          "accn": "0001193125-26-449871",
           "fy": 2026,
-          "fp": "Q1",
+          "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-05-07",
-          "frame": "CY2026Q1I"
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3I",
+          "concept": "MarketableSecuritiesCurrent",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "LongTermDebtCurrent": {
           "end": "2026-09-30",
@@ -167,7 +333,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-11-05",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "LongTermDebtCurrent",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "LongTermDebtNoncurrent": {
           "end": "2026-09-30",
@@ -177,7 +347,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-11-05",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "LongTermDebtNoncurrent",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2026-01-01",
@@ -187,37 +361,265 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         },
         "ResearchAndDevelopmentExpense": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 67351000,
+          "val": 30034000,
           "accn": "0001193125-26-449871",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3",
+          "concept": "ResearchAndDevelopmentExpense",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         },
         "OperatingExpenses": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 92703000,
+          "val": 39025000,
           "accn": "0001193125-26-449871",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3",
+          "concept": "OperatingExpenses",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-09-30",
+          "facts": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "end": "2026-09-30",
+              "val": 75472000,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3I",
+              "concept": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            },
+            "ShortTermInvestments": {
+              "end": "2026-09-30",
+              "val": 63225000,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3I",
+              "concept": "MarketableSecuritiesCurrent",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            },
+            "LongTermDebtCurrent": {
+              "end": "2026-09-30",
+              "val": 0,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3I",
+              "concept": "LongTermDebtCurrent",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            },
+            "LongTermDebtNoncurrent": {
+              "end": "2026-09-30",
+              "val": 0,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3I",
+              "concept": "LongTermDebtNoncurrent",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            }
+          },
+          "missing_metrics": [
+            "ShortTermBorrowings"
+          ]
+        },
+        "annual": {
+          "end": "2025-12-31",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": -184031000,
+              "accn": "0001193125-26-071593",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-25",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 123065000,
+              "accn": "0001193125-26-071593",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-25",
+              "frame": "CY2025",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "OperatingExpenses": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 177052000,
+              "accn": "0001193125-26-071593",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-25",
+              "frame": "CY2025",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": []
+        },
+        "quarter": {
+          "end": "2026-09-30",
+          "facts": {
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 30034000,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            },
+            "OperatingExpenses": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 39025000,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            }
+          },
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": -108184000,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 67351000,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "OperatingExpenses": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 92703000,
+              "accn": "0001193125-26-449871",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": []
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "accn": "0001193125-26-449871"
+      },
+      "warnings": [
+        "ShortTermBorrowings unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0001653087.json"
     },
     {
       "id": "1576885",
       "company": "Acumen Pharmaceuticals",
       "ticker": "ABOS",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001576885.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -227,7 +629,25 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-10-26",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
+        },
+        "ShortTermInvestments": {
+          "end": "2026-09-30",
+          "val": 25529000,
+          "accn": "0001628280-26-067276",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-10-26",
+          "frame": "CY2026Q3I",
+          "concept": "MarketableSecuritiesCurrent",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "ShortTermBorrowings": {
           "end": "2026-09-30",
@@ -237,7 +657,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-10-26",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "ShortTermBorrowings",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2026-01-01",
@@ -247,37 +671,253 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-10-26"
+          "filed": "2026-10-26",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         },
         "ResearchAndDevelopmentExpense": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 65406000,
+          "val": 21113000,
           "accn": "0001628280-26-067276",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-10-26"
+          "filed": "2026-10-26",
+          "frame": "CY2026Q3",
+          "concept": "ResearchAndDevelopmentExpense",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         },
         "OperatingExpenses": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 79518000,
+          "val": 25813000,
           "accn": "0001628280-26-067276",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-10-26"
+          "filed": "2026-10-26",
+          "frame": "CY2026Q3",
+          "concept": "OperatingExpenses",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-09-30",
+          "facts": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "end": "2026-09-30",
+              "val": 53075000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "frame": "CY2026Q3I",
+              "concept": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            },
+            "ShortTermInvestments": {
+              "end": "2026-09-30",
+              "val": 25529000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "frame": "CY2026Q3I",
+              "concept": "MarketableSecuritiesCurrent",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            },
+            "ShortTermBorrowings": {
+              "end": "2026-09-30",
+              "val": 20404000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "frame": "CY2026Q3I",
+              "concept": "ShortTermBorrowings",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            }
+          },
+          "missing_metrics": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent"
+          ]
+        },
+        "annual": {
+          "end": "2025-12-31",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": -115538000,
+              "accn": "0001628280-26-021413",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-03-26",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 104885000,
+              "accn": "0001628280-26-021413",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-03-26",
+              "frame": "CY2025",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "OperatingExpenses": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 123832000,
+              "accn": "0001628280-26-021413",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-03-26",
+              "frame": "CY2025",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": []
+        },
+        "quarter": {
+          "end": "2026-09-30",
+          "facts": {
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 21113000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "frame": "CY2026Q3",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            },
+            "OperatingExpenses": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 25813000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "frame": "CY2026Q3",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            }
+          },
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": -68856000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 65406000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "OperatingExpenses": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 79518000,
+              "accn": "0001628280-26-067276",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-10-26",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": []
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-09-30",
+        "filed": "2026-10-26",
+        "accn": "0001628280-26-067276"
+      },
+      "warnings": [
+        "LongTermDebtCurrent unavailable for current reporting period; not zero",
+        "LongTermDebtNoncurrent unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0001576885.json"
     },
     {
       "id": "1559053",
       "company": "Prothena",
       "ticker": "PRTA",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -287,7 +927,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-11-05",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2026-01-01",
@@ -297,37 +941,229 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         },
         "ResearchAndDevelopmentExpense": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 29852000,
+          "val": 8427000,
           "accn": "0001559053-26-000031",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3",
+          "concept": "ResearchAndDevelopmentExpense",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         },
         "OperatingExpenses": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 62601000,
+          "val": 19441000,
           "accn": "0001559053-26-000031",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3",
+          "concept": "OperatingExpenses",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-09-30",
+          "facts": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "end": "2026-09-30",
+              "val": 271368000,
+              "accn": "0001559053-26-000031",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3I",
+              "concept": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            }
+          },
+          "missing_metrics": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings",
+            "ShortTermInvestments"
+          ]
+        },
+        "annual": {
+          "end": "2025-12-31",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": -163580000,
+              "accn": "0001559053-26-000008",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-27",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 134852000,
+              "accn": "0001559053-26-000008",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-27",
+              "frame": "CY2025",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "OperatingExpenses": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 224324000,
+              "accn": "0001559053-26-000008",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-27",
+              "frame": "CY2025",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": []
+        },
+        "quarter": {
+          "end": "2026-09-30",
+          "facts": {
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 8427000,
+              "accn": "0001559053-26-000031",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            },
+            "OperatingExpenses": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 19441000,
+              "accn": "0001559053-26-000031",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            }
+          },
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": -8135000,
+              "accn": "0001559053-26-000031",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 29852000,
+              "accn": "0001559053-26-000031",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "OperatingExpenses": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 62601000,
+              "accn": "0001559053-26-000031",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": []
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "accn": "0001559053-26-000031"
+      },
+      "warnings": [
+        "LongTermDebtCurrent unavailable for current reporting period; not zero",
+        "LongTermDebtNoncurrent unavailable for current reporting period; not zero",
+        "ShortTermBorrowings unavailable for current reporting period; not zero",
+        "ShortTermInvestments unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0001559053.json"
     },
     {
       "id": "874015",
       "company": "Ionis Pharmaceuticals",
       "ticker": "IONS",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874015.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -337,27 +1173,25 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-11-09",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
-        "LongTermDebtCurrent": {
-          "end": "2025-12-31",
-          "val": 432120000,
-          "accn": "0000874015-26-000115",
-          "fy": 2025,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2026-02-26",
-          "frame": "CY2025Q4I"
-        },
-        "LongTermDebtNoncurrent": {
-          "end": "2025-12-31",
-          "val": 1327999000,
-          "accn": "0000874015-26-000115",
-          "fy": 2025,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2026-02-26",
-          "frame": "CY2025Q4I"
+        "ShortTermInvestments": {
+          "end": "2026-09-30",
+          "val": 1587604000,
+          "accn": "0000874015-26-000271",
+          "fy": 2026,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "frame": "CY2026Q3I",
+          "concept": "ShortTermInvestments",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2026-01-01",
@@ -367,39 +1201,146 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-09"
-        },
-        "ResearchAndDevelopmentExpense": {
-          "start": "2025-01-01",
-          "end": "2025-12-31",
-          "val": 915619000,
-          "accn": "0000874015-26-000115",
-          "fy": 2025,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2026-02-26",
-          "frame": "CY2025"
-        },
-        "OperatingExpenses": {
-          "start": "2018-01-01",
-          "end": "2018-12-31",
-          "val": 661046000,
-          "accn": "0000874015-19-000045",
-          "fy": 2018,
-          "fp": "FY",
-          "form": "10-K",
-          "filed": "2019-03-01",
-          "frame": "CY2018"
+          "filed": "2026-11-09",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-09-30",
+          "facts": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "end": "2026-09-30",
+              "val": 296303000,
+              "accn": "0000874015-26-000271",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-09",
+              "frame": "CY2026Q3I",
+              "concept": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            },
+            "ShortTermInvestments": {
+              "end": "2026-09-30",
+              "val": 1587604000,
+              "accn": "0000874015-26-000271",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-09",
+              "frame": "CY2026Q3I",
+              "concept": "ShortTermInvestments",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            }
+          },
+          "missing_metrics": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings"
+          ]
+        },
+        "annual": {
+          "end": "2025-12-31",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": -268583000,
+              "accn": "0000874015-26-000115",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-26",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 915619000,
+              "accn": "0000874015-26-000115",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-02-26",
+              "frame": "CY2025",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": [
+            "OperatingExpenses"
+          ]
+        },
+        "quarter": {
+          "end": "2026-09-30",
+          "facts": {},
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities",
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": -406705000,
+              "accn": "0000874015-26-000271",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-09",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": [
+            "OperatingExpenses",
+            "ResearchAndDevelopmentExpense"
+          ]
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-09-30",
+        "filed": "2026-11-09",
+        "accn": "0000874015-26-000271"
+      },
+      "warnings": [
+        "LongTermDebtCurrent unavailable for current reporting period; not zero",
+        "LongTermDebtNoncurrent unavailable for current reporting period; not zero",
+        "OperatingExpenses unavailable for current reporting period; not zero",
+        "ResearchAndDevelopmentExpense unavailable for current reporting period; not zero",
+        "ShortTermBorrowings unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0000874015.json"
     },
     {
       "id": "1455365",
       "company": "Cognition Therapeutics",
       "ticker": "CGTX",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001455365.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -409,7 +1350,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-11-05",
-          "frame": "CY2026Q3I"
+          "frame": "CY2026Q3I",
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2026-01-01",
@@ -419,37 +1364,229 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         },
         "ResearchAndDevelopmentExpense": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 16341000,
+          "val": 5124000,
           "accn": "0001104659-26-122988",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3",
+          "concept": "ResearchAndDevelopmentExpense",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         },
         "OperatingExpenses": {
-          "start": "2026-01-01",
+          "start": "2026-07-01",
           "end": "2026-09-30",
-          "val": 23932000,
+          "val": 7377000,
           "accn": "0001104659-26-122988",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-11-05"
+          "filed": "2026-11-05",
+          "frame": "CY2026Q3",
+          "concept": "OperatingExpenses",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 92
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-09-30",
+          "facts": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "end": "2026-09-30",
+              "val": 30758000,
+              "accn": "0001104659-26-122988",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3I",
+              "concept": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            }
+          },
+          "missing_metrics": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings",
+            "ShortTermInvestments"
+          ]
+        },
+        "annual": {
+          "end": "2025-12-31",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": -24588000,
+              "accn": "0001104659-26-034880",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-03-26",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 37187000,
+              "accn": "0001104659-26-034880",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-03-26",
+              "frame": "CY2025",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "OperatingExpenses": {
+              "start": "2025-01-01",
+              "end": "2025-12-31",
+              "val": 47799000,
+              "accn": "0001104659-26-034880",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2026-03-26",
+              "frame": "CY2025",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": []
+        },
+        "quarter": {
+          "end": "2026-09-30",
+          "facts": {
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 5124000,
+              "accn": "0001104659-26-122988",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            },
+            "OperatingExpenses": {
+              "start": "2026-07-01",
+              "end": "2026-09-30",
+              "val": 7377000,
+              "accn": "0001104659-26-122988",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "frame": "CY2026Q3",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 92
+            }
+          },
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": -11854000,
+              "accn": "0001104659-26-122988",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 16341000,
+              "accn": "0001104659-26-122988",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "OperatingExpenses": {
+              "start": "2026-01-01",
+              "end": "2026-09-30",
+              "val": 23932000,
+              "accn": "0001104659-26-122988",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-11-05",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": []
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "accn": "0001104659-26-122988"
+      },
+      "warnings": [
+        "LongTermDebtCurrent unavailable for current reporting period; not zero",
+        "LongTermDebtNoncurrent unavailable for current reporting period; not zero",
+        "ShortTermBorrowings unavailable for current reporting period; not zero",
+        "ShortTermInvestments unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0001455365.json"
     },
     {
       "id": "1314052",
       "company": "Anavex Life Sciences",
       "ticker": "AVXL",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001314052.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-06-30",
@@ -459,17 +1596,11 @@
           "fp": "Q3",
           "form": "10-Q",
           "filed": "2026-08-28",
-          "frame": "CY2026Q2I"
-        },
-        "LongTermDebtNoncurrent": {
-          "end": "2016-06-30",
-          "val": 345,
-          "accn": "0001615774-16-006697",
-          "fy": 2016,
-          "fp": "Q3",
-          "form": "10-Q",
-          "filed": "2016-08-11",
-          "frame": "CY2016Q2I"
+          "frame": "CY2026Q2I",
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "unit": "USD",
+          "period_type": "instant",
+          "duration_days": null
         },
         "NetCashProvidedByUsedInOperatingActivities": {
           "start": "2025-10-01",
@@ -479,41 +1610,228 @@
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-08-28"
-        },
-        "ResearchAndDevelopmentExpense": {
-          "start": "2025-10-01",
-          "end": "2026-03-31",
-          "val": 8849000,
-          "accn": "0001731122-26-001166",
-          "fy": 2026,
-          "fp": "Q2",
-          "form": "10-Q",
-          "filed": "2026-08-28"
+          "filed": "2026-08-28",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "period_type": "ytd",
+          "duration_days": 273
         },
         "OperatingExpenses": {
-          "start": "2025-10-01",
+          "start": "2026-04-01",
           "end": "2026-06-30",
-          "val": 6529000,
+          "val": -6737000,
           "accn": "0001731122-26-001167",
           "fy": 2026,
           "fp": "Q3",
           "form": "10-Q",
-          "filed": "2026-08-28"
+          "filed": "2026-08-28",
+          "frame": "CY2026Q2",
+          "concept": "OperatingExpenses",
+          "unit": "USD",
+          "period_type": "quarter",
+          "duration_days": 91
         }
       },
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {
+        "balance_sheet": {
+          "end": "2026-06-30",
+          "facts": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "end": "2026-06-30",
+              "val": 118326000,
+              "accn": "0001731122-26-001167",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-08-28",
+              "frame": "CY2026Q2I",
+              "concept": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "period_type": "instant",
+              "duration_days": null
+            }
+          },
+          "missing_metrics": [
+            "LongTermDebtCurrent",
+            "LongTermDebtNoncurrent",
+            "ShortTermBorrowings",
+            "ShortTermInvestments"
+          ]
+        },
+        "annual": {
+          "end": "2025-09-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2024-10-01",
+              "end": "2025-09-30",
+              "val": -39044000,
+              "accn": "0001731122-26-001164",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K/A",
+              "filed": "2026-08-28",
+              "frame": "CY2025",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "ResearchAndDevelopmentExpense": {
+              "start": "2024-10-01",
+              "end": "2025-09-30",
+              "val": 37592000,
+              "accn": "0001731122-26-001164",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K/A",
+              "filed": "2026-08-28",
+              "frame": "CY2025",
+              "concept": "ResearchAndDevelopmentExpense",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            },
+            "OperatingExpenses": {
+              "start": "2024-10-01",
+              "end": "2025-09-30",
+              "val": 51408000,
+              "accn": "0001731122-26-001164",
+              "fy": 2025,
+              "fp": "FY",
+              "form": "10-K/A",
+              "filed": "2026-08-28",
+              "frame": "CY2025",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "annual",
+              "duration_days": 365
+            }
+          },
+          "missing_metrics": []
+        },
+        "quarter": {
+          "end": "2026-06-30",
+          "facts": {
+            "OperatingExpenses": {
+              "start": "2026-04-01",
+              "end": "2026-06-30",
+              "val": -6737000,
+              "accn": "0001731122-26-001167",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-08-28",
+              "frame": "CY2026Q2",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "quarter",
+              "duration_days": 91
+            }
+          },
+          "missing_metrics": [
+            "NetCashProvidedByUsedInOperatingActivities",
+            "ResearchAndDevelopmentExpense"
+          ]
+        },
+        "year_to_date": {
+          "end": "2026-06-30",
+          "facts": {
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "start": "2025-10-01",
+              "end": "2026-06-30",
+              "val": -20687000,
+              "accn": "0001731122-26-001167",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-08-28",
+              "concept": "NetCashProvidedByUsedInOperatingActivities",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            },
+            "OperatingExpenses": {
+              "start": "2025-10-01",
+              "end": "2026-06-30",
+              "val": 6529000,
+              "accn": "0001731122-26-001167",
+              "fy": 2026,
+              "fp": "Q3",
+              "form": "10-Q",
+              "filed": "2026-08-28",
+              "concept": "OperatingExpenses",
+              "unit": "USD",
+              "period_type": "ytd",
+              "duration_days": 273
+            }
+          },
+          "missing_metrics": [
+            "ResearchAndDevelopmentExpense"
+          ]
+        }
+      },
+      "latest_report": {
+        "form": "10-Q",
+        "end": "2026-06-30",
+        "filed": "2026-08-28",
+        "accn": "0001731122-26-001167"
+      },
+      "warnings": [
+        "LongTermDebtCurrent unavailable for current reporting period; not zero",
+        "LongTermDebtNoncurrent unavailable for current reporting period; not zero",
+        "ResearchAndDevelopmentExpense unavailable for current reporting period; not zero",
+        "ShortTermBorrowings unavailable for current reporting period; not zero",
+        "ShortTermInvestments unavailable for current reporting period; not zero"
+      ],
+      "review_status": "Period aligned; verify XBRL facts and durations",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0001314052.json"
     },
     {
       "id": "1121404",
       "company": "Sanofi",
       "ticker": "SNY",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121404.json",
-      "checked_at": "2026-12-12T22:47:56.947733+00:00",
+      "checked_at": "2026-12-12T23:03:43.653020+00:00",
       "reported_facts": {},
-      "review_status": "Verify reporting periods; no inferred cash runway"
+      "period_groups": {},
+      "latest_report": null,
+      "warnings": [
+        "No supported periodic filing"
+      ],
+      "review_status": "No current supported financial facts",
+      "source_status": "retrieved",
+      "submissions_source": "https://data.sec.gov/submissions/CIK0001121404.json"
     }
   ],
   "errors": [],
-  "note": "Selected US-GAAP issuers only; values may have different reporting periods"
+  "skipped": [
+    {
+      "company": "Eisai",
+      "ticker": "4523.T",
+      "reason": "No exact SEC ticker match"
+    },
+    {
+      "company": "Roche",
+      "ticker": "RHHBY",
+      "reason": "No exact SEC ticker match"
+    },
+    {
+      "company": "BioArctic",
+      "ticker": "BIOA-B.ST",
+      "reason": "No exact SEC ticker match"
+    },
+    {
+      "company": "Alzheon",
+      "ticker": "",
+      "reason": "No exact SEC ticker match"
+    },
+    {
+      "company": "Cassava Sciences",
+      "ticker": "SAVA",
+      "reason": "No exact SEC ticker match"
+    }
+  ],
+  "note": "USD US-GAAP 10-K/10-Q only. Exact report period and accession matching; missing values are not zero. Quarterly, YTD and annual groups are separate; legacy view prefers quarter, then YTD. No inferred cash runway.",
+  "freshness_limit_days": 180
 }
