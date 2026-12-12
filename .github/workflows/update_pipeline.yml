@@ -74,6 +74,9 @@ jobs:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/update_deals.py
 
+      - name: Build FITE therapeutic evolution intelligence
+        run: python scripts/build_fite.py
+
       - name: Save database updates
         run: |
           git config user.name "AD Intelligence Bot"
