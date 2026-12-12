@@ -40,7 +40,11 @@ jobs:
 
       - name: Update clinical trials
         run: python scripts/update_clinical_trials.py
-        
+     
+      - name: Discover global AD companies
+        continue-on-error: true
+        run: python scripts/discover_companies.py   
+    
       - name: Update PubMed publications
         continue-on-error: true
         env:
