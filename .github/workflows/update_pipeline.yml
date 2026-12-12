@@ -67,13 +67,7 @@ jobs:
 
       - name: Build advanced scientific intelligence
         run: python scripts/build_intelligence.py
-     
-      - name: Update business development intelligence
-        continue-on-error: true
-        env:
-          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
-        run: python scripts/update_deals.py
-     
+         
       - name: Update business development intelligence
         continue-on-error: true
         env:
