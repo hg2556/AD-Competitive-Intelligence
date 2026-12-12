@@ -1,0 +1,771 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-12T19:34:54.846887+00:00",
+  "total_records": 0,
+  "new_records": 0,
+  "curated_count": 15,
+  "source_health": {
+    "moa_failure_intelligence.json": {
+      "status": "Loaded",
+      "count": 0,
+      "source_timestamp": "2026-12-12T19:34:54.620406+00:00"
+    },
+    "scientific_evidence.json": {
+      "status": "Loaded",
+      "count": 36,
+      "source_timestamp": "2026-12-12T19:34:54.620406+00:00"
+    },
+    "deal_intelligence.json": {
+      "status": "Loaded",
+      "count": 1,
+      "source_timestamp": "2026-12-12T19:34:54.779167+00:00"
+    },
+    "clinical_trials.json": {
+      "status": "Loaded",
+      "count": 1743,
+      "source_timestamp": "2026-12-12T19:34:39.437831+00:00"
+    },
+    "fite_intelligence.json": {
+      "status": "Missing",
+      "count": 0
+    },
+    "fite_reviews.json": {
+      "status": "Missing",
+      "count": 0
+    }
+  },
+  "records": [],
+  "curated_profiles": [
+    {
+      "comparison_id": "M01",
+      "curated_comparison": {
+        "Comparison ID": "M01",
+        "Pathway": "Amyloid-beta",
+        "Failed company": "Eli Lilly",
+        "Failed candidate / MOA": "Solanezumab; soluble monomer binding",
+        "Failure phase / year": "Phase 3 / 2023",
+        "Observed failure": "A4: no cognitive or functional slowing over 4.5 years",
+        "Possible explanation (not proven)": "Monomer binding does not efficiently clear deposited amyloid; not proof of sole cause",
+        "New developer": "Eisai / Biogen",
+        "New candidate / approach": "Lecanemab; protofibril-preferring antibody",
+        "Latest documented AD stage": "FDA approved / 2023",
+        "What is different / rationale": "Targets aggregated soluble species and clears plaque; biomarker-confirmed early symptomatic population",
+        "Evidence level": "Clinical validation / approved",
+        "Remaining risk / next test": "Modest benefit; ARIA and treatment burden",
+        "Historical evidence URL": "https://www.nejm.org/doi/full/10.1056/NEJMoa2305032",
+        "New program evidence URL": "https://www.fda.gov/news-events/press-announcements/fda-converts-novel-alzheimers-disease-treatment-traditional-approval",
+        "Additional evidence URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13585809/",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "5 — Regulatory validation"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0013",
+          "candidate": "Lecanemab",
+          "company": "Eisai / Biogen",
+          "target": "Amyloid-beta",
+          "moa": "Anti-Aβ protofibril antibody",
+          "modality": "Antibody",
+          "curated_stage": "Approved for AD",
+          "curated_status": "Approved (AD)",
+          "stage_evidence_date": "2026-11-19",
+          "stage_source": "https://investors.biogen.com/news-releases/news-release-details/new-five-year-lecanemab-data-clarity-ad-study-long-term",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT04468659",
+              "phase": [
+                "PHASE3"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT04468659",
+              "last_update": "2026-06-04"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M02",
+      "curated_comparison": {
+        "Comparison ID": "M02",
+        "Pathway": "Amyloid-beta",
+        "Failed company": "Eli Lilly",
+        "Failed candidate / MOA": "Solanezumab; soluble monomer binding",
+        "Failure phase / year": "Phase 3 / 2023",
+        "Observed failure": "A4 missed clinical endpoints",
+        "Possible explanation (not proven)": "Insufficient plaque removal is a plausible contributor",
+        "New developer": "Eli Lilly",
+        "New candidate / approach": "Remternetug; deposited amyloid antibody",
+        "Latest documented AD stage": "Phase 3",
+        "What is different / rationale": "Preferentially targets deposited amyloid; distinct from monomer sequestration",
+        "Evidence level": "Investigational",
+        "Remaining risk / next test": "Clinical benefit and ARIA profile remain to be established",
+        "Historical evidence URL": "https://investor.lilly.com/news-releases/news-release-details/lilly-provides-update-a4-study-solanezumab-preclinical",
+        "New program evidence URL": "https://trials.lilly.com/en-US/trial/351135",
+        "Additional evidence URL": "https://trials.lilly.com/en-US/trial/548297",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "1 — Rationale / investigational"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0015",
+          "candidate": "Remternetug",
+          "company": "Eli Lilly",
+          "target": "Amyloid-beta",
+          "moa": "Anti-pyroglutamate Aβ antibody",
+          "modality": "Antibody",
+          "curated_stage": "Phase 3",
+          "curated_status": "In development",
+          "stage_evidence_date": "2026-11-23",
+          "stage_source": "https://trials.lilly.com/en-US/trial/548297",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT06653153",
+              "phase": [
+                "PHASE3"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT06653153",
+              "last_update": "2026-11-23"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M03",
+      "curated_comparison": {
+        "Comparison ID": "M03",
+        "Pathway": "Amyloid-beta / BBB",
+        "Failed company": "Roche",
+        "Failed candidate / MOA": "Gantenerumab; aggregated Aβ antibody",
+        "Failure phase / year": "Phase 3 / 2022",
+        "Observed failure": "GRADUATE I/II missed primary clinical endpoints",
+        "Possible explanation (not proven)": "Insufficient or slow brain exposure/plaque clearance may contribute",
+        "New developer": "Roche / Genentech",
+        "New candidate / approach": "Trontinemab; TfR-mediated brain shuttle antibody",
+        "Latest documented AD stage": "Phase 3",
+        "What is different / rationale": "Receptor-mediated BBB transcytosis to increase brain exposure; same developer redesign",
+        "Evidence level": "Biomarker / investigational",
+        "Remaining risk / next test": "Confirm clinical slowing and ARIA profile in TRONTIER",
+        "Historical evidence URL": "https://www.roche.com/investors/updates/inv-update-2022-11-14c",
+        "New program evidence URL": "https://www.genentech-medinfo.com/pipeline-and-clinical-trials/neurology/trontinemab/trontier-1.html",
+        "Additional evidence URL": "https://www.alzheimer-europe.org/news/roche-discontinues-clinical-trials-gantenerumab-after-graduate-studies-fail-meet-their-primary",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "2 — Biomarker evidence"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0029",
+          "candidate": "Trontinemab",
+          "company": "Roche / Genentech",
+          "target": "Amyloid-beta + TfR",
+          "moa": "BBB-shuttled anti-Aβ antibody",
+          "modality": "Antibody",
+          "curated_stage": "Phase 3",
+          "curated_status": "In development",
+          "stage_evidence_date": "2026-11-10",
+          "stage_source": "https://www.roche.com/media/releases/med-cor-2026-11-10",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT04639050",
+              "phase": [
+                "PHASE1",
+                "PHASE2"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT04639050",
+              "last_update": "2026-12-11"
+            },
+            {
+              "nct_id": "NCT07169578",
+              "phase": [
+                "PHASE3"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT07169578",
+              "last_update": "2026-11-30"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M04",
+      "curated_comparison": {
+        "Comparison ID": "M04",
+        "Pathway": "Gamma-secretase",
+        "Failed company": "Eli Lilly",
+        "Failed candidate / MOA": "Semagacestat; gamma-secretase inhibitor",
+        "Failure phase / year": "Phase 3 / 2010",
+        "Observed failure": "No clinical benefit; worse function at higher dose; safety issues",
+        "Possible explanation (not proven)": "Broad inhibition can disrupt Notch and other substrates",
+        "New developer": "Roche",
+        "New candidate / approach": "Nivegacetor (RG6289); gamma-secretase modulator",
+        "Latest documented AD stage": "Phase 2; Phase 2/3 combination protocol",
+        "What is different / rationale": "Changes APP cleavage product distribution rather than blocking enzyme broadly; aims to spare physiological processing",
+        "Evidence level": "Investigational",
+        "Remaining risk / next test": "Demonstrate long-term safety and efficacy, including combination effects",
+        "Historical evidence URL": "https://www.nejm.org/doi/full/10.1056/NEJMoa1210951",
+        "New program evidence URL": "https://doi.org/10.1021/acs.jmedchem.6c01762",
+        "Additional evidence URL": "https://clinicaltrials.gov/study/NCT06996730",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "1 — Rationale / investigational"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0027",
+          "candidate": "RG6289",
+          "company": "Roche",
+          "target": "Gamma-secretase",
+          "moa": "Gamma-secretase modulation of APP cleavage",
+          "modality": "Small molecule / other",
+          "curated_stage": "Phase 3",
+          "curated_status": "Baseline only - recheck",
+          "stage_evidence_date": "2026-01-01",
+          "stage_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT06996730",
+              "phase": [
+                "PHASE2",
+                "PHASE3"
+              ],
+              "status": "RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT06996730",
+              "last_update": "2026-09-02"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M05",
+      "curated_comparison": {
+        "Comparison ID": "M05",
+        "Pathway": "BACE1 / amyloid production",
+        "Failed company": "Merck; AstraZeneca / Lilly",
+        "Failed candidate / MOA": "Verubecestat; lanabecestat; BACE inhibition",
+        "Failure phase / year": "Phase 3 / 2018–2019",
+        "Observed failure": "No efficacy; cognitive worsening in some BACE programs",
+        "Possible explanation (not proven)": "Physiological BACE substrates and excessive inhibition may matter",
+        "New developer": "Roche",
+        "New candidate / approach": "Nivegacetor (RG6289); alternate secretase modulation",
+        "Latest documented AD stage": "Phase 2; Phase 2/3 combination protocol",
+        "What is different / rationale": "Adjacent pathway, not a BACE rescue; changes Aβ peptide profile via gamma-secretase",
+        "Evidence level": "Investigational / adjacent pathway",
+        "Remaining risk / next test": "No verified active direct BACE rescue identified here; clinical efficacy unproven",
+        "Historical evidence URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7330928/",
+        "New program evidence URL": "https://doi.org/10.1021/acs.jmedchem.6c01762",
+        "Additional evidence URL": "https://clinicaltrials.gov/study/NCT06996730",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "1 — Rationale / investigational"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0027",
+          "candidate": "RG6289",
+          "company": "Roche",
+          "target": "Gamma-secretase",
+          "moa": "Gamma-secretase modulation of APP cleavage",
+          "modality": "Small molecule / other",
+          "curated_stage": "Phase 3",
+          "curated_status": "Baseline only - recheck",
+          "stage_evidence_date": "2026-01-01",
+          "stage_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT06996730",
+              "phase": [
+                "PHASE2",
+                "PHASE3"
+              ],
+              "status": "RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT06996730",
+              "last_update": "2026-09-02"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M06",
+      "curated_comparison": {
+        "Comparison ID": "M06",
+        "Pathway": "Tau",
+        "Failed company": "Biogen; AbbVie",
+        "Failed candidate / MOA": "Gosuranemab; tilavonemab; extracellular N-terminal tau antibodies",
+        "Failure phase / year": "Phase 2 / 2021–2022",
+        "Observed failure": "No meaningful clinical slowing",
+        "Possible explanation (not proven)": "N-terminal soluble tau may not represent pathogenic seeding species; limited intracellular access",
+        "New developer": "Bristol Myers Squibb / Prothena",
+        "New candidate / approach": "Moponetug (BMS-986446 / PRX005); MTBR antibody",
+        "Latest documented AD stage": "Phase 2",
+        "What is different / rationale": "Targets R1–R3 repeats in tau microtubule-binding region implicated in seeding",
+        "Evidence level": "Investigational",
+        "Remaining risk / next test": "TargetTau-1 clinical and biomarker outcomes; completion expected H1 2027 per Aug filing",
+        "Historical evidence URL": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-results-phase-2-study-gosuranemab-anti",
+        "New program evidence URL": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm",
+        "Additional evidence URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12211364/",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "1 — Rationale / investigational"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0055",
+          "candidate": "BMS-986446 (PRX005)",
+          "company": "Bristol Myers Squibb / Prothena",
+          "target": "Tau MTBR",
+          "moa": "Antibody to tau microtubule-binding region",
+          "modality": "Antibody",
+          "curated_stage": "Phase 2",
+          "curated_status": "In development",
+          "stage_evidence_date": "2026-11-05",
+          "stage_source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT06268886",
+              "phase": [
+                "PHASE2"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT06268886",
+              "last_update": "2026-11-02"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": [
+            {
+              "id": "f23d524278ebc076b78ddcbf",
+              "title": "SEC filing — potential AD transaction",
+              "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm",
+              "source_type": "SEC filing",
+              "date": "2026-10-29",
+              "company": "Prothena",
+              "categories": [
+                "Potential licensing / option"
+              ],
+              "amount_mentions": [],
+              "stage_mentions": [],
+              "verified_deal_value": null,
+              "verified_stage_at_deal": null
+            }
+          ]
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M07",
+      "curated_comparison": {
+        "Comparison ID": "M07",
+        "Pathway": "Tau",
+        "Failed company": "Biogen; AbbVie",
+        "Failed candidate / MOA": "Gosuranemab; tilavonemab; extracellular tau antibodies",
+        "Failure phase / year": "Phase 2 / 2021–2022",
+        "Observed failure": "Clinical endpoint failure",
+        "Possible explanation (not proven)": "Extracellular antibody may not adequately affect intracellular tau",
+        "New developer": "Biogen / Ionis",
+        "New candidate / approach": "Diranersen (BIIB080); MAPT antisense oligonucleotide",
+        "Latest documented AD stage": "Phase 2 readout; Phase 3 planned",
+        "What is different / rationale": "Reduces tau synthesis rather than binding extracellular tau; intrathecal ASO",
+        "Evidence level": "Mixed clinical / biomarker evidence",
+        "Remaining risk / next test": "CELIA missed primary dose-response endpoint; confirm efficacy in registrational trial",
+        "Historical evidence URL": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-results-phase-2-study-gosuranemab-anti",
+        "New program evidence URL": "https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first",
+        "Additional evidence URL": "https://investors.biogen.com/node/30826",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "2 — Biomarker evidence"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0051",
+          "candidate": "BIIB080 (diranersen)",
+          "company": "Biogen / Ionis",
+          "target": "MAPT / tau",
+          "moa": "MAPT-targeting antisense oligonucleotide",
+          "modality": "ASO",
+          "curated_stage": "Phase 2",
+          "curated_status": "Phase data reported",
+          "stage_evidence_date": "2026-07-14",
+          "stage_source": "https://www.alz.org/news/2026/phase-2-results-celia-clinical-trial-tau-targeting-therapy-diranersen",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT05399888",
+              "phase": [
+                "PHASE2"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT05399888",
+              "last_update": "2026-06-30"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M08",
+      "curated_comparison": {
+        "Comparison ID": "M08",
+        "Pathway": "Tau + amyloid",
+        "Failed company": "Biogen; AbbVie",
+        "Failed candidate / MOA": "Gosuranemab; tilavonemab; N-terminal tau antibodies",
+        "Failure phase / year": "Phase 2 / 2021–2022",
+        "Observed failure": "No clinical benefit",
+        "Possible explanation (not proven)": "Epitope choice and single-pathway treatment may limit effect",
+        "New developer": "Eisai",
+        "New candidate / approach": "Etalanetug (E2814) + lecanemab",
+        "Latest documented AD stage": "Phase 2 sporadic AD; Phase 2/3 DIAD protocol",
+        "What is different / rationale": "Targets tau MTBR seeding region alongside amyloid reduction",
+        "Evidence level": "Biomarker / investigational",
+        "Remaining risk / next test": "Incremental benefit over anti-amyloid alone; randomized clinical outcomes",
+        "Historical evidence URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12211364/",
+        "New program evidence URL": "https://media-us.eisai.com/2026-07-13-Eisai-Presents-Latest-Findings-Showed-Etalanetug-Reduced-Alzheimers-Disease-Tau-Tangle-Specific-Plasma-Biomarker-MTBR-tau243-at-Alzheimers-Association-International-Conference-R-AAIC-R-2026",
+        "Additional evidence URL": "https://clinicaltrials.gov/study/NCT06602258",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "2 — Biomarker evidence"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0013",
+          "candidate": "Lecanemab",
+          "company": "Eisai / Biogen",
+          "target": "Amyloid-beta",
+          "moa": "Anti-Aβ protofibril antibody",
+          "modality": "Antibody",
+          "curated_stage": "Approved for AD",
+          "curated_status": "Approved (AD)",
+          "stage_evidence_date": "2026-11-19",
+          "stage_source": "https://investors.biogen.com/news-releases/news-release-details/new-five-year-lecanemab-data-clarity-ad-study-long-term",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT04468659",
+              "phase": [
+                "PHASE3"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT04468659",
+              "last_update": "2026-06-04"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M09",
+      "curated_comparison": {
+        "Comparison ID": "M09",
+        "Pathway": "TREM2 / microglia",
+        "Failed company": "Alector / AbbVie",
+        "Failed candidate / MOA": "AL002; agonist antibody",
+        "Failure phase / year": "Phase 2 / 2024",
+        "Observed failure": "INVOKE-2 missed primary endpoint; program terminated",
+        "Possible explanation (not proven)": "Soluble TREM2 sequestration and microglial state are potential limitations; not proven cause of AL002 failure",
+        "New developer": "Sanofi / Vigil",
+        "New candidate / approach": "SAR448851 (VG-3927); oral small-molecule agonist",
+        "Latest documented AD stage": "Phase 2",
+        "What is different / rationale": "Small molecule designed to activate TREM2 without antibody sequestration; preclinical plaque microglia engagement",
+        "Evidence level": "Phase 1 PD / investigational",
+        "Remaining risk / next test": "Phase 2 p-tau217 and clinical endpoints; long-term immune safety",
+        "Historical evidence URL": "https://investors.alector.com/news-releases/news-release-details/alector-announces-results-al002-invoke-2-phase-2-trial",
+        "New program evidence URL": "https://pubmed.ncbi.nlm.nih.gov/42873892/",
+        "Additional evidence URL": "https://euclinicaltrials.eu/ctis-public/view/2025-524581-14-00",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "1 — Rationale / investigational"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0164",
+          "candidate": "SAR448851",
+          "company": "Sanofi",
+          "target": "TREM2 / microglia",
+          "moa": "Oral small-molecule TREM2 agonist (VG-3927)",
+          "modality": "Small molecule",
+          "curated_stage": "Phase 2",
+          "curated_status": "In development",
+          "stage_evidence_date": "2026-11-20",
+          "stage_source": "https://pubmed.ncbi.nlm.nih.gov/42873892/",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT07688213",
+              "phase": [
+                "PHASE2"
+              ],
+              "status": "RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT07688213",
+              "last_update": "2026-12-07"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M10",
+      "curated_comparison": {
+        "Comparison ID": "M10",
+        "Pathway": "TREM2 / microglia",
+        "Failed company": "Alector / AbbVie",
+        "Failed candidate / MOA": "AL002; agonist antibody",
+        "Failure phase / year": "Phase 2 / 2024",
+        "Observed failure": "No clinical benefit; program terminated",
+        "Possible explanation (not proven)": "Different epitope/signaling response could matter",
+        "New developer": "Novartis",
+        "New candidate / approach": "VHB937; TREM2-stabilizing agonist antibody",
+        "Latest documented AD stage": "Phase 2 AD",
+        "What is different / rationale": "Binds IgSF domain; distinct receptor stabilization and signaling profile",
+        "Evidence level": "Investigational",
+        "Remaining risk / next test": "AD-specific efficacy; ALS trial failure does not establish AD failure",
+        "Historical evidence URL": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
+        "New program evidence URL": "https://pubmed.ncbi.nlm.nih.gov/43076885/",
+        "Additional evidence URL": "https://clinicaltrials.gov/study/NCT07094516",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "1 — Rationale / investigational"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0090",
+          "candidate": "VHB937",
+          "company": "Novartis",
+          "target": "TREM2",
+          "moa": "TREM2 agonist antibody",
+          "modality": "Antibody",
+          "curated_stage": "Phase 2",
+          "curated_status": "Baseline only - recheck",
+          "stage_evidence_date": "2026-01-01",
+          "stage_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT07094516",
+              "phase": [
+                "PHASE2"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT07094516",
+              "last_update": "2026-11-05"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M11",
+      "curated_comparison": {
+        "Comparison ID": "M11",
+        "Pathway": "5-HT6 / symptoms",
+        "Failed company": "Lundbeck; Axovant",
+        "Failed candidate / MOA": "Idalopirdine; intepirdine; 5-HT6 antagonists",
+        "Failure phase / year": "Phase 3 / 2017",
+        "Observed failure": "Failed cognitive outcomes",
+        "Possible explanation (not proven)": "Cognition may be a poorly responsive indication for this pathway",
+        "New developer": "Suven Life Sciences",
+        "New candidate / approach": "Masupirdine; selective 5-HT6 antagonist",
+        "Latest documented AD stage": "Phase 3 agitation",
+        "What is different / rationale": "Changes therapeutic goal from cognition to agitation; not disease modification",
+        "Evidence level": "Investigational / indication pivot",
+        "Remaining risk / next test": "Confirm agitation benefit via CMAI; cognitive rescue not established",
+        "Historical evidence URL": "https://jamanetwork.com/journals/jama/fullarticle/2668349",
+        "New program evidence URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12740182/",
+        "Additional evidence URL": "https://euclinicaltrials.eu/ctis-public/view/2024-513835-25-00",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "1 — Rationale / investigational"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0033",
+          "candidate": "Masupirdine",
+          "company": "Suven Life Sciences",
+          "target": "5-HT6",
+          "moa": "5-HT6 antagonism for agitation",
+          "modality": "Small molecule / other",
+          "curated_stage": "Phase 3",
+          "curated_status": "Baseline only - recheck",
+          "stage_evidence_date": "2026-01-01",
+          "stage_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT05397639",
+              "phase": [
+                "PHASE3"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT05397639",
+              "last_update": "2026-09-15"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M12",
+      "curated_comparison": {
+        "Comparison ID": "M12",
+        "Pathway": "GLP-1 / metabolic",
+        "Failed company": "Novo Nordisk",
+        "Failed candidate / MOA": "Oral semaglutide; GLP-1R agonist",
+        "Failure phase / year": "Phase 3 / 2025",
+        "Observed failure": "EVOKE and EVOKE+ failed CDR-SB despite biomarker changes",
+        "Possible explanation (not proven)": "Population selection, CNS exposure and disease timing are hypotheses",
+        "New developer": "Not verified",
+        "New candidate / approach": "Potential brain-penetrant GLP-1 agonists or enriched metabolic populations",
+        "Latest documented AD stage": "No verified successor in this comparison",
+        "What is different / rationale": "Hypothetical redesign; do not count as clinical rescue",
+        "Evidence level": "Hypothesis only",
+        "Remaining risk / next test": "Need named candidate and AD trial; no proven class rescue",
+        "Historical evidence URL": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916462",
+        "New program evidence URL": "https://pubmed.ncbi.nlm.nih.gov/42785112/",
+        "Additional evidence URL": "https://pubmed.ncbi.nlm.nih.gov/41865758/",
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "Unverified / not established"
+      },
+      "possible_successor_programs": [],
+      "link_status": "No verified automatic linkage",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M13",
+      "curated_comparison": {
+        "Comparison ID": "M13",
+        "Pathway": "Progranulin / lysosomes",
+        "Failed company": "Alector / GSK",
+        "Failed candidate / MOA": "Nivisnebart (AL101); progranulin elevation",
+        "Failure phase / year": "Phase 2 / 2026",
+        "Observed failure": "PROGRESS-AD stopped for interim futility",
+        "Possible explanation (not proven)": "Unclear whether progranulin elevation is sufficient in sporadic AD",
+        "New developer": "Not verified",
+        "New candidate / approach": "No direct active successor verified here",
+        "Latest documented AD stage": "Not established",
+        "What is different / rationale": "Do not substitute unrelated lysosomal assets as direct rescue",
+        "Evidence level": "No verified rescue",
+        "Remaining risk / next test": "Target engagement and clinical relevance need validation",
+        "Historical evidence URL": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
+        "New program evidence URL": null,
+        "Additional evidence URL": null,
+        "Reviewed": "2026-11-25",
+        "Evidence grade (conservative)": "Unverified / not established"
+      },
+      "possible_successor_programs": [],
+      "link_status": "No verified automatic linkage",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M14",
+      "curated_comparison": {
+        "Comparison ID": "M14",
+        "Pathway": "Amyloid-beta",
+        "Failed company": "Pfizer / Janssen",
+        "Failed candidate / MOA": "Bapineuzumab; anti-Aβ antibody",
+        "Failure phase / year": "Phase 3 / 2012",
+        "Observed failure": "No cognitive or functional benefit in mild-to-moderate AD",
+        "Possible explanation (not proven)": "Disease timing, exposure and species selectivity may matter",
+        "New developer": "Eisai / Biogen",
+        "New candidate / approach": "Lecanemab",
+        "Latest documented AD stage": "FDA approved / 2023",
+        "What is different / rationale": "Earlier biomarker-confirmed population and protofibril preference",
+        "Evidence level": "Clinical validation / approved",
+        "Remaining risk / next test": "Not a head-to-head demonstration of rescue",
+        "Historical evidence URL": "https://pubmed.ncbi.nlm.nih.gov/24450891/",
+        "New program evidence URL": "https://www.nejm.org/doi/full/10.1056/NEJMoa2212948",
+        "Additional evidence URL": null,
+        "Reviewed": "2026-12-11",
+        "Evidence grade (conservative)": "5 — Regulatory validation"
+      },
+      "possible_successor_programs": [
+        {
+          "program_id": "AD-0013",
+          "candidate": "Lecanemab",
+          "company": "Eisai / Biogen",
+          "target": "Amyloid-beta",
+          "moa": "Anti-Aβ protofibril antibody",
+          "modality": "Antibody",
+          "curated_stage": "Approved for AD",
+          "curated_status": "Approved (AD)",
+          "stage_evidence_date": "2026-11-19",
+          "stage_source": "https://investors.biogen.com/news-releases/news-release-details/new-five-year-lecanemab-data-clarity-ad-study-long-term",
+          "linked_registry_trials": [
+            {
+              "nct_id": "NCT04468659",
+              "phase": [
+                "PHASE3"
+              ],
+              "status": "ACTIVE_NOT_RECRUITING",
+              "source": "https://clinicaltrials.gov/study/NCT04468659",
+              "last_update": "2026-06-04"
+            }
+          ],
+          "possible_evidence": [],
+          "possible_deals": []
+        }
+      ],
+      "link_status": "Exact-name candidate linkage; verify",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    },
+    {
+      "comparison_id": "M15",
+      "curated_comparison": {
+        "Comparison ID": "M15",
+        "Pathway": "RAGE / inflammation",
+        "Failed company": "vTv Therapeutics",
+        "Failed candidate / MOA": "Azeliragon; RAGE antagonist",
+        "Failure phase / year": "Phase 3 / 2018",
+        "Observed failure": "STEADFAST missed both co-primary endpoints",
+        "Possible explanation (not proven)": "Uncertain target relevance and patient selection",
+        "New developer": "Not verified",
+        "New candidate / approach": "No direct successor verified",
+        "Latest documented AD stage": "Not established",
+        "What is different / rationale": "No demonstrated redesign",
+        "Evidence level": "No verified rescue",
+        "Remaining risk / next test": "Do not infer class failure from one compound",
+        "Historical evidence URL": "https://ir.vtvtherapeutics.com/news-releases/news-release-details/vtv-therapeutics-announces-topline-results-first-steadfast-phase",
+        "New program evidence URL": null,
+        "Additional evidence URL": null,
+        "Reviewed": "2026-12-11",
+        "Evidence grade (conservative)": "Unverified / not established"
+      },
+      "possible_successor_programs": [],
+      "link_status": "No verified automatic linkage",
+      "review_status": "Curated baseline retained; not freshly revalidated"
+    }
+  ],
+  "limitations": "Screening only. Exact recorded target and candidate matches do not prove a successor relationship, clinical failure, mechanistic rescue or commercial validation. All new comparisons require scientific review. No fresh revalidation of curated stages."
+}
