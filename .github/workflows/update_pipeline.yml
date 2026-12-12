@@ -40,6 +40,22 @@ jobs:
 
       - name: Update clinical trials
         run: python scripts/update_clinical_trials.py
+        
+      - name: Update PubMed publications
+        continue-on-error: true
+        env:
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+        run: python scripts/update_pubmed.py
+
+      - name: Update FDA regulatory data
+        continue-on-error: true
+        run: python scripts/update_fda.py
+
+      - name: Update SEC company filings
+        continue-on-error: true
+        env:
+          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
+        run: python scripts/update_sec.py
 
       - name: Save database updates
         run: |
