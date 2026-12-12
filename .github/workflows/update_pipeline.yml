@@ -65,6 +65,9 @@ jobs:
         continue-on-error: true
         run: python scripts/classify_intelligence.py
 
+      - name: Build advanced scientific intelligence
+        run: python scripts/build_intelligence.py
+
       - name: Save database updates
         run: |
           git config user.name "AD Intelligence Bot"
