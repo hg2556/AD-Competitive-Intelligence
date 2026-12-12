@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:30:23.050363+00:00",
+  "last_updated": "2026-12-12T18:37:08.055371+00:00",
   "total_records": 13,
   "records": [
     {
@@ -189,25 +189,26 @@
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-12T18:30:08.026156+00:00",
+      "timestamp": "2026-12-12T18:36:52.077536+00:00",
       "count": 1743
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-12T18:30:15.647307+00:00",
+      "timestamp": "2026-12-12T18:36:59.788067+00:00",
       "count": 507
     },
     {
       "source": "Company RSS",
       "file": "company_news.json",
-      "timestamp": "2026-12-12T18:30:22.687536+00:00",
+      "timestamp": "2026-12-12T18:37:07.669560+00:00",
       "count": 0,
       "details": [
         {
           "company": "Eli Lilly",
-          "status": "Collection failed",
-          "error": "HTTP Error 403: Forbidden"
+          "status": "Success",
+          "items_retrieved": 10,
+          "relevant_items": 0
         },
         {
           "company": "Biogen",
@@ -229,19 +230,19 @@
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-12T18:30:17.140054+00:00",
+      "timestamp": "2026-12-12T18:37:00.828792+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-12T18:30:22.563304+00:00",
+      "timestamp": "2026-12-12T18:37:07.425080+00:00",
       "count": 2189
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-12T18:30:23.012603+00:00",
+      "timestamp": "2026-12-12T18:37:08.021750+00:00",
       "count": 45
     }
   ]
