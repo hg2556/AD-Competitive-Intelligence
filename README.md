@@ -1,2 +1,2 @@
 # AD-Competitive-Intelligence
-Alzheimer's disease drug development, clinical trials, mechanistic differentiation and competitive intelligence platform.
+A publicly accessible, continuously monitored Alzheimer's disease intelligence platform integrating preclinical discovery, clinical development, historical therapeutic failures, mechanistic differentiation and pharmaceutical business development to support translational research and scientific due diligence.
