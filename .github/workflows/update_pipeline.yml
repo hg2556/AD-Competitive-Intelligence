@@ -81,6 +81,9 @@ jobs:
       - name: Build FITE therapeutic evolution intelligence
         run: python scripts/build_fite.py
 
+      - name: Build integrated drug and clinical intelligence
+        run: python scripts/build_integrated.py
+
       - name: Save database updates
         run: |
           git config user.name "AD Intelligence Bot"
