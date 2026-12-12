@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T20:52:55.917427+00:00",
+  "last_updated": "2026-12-12T22:24:39.467351+00:00",
   "records": [
     {
       "id": "fb719b174a357b77b7b57b13",
@@ -33,30 +33,80 @@
         "first_detected": "2026-12-12T18:56:00.883177+00:00",
         "method": "Keyword screening; amounts and stages are unassigned mentions"
       }
+    },
+    {
+      "id": "376dc6faeaf191af9d83771c",
+      "category": "Screened alert",
+      "date": "2026-12-12T22:23:53.906980+00:00",
+      "title": "Annovis Announces Partnership with Weave Bio, AI Regulatory Platform, in Preparation of NDA for Buntanetap in Alzheimer’s Disease",
+      "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "ad3bee4e634d987a832d",
+        "title": "Annovis Announces Partnership with Weave Bio, AI Regulatory Platform, in Preparation of NDA for Buntanetap in Alzheimer’s Disease",
+        "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
+        "source_type": "Company announcement",
+        "company": "Annovis Bio",
+        "date": null,
+        "categories": [
+          "Potential corporate event"
+        ],
+        "possible_program_ids": [
+          "AD-0005"
+        ],
+        "review_status": "Pending scientific review",
+        "method": "Title keyword screening; possible exact-name matches only",
+        "first_detected": "2026-12-12T22:23:53.906980+00:00",
+        "priority": "Review promptly; not confirmed"
+      }
+    },
+    {
+      "id": "f1a22596f882186f725e4130",
+      "category": "Screened alert",
+      "date": "2026-12-12T22:23:53.906980+00:00",
+      "title": "Anavex Receives FDA Clearance of its IND Application for Blarcamesine in Fragile X Syndrome",
+      "source": "https://anavex.com/news/anavex-receives-fda-clearance-of-its-ind-application-for-blarcamesine-in-fragile-x-syndrome/",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "8e84fc86f03dac967f2f",
+        "title": "Anavex Receives FDA Clearance of its IND Application for Blarcamesine in Fragile X Syndrome",
+        "source": "https://anavex.com/news/anavex-receives-fda-clearance-of-its-ind-application-for-blarcamesine-in-fragile-x-syndrome/",
+        "source_type": "Company announcement",
+        "company": "Anavex Life Sciences",
+        "date": "2026-10-15",
+        "categories": [
+          "Potential regulatory event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Title keyword screening; possible exact-name matches only",
+        "first_detected": "2026-12-12T22:23:53.906980+00:00",
+        "priority": "Review promptly; not confirmed"
+      }
     }
   ],
   "source_health": {
     "company_news.json": {
       "status": "available",
-      "count": 0,
-      "source_date": "2026-12-12T20:52:43.056126+00:00"
+      "count": 8,
+      "source_date": "2026-12-12T22:23:41.628687+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 1,
-      "source_date": "2026-12-12T20:52:43.456408+00:00"
+      "source_date": "2026-12-12T22:23:54.113074+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-12T20:52:55.855653+00:00"
+      "source_date": "2026-12-12T22:24:39.392415+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 0,
-      "source_date": "2026-12-12T20:52:43.302791+00:00"
+      "count": 2,
+      "source_date": "2026-12-12T22:23:53.906980+00:00"
     }
   },
-  "window_start": "2026-12-05T20:52:55.917469+00:00",
+  "window_start": "2026-12-05T22:24:39.467388+00:00",
   "note": "Rolling seven days; dates may represent detection rather than event occurrence; no notification delivery"
 }

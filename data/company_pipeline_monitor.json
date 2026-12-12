@@ -1,30 +1,6 @@
 {
-  "last_updated": "2026-12-12T20:52:55.516544+00:00",
+  "last_updated": "2026-12-12T22:24:05.905656+00:00",
   "records": [
-    {
-      "id": "f1fc821ce8e7671231d5b2b2",
-      "company": "Eli Lilly",
-      "source": null,
-      "status": "Verified pipeline URL needed"
-    },
-    {
-      "id": "4d12e468115fb2fb46f3e719",
-      "company": "Biogen",
-      "source": null,
-      "status": "Verified pipeline URL needed"
-    },
-    {
-      "id": "b885796bea17fbcb6c16c955",
-      "company": "Alector",
-      "source": null,
-      "status": "Verified pipeline URL needed"
-    },
-    {
-      "id": "bcb0da8e8fa68102aa8a02b5",
-      "company": "Acumen Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
-    },
     {
       "id": "e3dec97c86f02548c1caae62",
       "company": "AB Science",
@@ -32,28 +8,115 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "c60d0333c4b0101eeac2df0d",
+      "id": "25d6eea51a31f40d164fd1ed",
       "company": "AbbVie",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.abbvie.com/science/pipeline.html",
+      "status": "Fetch failed; prior data retained",
+      "attempted_at": "2026-12-12T22:24:05.905656+00:00"
     },
     {
-      "id": "b4ca253a28b62c33f5695a1c",
+      "id": "5f7e1c045b70c2aa97f2e7a6",
       "company": "AC Immune",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.acimmune.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "1f48feef1660464dd5770f32",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Leveraging our innovation-driving SupraAntigen® and Morphomer® technology platforms, we are focused on advancing our wholly-owned active immunotherapy and small molecule programs, particularly in Parkinson’s disease, while continuing to develop our partnered assets in Alzheimer’s disease.",
+        "Tau",
+        "Alzheimer's disease",
+        "The first-in-class anti-pTau active immunotherapy candidate ACI-35 was designed to elicit antibodies against extracellular phosphorylated Tau (pTau) to prevent and reduce the spread of Tau pathology. pTau is a key component of Alzheimer’s disease and can be measured in plasma to identify who is at risk of developing Alzheimer’s disease up to 20 years before onset of clinical symptoms.",
+        "Alzheimer's disease",
+        "ACI-24 anti-Abeta active immunotherapy candidates are designed to generate antibodies specifically targeting misfolded Abeta to prevent accumulation and enhance clearance of amyloid plaques. In preclinical studies, immunization with ACI-24 has produced a broad antibody response against key pathological species such as Abeta oligomers.",
+        "Alzheimer's disease",
+        "ACI-24 anti-Abeta active immunotherapy candidates are designed to generate antibodies specifically targeting misfolded Abeta to prevent accumulation and enhance clearance of amyloid plaques. In preclinical studies, immunization with ACI-24 has produced a broad antibody response against key pathological species such as Abeta oligomers.",
+        "Tau",
+        "Morphomer® Tau",
+        "Alzheimer's disease",
+        "Morphomer® Tau aggregation inhibitors are first-in-class small molecules designed to cross cell membranes and inhibit intracellular Tau aggregates. They also promote disaggregation of already formed aggregates which enhances their therapeutic potential in advanced stages of disease.",
+        "Tau",
+        "Tau-PET",
+        "Alzheimer's disease, PSP",
+        "The Tau-PET tracer PI-2620 was designed to specifically bind pathological forms of human Tau in Alzheimer’s disease and other Tauopathies. It crosses the blood brain barrier and has high selectivity, even during early disease stages. A major differentiator is its ability to bind to 4-repeat (4R) Tau isoforms extending its use to diseases driven by these Tau species."
+      ]
     },
     {
-      "id": "8fbec450640abb72b59f1fca",
+      "id": "951746acecebcac0408b72ab",
       "company": "Acadia Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://acadia.com/en-us/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "becd5fcc1b43be5277988b78",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s Disease Psychosis",
+        "Alzheimer’s Disease Psychosis",
+        "ACP-204 is a novel, highly selective 5HT2A receptor inverse agonist being developed to treat psychosis associated with Alzheimer’s disease.",
+        "Acadia recently initiated a Phase 3 study of ACP-204 (also initiated in Lewy Body Dementia Psychosis), and the company expects a major readout for ACP-204 in Alzheimer’s disease psychosis in mid-2026.",
+        "Learn more about Alzheimer’s disease psychosis",
+        "ACP-204 in Adults with Alzheimer’s Disease Psychosis",
+        "Acadia recently initiated a Phase 2 study in LBDP. The program is also positioned for a major readout in related Alzheimer’s disease psychosis studies, with a key ACP-204 readout expected in mid-2026."
+      ]
     },
     {
-      "id": "893ab9953f9a5d0576644aab",
+      "id": "ae831156a9df16322dbb9b44",
       "company": "Actinogen Medical",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://actinogen.com.au/clinical-development-pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "9f4b3d2330fd976bdf783369",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Cognitive Impairment in early Alzheimer’s Disease",
+        "The XanaMIA Phase 2b/3 Alzheimer’s Trial",
+        "Alzheimer's Disease",
+        "Alzheimer’s Disease is a chronic degenerative condition of the brain affecting more than 50 million people worldwide. It leads to gradual or rapid loss of cognitive ability i.e. the ability to perform tasks, think and remember clearly.",
+        "The Phase 2b/3 Alzheimer’s disease trial has completed enrolment.",
+        "Phase 2 XanADu study in Mild Alzheimer’s Disease Patients",
+        "Cortisol and Alzheimer’s/MCI",
+        "Plasma pTau181 predicts clinical progression in mild Alzheimer’s Disease in a randomized controlled trial",
+        "Academic poster presented at the Clinical Trials on Alzheimer’s Disease International Conference (CTAD) 31 October 2024.",
+        "Development of Xanamem, a specific inhibitor of 11-βHSD1, as a procognitive and disease modifying treatment for mild/moderate Alzheimer’s disease. A pharmacodynamic and biomarker driven approach",
+        "Academic poster presented at the Alzheimer’s Association International Conference (AAIC) 29 July 2024.",
+        "Plasma pTau181 Predicts Clinical Progression in a Phase 2 Randomized Controlled Trial of the 11β-HSD1 Inhibitor Xanamem® for Mild Alzheimer’s Disease",
+        "Article published to the Journal of Alzheimer’s Disease 26 June 2024.",
+        "Design of a state-of-the-art Phase 2b trial to evaluate the efficacy of a specific inhibitor of 11β-HSD1, Xanamem™, in mild and moderate Alzheimer’s Disease",
+        "Academic poster presented at Alzheimer’s and Parkinson’s diseases conference (ADPD) 6 March 2024.",
+        "Brain 11-Hydroxysteroid Dehydrogenase Type 1 Occupancy by Xanamem™ Assessed by PET in Alzheimer’s Disease and Cognitively Normal Individuals",
+        "Article published to the Journal of Alzheimer’s Disease 19 January 2024.",
+        "Academic poster presented to Clinical Trials on Alzheimer’s Disease (CTAD) 24 – 27 October 2023.",
+        "Academic poster presented to Alzheimer’s Association International Conference 17 July 2023.",
+        "Academic poster presented to Clinical Trials on Alzheimer’s Disease (CTAD) Conference 2 December 2022",
+        "Cognitive and disease-modifying effects of 11β-hydroxysteroid dehydrogenase type 1 inhibition in male Tg2576 mice, a model of Alzheimer’s Disease",
+        "Cognitive and disease-modifying effects of 11β-hydroxysteroid dehydrogenase type 1 inhibition in male Tg2576 mice, a model of Alzheimer’s Disease",
+        "Plasma Cortisol, Brain Amyloid-β, and Cognitive Decline in Preclinical Alzheimer’s Disease: A 6-Year Prospective Cohort Study",
+        "Cerebrospinal fluid cortisol and clinical disease progression in MCI and dementia of Alzheimer’s type",
+        "Plasma cortisol and progression of dementia in subjects with Alzheimer-type dementia",
+        "Glucocorticoids increase amyloid beta and tau pathology in a mouse model of Alzheimer’s Disease",
+        "Combined plasma and cerebrospinal fluid signature for the prediction of midterm progression from mild cognitive impairment to Alzheimer Disease",
+        "Long-term cortisol measures predict Alzheimer Disease risk",
+        "Environmental novelty exacerbates stress hormones and Aβ pathology in an Alzheimer’s model",
+        "Alzheimer's Association"
+      ]
+    },
+    {
+      "id": "f65e7daedf8e2e9f22847b5f",
+      "company": "Acumen Pharmaceuticals",
+      "source": "https://acumenpharm.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "5ccd737c61b3bccf6d5f26a4",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Our aim is to develop the right antibody for the right target, ultimately producing a treatment that is safer and more effective for patients with Alzheimer’s disease.",
+        "The first of its kind to enter the clinic, sabirnetug, an immunotherapy drug candidate, is designed to selectively target toxic soluble amyloid beta oligomers (AβOs). As AβOs are an early trigger and persistent driver of Alzheimer’s-associated pathology and neurodegeneration, sabirnetug addresses an underlying cause of Alzheimer’s disease by preventing toxic AβOs from binding to dendritic spines a",
+        "Sabirnetug (ACU193)",
+        "Our sabirnetug (ACU193) program is focused on selectively targeting toxic soluble amyloid beta oligomers (AβOs), which are believed to be an early and persistent driver of Alzheimer’s disease pathology. As a monoclonal antibody designed to preferentially bind these neurotoxic species, sabirnetug aims to prevent their interaction with neurons and preserve synaptic function. Clinical data to date ha",
+        "(INN: pabinafusp alfa) and is approved in Japan for the treatment of Hunter syndrome, a lysosomal storage disorder. By applying EBD technology to next-generation candidates, we aim to further advance our mission of developing innovative therapies for Alzheimer’s disease.",
+        "This ongoing study is a Phase 2, global, randomized, double-blind, placebo-controlled clinical trial to evaluate the efficacy and safety of intravenous sabirnetug (ACU193) in early Alzheimer’s disease.",
+        "This completed study was a Phase 1, U.S.-based, multi-center, randomized, double-blind, placebo-controlled clinical trial to evaluate the safety and tolerability, and to establish the clinical proof of mechanism, of sabirnetug (ACU193) in early Alzheimer’s disease."
+      ]
     },
     {
       "id": "0776f59fa66b92dcbc6085fa",
@@ -74,10 +137,36 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "62c83184d517c225691ea60c",
+      "id": "219ce9d95be345b217950d27",
+      "company": "Alector",
+      "source": "https://alector.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "278526f3c10380830b570156",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Tau-siRNA",
+        "Aβ = Amyloid Beta",
+        "AD = Alzheimer’s Disease",
+        "AL137 is a proprietary anti-amyloid beta (Aβ) antibody paired with the company’s ABC for the treatment of AD. It is designed to remove brain amyloid plaques, with the potential to reduce the risk of amyloid-related imaging abnormalities (ARIA) and enable subcutaneous delivery. It targets a validated epitope specific to brain amyloid plaques, combined with an optimized antibody constant region to e",
+        "Tau-siRNA",
+        "AL064/AL164 targets tau pathology in Alzheimer’s disease. It combines an anti-tau siRNA, which inhibits the synthesis of tau mRNA and protein, with the Alector Brain Carrier to potentially slow disease progression.",
+        "ADP065 targets NLRP3-driven neuroinflammation in Alzheimer’s disease and Parkinson’s disease. It combines an anti-NLRP3 siRNA, which inhibits the synthesis of NLRP3 mRNA and protein, with the Alector Brain Carrier to potentially slow disease progression."
+      ]
+    },
+    {
+      "id": "2a58147e53d498a735235a8e",
       "company": "Alnylam Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.alnylam.com/alnylam-rnai-pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "290f88ff8dbe0e8e6d1014de",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Cerebral Amyloid Angiopathy (CAA)",
+        "Alzheimer’s Disease",
+        "Alzheimer’s Disease"
+      ]
     },
     {
       "id": "fc6fd00a5285a20ed7c8e85e",
@@ -98,10 +187,28 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "2ab00c7c9c228b67de50229f",
+      "id": "05be73aaf6daed23fb8adaf2",
       "company": "Annovis Bio",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.annovisbio.com/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "a9f217dc8cd0e07361de6d62",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Buntanetap Pipeline: Alzheimer's & Parkinson's | Annovis Bio",
+        "Phase 3 Alzheimer's",
+        "Open-Label Alzheimer's",
+        "Alzheimer's disease (AD)",
+        "Learn more about the Alzheimer's program →",
+        "BUNTANETAP SHOWS THE STRONGEST BENEFIT IN AMYLOID/TAU-POSITIVE PATIENTS WITH MMSE >20",
+        "ALZHEIMER'S STUDIES",
+        "Dual Efficacy Trial in Alzheimer's Disease (DUET-AD)",
+        "In individuals with mild dementia (MMSE >20) who were also positive for amyloid and tau, buntanetap produced the most pronounced cognitive improvements.",
+        "Improved cognition (a) and speed/accuracy (b) in Alzheimer's",
+        "Join the Annovis Bio Newsletter to receive the latest updates on our groundbreaking research and developments in neurodegenerative diseases like Alzheimer's and Parkinson's",
+        "Phase 3 Alzheimer's",
+        "Open-Label Alzheimer's"
+      ]
     },
     {
       "id": "fb61782f7710ff7c0f72df51",
@@ -110,10 +217,24 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "9f2d96cfad1f794f2271f36c",
+      "id": "d142cf23c8dfb1b3fb6bbf25",
       "company": "Arrowhead Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://arrowheadpharma.com/en-us/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "44341e6eb93f9674b1eb81c9",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s Disease",
+        "Alzheimer’s Disease",
+        "ARO-MAPT is designed to silence CNS expression of the microtubule associated protein tau (MAPT) gene, which encodes the tau protein. Aggregation of the toxic tau protein is believed to be a key driver in multiple tauopathies, including Alzheimer’s disease. By preventing or potentially reversing tau protein accumulation in subjects with mild cognitive impairment due to Alzheimer’s disease and mild ",
+        "Study of ARO-MAPT-SC in Healthy Subjects and Subjects With Early Alzheimer’s Disease",
+        "Study to evaluate the safety, tolerability, pharmacokinetics (PK), and pharmacodynamics of ARO-MAPT-SC compared to placebo in adult healthy volunteers and in participants with early Alzheimer's disease (AD), defined as mild cognitive impairment due to AD and mild AD dementia.",
+        "Study of ARO-MAPT-SC in Healthy Subjects and Subjects With Early Alzheimer’s Disease",
+        "Alzheimer’s Disease",
+        "Study to evaluate the safety, tolerability, pharmacokinetics (PK), and pharmacodynamics of ARO-MAPT-SC compared to placebo in adult healthy volunteers and in participants with early Alzheimer's disease (AD), defined as mild cognitive impairment due to AD and mild AD dementia.",
+        "Inclusion Criteria (Alzheimer's Disease)"
+      ]
     },
     {
       "id": "9b46826c9d4b55f4c0a09af2",
@@ -140,10 +261,27 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "c7dc6941758b64719f33101c",
+      "id": "40d41f5404e643bbbcac1a0a",
       "company": "BioArctic",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.bioarctic.com/our-science-and-research/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "6653db449356991ce1f70841",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
+    },
+    {
+      "id": "eae5a221ad64960bf146c87c",
+      "company": "Biogen",
+      "source": "https://www.biogen.com/science-and-innovation/pipeline.html",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "bef70a99306afba10e71b6e3",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer's Disease",
+        "Alzheimer's Disease"
+      ]
     },
     {
       "id": "faf49b3a34bd4d81e4d9951c",
@@ -176,16 +314,34 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "193578f06317b80191833723",
+      "id": "ed8e69b52f3849ef5654db0d",
       "company": "Cognition Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://cogrx.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "23a2381332ec7f9a9a3c03e1",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s Disease",
+        "Alzheimer’s Disease",
+        "Alzheimer’s Disease",
+        "Alzheimer’s Disease",
+        "Alzheimer's Disease",
+        "Early-to-mild Alzheimer’s disease (AD)",
+        "** NOTE: We made the strategic decision to voluntarily discontinue the MAGNIFY study to prioritize our resources on our ongoing programs in Alzheimer’s and dementia with Lewy bodies. The discontinuation was not the result of any safety concerns.​",
+        "The age-related buildup of toxic protein oligomers – including amyloid beta (Aβ) and alpha-synuclein – drives the progression of several neurodegenerative diseases, including DLB and Alzheimer’s disease. As these toxic oligomers accumulate, they interfere with normal brain function, leading to cognitive and functional decline.",
+        "The sigma-2 receptor complex, found in brain and retinal cells, is being investigated for its potential role in helping slow or prevent synaptic damage in age-related neurodegenerative diseases, including DLB and Alzheimer’s."
+      ]
     },
     {
-      "id": "6c83af67d6cf0a6bdb8f9614",
+      "id": "f36404723feb5b1046c7ec42",
       "company": "Denali Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.denalitherapeutics.com/product-and-pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "63dc7d18a8e8779a992dfe28",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "f5ee6e3194680b890c30b058",
@@ -194,10 +350,23 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "ae2d220c7d69cffc0fb473f6",
+      "id": "d6c47872505312c01487ea5e",
       "company": "Eisai",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://us.eisai.com/our-science/global-pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "fa46667fd44707ff6a32551a",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "See how our Neurology pipeline is delivering breakthroughs in Alzheimer’s disease, dementia, sleep-wake disorders and more."
+      ]
+    },
+    {
+      "id": "2b6c95ececee08deadc58360",
+      "company": "Eli Lilly",
+      "source": "https://www.lilly.com/science/research-development/pipeline",
+      "status": "Fetch failed; prior data retained",
+      "attempted_at": "2026-12-12T22:24:05.905656+00:00"
     },
     {
       "id": "9f4434b550b4ab1e8f7f436f",
@@ -296,10 +465,32 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "1f72804a32766adfa1c65eb4",
+      "id": "c4a65aaa9015d8410c394f22",
       "company": "Ionis Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://neurology.ionis.com/our-pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "c06521c85c18786d4080af62",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s disease",
+        "TAU",
+        "Alzheimer's disease",
+        "TAU",
+        ", tau protein gene;",
+        "(RTT) designed to selectively inhibit the production of the microtubule-associated protein tau (MAPT), or tau protein in the brain. IONIS-MAPT",
+        "is being developed as a potential therapy for patients with Alzheimer’s disease (AD) and potentially other neurodegenerative disorders characterized by the deposition of abnormal tau protein within nerve cells in the brain.",
+        "Diranersen (Alzheimer’s disease)",
+        "Diranersen (Alzheimer’s disease)",
+        "and BIIB080, is an investigational RNA-targeted therapeutic (RTT) designed to inhibit the production of the microtubule-associated protein tau (MAPT), or tau protein, in the central nervous system. Diranersen is being developed as a potential therapy for patients with Alzheimer’s disease (AD).",
+        "1. Ionis Pharmaceuticals. Pipeline. Accessed August 28, 2026. https://ionis.com/science-and-innovation/pipeline 2. ClinicalTrials.gov identifier: NCT05575011. Accessed August 28, 2026. https://clinicaltrials.gov/study/NCT05575011 3. Ionis partner Biogen announces topline results from Phase 2 CELIA study of diranersen (BIIB080): first study to show reduction in tau pathology and cognitive benefit i",
+        "ION892 (Alzheimer's disease)",
+        "(Alzheimer's disease)",
+        "ION892, also known as RG6627/RO7812653, is an investigational RNA-targeted therapeutic designed to reduce the amount of apolipoprotein E (APOE) in the brain, a major genetic risk factor for Alzheimer’s disease (AD). ION892 is being developed as a potential therapy for people with early symptomatic AD and potentially other AD populations.",
+        ", randomized, double-blind, placebo-controlled, single-ascending-dose study evaluating the safety, tolerability, pharmacokinetics, and pharmacodynamics of intrathecally administered ION892 in participants with early symptomatic Alzheimer's disease.",
+        "TAU",
+        ", tau protein gene;"
+      ]
     },
     {
       "id": "9138348049ee93eaa092bba2",
@@ -344,10 +535,24 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "51c4ab4fa052e136b78f6065",
+      "id": "4383c9c7fe4844ca88092d93",
       "company": "Lexeo Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.lexeotx.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "89addec8421daab6f76ee942",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s",
+        "Alzheimer’s APOE2+",
+        "LX1001 is a gene therapy candidate designed to deliver an APOE2 gene for the treatment of APOE4 homozygous patients with Alzheimer’s disease. Alzheimer’s disease is the leading cause of cognitive decline in late adult life and characterized by complex underlying pathology in the central nervous system, or CNS.",
+        "Individuals homozygous for APOE4, an allele of the gene APOE, are approximately 15 times more likely to develop Alzheimer’s disease than the general population, and it is estimated that there are 900,000 APOE4 homozygous patients with Alzheimer’s disease in the United States alone. Conversely, individuals with two copies of the APOE allele APOE2 are 40% less likely to develop Alzheimer’s disease t",
+        "). LX1001 has been granted Fast Track designation by the FDA for the treatment of patients with early Alzheimer’s disease who are APOE4 homozygous to slow disease progression.",
+        "Alzheimer’s Christchurch",
+        "LX1021 is a gene therapy candidate we are developing to deliver a Christchurch mutation-modified APOE2 allele for the treatment of APOE4 homozygous patients with Alzheimer’s disease. The Christchurch mutation has been recognized to protect individuals against Alzheimer’s disease even in the presence of significant amyloid pathology. The mechanism of this protection may relate to the fact that APOE",
+        "We believe this approach has the potential to enhance the protective effect of APOE2 in homozygous APOE4-associated Alzheimer’s disease.",
+        "Alzheimer’s APOE2+/E4-"
+      ]
     },
     {
       "id": "33f4ec9ee397f8d2119ce1ab",
@@ -440,10 +645,14 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "59b1c08e21572ebac487559d",
+      "id": "a2e8f4e2afacb726835714f9",
       "company": "Novartis",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.novartis.com/research-development/novartis-pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "dff85fa33df8eed592252f30",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "41db3ac80493e2bb3c400a61",
@@ -500,10 +709,31 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "dbea9a716fcedea3ec65bd3a",
+      "id": "e9fc41b5155faab1588d127a",
       "company": "ProMIS Neurosciences",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.promisneurosciences.com/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "51debd6d6a2856c9ab667fd6",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Early Alzheimer's Disease",
+        "Amyloid-Beta",
+        "Early Alzheimer's Disease",
+        "Amyloid-Beta",
+        "Alzheimer's Prevention",
+        "Amyloid-Beta",
+        "Early Alzheimer's Disease",
+        "Amyloid-Beta",
+        "Early Alzheimer's Disease",
+        "Amyloid-Beta",
+        "Alzheimer's Prevention",
+        "Amyloid-Beta",
+        "PMN310, a potential best in class, next generation therapeutic, is an investigational monoclonal antibody designed to selectively target toxic oligomers of amyloid-beta (AβOs), which are widely recognized as a major driver of Alzheimer’s disease.",
+        "By specifically targeting AβOs, PMN310 aims to avoid off-target binding, which may provide greater efficacy, fewer ARIA (Amyloid-Related Imaging Abnormalities) events, and more convenient dosing.",
+        ") of 12 repeat monthly doses of intravenous PMN310 to assess its safety, tolerability, pharmacokinetics and preliminary efficacy in participants with early Alzheimer’s Disease. The PRECISE-AD trial is now fully enrolled (n=144). Trial readouts are anticipated following 6- and 12-month data analyses.",
+        "We have received Fast Track designation from the U.S. Food & Drug Administration for the development of PMN310 in Alzheimer’s disease."
+      ]
     },
     {
       "id": "dacd40a05c39396a874b2fd5",
@@ -512,10 +742,23 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "46249e6e3b8205ac54b4eb3e",
+      "id": "88163930a28424120bd31817",
       "company": "Prothena",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.prothena.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "ec3e78aab0e9873e68347823",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Neurodegenerative & Rare Peripheral Amyloid Disease Pipeline",
+        "Alzheimer’s Disease",
+        "Alzheimer’s Disease",
+        "Fueled by a deep scientific expertise built over decades of research, Prothena is integrating scientific insights around protein dysregulation to advance a pipeline of therapeutic candidates for a number of neurodegenerative and rare peripheral amyloid diseases which affect millions of people and their families worldwide.",
+        "Alzheimer’s disease",
+        "Tau (MTBR)",
+        "Alzheimer’s disease",
+        "mAb = Monoclonal Antibody; TfR = Transferrin Receptor; misTTR = misfolded transthyretin; ATTR-CM = transthyretin amyloid cardiomyopathy; MTBR = microtubule binding region; ALS = amyotrophic lateral sclerosis"
+      ]
     },
     {
       "id": "8059a547e744f59765d1d2b5",
@@ -530,10 +773,14 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "61f9b164b8b097aa0b605714",
+      "id": "3b465ba623d2e65fd73a9845",
       "company": "Roche",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.roche.com/solutions/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "7c1c3ed1462d970aedecea11",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "1280e16dd311756502a59a7b",
@@ -548,10 +795,17 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "8f71c2d4b852487d914beb88",
+      "id": "d91af33cd18c3e6b179ab19d",
       "company": "Sanofi",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.sanofi.com/en/our-science/our-pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "201dcff0c12cc9c33187dffd",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s disease",
+        "Alzheimer’s disease"
+      ]
     },
     {
       "id": "e8365deb29f55e26760e515f",
@@ -584,10 +838,19 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "d6004514eb78a457ede4e248",
+      "id": "04ee87ad8109d787bbcc87ae",
       "company": "Spinogenix",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://spinogenix.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "98c198673f0b96158b09d549",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s",
+        "Alzheimer’s Disease (AD) (",
+        "Phase 2a completed with topline data presented at Alzheimer’s Association International Conference",
+        ", and international Clinical Trials on Alzheimer’s Disease (CTAD), Dec. 2025"
+      ]
     },
     {
       "id": "c9ee1d4ca37e0158b5e4b7d4",
@@ -620,10 +883,31 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "4077a4faf0f8536ee1e139d7",
+      "id": "c6000943d289a16d84f9c2fb",
       "company": "Voyager Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "9075c2e0f5d5be303e808b07",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "VY1706 for Alzheimer’s",
+        "• VY1706 for Alzheimer’s",
+        "VY1706 (Tau Silencing Gene Therapy)",
+        "/ Alzheimer’s Disease",
+        "VY7523 (Anti-tau Antibody)",
+        "/ Alzheimer’s Disease",
+        "anti-tau antibody for Alzheimer’s disease",
+        "Alzheimer’s disease",
+        ": tau protein. Designed to target unique C-terminal epitope and block the spread of pathological tau, which is closely correlated with disease progression and cognitive decline in Alzheimer’s disease",
+        ", Voyager presented data demonstrating that an anti-tau antibody delivered intravenously inhibited the spread of pathological tau by >70% in a mouse seeding model. In a single ascending dose study in healthy volunteers, data on VY7523 demonstrated safety, tolerability, and dose-proportional pharmacokinetics",
+        "Data demonstrated favorable safety and tolerability; no ARIA observed. Data demonstrated target engagement by robustly lowering CSF MTBR-tau levels (>70%) but did not slow pathological tau accumulation as measured by tau PET imaging; Voyager decided to discontinue further development (",
+        "tau silencing gene therapy program",
+        "Alzheimer’s disease",
+        ": gene therapy: novel TRACER-derived capsid with vectorized anti-tau siRNA",
+        ": intracellular tau",
+        ", Voyager presented 6-month good laboratory practice (GLP) toxicology non-human primate (NHP) data showing VY1706 was well tolerated and resulted in sustained tau protein reduction by up to 75% in key AD brain regions following a single intravenous (IV) dose."
+      ]
     },
     {
       "id": "370db2bb1aade85da62dccd7",
@@ -636,8 +920,174 @@
       "company": "Zaparackas and Knepper LTD",
       "source": null,
       "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "73303ac480ef468b84a4d9ab",
+      "company": "AgeneBio",
+      "source": "https://agenebio.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "37d8822253a6be039579ba1e",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "About MCI due to Alzheimer’s Disease",
+        "MCI due to Alzheimer’s Disease",
+        "Hippocampal overactivity is a shared driver of memory loss and psychosis. This pathological state appears across several conditions in adult and elderly patients, including Parkinson’s disease psychosis (PDP), mild cognitive impairment (MCI) in Alzheimer’s disease, cognitive impairment associated with schizophrenia (CIAS), and even elderly individuals with subjective cognitive decline (SCD). This ",
+        "The second, AGB-101, is an SV2A modulator being developed through the 505(b)(2) regulatory pathway. AGB-101 is being evaluated for the treatment of hippocampal overactivity and for slowing the progression to Alzheimer’s dementia in MCI due to AD.",
+        "About MCI due to Alzheimer’s Disease",
+        "MCI due to Alzheimer’s Disease"
+      ]
+    },
+    {
+      "id": "eef9146c00227bdb24e61c63",
+      "company": "Aliada Therapeutics",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "308b9ade81a553c8ab6fc15c",
+      "company": "Allyx Therapeutics",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "6a453f70574f8880e0876152",
+      "company": "Alpha Cognition",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "b4ea196cf842e292c1918fa6",
+      "company": "AltPep Corporation",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "00339333d94f040c2b73d2e4",
+      "company": "AlzeCure Pharma",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "3fdbfe6d47a0d78adf01eb21",
+      "company": "Anavex Life Sciences",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "8c8a8edb0abd4e7ff27124b6",
+      "company": "APRINOIA Therapeutics",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "c493f25036bc7dc2f34de743",
+      "company": "Araclon Biotech",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "7181ac9ad59ef75283ab5775",
+      "company": "Artery Therapeutics",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "b8b5840a34b8619f7e228dab",
+      "company": "Axsome Therapeutics",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "8b0f48a04e1e9a7dcf2e7d34",
+      "company": "Beijing Joekai Biotechnology",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "f809bd7a9d3aaecd84e1bc67",
+      "company": "BioVie",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "4a4bc7f0f9de9d5e479a3b3c",
+      "company": "Cenna Biosciences",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "e04797ce3f50544c6fc4d4b2",
+      "company": "Grifols",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "1c1688be368da1afdeb93bb7",
+      "company": "Korsana Biosciences",
+      "source": "https://korsana.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "9854abf82ceaee5766436e5d",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s disease",
+        "Anti-3pE amyloid beta mAb",
+        "Alzheimer’s disease",
+        "Anti-3pE amyloid beta mAb",
+        "Korsana’s pipeline is led by a focus on Alzheimer’s disease.",
+        "The number of Americans with Alzheimer’s disease is projected to be around 13 million people by 2050, nearly double the number today. It is a disease with a massive and growing unmet need, with associated long-term healthcare costs projected to be over $1 trillion by 2050.",
+        "Despite the clear and significant burden, only two new disease-modifying therapies have been approved since 2003. Both are associated with high rates of amyloid-related imaging abnormalities (ARIA) and involve a high burden of care due to frequent intravenous infusions and MRI imaging. Moreover, multiple lines of evidence suggest these products do not maximize the efficacy achievable with this mec",
+        "However, these first-generation therapies also validate the use of anti-amyloid-β antibodies as backbones to future, disease-modifying therapies in this indication. Together with our transferrin receptor (TfR)-based THETA™ technology, a well-established regulatory pathway, and an accelerated path to early proof of concept for both therapeutic activity and differentiation, Korsana is poised to rapi",
+        "KRSA-028 is an investigational, next-generation, THETA-enabled anti-amyloid-β antibody advancing the future of Alzheimer’s treatment.",
+        "Utilizes an antibody backbone with a proven mechanism of action, binding the pyroglutamate forms of amyloid beta that are enriched in plaques. Antibodies targeting this epitope have shown in clinical trials to robustly clear amyloid plaque and slow progression of Alzheimer’s disease.",
+        "Leverages Therapeutic Targeting (THETA) technology, designed to be a best-in-class brain-penetrant shuttle, delivering therapeutic cargo to sites of activity in the CNS. THETA leverages clinically proven biology by targeting TfR1 to achieve CNS penetration, and to bypass perivascular spaces around the choroid plexus – an approach shown in clinical trials to reduce the risk of amyloid-related imagi"
+      ]
+    },
+    {
+      "id": "dfb7459ad67e9c6c4976dc66",
+      "company": "Neurimmune",
+      "source": null,
+      "status": "Verified pipeline URL needed"
+    },
+    {
+      "id": "6036e93f8513acbd12fa75ad",
+      "company": "Priavoid",
+      "source": "https://priavoid.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-12T22:24:05.905656+00:00",
+      "content_hash": "2956322984cbf94be5537055",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Our clinical lead program, PRI-002 for Alzheimer’s disease, is the most advanced asset in our pipeline. In parallel, we are progressing key programs in synuclein­opathies, including multiple system atrophy (MSA) and Parkinson’s disease (PRI-101), tauopathies (PRI-200), and additional discovery programs targeting protein aggregation across further neurodegenerative disorders.",
+        "Target: Amyloid beta",
+        "Alzheimer’s Disease",
+        "PRI-002 targets toxic amyloid-beta (Aβ) oligomers, which are widely regarded as the most neurotoxic and disease-driving aggregate species in Alzheimer’s disease. PRI-002 applies Priavoid’s detangler mechanism to directly interact with Aβ oligomers and disassemble them into their non-toxic monomeric forms.",
+        "as a monotherapy, with the study fully recruited ahead of plan. The program has demonstrated a favorable safety profile across two Phase 1 studies, supporting potential future evaluation in combination approaches, including with therapies targeting tau, another protein involved in neurodegenerative pathogenesis. PRI-002 combines three factors important for delivering meaningful clinical benefit to",
+        "Target: Tau",
+        "PRI-200 targets pathological tau aggregation, a central driver of neurodegeneration in tauopathies and increasingly recognized as a contributor to Alzheimer’s disease. The candidate is designed to directly engage and detangle toxic aggregated species by binding to specific subunits within an aggregate and forcing them back toward their native, non-toxic conformation, destabilizing the assembly of ",
+        "Neurodegenerative disorders are a group of chronic, progressive diseases characterized by the gradual loss of functional neurons in the central nervous system. As neurons have limited capacity for regeneration, their degeneration leads to irreversible and worsening impairments in cognition, movement, behavior, and/or autonomic function. This group includes conditions such as Alzheimer’s disease, P",
+        "About Alzheimer’s disease",
+        "Alzheimer’s disease is associated with abnormal aggregation of amyloid-β (Aβ) and tau proteins. Increasing evidence suggests that soluble Aβ oligomers are among the most neurotoxic species, disrupting synaptic function and neuronal communication. They spread through the brain and contribute to progressive cognitive decline. With dementia affecting approximately 57 million people worldwide, Alzheim",
+        "Tau is a microtubule-associated protein that becomes abnormally modified and aggregated in Alzheimer’s disease and other tauopathies like Pick’s disease and frontotemporal dementia (FTD). These pathological tau aggregates disrupt intracellular transport and neuronal function, correlate with disease progression and clinical severity, and may propagate between neurons, contributing to disease spread"
+      ]
+    },
+    {
+      "id": "e0846888ec00ae40eb3707b6",
+      "company": "Wavebreak Therapeutics",
+      "source": null,
+      "status": "Verified pipeline URL needed"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "company": "AbbVie",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Eli Lilly",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
   "note": "Only explicitly configured official pipeline_url fields are fetched; page changes may be unrelated to AD"
 }

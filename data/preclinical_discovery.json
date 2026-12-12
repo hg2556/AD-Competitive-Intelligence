@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T20:52:43.302791+00:00",
+  "last_updated": "2026-12-12T22:23:53.906980+00:00",
   "total_records": 13,
   "records": [
     {
@@ -189,570 +189,1332 @@
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-12T20:52:11.939565+00:00",
+      "timestamp": "2026-12-12T22:23:10.808145+00:00",
       "count": 1743
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-12T20:52:34.417168+00:00",
+      "timestamp": "2026-12-12T22:23:34.336451+00:00",
       "count": 507
     },
     {
       "source": "Company RSS",
       "file": "company_news.json",
-      "timestamp": "2026-12-12T20:52:43.056126+00:00",
-      "count": 0,
+      "timestamp": "2026-12-12T22:23:41.628687+00:00",
+      "count": 8,
       "details": [
         {
-          "company": "Eli Lilly",
-          "status": "Collection failed",
-          "error": "HTTP Error 403: Forbidden"
-        },
-        {
-          "company": "Biogen",
-          "status": "Manual review required",
-          "source": "https://investors.biogen.com/news/news-releases"
-        },
-        {
-          "company": "Alector",
-          "status": "Manual review required",
-          "source": "https://investors.alector.com/news-events/news-releases"
-        },
-        {
-          "company": "Acumen Pharmaceuticals",
-          "status": "Manual review required",
-          "source": "https://investors.acumenpharm.com/news-events/news-releases"
-        },
-        {
           "company": "AB Science",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "AbbVie",
-          "status": "Manual review required",
-          "source": "https://investors.abbvie.com/"
+          "source": "https://investors.abbvie.com/",
+          "attempts": [
+            {
+              "url": "https://investors.abbvie.com/",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "AC Immune",
-          "status": "Manual review required",
-          "source": "https://ir.acimmune.com/"
+          "source": "https://ir.acimmune.com/",
+          "attempts": [
+            {
+              "url": "https://ir.acimmune.com/",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Acadia Pharmaceuticals",
-          "status": "Manual review required",
-          "source": "https://ir.acadia.com/"
+          "source": "https://ir.acadia.com/",
+          "attempts": [
+            {
+              "url": "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://ir.acadia.com/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 1
+            }
+          ],
+          "items_retrieved": 1,
+          "relevant_items": 1,
+          "status": "Success"
         },
         {
           "company": "Actinogen Medical",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://actinogen.com.au/clinical-development-pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Acumen Pharmaceuticals",
+          "source": "https://investors.acumenpharm.com/news-events/news-releases/",
+          "attempts": [
+            {
+              "url": "https://investors.acumenpharm.com/news-events/news-releases/",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "ADEL Pharma",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "ADvantage Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Akeso",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Alector",
+          "source": "https://investors.alector.com/news-events/news-releases",
+          "attempts": [
+            {
+              "url": "https://investors.alector.com/news-events/news-releases",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Alnylam Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.alnylam.com/alnylam-rnai-pipeline",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Alzheon",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Alzinova",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Amyloid Solution",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Annovis Bio",
-          "status": "Manual review required",
-          "source": "https://www.annovisbio.com/"
+          "source": "https://www.annovisbio.com/",
+          "attempts": [
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-to-host-corporate-update-webinar-on-september-2-2026",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/press-release/annovis-provides-corporate-updates-and-second-quarter-2026-financial-results",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.annovisbio.com/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 3
+            }
+          ],
+          "items_retrieved": 3,
+          "relevant_items": 3,
+          "status": "Success"
         },
         {
           "company": "AriBio",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Arrowhead Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://arrowheadpharma.com/en-us/pipeline",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Atalanta Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Axon Neuroscience",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "BeyondBio",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Bigespas LTD",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "BioArctic",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.bioarctic.com/our-science-and-research/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Biogen",
+          "source": "https://investors.biogen.com/news/news-releases",
+          "attempts": [
+            {
+              "url": "https://investors.biogen.com/news/news-releases",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "BMS",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "BnH Research",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Bristol Myers Squibb",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Cerecin",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "CLAIRIgene",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Cognition Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://cogrx.com/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Denali Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.denalitherapeutics.com/product-and-pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Editas Medicine",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Eisai",
-          "status": "Manual review required",
-          "source": "https://www.eisai.com/ir/"
+          "source": "https://www.eisai.com/ir/",
+          "attempts": [
+            {
+              "url": "https://www.eisai.com/ir/",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
+        },
+        {
+          "company": "Eli Lilly",
+          "source": "https://investor.lilly.com/rss-news-feeds",
+          "attempts": [
+            {
+              "url": "https://investor.lilly.com/rss/news-releases.xml?items=10",
+              "method": "configured feed",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://investor.lilly.com/rss-news-feeds",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Elixiron Immunotherapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Epoch Biotech",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Excelsior",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "GABAeron",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Genentech",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "General Biophysics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "GSK",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Halia Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Helse Stavanger HF",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Hengrui Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "IGC Pharma",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "INmune Bio",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Innovimmune",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Intra-Cellular Therapies",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Inventage Lab",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Ionis",
-          "status": "Manual review required",
-          "source": "https://ir.ionis.com/"
+          "source": "https://ir.ionis.com/",
+          "attempts": [
+            {
+              "url": "https://ir.ionis.com/",
+              "method": "HTML index",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Ionis Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://neurology.ionis.com/our-pipeline",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "J&J",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "JCR Pharma",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Johnson & Johnson",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "KeifeRx",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Keymed Biosciences",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Kisbee Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Klotho Sciences",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Lexeo Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.lexeotx.com/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Lighthouse Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Luye Pharma",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Lycia Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "MapLight Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Merck",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Moleac",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "MTI Biotech",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Neurim Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "NeuroBiogen",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "NeuroPro Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "NeuroSense Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "NeuroTherapia",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "NewAmsterdam Pharma",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "NextCure",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Noah Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Novartis",
-          "status": "Manual review required",
-          "source": "https://www.novartis.com/investors"
+          "source": "https://www.novartis.com/investors",
+          "attempts": [
+            {
+              "url": "https://www.novartis.com/news/stories/patient-perspectives",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/sites/novartis_com/files/2025-12-novartis-social-impact-sustainability.pdf",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Response exceeds size limit"
+            },
+            {
+              "url": "https://www.novartis.com/sites/novartis_com/files/2024-12-novartis-impact-sustainability.pdf",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Response exceeds size limit"
+            },
+            {
+              "url": "https://www.novartis.com/sites/novartis_com/files/2023-11-novartis-investor-impact-health-equity.pdf",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "Response exceeds size limit"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-projects-5-cc1-sales-cagr-through-2031-and-sustained-mid-single-digit-growth-over-long-term",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/news/stay-up-to-date",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.novartis.com/investors",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 8
+            }
+          ],
+          "items_retrieved": 5,
+          "relevant_items": 0,
+          "status": "Success"
         },
         {
           "company": "Novo Nordisk",
-          "status": "Manual review required",
-          "source": "https://www.novonordisk.com/investors.html"
+          "source": "https://www.novonordisk.com/investors.html",
+          "attempts": [
+            {
+              "url": "https://www.novonordisk.com/investors.html",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "NSC Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Nuravax",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Oligomerix",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Ono Pharmaceutical",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Origami Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Perha Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Pharmacobio",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "PRInnovation",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "ProMIS Neurosciences",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.promisneurosciences.com/pipeline",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Protgen",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Prothena",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.prothena.com/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "RAMO",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "reMYND",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Roche",
-          "status": "Manual review required",
-          "source": "https://www.roche.com/investors"
+          "source": "https://www.roche.com/investors",
+          "attempts": [
+            {
+              "url": "https://www.roche.com/investors",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "Rznomics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Samsung Pharmaceutical",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Sanofi",
-          "status": "Manual review required",
-          "source": "https://www.sanofi.com/en/investors"
+          "source": "https://www.sanofi.com/en/investors",
+          "attempts": [
+            {
+              "url": "https://www.sanofi.com/en/investors",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 0
+            }
+          ],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "No article/feed retrieval confirmed"
         },
         {
           "company": "SciNeuro Pharmaceuticals",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Selonterra",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Shanghai Auzone Biological",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Shanghai Synergy Pharmaceutical",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Sichuan Jishengtang Pharma",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Spinogenix",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://spinogenix.com/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Suven Life Sciences",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "T3D Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Teikoku Pharma",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Therini Bio",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.therinibio.com/news/",
+          "attempts": [
+            {
+              "url": "https://www.therinibio.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://www.therinibio.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://www.therinibio.com/wp-content/uploads/2024/05/Therini-Financial-Conflict-of-Interest-Policy.pdf",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.therinibio.com/wp-content/uploads/2022/02/Therini-Financial-Conflict-of-Interest-FCOI-Policy-FINAL-9-23-21.pdf",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://www.therinibio.com/news/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 2
+            }
+          ],
+          "items_retrieved": 12,
+          "relevant_items": 2,
+          "status": "Success"
         },
         {
           "company": "uniQure",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Voyager Therapeutics",
-          "status": "Manual review required",
-          "source": ""
+          "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Wanbangde Pharmaceutical",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         },
         {
           "company": "Zaparackas and Knepper LTD",
-          "status": "Manual review required",
-          "source": ""
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "AgeneBio",
+          "source": "https://agenebio.com/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Aliada Therapeutics",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Allyx Therapeutics",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Alpha Cognition",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "AltPep Corporation",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "AlzeCure Pharma",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Anavex Life Sciences",
+          "source": "https://anavex.com/category/news/",
+          "attempts": [
+            {
+              "url": "https://anavex.com/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://anavex.com/comments/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 0
+            },
+            {
+              "url": "https://anavex.com/category/news/feed/",
+              "method": "discovered feed",
+              "status": "Success",
+              "items_retrieved": 10
+            },
+            {
+              "url": "https://anavex.com/news/anavex-provides-corporate-update-announces-completion-of-clinical-conduct-of-adme-and-ddi-clinical-studies/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-receives-fda-clearance-of-its-ind-application-for-blarcamesine-in-fragile-x-syndrome/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/leading-independent-proxy-advisory-firm-iss-recommends-stockholders-vote-for-all-six-of-anavexs-highly-qualified-director-nominees-2/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/leading-independent-proxy-advisory-firm-iss-recommends-stockholders-vote-for-all-six-of-anavexs-highly-qualified-director-nominees/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-to-host-investor-call-on-wednesday-september-9-2026-at-400-pm-et/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-regains-compliance-with-nasdaq-periodic-filing-requirement/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-reports-third-fiscal-quarter-2026-financial-results-and-business-update/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-mails-letter-to-stockholders-reinforcing-relevant-experience-of-all-six-director-nominees/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-highlights-highly-qualified-board-and-decisive-actions-to-create-long-term-value-for-stockholders/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/news/anavex-life-sciences-announces-plans-to-refresh-board-to-continue-overseeing-critical-progress-and-stockholder-value-creation/",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
+              "url": "https://anavex.com/category/news/",
+              "method": "HTML index",
+              "status": "Success",
+              "items_retrieved": 10
+            }
+          ],
+          "items_retrieved": 30,
+          "relevant_items": 2,
+          "status": "Success"
+        },
+        {
+          "company": "APRINOIA Therapeutics",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Araclon Biotech",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Artery Therapeutics",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Axsome Therapeutics",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Beijing Joekai Biotechnology",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "BioVie",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Cenna Biosciences",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Grifols",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Korsana Biosciences",
+          "source": "https://korsana.com/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Neurimmune",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Priavoid",
+          "source": "https://priavoid.com/pipeline/",
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
+        },
+        {
+          "company": "Wavebreak Therapeutics",
+          "source": null,
+          "attempts": [],
+          "items_retrieved": 0,
+          "relevant_items": 0,
+          "status": "Manual review required"
         }
       ]
     },
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-12T20:52:37.445995+00:00",
+      "timestamp": "2026-12-12T22:23:36.064042+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-12T20:52:42.957925+00:00",
+      "timestamp": "2026-12-12T22:23:41.193521+00:00",
       "count": 2189
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-12T20:52:43.269189+00:00",
-      "count": 45
+      "timestamp": "2026-12-12T22:23:53.864352+00:00",
+      "count": 48
     }
   ]
 }

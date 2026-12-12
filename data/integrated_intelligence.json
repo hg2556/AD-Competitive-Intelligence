@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T20:52:43.592358+00:00",
+  "last_updated": "2026-12-12T22:23:54.306424+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -168,7 +168,14 @@
         }
       ],
       "publication_leads": [],
-      "company_leads": [],
+      "company_leads": [
+        {
+          "title": "Annovis Announces Partnership with Weave Bio, AI Regulatory Platform, in Preparation of NDA for Buntanetap in Alzheimer’s Disease",
+          "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
+          "date": "",
+          "review_status": "Name match; review required"
+        }
+      ],
       "deal_leads": [],
       "review_status": "Drug-level verification required",
       "possible_fite_ids": []
@@ -5445,7 +5452,20 @@
         }
       ],
       "publication_leads": [],
-      "company_leads": [],
+      "company_leads": [
+        {
+          "title": "Therini Bio Announces First Patient Dosed in Phase 1b Trial of THN391 in Alzheimer’s Disease",
+          "source": "https://www.therinibio.com/therini-bio-announces-first-patient-dosed-in-phase-1b-trial-of-thn391-in-alzheimers-disease/",
+          "date": "2025-07-29",
+          "review_status": "Name match; review required"
+        },
+        {
+          "title": "Therini Bio Initiates First-In-Human Dosing in Phase 1 Trial of THN391, a Fibrin-Targeting Therapeutic Candidate for Alzheimer’s Disease",
+          "source": "https://www.therinibio.com/therini-bio-initiates-first-in-human-dosing-in-phase-1-trial-ofthn391-a-fibrin-targeting-therapeutic-candidate-for-alzheimersdisease/",
+          "date": "2023-05-15",
+          "review_status": "Name match; review required"
+        }
+      ],
       "deal_leads": [],
       "review_status": "Drug-level verification required",
       "possible_fite_ids": []
@@ -6558,27 +6578,27 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1743,
-      "timestamp": "2026-12-12T20:52:11.939565+00:00"
+      "timestamp": "2026-12-12T22:23:10.808145+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 0,
-      "timestamp": "2026-12-12T20:52:43.056126+00:00"
+      "count": 8,
+      "timestamp": "2026-12-12T22:23:41.628687+00:00"
     },
     "pubmed.json": {
       "status": "available",
       "count": 507,
-      "timestamp": "2026-12-12T20:52:34.417168+00:00"
+      "timestamp": "2026-12-12T22:23:34.336451+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 1,
-      "timestamp": "2026-12-12T20:52:43.456408+00:00"
+      "timestamp": "2026-12-12T22:23:54.113074+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 0,
-      "timestamp": "2026-12-12T20:52:43.302791+00:00"
+      "count": 2,
+      "timestamp": "2026-12-12T22:23:53.906980+00:00"
     },
     "latest_changes.json": {
       "status": "available",
@@ -6588,16 +6608,16 @@
     "fite_intelligence.json": {
       "status": "available",
       "count": 0,
-      "timestamp": "2026-12-12T20:52:43.518703+00:00"
+      "timestamp": "2026-12-12T22:23:54.207379+00:00"
     },
     "company_universe.json": {
       "status": "available",
-      "count": 488,
-      "timestamp": "2026-12-12T20:52:12.026525+00:00"
+      "count": 503,
+      "timestamp": "2026-12-12T22:23:10.913863+00:00"
     }
   },
   "registry_changes": [],
-  "company_count": 488,
+  "company_count": 503,
   "review_status": "Screened links only; no curated stage changes",
   "results_errors": []
 }
