@@ -60,6 +60,10 @@ jobs:
       - name: Update company announcements
         continue-on-error: true
         run: python scripts/update_companies.py
+      
+      - name: Classify intelligence events
+        continue-on-error: true
+        run: python scripts/classify_intelligence.py
 
       - name: Save database updates
         run: |
