@@ -38,6 +38,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Apply approved scientific updates
+        run: python scripts/apply_verified_updates.py --apply
+
       - name: Update clinical trials
         run: python scripts/update_clinical_trials.py
         
