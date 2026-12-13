@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T02:58:47.031923+00:00",
+  "last_updated": "2026-12-13T07:12:56.174140+00:00",
   "total_records": 15,
   "records": [
     {
@@ -250,19 +250,19 @@
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-13T02:57:32.438011+00:00",
+      "timestamp": "2026-12-13T07:11:57.003508+00:00",
       "count": 1743
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-13T02:57:54.617679+00:00",
+      "timestamp": "2026-12-13T07:12:14.897717+00:00",
       "count": 507
     },
     {
       "source": "Company announcements",
       "file": "company_news.json",
-      "timestamp": "2026-12-13T02:58:01.861733+00:00",
+      "timestamp": "2026-12-13T07:12:23.459411+00:00",
       "count": 101,
       "details": [
         {
@@ -3543,54 +3543,54 @@
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-13T02:57:57.169779+00:00",
+      "timestamp": "2026-12-13T07:12:18.869519+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-13T02:58:01.684211+00:00",
+      "timestamp": "2026-12-13T07:12:23.173865+00:00",
       "count": 2189
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-13T02:58:46.990503+00:00",
+      "timestamp": "2026-12-13T07:12:56.127784+00:00",
       "count": 67
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-13T02:57:32.438011+00:00"
+      "timestamp": "2026-12-13T07:11:57.003508+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-13T02:58:01.861733+00:00"
+      "timestamp": "2026-12-13T07:12:23.459411+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-13T02:57:54.617679+00:00"
+      "timestamp": "2026-12-13T07:12:14.897717+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-12T23:31:53.066894+00:00"
+      "timestamp": "2026-12-13T02:58:47.031923+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-12T23:31:53.066894+00:00"
+      "timestamp": "2026-12-13T02:58:47.031923+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-13T02:57:57.169779+00:00"
+      "timestamp": "2026-12-13T07:12:18.869519+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-13T02:58:01.684211+00:00"
+      "timestamp": "2026-12-13T07:12:23.173865+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-13T02:58:46.990503+00:00"
+      "timestamp": "2026-12-13T07:12:56.127784+00:00"
     }
   }
 }
