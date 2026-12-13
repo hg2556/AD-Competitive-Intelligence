@@ -11,6 +11,7 @@ on:
       - 'index.html'
       - 'scripts/**'
       - '.github/workflows/**'
+      - 'config/pipeline_reviews.json'
 
 permissions:
   contents: write
