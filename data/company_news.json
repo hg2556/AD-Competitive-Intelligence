@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-13T07:12:23.459411+00:00",
+  "last_checked": "2026-12-14T02:30:24.099953+00:00",
   "total_articles": 101,
   "new_articles": 0,
   "source_status": [
@@ -1701,7 +1701,13 @@
           "url": "https://www.novartis.com/sitemap.xml",
           "method": "sitemap",
           "status": "Success",
-          "items_retrieved": 1772
+          "items_retrieved": 1773
+        },
+        {
+          "url": "https://www.novartis.com/news/media-releases/novartis-projects-5-cc1-sales-cagr-through-2031-and-sustained-mid-single-digit-growth-over-long-term",
+          "method": "article",
+          "status": "Success",
+          "items_retrieved": 1
         },
         {
           "url": "https://www.novartis.com/news/media-releases/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-ash-and-sabcs",
@@ -1804,17 +1810,11 @@
           "method": "article",
           "status": "Success",
           "items_retrieved": 1
-        },
-        {
-          "url": "https://www.novartis.com/news/media-releases/novartis-remibrutinib-high-efficacy-oral-btk-inhibitor-significantly-reduces-relapse-rates-and-shows-favorable-safety-profile-phase-iii-rms-trials",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
       "items_retrieved": 18,
       "relevant_items": 0,
-      "candidate_links": 1774,
+      "candidate_links": 1775,
       "budget_remaining": 14,
       "status": "Success"
     },
