@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T02:31:02.756772+00:00",
+  "last_updated": "2026-12-15T08:42:13.068778+00:00",
   "total_records": 16,
   "records": [
     {
@@ -266,19 +266,19 @@
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-14T02:29:58.028179+00:00",
+      "timestamp": "2026-12-15T08:41:09.001008+00:00",
       "count": 1743
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-14T02:30:15.392003+00:00",
-      "count": 513
+      "timestamp": "2026-12-15T08:41:26.119619+00:00",
+      "count": 841
     },
     {
       "source": "Company announcements",
       "file": "company_news.json",
-      "timestamp": "2026-12-14T02:30:24.099953+00:00",
+      "timestamp": "2026-12-15T08:41:35.135091+00:00",
       "count": 101,
       "details": [
         {
@@ -704,6 +704,12 @@
               "items_retrieved": 0
             },
             {
+              "url": "https://investors.alnylam.com/press-release?id=dc7c075b-e9b6-47a1-897d-3b59ec79b2c4",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
               "url": "https://investors.alnylam.com/press-release?id=fd186d14-7823-49b4-9bb4-aa614b901262",
               "method": "article",
               "status": "Success",
@@ -753,12 +759,6 @@
             },
             {
               "url": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
-            },
-            {
-              "url": "https://investors.alnylam.com/press-release?id=0ea5d557-9f90-444e-9c30-3edf5dbdfe68",
               "method": "article",
               "status": "Success",
               "items_retrieved": 1
@@ -955,10 +955,10 @@
               "url": "https://arrowheadpharma.com/en-us/newsroom",
               "method": "HTML index",
               "status": "Success",
-              "items_retrieved": 620
+              "items_retrieved": 621
             },
             {
-              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-sells-fda-priority-review-voucher-210",
               "method": "HTML index",
               "status": "Success",
               "items_retrieved": 0
@@ -992,6 +992,12 @@
               "method": "article",
               "status": "Collection failed",
               "error": "Article identity/date not established"
+            },
+            {
+              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-sells-fda-priority-review-voucher-210",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
             },
             {
               "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
@@ -1070,17 +1076,11 @@
               "method": "article",
               "status": "Success",
               "items_retrieved": 1
-            },
-            {
-              "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-phase-3-shasta-3-and-shasta-4",
-              "method": "article",
-              "status": "Collection failed",
-              "error": "Article identity/date not established"
             }
           ],
-          "items_retrieved": 7,
+          "items_retrieved": 8,
           "relevant_items": 1,
-          "candidate_links": 620,
+          "candidate_links": 621,
           "budget_remaining": 15,
           "status": "Success"
         },
@@ -1982,6 +1982,12 @@
               "items_retrieved": 1773
             },
             {
+              "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
+              "method": "article",
+              "status": "Success",
+              "items_retrieved": 1
+            },
+            {
               "url": "https://www.novartis.com/news/media-releases/novartis-projects-5-cc1-sales-cagr-through-2031-and-sustained-mid-single-digit-growth-over-long-term",
               "method": "article",
               "status": "Success",
@@ -2082,17 +2088,11 @@
               "method": "article",
               "status": "Success",
               "items_retrieved": 1
-            },
-            {
-              "url": "https://www.novartis.com/news/media-releases/novartis-announces-lpahorizon-phase-iii-topline-results-pelacarsen-patients-elevated-lpa-and-established-cardiovascular-disease-cvd",
-              "method": "article",
-              "status": "Success",
-              "items_retrieved": 1
             }
           ],
           "items_retrieved": 18,
           "relevant_items": 0,
-          "candidate_links": 1775,
+          "candidate_links": 1776,
           "budget_remaining": 14,
           "status": "Success"
         },
@@ -3559,54 +3559,54 @@
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-14T02:30:19.551391+00:00",
+      "timestamp": "2026-12-15T08:41:30.097589+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-14T02:30:23.977617+00:00",
+      "timestamp": "2026-12-15T08:41:34.861481+00:00",
       "count": 2189
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-14T02:31:02.724245+00:00",
-      "count": 70
+      "timestamp": "2026-12-15T08:42:13.020108+00:00",
+      "count": 388
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:29:58.028179+00:00"
+      "timestamp": "2026-12-15T08:41:09.001008+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:24.099953+00:00"
+      "timestamp": "2026-12-15T08:41:35.135091+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:15.392003+00:00"
+      "timestamp": "2026-12-15T08:41:26.119619+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-13T07:12:56.174140+00:00"
+      "timestamp": "2026-12-14T02:31:02.756772+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-13T07:12:56.174140+00:00"
+      "timestamp": "2026-12-14T02:31:02.756772+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:19.551391+00:00"
+      "timestamp": "2026-12-15T08:41:30.097589+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:23.977617+00:00"
+      "timestamp": "2026-12-15T08:41:34.861481+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:31:02.724245+00:00"
+      "timestamp": "2026-12-15T08:42:13.020108+00:00"
     }
   }
 }

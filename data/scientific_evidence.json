@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T02:31:02.756772+00:00",
-  "total_records": 57,
+  "last_updated": "2026-12-15T08:42:13.068778+00:00",
+  "total_records": 58,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -989,40 +989,56 @@
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
       "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "2fd766d4e9a9cd4a21df",
+      "title": "Small vessel tortuosity is an early, cross-species biomarker of dysfunctional mural cell contractility and aberrant angiogenesis in Alzheimer's disease.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43181963/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:29:58.028179+00:00"
+      "timestamp": "2026-12-15T08:41:09.001008+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:24.099953+00:00"
+      "timestamp": "2026-12-15T08:41:35.135091+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:15.392003+00:00"
+      "timestamp": "2026-12-15T08:41:26.119619+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-13T07:12:56.174140+00:00"
+      "timestamp": "2026-12-14T02:31:02.756772+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-13T07:12:56.174140+00:00"
+      "timestamp": "2026-12-14T02:31:02.756772+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:19.551391+00:00"
+      "timestamp": "2026-12-15T08:41:30.097589+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:30:23.977617+00:00"
+      "timestamp": "2026-12-15T08:41:34.861481+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:31:02.724245+00:00"
+      "timestamp": "2026-12-15T08:42:13.020108+00:00"
     }
   }
 }
