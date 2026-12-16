@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T05:04:31.582528+00:00",
-  "total_records": 58,
+  "last_updated": "2026-12-16T20:20:04.870171+00:00",
+  "total_records": 59,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -1005,40 +1005,56 @@
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
       "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "79fcef30939e0482d8ec",
+      "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 15",
+      "first_detected": null,
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:03:20.925667+00:00"
+      "timestamp": "2026-12-16T20:18:41.987968+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:03:50.860162+00:00"
+      "timestamp": "2026-12-16T20:19:15.083864+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:03:42.360615+00:00"
+      "timestamp": "2026-12-16T20:19:06.135836+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:42:13.068778+00:00"
+      "timestamp": "2026-12-16T05:04:31.582528+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:42:13.068778+00:00"
+      "timestamp": "2026-12-16T05:04:31.582528+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:03:46.375831+00:00"
+      "timestamp": "2026-12-16T20:19:07.606290+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:03:50.681706+00:00"
+      "timestamp": "2026-12-16T20:19:14.802965+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:04:31.532108+00:00"
+      "timestamp": "2026-12-16T20:20:04.837186+00:00"
     }
   }
 }
