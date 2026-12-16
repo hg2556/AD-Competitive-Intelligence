@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T08:42:15.975939+00:00",
+  "last_updated": "2026-12-16T05:04:35.105249+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -4098,7 +4098,7 @@
             "date": "2030-03-31",
             "type": "ESTIMATED"
           },
-          "last_update": "2026-07-13",
+          "last_update": "2026-12-15",
           "source": "https://clinicaltrials.gov/study/NCT06274528"
         }
       ],
@@ -6785,45 +6785,52 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1743,
-      "timestamp": "2026-12-15T08:41:09.001008+00:00"
+      "timestamp": "2026-12-16T05:03:20.925667+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 101,
-      "timestamp": "2026-12-15T08:41:35.135091+00:00"
+      "timestamp": "2026-12-16T05:03:50.860162+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "count": 841,
-      "timestamp": "2026-12-15T08:41:26.119619+00:00"
+      "count": 850,
+      "timestamp": "2026-12-16T05:03:42.360615+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 3,
-      "timestamp": "2026-12-15T08:42:15.787202+00:00"
+      "timestamp": "2026-12-16T05:04:34.357954+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 277,
-      "timestamp": "2026-12-15T08:42:13.068778+00:00"
+      "timestamp": "2026-12-16T05:04:31.582528+00:00"
     },
     "latest_changes.json": {
       "status": "available",
-      "count": 0,
+      "count": 1,
       "timestamp": null
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 266,
-      "timestamp": "2026-12-15T08:42:15.866937+00:00"
+      "timestamp": "2026-12-16T05:04:34.995700+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "timestamp": "2026-12-15T08:41:09.106521+00:00"
+      "timestamp": "2026-12-16T05:03:21.028680+00:00"
     }
   },
-  "registry_changes": [],
+  "registry_changes": [
+    {
+      "nct_id": "NCT07756294",
+      "field": "status",
+      "old": "NOT_YET_RECRUITING",
+      "new": "RECRUITING"
+    }
+  ],
   "company_count": 501,
   "review_status": "Screened links only; no curated stage changes",
   "results_errors": []

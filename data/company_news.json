@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-15T08:41:35.135091+00:00",
+  "last_checked": "2026-12-16T05:03:50.860162+00:00",
   "total_articles": 101,
   "new_articles": 0,
   "source_status": [
@@ -974,13 +974,13 @@
           "url": "https://cogrx.com/sitemap_index.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 504: Gateway Timeout"
         },
         {
           "url": "https://cogrx.com/sitemap_index.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 504: Gateway Timeout"
         },
         {
           "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-alignment-with-fda-on-pivotal-phase-3-trial-of-zervimesine-ct1812-in-dementia-with-lewy-bodies",
@@ -1683,7 +1683,7 @@
           "url": "https://www.novartis.com/investors",
           "method": "HTML index",
           "status": "Success",
-          "items_retrieved": 8
+          "items_retrieved": 9
         },
         {
           "url": "https://www.novartis.com/investors/reporting-and-transparency-hub/esg-rating-performance",
@@ -1701,7 +1701,7 @@
           "url": "https://www.novartis.com/sitemap.xml",
           "method": "sitemap",
           "status": "Success",
-          "items_retrieved": 1773
+          "items_retrieved": 1774
         },
         {
           "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
@@ -1814,7 +1814,7 @@
       ],
       "items_retrieved": 18,
       "relevant_items": 0,
-      "candidate_links": 1776,
+      "candidate_links": 1777,
       "budget_remaining": 14,
       "status": "Success"
     },
@@ -2128,16 +2128,22 @@
           "items_retrieved": 0
         },
         {
+          "url": "https://www.roche.com/sitemap-documents.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 8
+        },
+        {
           "url": "https://www.roche.com/sitemap-index.xml",
           "method": "sitemap",
           "status": "Success",
-          "items_retrieved": 1
+          "items_retrieved": 2
         }
       ],
       "items_retrieved": 0,
       "relevant_items": 0,
       "candidate_links": 0,
-      "budget_remaining": 31,
+      "budget_remaining": 30,
       "status": "No article/feed retrieval confirmed"
     },
     {

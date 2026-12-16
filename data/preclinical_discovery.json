@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T08:42:13.068778+00:00",
+  "last_updated": "2026-12-16T05:04:31.582528+00:00",
   "total_records": 16,
   "records": [
     {
@@ -266,19 +266,19 @@
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-15T08:41:09.001008+00:00",
+      "timestamp": "2026-12-16T05:03:20.925667+00:00",
       "count": 1743
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-15T08:41:26.119619+00:00",
-      "count": 841
+      "timestamp": "2026-12-16T05:03:42.360615+00:00",
+      "count": 850
     },
     {
       "source": "Company announcements",
       "file": "company_news.json",
-      "timestamp": "2026-12-15T08:41:35.135091+00:00",
+      "timestamp": "2026-12-16T05:03:50.860162+00:00",
       "count": 101,
       "details": [
         {
@@ -1252,13 +1252,13 @@
               "url": "https://cogrx.com/sitemap_index.xml",
               "method": "sitemap",
               "status": "Collection failed",
-              "error": "HTTP Error 404: Not Found"
+              "error": "HTTP Error 504: Gateway Timeout"
             },
             {
               "url": "https://cogrx.com/sitemap_index.xml",
               "method": "sitemap",
               "status": "Collection failed",
-              "error": "HTTP Error 404: Not Found"
+              "error": "HTTP Error 504: Gateway Timeout"
             },
             {
               "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-alignment-with-fda-on-pivotal-phase-3-trial-of-zervimesine-ct1812-in-dementia-with-lewy-bodies",
@@ -1961,7 +1961,7 @@
               "url": "https://www.novartis.com/investors",
               "method": "HTML index",
               "status": "Success",
-              "items_retrieved": 8
+              "items_retrieved": 9
             },
             {
               "url": "https://www.novartis.com/investors/reporting-and-transparency-hub/esg-rating-performance",
@@ -1979,7 +1979,7 @@
               "url": "https://www.novartis.com/sitemap.xml",
               "method": "sitemap",
               "status": "Success",
-              "items_retrieved": 1773
+              "items_retrieved": 1774
             },
             {
               "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
@@ -2092,7 +2092,7 @@
           ],
           "items_retrieved": 18,
           "relevant_items": 0,
-          "candidate_links": 1776,
+          "candidate_links": 1777,
           "budget_remaining": 14,
           "status": "Success"
         },
@@ -2406,16 +2406,22 @@
               "items_retrieved": 0
             },
             {
+              "url": "https://www.roche.com/sitemap-documents.xml",
+              "method": "child sitemap",
+              "status": "Success",
+              "items_retrieved": 8
+            },
+            {
               "url": "https://www.roche.com/sitemap-index.xml",
               "method": "sitemap",
               "status": "Success",
-              "items_retrieved": 1
+              "items_retrieved": 2
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
           "candidate_links": 0,
-          "budget_remaining": 31,
+          "budget_remaining": 30,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -3559,54 +3565,54 @@
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-15T08:41:30.097589+00:00",
+      "timestamp": "2026-12-16T05:03:46.375831+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-15T08:41:34.861481+00:00",
-      "count": 2189
+      "timestamp": "2026-12-16T05:03:50.681706+00:00",
+      "count": 2190
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-15T08:42:13.020108+00:00",
-      "count": 388
+      "timestamp": "2026-12-16T05:04:31.532108+00:00",
+      "count": 391
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:41:09.001008+00:00"
+      "timestamp": "2026-12-16T05:03:20.925667+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:41:35.135091+00:00"
+      "timestamp": "2026-12-16T05:03:50.860162+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:41:26.119619+00:00"
+      "timestamp": "2026-12-16T05:03:42.360615+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:31:02.756772+00:00"
+      "timestamp": "2026-12-15T08:42:13.068778+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-14T02:31:02.756772+00:00"
+      "timestamp": "2026-12-15T08:42:13.068778+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:41:30.097589+00:00"
+      "timestamp": "2026-12-16T05:03:46.375831+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:41:34.861481+00:00"
+      "timestamp": "2026-12-16T05:03:50.681706+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-15T08:42:13.020108+00:00"
+      "timestamp": "2026-12-16T05:04:31.532108+00:00"
     }
   }
 }
