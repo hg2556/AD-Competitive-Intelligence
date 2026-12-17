@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:20:06.580622+00:00",
+  "last_updated": "2026-12-17T17:15:18.061686+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -3776,7 +3776,7 @@
             "date": "2027-05",
             "type": "ESTIMATED"
           },
-          "last_update": "2026-10-27",
+          "last_update": "2026-12-17",
           "source": "https://clinicaltrials.gov/study/NCT06052254"
         }
       ],
@@ -6784,105 +6784,49 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "count": 1743,
-      "timestamp": "2026-12-16T20:18:41.987968+00:00"
+      "count": 1744,
+      "timestamp": "2026-12-17T17:14:02.456104+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 101,
-      "timestamp": "2026-12-16T20:19:15.083864+00:00"
+      "timestamp": "2026-12-17T17:14:35.486615+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "count": 858,
-      "timestamp": "2026-12-16T20:19:06.135836+00:00"
+      "count": 873,
+      "timestamp": "2026-12-17T17:14:24.094845+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 3,
-      "timestamp": "2026-12-16T20:20:06.449619+00:00"
+      "timestamp": "2026-12-17T17:15:17.851198+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 277,
-      "timestamp": "2026-12-16T20:20:04.870171+00:00"
+      "timestamp": "2026-12-17T17:15:15.155610+00:00"
     },
     "latest_changes.json": {
       "status": "available",
-      "count": 6,
+      "count": 1,
       "timestamp": null
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 266,
-      "timestamp": "2026-12-16T20:20:06.506986+00:00"
+      "timestamp": "2026-12-17T17:15:17.939560+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "timestamp": "2026-12-16T20:18:42.067852+00:00"
+      "timestamp": "2026-12-17T17:14:02.581127+00:00"
     }
   },
   "registry_changes": [
     {
-      "nct_id": "NCT01606488",
-      "field": "primary_completion",
-      "old": {
-        "date": "2026-06",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2027-12-31",
-        "type": "ESTIMATED"
-      }
-    },
-    {
-      "nct_id": "NCT06402838",
-      "field": "status",
-      "old": "ACTIVE_NOT_RECRUITING",
-      "new": "COMPLETED"
-    },
-    {
-      "nct_id": "NCT06402838",
-      "field": "primary_completion",
-      "old": {
-        "date": "2026-11-19",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2026-11-17",
-        "type": "ACTUAL"
-      }
-    },
-    {
-      "nct_id": "NCT04838301",
-      "field": "primary_completion",
-      "old": {
-        "date": "2026-11-18",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2026-11-18",
-        "type": "ACTUAL"
-      }
-    },
-    {
-      "nct_id": "NCT04902703",
-      "field": "status",
-      "old": "RECRUITING",
-      "new": "ACTIVE_NOT_RECRUITING"
-    },
-    {
-      "nct_id": "NCT04902703",
-      "field": "primary_completion",
-      "old": {
-        "date": "2026-11-30",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2027-05",
-        "type": "ESTIMATED"
-      }
+      "nct_id": "NCT08000616",
+      "type": "Newly tracked trial"
     }
   ],
   "company_count": 501,

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T20:20:04.870171+00:00",
-  "total_records": 59,
+  "last_updated": "2026-12-17T17:15:15.155610+00:00",
+  "total_records": 63,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -1021,40 +1021,104 @@
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
       "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "1f6f35d5a30f84cf902a",
+      "title": "Molecular mechanisms of osteopontin in Alzheimer's disease: A literature review.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43199414/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 16",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "bd2f98d36de0fcf3d5ac",
+      "title": "Neuroinflammation as a key mechanistic factor in Alzheimer's pathophysiology: insights into microglial heterogeneity, genetic determinants, biomarkers and emerging therapeutic strategies.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43197292/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 16",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "df09996791eed88d18ae",
+      "title": "Neuronal exosomes in Alzheimer's disease: bridging molecular pathology, biomarker development, and therapeutic translation.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43197273/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 16",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "264af366f239b1f00fd2",
+      "title": "Artificial Intelligence-Driven Advances in Alzheimer's and Parkinson's Disease: Integrating Biomarkers, Neuroimaging, and Precision Therapeutics.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43200531/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 10",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-16T20:18:41.987968+00:00"
+      "timestamp": "2026-12-17T17:14:02.456104+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-16T20:19:15.083864+00:00"
+      "timestamp": "2026-12-17T17:14:35.486615+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-16T20:19:06.135836+00:00"
+      "timestamp": "2026-12-17T17:14:24.094845+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:04:31.582528+00:00"
+      "timestamp": "2026-12-16T20:20:04.870171+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-16T05:04:31.582528+00:00"
+      "timestamp": "2026-12-16T20:20:04.870171+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-16T20:19:07.606290+00:00"
+      "timestamp": "2026-12-17T17:14:29.877372+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-16T20:19:14.802965+00:00"
+      "timestamp": "2026-12-17T17:14:35.328023+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-16T20:20:04.837186+00:00"
+      "timestamp": "2026-12-17T17:15:15.099829+00:00"
     }
   }
 }
