@@ -53,6 +53,8 @@ def main():
     from search_order import patch
     h=patch((ROOT/'index.html').read_text())
     src=Path(__file__).with_name('platform.js').read_text()
+    src+='\n'+Path(__file__).with_name('evidence_center.js').read_text()
+    h=h.replace('>Active / reported ongoing</span>','>Active · curated label</span>').replace("'Loaded registry trials','Trial monitor'","'Loaded trials incl. local','Trial monitor'")
     marker='// Restore deep links before loading the live databases.'
     if marker not in h:raise ValueError('Check current index navigation before upgrading')
     h=re.sub(r'/\* AD-UPGRADE-START \*/.*?/\* AD-UPGRADE-END \*/\n?', '',h,flags=re.S)
@@ -66,6 +68,8 @@ def main():
     for reason,company,text in audit['issues']:
         if reason=='Potential missing trial link':
             candidate,nct=text.rsplit(' ',1);hints[(norm(company),candidate)].add(nct)
+    plus=json.loads((DATA/'evidence_center.json').read_text())
+    by_program={x['program']:x for x in plus['science']}
     coverage=read('source_coverage.json',required=True)
     profiles={norm(r['company']):r for r in coverage if r.get('collector_entry')}
     queue=[]
@@ -79,6 +83,11 @@ def main():
         pending=r.get('reconciliation_flags',[])
         state='Conflict' if pending else 'Trial link' if links else 'Baseline' if old else 'Evidence lead' if led else 'Recorded'
         queue.append(dict(id=r['id'],name=r['candidate'],company=p['Developer / company'],state=state,baseline=old,stage=p['Latest documented stage'],status=p['Program status'],asof=p['Stage/status source date'],url=p['Stage evidence URL'],flags=pending,links=links,leads=led,trials=r['registry_evidence'],monitor=[profiles[x]['news_status'] for x in names if x in profiles]))
+    for item in queue:
+        x=by_program[item['id']]
+        item['links']=[r['trial'] for r in plus['links'] if r['program']==item['id']]
+        item['trials']=[dict(plus['studies'][n],last_update=plus['studies'][n]['posted']) for n in re.findall(r'NCT[0-9]{8}',x['trials'])]
+        if item['links'] and item['state']!='Conflict':item['state']='Trial link'
     queue.sort(key=lambda r:(['Conflict','Trial link','Baseline','Evidence lead','Recorded'].index(r['state']),r['name']))
     issuers=[]
     for r in read('company_financials.json'):
