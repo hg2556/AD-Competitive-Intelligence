@@ -51,7 +51,9 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Apply approved scientific updates
-        run: python scripts/apply_verified_updates.py --apply
+        run: |
+          python scripts/apply_verified_updates.py --apply
+          python scripts/review_center.py apply
 
       - name: Update clinical trials
         run: python scripts/update_clinical_trials.py
@@ -169,6 +171,7 @@ jobs:
           python scripts/master_sources.py
           python scripts/build_platform.py
           python scripts/master_build.py
+          python scripts/review_center.py build
           python scripts/master_check.py --built
           node --check scripts/platform.js
           node --check scripts/evidence_center.js

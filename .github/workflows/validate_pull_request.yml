@@ -20,7 +20,10 @@ jobs:
         run: |
           python scripts/master_check.py
           python -m unittest discover -s tests -v
+          python scripts/apply_verified_updates.py --apply
+          python scripts/review_center.py apply
           python scripts/build_platform.py
           python scripts/master_build.py
+          python scripts/review_center.py build
           python scripts/master_check.py --built
           python scripts/check_release.py
