@@ -43,7 +43,7 @@ def links(raw,base):
         if url and 'comment' not in url.lower():add('rss',url)
     for url,label in page.links:
         if not url:continue
-        for key,pattern in [('pipeline_url',r'(?:our |product |clinical |research |development |r&d )?pipeline'),('source_page',r'(?:press releases?|news(?:room| and events| & events| releases)?|media center)'),('investor',r'investors?(?: relations)?')]:
+        for key,pattern in [('pipeline_url',r'(?:our |product |clinical |research |development |r&d )?pipeline'),('source_page',r'(?:press releases?|news(?:room| and events| & events| releases)?|media center|新闻中心|新闻资讯|公司动态|新闻动态|뉴스|보도자료|공지사항|nyheter)'),('investor',r'investors?(?: relations)?')]:
             if re.fullmatch(pattern,label.strip(),re.I):add(key,url)
     return [dict(field=k,url=u,same_host=host(u)==host(base)) for k,u in found[:20]]
 def inspect(site):
@@ -59,10 +59,22 @@ def inspect(site):
     except Exception as e:return {'status':'unavailable','error':str(e)[:140],'checked_at':now(),'links':[]}
 def lookup(name):
     def api(**kw):
-        time.sleep(1)
-        obj=json.loads(get('https://www.wikidata.org/w/api.php?'+urlencode(dict(format='json',maxlag=5,**kw)))[0])
-        if 'error' in obj:raise ValueError(obj['error']['code'])
-        return obj
+        url='https://www.wikidata.org/w/api.php?'+urlencode(dict(format='json',maxlag=5,**kw))
+        for attempt in range(3):
+            time.sleep(1 if not attempt else 5*2**(attempt-1))
+            try:
+                obj=json.loads(get(url)[0])
+                if 'error' not in obj:return obj
+                code=obj['error'].get('code','api error')
+                if code!='maxlag' or attempt==2:raise ValueError(code)
+            except urllib.error.HTTPError as e:
+                if e.code not in (429,500,502,503,504) or attempt==2:raise
+                delay=e.headers.get('Retry-After','')
+                if delay.isdigit():
+                    if int(delay)>60:raise
+                    time.sleep(int(delay))
+            except (urllib.error.URLError,TimeoutError):
+                if attempt==2:raise
     result={'attempted_at':now(),'suggestions':[]}
     try:
         matches=api(action='wbsearchentities',search=name,language='en',limit=3)['search']
@@ -75,6 +87,16 @@ def lookup(name):
                     if isinstance(url,str) and host(url):result['suggestions'].append(dict(label=m.get('label'),url=url,evidence='https://www.wikidata.org/wiki/'+m['id']))
         result['status']='review' if result['suggestions'] else 'no match'
     except Exception as e:result.update(status='unavailable',error=str(e)[:120])
+    if not result['suggestions']:
+        # Independent reference search. Only queue article evidence for identity review.
+        try:
+            time.sleep(1)
+            url='https://en.wikipedia.org/w/rest.php/v1/search/page?'+urlencode({'q':name+' pharmaceutical','limit':3})
+            pages=json.loads(get(url)[0])['pages']
+            from urllib.parse import quote
+            result['reference_leads']=[dict(title=r['title'],evidence='https://en.wikipedia.org/wiki/'+quote(r['key'],safe='')) for r in pages if r.get('key') and r.get('title')]
+            result['fallback_status']='review' if result['reference_leads'] else 'no match'
+        except Exception as e:result.update(fallback_status='unavailable',fallback_error=str(e)[:100])
     return result
 def prepare(offline):
     start=now();cfg=read('config/source_discovery.json');raw=read('config/company_sources.json')
@@ -101,7 +123,8 @@ def prepare(offline):
         row=companies.setdefault(n,dict(company=n,canonical_company=n,keywords=['Alzheimer','amyloid','tau']))
         for obj in (overrides.get(n,{}),cfg['sources'].get(n,{}),rev.get('sources',{}) if rev.get('decision')=='approved' else {}):
             for f in ('rss','pipeline_url','source_page','news_sources'):
-                if f in obj:row[f]=obj[f]
+                if f in obj:
+                    row[f]=list(dict.fromkeys(obj[f]+row.get(f,[]))) if f=='news_sources' else obj[f]
         site=(rev.get('homepage') if rev.get('decision')=='approved' else None) or cfg['homepages'].get(n)
         if not site:
             url=row.get('pipeline_url') or row.get('source_page') or row.get('rss')
@@ -126,10 +149,12 @@ def prepare(offline):
             if f in ('pipeline_url','rss','source_page') and not row.get(f):row[f]=u
             elif f in ('source_page','investor') and u!=row.get('source_page'):more.append(u)
         if site in cfg['homepages'].values() or n in reviews:more.append(site)
+        if not row.get('source_page') and more:row['source_page']=more[0]
+        more=[u for u in more if u!=row.get('source_page')]
         row['news_sources']=list(dict.fromkeys(more))
     active={names[x['company']] for x in universe if x.get('ongoing_trial_count')}
     unknown=(set(names.values())|set(companies))-set(sites)-set(reviews)
-    todo=sorted(unknown,key=lambda n:(previous.get(n,{}).get('attempted_at',''),n not in companies,n not in active,n))
+    todo=sorted(unknown,key=lambda n:(n not in companies,previous.get(n,{}).get('attempted_at',''),n not in active,n))
     if not offline:
         for n in todo[:min(30,max(0,int(cfg['website_lookups_per_run'])))]:
             res=lookup(n)
@@ -169,9 +194,18 @@ def report(offline):
     queue.sort(key=lambda r:(not r['collector_entry'],not r['ongoing_trials'],-r['news_failures'],r['company']))
     metrics=dict(organizations=len(rows),collector_entries=len(cfg),news_retrieved=sum(r['news_status']=='retrieved' for r in rows),pipeline_checked=sum(r['pipeline_status']=='checked' for r in rows),review_rows=len(queue))
     if len(rows)<len(cfg) or not rows:raise ValueError('Incomplete coverage report')
-    save('source_coverage.json',dict(last_updated=now(),metrics=metrics,records=rows,registry_snapshot=uni.get('last_updated'),offline=offline))
     save('source_review_queue.json',dict(last_updated=now(),records=queue))
+    from collections import Counter
+    metrics['configured_news']=sum(r['collector_entry'] and r['news_status']!='unconfigured' for r in rows)
+    metrics['target_percent']=90
+    metrics['configured_percent']=round(100*metrics['configured_news']/len(cfg),1)
+    metrics['news_percent']=round(100*metrics['news_retrieved']/len(cfg),1)
+    metrics['target_count']=(90*len(cfg)+99)//100
+    metrics['additional_successes_needed']=max(0,metrics['target_count']-metrics['news_retrieved'])
+    metrics['lookup_history']=dict(Counter(x['status'] for x in src['website_candidates'].values()))
+    metrics['fallback_history']=dict(Counter(x.get('fallback_status','not run') for x in src['website_candidates'].values()))
     print(metrics)
+    save('source_coverage.json',dict(last_updated=now(),metrics=metrics,records=rows,registry_snapshot=uni.get('last_updated'),offline=offline))
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write('### Company source coverage\n'+'\n'.join(f'- {k.replace("_"," ")}: {v}' for k,v in metrics.items())+'\n')
 if __name__=='__main__':

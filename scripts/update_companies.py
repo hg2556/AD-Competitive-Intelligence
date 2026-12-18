@@ -72,7 +72,7 @@ def feed_items(raw):
         links=i.findall('link'); link=next((x.get('href') or x.text for x in links if x.get('rel','alternate')=='alternate'), '')
         yield clean(i.findtext('title')),clean(i.findtext('description') or i.findtext('summary') or i.findtext('content')),link or '',i.findtext('pubDate') or i.findtext('published') or ''
 
-NEWS=re.compile(r'news[-_ /]?release|press[-_ /]?release|/news/|/media/|/announcement|/20\d\d[-/]|/newsroom/',re.I)
+NEWS=re.compile(r'news[-_ /]?release|press[-_ /]?release|/news/|/media/|/announcement|/20\d\d[-/]|/newsroom/|/news_details/|/newsdtail/|/nyheter/|/news\.php\?.*(?:idx|no|id)=',re.I)
 INDEX=re.compile(r'/(?:news|newsroom|media|press[-_ ]?releases|news[-_ ]?releases|news-events|investors|ir)(?:/|$)',re.I)
 GENERIC={'alzheimer','alzheimer’s','alzheimer\'s','amyloid','tau','neurodegeneration','ad','mci'}
 def folded(x):return unicodedata.normalize('NFKC',str(x)).replace('’',"'").casefold()
@@ -143,7 +143,7 @@ def collect(c):
             if not href or not host_ok(u) or u==norm(base):continue
             if (INDEX.search(path) or re.fullmatch(r'(?:press releases?|newsroom|news|investors?)',title,re.I)) and (len(title)<26 or re.fullmatch(r'.*/(?:news|newsroom|press[-_]releases|news[-_]releases|news-events|media)/?',path,re.I)):
                 if u not in indexes and u not in done_indexes:indexes.append(u)
-            elif NEWS.search(path) and (len(title)>20 or len(path.split('/')[-1])>30):queue(u,title);n+=1
+            elif (NEWS.search(path) or (re.search(r"news|press|media|investor",base,re.I) and len(title)>32 and len(path)>22 and not INDEX.fullmatch(path))) and (len(title)>20 or len(path.split('/')[-1])>30):queue(u,title);n+=1
         return n
     def sitemap(raw,base,depth=0):
         if raw.startswith(b'\x1f\x8b'):
@@ -167,7 +167,7 @@ def collect(c):
     indexes.extend([u for u in [c.get('source_page'),*c.get('news_sources',[])] if u])
     # A verified pipeline page can reveal a linked official news index; it is not a news article.
     if not indexes and c.get('pipeline_url'):indexes.append(c['pipeline_url'])
-    while indexes and len(done_indexes)<3:
+    while indexes and len(done_indexes)<5:
         u=indexes.pop(0)
         if u in done_indexes:continue
         done_indexes.add(u);attempt(u,'HTML index',index)
@@ -193,6 +193,7 @@ def collect(c):
                 m=re.search(r'\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.? \d{1,2}, \d{4}\b',body[:700],re.I)
                 if m:d=m.group().replace('.','')
             if not t or (not j and not d and not p.meta.get('article:published_time')):raise ValueError('Article identity/date not established')
+            if not NEWS.search(urlsplit(final).path) and not j and not p.meta.get('article:published_time') and not re.search(r'press release|news release|globe newswire|business wire|pr newswire|globenewswire',body[:2000],re.I):raise ValueError('No article evidence')
             add(t,desc,final,d,'official HTML',body,'article publication metadata or visible dateline');return 1
         attempt(u,'article',article)
     status['items_retrieved']=sum(a.get('items_retrieved',0) for a in status['attempts'] if a['method'] in ('configured feed','discovered feed','article'))
