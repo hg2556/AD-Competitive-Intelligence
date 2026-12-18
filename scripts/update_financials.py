@@ -1,5 +1,6 @@
 """Period-aligned SEC financial intelligence; compatible with existing website."""
 from ad_common import *
+from issuer_evidence import current_reports,international
 from datetime import date
 import math
 
@@ -202,10 +203,20 @@ def collect(p,get,old):
         if int(sub['cik'])!=int(i) or p['ticker'] not in sub.get('tickers',[]):
             raise ValueError('SEC submissions identity mismatch')
         row['filings']=links(sub,i)
+        row['current_reports']=current_reports(sub,TODAY)
         periodic=reports(sub)
         row['source_status']='retrieved'
         if not periodic or (row['filings'] and row['filings'][0]['form'].startswith(('20-F','40-F')) and row['filings'][0]['end']>=periodic[0]['end']):
             row['review_status']='Filing links only' if row['filings'] else 'No supported periodic reports'
+            if any(x['form'].startswith(('20-F','40-F')) for x in row['filings']):
+                try:
+                    foreign=get(url)
+                    if int(foreign['cik'])!=int(i):raise ValueError('SEC facts identity mismatch')
+                    row['international']=international(foreign,row['filings'])
+                    if row['international']:row['review_status']='International annual figures, separate from current 10-Q/10-K'
+                except Exception as error:
+                    row['ifrs_error']=str(error)[:150]
+                    print('::warning::International facts unavailable for '+p['ticker'])
         else:
             data=get(url)
             if int(data['cik'])!=int(i):raise ValueError('SEC facts identity mismatch')

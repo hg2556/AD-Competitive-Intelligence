@@ -69,18 +69,25 @@ def build():
                 for f in r.get('filings',[]):add(n,'Filings',f)
                 if not r.get('reported_facts'):issues.append(['No current comparable figures',n,r.get('review_status')])
             add(n,kind,r)
+    plus=json.loads((DATA/'evidence_center.json').read_text())
+    for r in plus['annual']:add(r['company'],'International annual',r)
+    for r in plus['reports']:add(r['company'],'Filings',r)
+    for r in plus['filings']:
+        if r.get('match'):add(r['company'],'SEC signals',r)
+    for r in plus['deals']:
+        if r['completion']:
+            for n in (r['seller'],r['buyer']):add(n,'Ownership history',r)
+    candidates=defaultdict(list)
+    for r in plus['links']:
+        candidates[r['program']].append(r)
+        issues.append(['Potential missing trial link',r['company'],r['asset']+' '+r['trial']])
     flags=[x for x in load('unified_intelligence','cases') if x.get('flags')]
     for key,p in profiles.items():
         g=p['items']
         for t in g.get('Pipeline',[]):
-            asset=t.get('Candidate / asset','')
-            if re.fullmatch(r'[A-Za-z]{2,8}[- ]?\d{3,8}',asset):
-                for trial in g.get('Trials',[]):
-                    ident=trial['nct_id']
-                    text=trial.get('title','')+' '+' '.join(trial.get('interventions') or [])
-                    if ident not in str(t.get('NCT IDs')) and re.search(r'(?<!\w)'+re.escape(asset)+r'(?!\w)',text,re.I):
-                        issues.append(['Potential missing trial link',p['name'],asset+' '+ident])
-                        g['Review'].append(dict(candidate=asset,nct_id=ident,source=trial.get('source'),review_status='Candidate link only. Verify before editing the curated program.'))
+            for link in candidates[t['Program ID']]:g['Trial candidates'].append(link)
+            for n in re.findall(r'NCT[0-9]{8}',str(t.get('NCT IDs'))):
+                if n in plus['studies']:g['Registry checks'].append(plus['studies'][n])
             for flag in flags:
                 if flag['program_id']==t['Program ID']:
                     flag=dict(flag)

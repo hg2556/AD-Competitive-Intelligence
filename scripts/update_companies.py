@@ -21,26 +21,39 @@ def allowed(u,base):
     a,b=urlsplit(u),urlsplit(base)
     return a.scheme in ('http','https') and a.hostname and b.hostname and a.hostname.removeprefix('www.')==b.hostname.removeprefix('www.') and not a.username and not a.password
 
-def fetch(u):
+def once(u):
     with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':UA}),timeout=15) as r:
         data=r.read(LIMIT+1)
         if len(data)>LIMIT: raise ValueError('Response exceeds size limit')
         return data,r.geturl()
 
+def fetch(u):
+    for attempt in range(2):
+        try:return once(u)
+        except urllib.error.HTTPError as exc:
+            if attempt or exc.code not in (408,429,500,502,503,504):raise
+            delay=exc.headers.get('Retry-After','2') if exc.headers else '2'
+            if not delay.isdigit() or int(delay)>8:raise
+            time.sleep(max(2,int(delay)))
+        except (TimeoutError,urllib.error.URLError):
+            if attempt:raise
+            time.sleep(2)
+
 def date(s):
+    if not isinstance(s,str):return ""
     if not s:return ''
     try:return datetime.fromisoformat(s.replace('Z','+00:00')).date().isoformat()
     except ValueError:pass
     try:return parsedate_to_datetime(s).date().isoformat()
     except (ValueError,TypeError,OverflowError):pass
-    for fmt in ('%B %d, %Y','%b %d, %Y','%Y-%m-%d'):
+    for fmt in ('%B %d, %Y','%b %d, %Y','%Y-%m-%d','%d %B %Y','%d %b %Y','%Y.%m.%d','%Y/%m/%d'):
         try:return datetime.strptime(s.strip(),fmt).date().isoformat()
         except ValueError:pass
     return ''
 
 class Page(HTMLParser):
     def __init__(self,raw):
-        super().__init__(convert_charrefs=True); self.links=[]; self.feeds=[]; self.meta={}; self.text=[]; self.anchor=None; self.hidden=0; self.heading=False; self.head=[]; self.times=[]; self.structured=[]; self.in_json=False; self.json_parts=[]; self.feed(raw.decode('utf-8','replace'))
+        super().__init__(convert_charrefs=True); self.published=[];self.links=[]; self.feeds=[]; self.meta={}; self.text=[]; self.anchor=None; self.hidden=0; self.heading=False; self.head=[]; self.times=[]; self.structured=[]; self.in_json=False; self.json_parts=[]; self.feed(raw.decode('utf-8','replace'))
     def handle_starttag(self,t,attrs):
         a=dict(attrs)
         if t in ('script','style','noscript','nav','footer','header'):self.hidden+=1
@@ -48,7 +61,11 @@ class Page(HTMLParser):
         if t=='a':self.anchor=[a.get('href',''),[]]
         if t=='link' and a.get('type','') in ('application/rss+xml','application/atom+xml'):self.feeds.append(a.get('href',''))
         if t=='meta':self.meta[a.get('property',a.get('name',a.get('itemprop','')))]=a.get('content','')
-        if t=='time' and a.get('datetime'):self.times.append(a['datetime'])
+        if t=='time' and a.get('datetime'):
+            self.times.append(a['datetime'])
+            flags=(str(a.get('class',''))+' '+str(a.get('itemprop',''))).lower()
+            if re.search('published|datepublished|pubdate',flags) and not re.search('updated|modified',flags):
+                self.published.append(a['datetime'])
         if t=='h1':self.heading=True
     def handle_endtag(self,t):
         if t in ('script','style','noscript','nav','footer','header'):self.hidden=max(0,self.hidden-1)
@@ -86,6 +103,21 @@ def json_articles(obj):
         if any(x in ('NewsArticle','Article','PressRelease','BlogPosting') for x in types):yield obj
         for k in ('@graph','mainEntity','mainEntityOfPage'):
             if k in obj:yield from json_articles(obj[k])
+def published(page,body,url):
+    meta={str(k).lower():v for k,v in page.meta.items()}
+    for key in ('article:published_time','datepublished','og:published_time','publishdate','publication_date','citation_publication_date','dc.date.issued','parsely-pub-date'):
+        if date(meta.get(key)):return date(meta[key])
+    if len(set(page.published))==1 and date(page.published[0]):return date(page.published[0])
+    if not NEWS.search(urlsplit(url).path):return ''
+    # Prefer a dateline, not a generic year, modified date, or a scheduled event.
+    for part in page.text[:55]:
+        t=clean(part)
+        if not t or re.search(r'modified|updated|webcast|scheduled|copyright',t,re.I):continue
+        if date(t) and len(t)<29:return date(t)
+        m=re.match(r'^(?:Published[ :]+)?(20[0-9]{2})[年./-]([01]?[0-9])[月./-]([0-3]?[0-9])日?(?:$| [|–—])',t)
+        if m:return date('%04d-%02d-%02d'%tuple(map(int,m.groups())))
+    return ''
+
 def collect(c):
     name=c['company']; canonical=c.get('canonical_company') or name
     status={'company':name,'source':c.get('source_page') or c.get('rss') or c.get('pipeline_url') or next(iter(c.get('news_sources',[])),None),'attempts':[]}; records=[]; seen=set(); robots={}; cache={}; candidates={}; indexes=[]; done_indexes=set(); budget=36; start=time.monotonic()
@@ -94,20 +126,22 @@ def collect(c):
     # Only configured organization hosts and their sibling subdomains discovered by explicit links.
     # No third-party news search or arbitrary external links.
     def host_ok(u):return any(allowed(u,r) for r in roots)
+    blocked=set()
     def get(u):
         nonlocal budget
         if u in cache:return cache[u]
         if budget<=0 or time.monotonic()-start>110:raise ValueError('Company retrieval budget reached')
         if not host_ok(u) or not u.startswith('https://'):raise ValueError('Outside configured source hosts')
         p=urlsplit(u); origin=f'{p.scheme}://{p.netloc}'
+        if origin in blocked:raise ValueError('Origin paused after robots access failure')
         if origin not in robots:
             rp=urllib.robotparser.RobotFileParser(); rp.set_url(origin+'/robots.txt')
             try:
                 raw,final=fetch(origin+'/robots.txt'); rp.parse(raw.decode('utf-8','replace').splitlines())
             except urllib.error.HTTPError as e:
                 if e.code==404:rp.allow_all=True
-                else:raise
-            except Exception:raise ValueError('robots.txt unavailable')
+                else:blocked.add(origin);raise
+            except Exception:blocked.add(origin);raise ValueError('robots.txt unavailable')
             robots[origin]=rp
         if not robots[origin].can_fetch(UA,u):raise ValueError('robots.txt disallows retrieval')
         budget-=1; raw,final=fetch(u)
@@ -135,6 +169,11 @@ def collect(c):
         if host_ok(u) and u.startswith('https://') and not re.search(r'\.(pdf|jpg|png|zip|docx|mp4)(?:$|\?)',u,re.I):candidates.setdefault(norm(u),(title,hint))
     def index(raw,base):
         page=Page(raw); n=0
+        for obj in page.structured:
+            for article in json_articles(obj):
+                link=article.get('url')
+                if isinstance(link,str) and article.get('headline') and link!=base:
+                    queue(urljoin(base,link),article['headline'],article.get('datePublished',''))
         for f in page.feeds[:2]:
             u=urljoin(base,f)
             if f and host_ok(u):attempt(u,'discovered feed',parsefeed)
@@ -166,7 +205,7 @@ def collect(c):
     if c.get('rss'):attempt(c['rss'],'configured feed',parsefeed)
     indexes.extend([u for u in [c.get('source_page'),*c.get('news_sources',[])] if u])
     # A verified pipeline page can reveal a linked official news index; it is not a news article.
-    if not indexes and c.get('pipeline_url'):indexes.append(c['pipeline_url'])
+    if c.get('pipeline_url') and len(indexes)<3:indexes.append(c['pipeline_url'])
     while indexes and len(done_indexes)<5:
         u=indexes.pop(0)
         if u in done_indexes:continue
@@ -189,16 +228,23 @@ def collect(c):
             # Do not use modified dates or generic time tags from other page elements.
             desc=j.get('description') or p.meta.get('og:description') or p.meta.get('description') or ''
             body=clean(j.get('articleBody') or ' '.join(p.text))[:15000]
+            if not date(d):d=published(p,body,final)
             if not d:
                 m=re.search(r'\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.? \d{1,2}, \d{4}\b',body[:700],re.I)
                 if m:d=m.group().replace('.','')
-            if not t or (not j and not d and not p.meta.get('article:published_time')):raise ValueError('Article identity/date not established')
+            if not t or (not j and not date(d)):raise ValueError('Article identity/date not established')
             if not NEWS.search(urlsplit(final).path) and not j and not p.meta.get('article:published_time') and not re.search(r'press release|news release|globe newswire|business wire|pr newswire|globenewswire',body[:2000],re.I):raise ValueError('No article evidence')
             add(t,desc,final,d,'official HTML',body,'article publication metadata or visible dateline');return 1
         attempt(u,'article',article)
     status['items_retrieved']=sum(a.get('items_retrieved',0) for a in status['attempts'] if a['method'] in ('configured feed','discovered feed','article'))
     status['relevant_items']=len(records);status['candidate_links']=len(candidates);status['budget_remaining']=budget
     status['status']='Success' if status['items_retrieved']>0 else ('Manual review required' if not status['attempts'] else ('Empty feed' if any(a['status']=='Success' and 'feed' in a['method'] for a in status['attempts']) else 'No article/feed retrieval confirmed'))
+    status['error_counts']={}
+    for a in status['attempts']:
+        if not a.get('error'):continue
+        error=a['error'].split(':')[0]
+        status['error_counts'][error]=status['error_counts'].get(error,0)+1
+    status['successful_indexes']=[a['url'] for a in status['attempts'] if a['method']=='HTML index' and a.get('items_retrieved',0)>0]
     return status,records
 
 def enrich(sources):
@@ -227,8 +273,19 @@ def main():
             for k,v in overrides.get(c.get('canonical_company') or c['company'],{}).items():
                 if k in ('source_page','rss','news_sources','source_page_verification','rss_verification'):c[k]=v
     sources=enrich(sources); old=json.loads(PATH.read_text()) if PATH.exists() else {}; prev={r['id']:r for r in old.get('articles',[])}; existing={(r.get('company'),norm(r.get('source',''))) for r in prev.values()}; aliases={c['company']:c.get('canonical_company') or c['company'] for c in sources}; existing={(aliases.get(n,n),u) for n,u in existing}; statuses=[]; count=0
+    backups=json.loads(Path('config/news_backups.json').read_text())
+    previous={x['company']:x for x in old.get('source_status',[])}
+    for c in sources:
+        extra=backups.get(c['company'],[])
+        roots=[x for x in [c.get('source_page'),c.get('rss'),c.get('pipeline_url'),*extra,*c.get('news_sources',[])] if x]
+        good=[u for u in previous.get(c['company'],{}).get('successful_indexes',[]) if any(allowed(u,r) for r in roots)]
+        c['news_sources']=list(dict.fromkeys(extra+good+c.get('news_sources',[])))
     with ThreadPoolExecutor(max_workers=6) as pool:
         for st,rows in pool.map(collect,sources):
+            prior=previous.get(st['company'],{})
+            st['last_success_at']=NOW if st['items_retrieved'] else prior.get('last_success_at') or (old.get('last_checked') if prior.get('items_retrieved') else None)
+            st['consecutive_misses']=0 if st['items_retrieved'] else 1+prior.get('consecutive_misses',0)
+            if not st['successful_indexes']:st['successful_indexes']=prior.get('successful_indexes',[])
             statuses.append(st)
             for r in rows:
                 key=(r['company'],r['source'])
