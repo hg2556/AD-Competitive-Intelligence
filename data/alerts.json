@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T04:19:53.566536+00:00",
-  "total_records": 294,
+  "last_updated": "2026-12-18T04:31:56.767031+00:00",
+  "total_records": 295,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -8395,7 +8395,7 @@
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development. ",
+      "screening_excerpt": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development. VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development.",
       "attribution_status": "Unified candidate attribution; verify source",
       "supporting_sources": [
         {
@@ -8513,7 +8513,7 @@
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective. ",
+      "screening_excerpt": "Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective. Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective.",
       "attribution_status": "Unified candidate attribution; verify source",
       "priority": "Review promptly; not confirmed"
     },
@@ -8659,6 +8659,28 @@
       "method": "Unified cross-source screening; not a verified outcome",
       "unified_event_ids": [
         "019de11ea4de3bf9065a31c5"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "36df97b8f56bf19647e4",
+      "title": "Lexeo Therapeutics — pipeline-page signal",
+      "source": "https://www.lexeotx.com/pipeline/",
+      "source_type": "Company pipeline page",
+      "company": "Lexeo Therapeutics",
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0137"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "833c81512599ff5170311de3"
       ],
       "related_primary_source": null,
       "priority": "Review promptly; not confirmed"

@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T04:17:29.816178+00:00",
+  "last_checked": "2026-12-18T04:30:45.033315+00:00",
   "total_articles": 171,
   "new_articles": 0,
   "source_status": [
@@ -980,7 +980,7 @@
           "url": "https://cogrx.com/sitemap_index.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 504: Gateway Timeout"
+          "error": "HTTP Error 404: Not Found"
         },
         {
           "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-alignment-with-fda-on-pivotal-phase-3-trial-of-zervimesine-ct1812-in-dementia-with-lewy-bodies",
@@ -1161,147 +1161,27 @@
         {
           "url": "https://www.eisai.com/ir/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 15
-        },
-        {
-          "url": "https://www.eisai.com/news/index.html",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 146
-        },
-        {
-          "url": "https://www.eisai.com/ir/index.html",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 15
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.eisai.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://us.eisai.com/sitemap.xml",
           "method": "sitemap",
           "status": "Success",
           "items_retrieved": 30
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202668.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202665.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202664.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202663.html",
-          "method": "article",
-          "status": "Collection failed",
-          "error": "Article identity/date not established"
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202662.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202660.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202652.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202649.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202648.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202647.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202646.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202641.html",
-          "method": "article",
-          "status": "Collection failed",
-          "error": "Article identity/date not established"
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202640.html",
-          "method": "article",
-          "status": "Collection failed",
-          "error": "Article identity/date not established"
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202639.html",
-          "method": "article",
-          "status": "Collection failed",
-          "error": "Article identity/date not established"
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202638.html",
-          "method": "article",
-          "status": "Collection failed",
-          "error": "Article identity/date not established"
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202635.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202625.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.eisai.com/news/2026/news202616.html",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 13,
-      "relevant_items": 13,
-      "candidate_links": 151,
-      "budget_remaining": 13,
-      "status": "Success"
+      "items_retrieved": 0,
+      "relevant_items": 0,
+      "candidate_links": 0,
+      "budget_remaining": 35,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "Eli Lilly",
@@ -1611,20 +1491,38 @@
         {
           "url": "https://www.lexeotx.com/pipeline/",
           "method": "HTML index",
-          "status": "Collection failed",
-          "error": "robots.txt unavailable"
+          "status": "Success",
+          "items_retrieved": 0
         },
         {
-          "url": "https://www.lexeotx.com/sitemap.xml",
+          "url": "https://www.lexeotx.com/post-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
+          "url": "https://www.lexeotx.com/page-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
+          "url": "https://www.lexeotx.com/programs-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
+          "url": "https://www.lexeotx.com/sitemap_index.xml",
           "method": "sitemap",
-          "status": "Collection failed",
-          "error": "robots.txt unavailable"
+          "status": "Success",
+          "items_retrieved": 4
         }
       ],
       "items_retrieved": 0,
       "relevant_items": 0,
       "candidate_links": 0,
-      "budget_remaining": 36,
+      "budget_remaining": 31,
       "status": "No article/feed retrieval confirmed"
     },
     {
@@ -2699,23 +2597,53 @@
       "source": "https://www.therinibio.com/news/",
       "attempts": [
         {
+          "url": "https://www.therinibio.com/feed/",
+          "method": "discovered feed",
+          "status": "Success",
+          "items_retrieved": 10
+        },
+        {
+          "url": "https://www.therinibio.com/comments/feed/",
+          "method": "discovered feed",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
           "url": "https://www.therinibio.com/news/",
           "method": "HTML index",
-          "status": "Collection failed",
-          "error": "robots.txt unavailable"
+          "status": "Success",
+          "items_retrieved": 2
+        },
+        {
+          "url": "https://www.therinibio.com/post-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
+          "url": "https://www.therinibio.com/page-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
+          "url": "https://www.therinibio.com/category-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
         },
         {
           "url": "https://www.therinibio.com/sitemap.xml",
           "method": "sitemap",
-          "status": "Collection failed",
-          "error": "robots.txt unavailable"
+          "status": "Success",
+          "items_retrieved": 3
         }
       ],
-      "items_retrieved": 0,
-      "relevant_items": 0,
+      "items_retrieved": 10,
+      "relevant_items": 6,
       "candidate_links": 0,
-      "budget_remaining": 36,
-      "status": "No article/feed retrieval confirmed"
+      "budget_remaining": 29,
+      "status": "Success"
     },
     {
       "company": "uniQure",
@@ -7059,7 +6987,8 @@
       "review_status": "Pending review",
       "matched_keywords": [],
       "collection_method": "Unified source backfill",
-      "date_status": "reported publication date"
+      "date_status": "reported publication date",
+      "unified_backfill_summary": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development."
     },
     {
       "publisher": "STAT",
@@ -7093,7 +7022,8 @@
       "review_status": "Pending review — secondary news",
       "matched_keywords": [],
       "collection_method": "Unified source backfill",
-      "date_status": "reported publication date"
+      "date_status": "reported publication date",
+      "unified_backfill_summary": "Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective."
     }
   ],
   "coverage": {
@@ -7102,12 +7032,12 @@
     "sources_without_configuration": 94,
     "sources_without_confirmed_retrieval": 19
   },
-  "unified_added": 3,
+  "unified_added": 0,
   "unified_feed_health": [
     {
       "publisher": "STAT",
       "source": "https://www.statnews.com/category/biotech/feed",
-      "attempted_at": "2026-12-18T04:19:52.460002+00:00",
+      "attempted_at": "2026-12-18T04:31:55.558465+00:00",
       "status": "available",
       "items": 20,
       "relevant": 0
@@ -7115,7 +7045,7 @@
     {
       "publisher": "Fierce Biotech",
       "source": "https://www.fiercebiotech.com/rss/biotech/xml",
-      "attempted_at": "2026-12-18T04:19:52.460002+00:00",
+      "attempted_at": "2026-12-18T04:31:55.558465+00:00",
       "status": "unavailable",
       "error": "HTTP Error 403: Forbidden"
     }
