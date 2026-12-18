@@ -11,7 +11,7 @@ on:
       - 'index.html'
       - 'scripts/**'
       - '.github/workflows/**'
-      - 'config/pipeline_reviews.json'
+      - 'config/**'
 
 permissions:
   contents: write
@@ -69,6 +69,12 @@ jobs:
         continue-on-error: true
         run: python scripts/update_companies.py
       
+      - name: Monitor configured company pipelines
+        run: python scripts/update_company_pipelines.py
+
+      - name: Build unified cross-source intelligence
+        run: python scripts/build_unified_intelligence.py
+
       - name: Classify intelligence events
         continue-on-error: true
         run: python scripts/classify_intelligence.py
@@ -91,9 +97,6 @@ jobs:
         
       - name: Normalize AD entities
         run: python scripts/normalize_entities.py
-
-      - name: Monitor configured company pipelines
-        run: python scripts/update_company_pipelines.py
 
       - name: Build pipeline verification queue
         run: python scripts/revalidate_pipeline.py
