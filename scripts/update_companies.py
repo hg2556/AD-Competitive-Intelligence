@@ -88,7 +88,7 @@ def json_articles(obj):
             if k in obj:yield from json_articles(obj[k])
 def collect(c):
     name=c['company']; canonical=c.get('canonical_company') or name
-    status={'company':name,'source':c.get('source_page') or c.get('rss') or c.get('pipeline_url'),'attempts':[]}; records=[]; seen=set(); robots={}; cache={}; candidates={}; indexes=[]; done_indexes=set(); budget=36; start=time.monotonic()
+    status={'company':name,'source':c.get('source_page') or c.get('rss') or c.get('pipeline_url') or next(iter(c.get('news_sources',[])),None),'attempts':[]}; records=[]; seen=set(); robots={}; cache={}; candidates={}; indexes=[]; done_indexes=set(); budget=36; start=time.monotonic()
     keywords=list(dict.fromkeys(c.get('keywords',[])+['Alzheimer','Alzheimer’s','Alzheimer disease','amyloid','tau']+c.get('candidate_keywords',[])))
     roots=[u for u in [c.get('source_page'),c.get('rss'),c.get('pipeline_url'),*c.get('news_sources',[])] if isinstance(u,str) and u.startswith('https://')]
     # Only configured organization hosts and their sibling subdomains discovered by explicit links.
@@ -141,7 +141,7 @@ def collect(c):
         for href,title in page.links:
             u=norm(urljoin(base,href)); path=urlsplit(u).path
             if not href or not host_ok(u) or u==norm(base):continue
-            if INDEX.search(path) and (len(title)<26 or re.fullmatch(r'.*/(?:news|newsroom|press[-_]releases|news[-_]releases|news-events|media)/?',path,re.I)):
+            if (INDEX.search(path) or re.fullmatch(r'(?:press releases?|newsroom|news|investors?)',title,re.I)) and (len(title)<26 or re.fullmatch(r'.*/(?:news|newsroom|press[-_]releases|news[-_]releases|news-events|media)/?',path,re.I)):
                 if u not in indexes and u not in done_indexes:indexes.append(u)
             elif NEWS.search(path) and (len(title)>20 or len(path.split('/')[-1])>30):queue(u,title);n+=1
         return n
@@ -197,7 +197,7 @@ def collect(c):
         attempt(u,'article',article)
     status['items_retrieved']=sum(a.get('items_retrieved',0) for a in status['attempts'] if a['method'] in ('configured feed','discovered feed','article'))
     status['relevant_items']=len(records);status['candidate_links']=len(candidates);status['budget_remaining']=budget
-    status['status']='Success' if any(a['status']=='Success' and a['method'] in ('configured feed','discovered feed','article') for a in status['attempts']) else ('Manual review required' if not status['attempts'] else 'No article/feed retrieval confirmed')
+    status['status']='Success' if status['items_retrieved']>0 else ('Manual review required' if not status['attempts'] else ('Empty feed' if any(a['status']=='Success' and 'feed' in a['method'] for a in status['attempts']) else 'No article/feed retrieval confirmed'))
     return status,records
 
 def enrich(sources):
@@ -218,8 +218,9 @@ def enrich(sources):
     return sources
 
 def main():
-    sources=json.loads(Path('config/company_sources.json').read_text()); override_path=Path('config/unified_sources.json')
-    if override_path.exists():
+    directory=Path('data/source_directory.json')
+    sources=json.loads(directory.read_text())['records'] if directory.exists() else json.loads(Path('config/company_sources.json').read_text()); override_path=Path('config/unified_sources.json')
+    if not directory.exists() and override_path.exists():
         overrides=json.loads(override_path.read_text()).get('company_source_overrides',{})
         for c in sources:
             for k,v in overrides.get(c.get('canonical_company') or c['company'],{}).items():
@@ -237,5 +238,5 @@ def main():
                             oldrow.update({k:r[k] for k in ('published','published_raw','date_status')})
                     continue
                 prev[r['id']]=r;existing.add(key);count+=1
-    PATH.parent.mkdir(exist_ok=True); tmp=PATH.with_suffix('.tmp');tmp.write_text(json.dumps(dict(last_checked=NOW,total_articles=len(prev),new_articles=count,source_status=statuses,articles=list(prev.values()),coverage={"configured_entries":len(sources),"successful_sources":sum(x["status"]=="Success" for x in statuses),"sources_without_configuration":sum(not x["attempts"] for x in statuses),"sources_without_confirmed_retrieval":sum(x["status"]=="No article/feed retrieval confirmed" for x in statuses)}),indent=2,ensure_ascii=False));tmp.replace(PATH); print(f'New company announcements: {count}; sources checked: {len(statuses)}')
+    PATH.parent.mkdir(exist_ok=True); tmp=PATH.with_suffix('.tmp');tmp.write_text(json.dumps(dict(last_checked=NOW,total_articles=len(prev),new_articles=count,source_status=statuses,articles=list(prev.values()),coverage={"configured_entries":len(sources),"successful_sources":sum(x["status"]=="Success" for x in statuses),"sources_without_configuration":sum(not x["attempts"] for x in statuses),"sources_without_confirmed_retrieval":sum(x["status"] in ("No article/feed retrieval confirmed","Empty feed") for x in statuses)}),indent=2,ensure_ascii=False));tmp.replace(PATH); print(f'New company announcements: {count}; sources checked: {len(statuses)}')
 if __name__=='__main__':main()
