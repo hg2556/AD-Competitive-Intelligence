@@ -1,3 +1,4 @@
+from master_outcomes import summary
 import json
 import urllib.request
 import urllib.parse
@@ -46,6 +47,10 @@ while True:
 
         trials[nct_id] = {
             "nct_id": nct_id,
+            "master_results": summary(study),
+            "countries": sorted({x["country"] for x in protocol.get("contactsLocationsModule",{}).get("locations",[]) if x.get("country")}),
+            "secondary": identity.get("secondaryIdInfos",[]),
+            "conditions": protocol.get("conditionsModule",{}).get("conditions",[]),
             "title": identity.get("briefTitle"),
             "company": sponsor.get("leadSponsor", {}).get("name"),
             "phase": design.get("phases", []),
@@ -95,8 +100,8 @@ for nct_id, trial in trials.items():
                     "new": trial[field]
                 })
 
-if not trials:
-    raise RuntimeError("No records retrieved; refusing to overwrite.")
+if not trials or len(trials)<0.85*len(previous):
+    raise RuntimeError("Empty registry or unexpected loss above 15%; refusing to overwrite.")
 
 timestamp = datetime.now(timezone.utc).isoformat()
 
