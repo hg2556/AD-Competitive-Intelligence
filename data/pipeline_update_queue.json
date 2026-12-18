@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T03:44:48.051677+00:00",
+  "last_updated": "2026-12-18T04:20:04.244218+00:00",
   "records": [
     {
       "id": "AD-0001",
@@ -20,10 +20,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0002",
@@ -45,10 +46,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0003",
@@ -69,11 +71,24 @@
           "source": "https://clinicaltrials.gov/study/NCT06159673"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "Acadia Pharmaceuticals — pipeline-page signal",
+          "source": "https://acadia.com/en-us/pipeline",
+          "published": null,
+          "company": "Acadia Pharmaceuticals",
+          "unified_signal_types": [
+            "clinical_progress"
+          ],
+          "unified_excerpt": "Acadia recently initiated a Phase 3 study of ACP-204 (also initiated in Lewy Body Dementia Psychosis), and the company expects a major readout for ACP-204 in Alzheimer’s disease psychosis in mid-2026.",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0004",
@@ -93,11 +108,24 @@
           "source": "https://clinicaltrials.gov/study/NCT06304883"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT06304883: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT06304883",
+          "published": "2026-06-25",
+          "company": "Alzheon Inc.",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0005",
@@ -227,10 +255,11 @@
           "company": "Annovis Bio"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0006",
@@ -251,10 +280,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0007",
@@ -275,10 +305,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0008",
@@ -299,10 +330,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0009",
@@ -323,10 +355,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0010",
@@ -347,10 +380,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0011",
@@ -372,10 +406,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0012",
@@ -406,10 +441,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0013",
@@ -430,6 +466,106 @@
         }
       ],
       "company_evidence_leads": [
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761375s000lbl.pdf",
+          "published": "2025-08-29",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf",
+          "published": "2026-07-13",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761269s011lbl.pdf",
+          "published": "2026-01-16",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/716269Orig1s013ltr.pdf",
+          "published": "2025-08-21",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761269s008lbl.pdf",
+          "published": "2024-11-14",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761269s012s015lbl.pdf",
+          "published": "2025-12-15",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory",
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/761269Orig1s000ltr.pdf",
+          "published": "2023-01-06",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761269Orig1s001lbl.pdf",
+          "published": "2023-07-06",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "lecanemab — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761269s005lbl.pdf",
+          "published": "2025-01-24",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
         {
           "title": "Agreement Reached on Reimbursement Conditions for LEQEMBI® (lecanemab) under Public Health Insurance in Germany | News ReleaseNews Release：2026 | Eisai Co., Ltd.",
           "source": "https://www.eisai.com/news/2026/news202668.html",
@@ -479,10 +615,11 @@
           "company": "Eisai"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0014",
@@ -502,11 +639,35 @@
           "source": "https://clinicaltrials.gov/study/NCT05026866"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "donanemab — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761248s000lbl.pdf",
+          "published": "2024-07-02",
+          "company": "ELI LILLY CO",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donanemab — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761248s004lbl.pdf",
+          "published": "2025-07-01",
+          "company": "ELI LILLY CO",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0015",
@@ -527,10 +688,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0016",
@@ -552,10 +714,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0017",
@@ -576,10 +739,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0018",
@@ -599,11 +763,181 @@
           "source": "https://clinicaltrials.gov/study/NCT04661280"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/202723Orig1s000lbl.pdf",
+          "published": "2013-07-24",
+          "company": "DR REDDYS",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2012/022568s005,020690s035,021720s008ltr_corrected.pdf",
+          "published": "2012-03-07",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/020690Orig1s037,021720Origs010,022568Orig1s007ltr.pdf",
+          "published": "2013-09-06",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/022568Orig1s008,021720Orig1s012,020690Orig1s039ltr.pdf",
+          "published": "2015-07-20",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2006/020690s026,021720s003LTR.pdf",
+          "published": "2006-10-13",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2004/020690_s011_aricept.pdf",
+          "published": "2004-05-04",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/97/020690Orig1s000rev.pdf",
+          "published": "1996-11-25",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/021720Orig1s007,020690Orig1s031ltr.pdf",
+          "published": "2013-04-04",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2010/022568s004,020690s033,021720s006lbl.pdf",
+          "published": "2010-12-02",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory",
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020690s036,021720s009,022568s006lbl.pdf",
+          "published": "2012-09-04",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory",
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020690s039,021720s012,022568s008lbl.pdf",
+          "published": "2015-07-20",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020690s042,021720s014,022568s011lbl.pdf",
+          "published": "2018-12-18",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory",
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020690s035,021720s008,022568s005lbl.pdf",
+          "published": "2012-03-07",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/020690s037,021720s010,022568s007lbl.pdf",
+          "published": "2013-09-06",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "donepezil — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2010/022568s000lbl.pdf",
+          "published": "2010-07-23",
+          "company": "EISAI INC",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0019",
@@ -633,10 +967,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0020",
@@ -657,10 +992,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0021",
@@ -681,10 +1017,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0022",
@@ -705,10 +1042,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0023",
@@ -729,10 +1067,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0024",
@@ -753,11 +1092,24 @@
           "source": "https://clinicaltrials.gov/study/NCT05267535"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT05267535: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT05267535",
+          "published": "2026-09-09",
+          "company": "Neurim Pharmaceuticals Ltd.",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0025",
@@ -787,10 +1139,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0026",
@@ -812,10 +1165,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0027",
@@ -837,10 +1191,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0028",
@@ -862,10 +1217,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0029",
@@ -896,10 +1252,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0030",
@@ -920,10 +1277,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0031",
@@ -944,10 +1302,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0032",
@@ -968,10 +1327,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0033",
@@ -992,10 +1352,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0034",
@@ -1017,10 +1378,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0035",
@@ -1041,10 +1403,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0036",
@@ -1066,10 +1429,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0037",
@@ -1095,19 +1459,28 @@
           "title": "AC Immune Receives FDA Fast Track Designation for Anti-Amyloid-beta Active Immunotherapy, ACI-24.060, to Treat Alzheimer’s Disease",
           "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-receives-fda-fast-track-designation-anti-amyloid-beta",
           "published": "2023-06-27",
-          "company": "AC Immune"
+          "company": "AC Immune",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "AC Immune Receives FDA Fast Track Designation for Anti-Amyloid- beta Active Immunotherapy , ACI-24.060, to Treat Alzheimer’s Disease Ongoing Phase 1b/2 ABATE study enrolling well and expanding to sites in USA with Investigational New Drug (IND) clearance for ACI-24.060 Dosed first individual "
         },
         {
           "title": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial",
           "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-aci-24060-anti-amyloid-beta-vaccine-alzheimers-shows",
           "published": "2023-01-26",
-          "company": "AC Immune"
+          "company": "AC Immune",
+          "unified_signal_types": [
+            "safety"
+          ],
+          "unified_excerpt": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial ACI-24.060 elicited an anti-Abeta antibody response in ABATE’s first, low dose cohort ACI-24.060 was generally well tolerated with no safety concerns "
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0038",
@@ -1128,10 +1501,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0039",
@@ -1152,10 +1526,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0040",
@@ -1176,10 +1551,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0041",
@@ -1200,10 +1576,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0042",
@@ -1225,10 +1602,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0043",
@@ -1261,10 +1639,11 @@
           "review_status": "Potential phase advancement; not verified"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0044",
@@ -1292,10 +1671,11 @@
           "company": "Acumen Pharmaceuticals"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0045",
@@ -1316,10 +1696,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0046",
@@ -1340,10 +1721,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0047",
@@ -1365,10 +1747,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0048",
@@ -1389,10 +1772,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0049",
@@ -1413,10 +1797,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0050",
@@ -1437,10 +1822,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0051",
@@ -1480,10 +1866,11 @@
           "company": "Ionis Pharmaceuticals"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0052",
@@ -1514,10 +1901,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0053",
@@ -1538,10 +1926,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0054",
@@ -1562,10 +1951,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0055",
@@ -1586,10 +1976,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0056",
@@ -1610,10 +2001,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0057",
@@ -1683,10 +2075,11 @@
           "company": "Cognition Therapeutics"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0058",
@@ -1707,10 +2100,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0059",
@@ -1731,10 +2125,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0060",
@@ -1755,10 +2150,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0061",
@@ -1779,10 +2175,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0062",
@@ -1803,10 +2200,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0063",
@@ -1826,11 +2224,267 @@
           "source": "https://clinicaltrials.gov/study/NCT05063851"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/090051Orig1s000ltr.pdf",
+          "published": "2015-04-10",
+          "company": "LUPIN",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2010/090048s000ltr.pdf",
+          "published": "2010-04-14",
+          "company": "DR REDDYS LABS LTD",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/090043Orig1s000Ltr.pdf",
+          "published": "2015-07-31",
+          "company": "UPSHER SMITH LABS",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/090041Orig1s000Ltr.pdf",
+          "published": "2015-04-10",
+          "company": "AMNEAL PHARMS",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2016/206032Orig1s000ltr.pdf",
+          "published": "2016-09-28",
+          "company": "RISING",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2016/206028Orig1s000ltr.pdf",
+          "published": "2016-09-28",
+          "company": "LUPIN",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2017/203293Orig1s000ltr.pdf",
+          "published": "2017-08-03",
+          "company": "ZYDUS PHARMS",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2006/021487s007, 021627s002LTR.pdf",
+          "published": "2006-04-19",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021487s025lbl.pdf",
+          "published": "2018-11-02",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2004/21487s002ltr.pdf",
+          "published": "2004-09-22",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2005/021487s004ltr.pdf",
+          "published": "2005-05-02",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2005/021487s006ltr.pdf",
+          "published": "2005-05-17",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2006/021487s008,021627s001LTR.pdf",
+          "published": "2006-10-04",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/021487Orig1s010,s012,s014,021627Orig1s008ltr.pdf",
+          "published": "2013-10-24",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2003/21-487_Namenda.html",
+          "published": "2003-10-16",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021487s010s012s014,021627s008lbl.pdf",
+          "published": "2013-10-24",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory",
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/206310Orig1s000ltr.pdf",
+          "published": "2025-08-28",
+          "company": "MACLEODS PHARMS",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2014/202840Orig1s000TAltr.pdf",
+          "published": "2015-10-13",
+          "company": "MACLEODS PHARMS LTD",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2014/206439lbl.pdf",
+          "published": "2014-12-23",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2016/206439Orig1s003ltr.pdf",
+          "published": "2016-07-18",
+          "company": "ABBVIE",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/216901Orig1s000TA_ltr.pdf",
+          "published": "2025-07-15",
+          "company": "XIAMEN LP PHARM CO",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2017/208328Orig1s000ltr.pdf",
+          "published": "2017-01-27",
+          "company": "AMNEAL",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
+          "title": "memantine — FDA application submission approved",
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/208237Orig1s000ltr.pdf",
+          "published": "2023-12-15",
+          "company": "ANI PHARMS",
+          "unified_signal_types": [
+            "regulatory"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0064",
@@ -1852,16 +2506,33 @@
       ],
       "company_evidence_leads": [
         {
+          "title": "NCT06079190: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT06079190",
+          "published": "2026-09-17",
+          "company": "GlaxoSmithKline",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        },
+        {
           "title": "Alector to Discontinue Phase 2 PROGRESS-AD Trial of Nivisnebart (AL101/GSK4527226) in Early Alzheimer’s Disease Following Interim Futility Analysis",
           "source": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart",
           "published": "2026-04-29",
-          "company": "Alector"
+          "company": "Alector",
+          "unified_signal_types": [
+            "discontinuation",
+            "endpoint_failure"
+          ],
+          "unified_excerpt": "--Independent data monitoring committee (IDMC) determined the trial unlikely to meet primary endpoint – --Alector remains focused on advancing its pipeline of novel ABC -enabled candidates, including an anti-Aβ antibody for Alzheimer’s disease (AD), a GCase enzyme replacement therapy (ERT) for "
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0065",
@@ -1882,10 +2553,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0066",
@@ -1905,11 +2577,24 @@
           "source": "https://clinicaltrials.gov/study/NCT06199037"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT06199037: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT06199037",
+          "published": "2026-05-13",
+          "company": "Shanghai Hengrui Pharmaceutical Co., Ltd.",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0067",
@@ -1930,10 +2615,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0068",
@@ -1954,10 +2640,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0069",
@@ -1979,10 +2666,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0070",
@@ -2002,11 +2690,24 @@
           "source": "https://clinicaltrials.gov/study/NCT05522387"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT05522387: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT05522387",
+          "published": "2026-02-27",
+          "company": "Inmune Bio, Inc.",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0071",
@@ -2027,10 +2728,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0072",
@@ -2052,10 +2754,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0073",
@@ -2076,10 +2779,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0074",
@@ -2100,10 +2804,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0075",
@@ -2123,11 +2828,24 @@
           "source": "https://clinicaltrials.gov/study/NCT04619420"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT04619420: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT04619420",
+          "published": "2026-11-05",
+          "company": "Janssen Research & Development, LLC",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0076",
@@ -2148,10 +2866,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0077",
@@ -2172,10 +2891,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0078",
@@ -2196,10 +2916,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0079",
@@ -2221,10 +2942,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0080",
@@ -2235,10 +2957,11 @@
       "curated_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0081",
@@ -2259,10 +2982,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0082",
@@ -2282,11 +3006,24 @@
           "source": "https://clinicaltrials.gov/study/NCT06721156"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT06721156: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT06721156",
+          "published": "2026-07-01",
+          "company": "Merck Sharp & Dohme LLC",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0083",
@@ -2307,10 +3044,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0084",
@@ -2332,10 +3070,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0085",
@@ -2356,10 +3095,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0086",
@@ -2379,11 +3119,24 @@
           "source": "https://clinicaltrials.gov/study/NCT06185543"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT06185543: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT06185543",
+          "published": "2026-04-09",
+          "company": "NeuroSense Therapeutics Ltd.",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0087",
@@ -2404,10 +3157,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0088",
@@ -2428,10 +3182,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0089",
@@ -2452,10 +3207,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0090",
@@ -2476,10 +3232,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0091",
@@ -2501,10 +3258,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0092",
@@ -2526,10 +3284,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0093",
@@ -2550,10 +3309,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0094",
@@ -2574,10 +3334,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0095",
@@ -2598,10 +3359,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0096",
@@ -2622,10 +3384,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0097",
@@ -2646,10 +3409,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0098",
@@ -2670,10 +3434,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0099",
@@ -2694,10 +3459,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0100",
@@ -2718,10 +3484,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0101",
@@ -2742,10 +3509,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0102",
@@ -2766,10 +3534,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0103",
@@ -2790,10 +3559,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0104",
@@ -2814,10 +3584,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0105",
@@ -2838,10 +3609,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0106",
@@ -2863,10 +3635,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0107",
@@ -2887,10 +3660,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0108",
@@ -2911,10 +3685,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0109",
@@ -2944,10 +3719,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0110",
@@ -2968,10 +3744,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0111",
@@ -2992,11 +3769,38 @@
           "source": "https://clinicaltrials.gov/study/NCT06874621"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "Voyager discontinues VY7523 after key secondary tau PET endpoint was not met",
+          "source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+          "published": "2026-12-10",
+          "company": "Voyager Therapeutics",
+          "unified_signal_types": [
+            "discontinuation",
+            "endpoint_failure"
+          ],
+          "unified_excerpt": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development. "
+        },
+        {
+          "title": "Reuters: Voyager to discontinue VY7523 development",
+          "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/voyager-discontinue-development-experimental-alzheimers-drug-2026-12-10/",
+          "published": "2026-12-10",
+          "company": "Voyager Therapeutics",
+          "unified_signal_types": [
+            "discontinuation",
+            "endpoint_failure"
+          ],
+          "unified_excerpt": "Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective. "
+        }
+      ],
+      "reconciliation_flags": [
+        "Program discontinuation lead alongside active registry trial(s). Different scopes; verify both, do not overwrite trial status.",
+        "Curated program status may be outdated; human review required."
+      ],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0112",
@@ -3017,10 +3821,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0113",
@@ -3041,10 +3846,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0114",
@@ -3065,10 +3871,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0115",
@@ -3089,10 +3896,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0116",
@@ -3113,10 +3921,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0117",
@@ -3137,10 +3946,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0118",
@@ -3161,10 +3971,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0119",
@@ -3185,10 +3996,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0120",
@@ -3208,11 +4020,24 @@
           "source": "https://clinicaltrials.gov/study/NCT06247345"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT06247345: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT06247345",
+          "published": "2026-04-30",
+          "company": "Alzheimer's Disease Expert Lab (ADEL), Inc.",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0121",
@@ -3233,10 +4058,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0122",
@@ -3257,10 +4083,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0123",
@@ -3281,10 +4108,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0124",
@@ -3305,10 +4133,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0125",
@@ -3329,10 +4158,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0126",
@@ -3353,10 +4183,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0127",
@@ -3377,10 +4208,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0128",
@@ -3401,10 +4233,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0129",
@@ -3425,10 +4258,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0130",
@@ -3449,10 +4283,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0131",
@@ -3473,10 +4308,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0132",
@@ -3497,10 +4333,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0133",
@@ -3520,11 +4357,24 @@
           "source": "https://clinicaltrials.gov/study/NCT06673069"
         }
       ],
-      "company_evidence_leads": [],
+      "company_evidence_leads": [
+        {
+          "title": "NCT06673069: TERMINATED",
+          "source": "https://clinicaltrials.gov/study/NCT06673069",
+          "published": "2026-02-20",
+          "company": "Ionis Pharmaceuticals, Inc.",
+          "unified_signal_types": [
+            "registry_stop"
+          ],
+          "unified_excerpt": "",
+          "review_status": "Unified evidence lead; no automatic stage update"
+        }
+      ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0134",
@@ -3545,10 +4395,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0135",
@@ -3569,10 +4420,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0136",
@@ -3593,10 +4445,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0137",
@@ -3617,10 +4470,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0138",
@@ -3641,10 +4495,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0139",
@@ -3665,10 +4520,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0140",
@@ -3689,10 +4545,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0141",
@@ -3713,10 +4570,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0142",
@@ -3737,10 +4595,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0143",
@@ -3761,10 +4620,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0144",
@@ -3785,10 +4645,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0145",
@@ -3809,10 +4670,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0146",
@@ -3833,10 +4695,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0147",
@@ -3857,10 +4720,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0148",
@@ -3881,10 +4745,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0149",
@@ -3905,10 +4770,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0150",
@@ -3929,10 +4795,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0151",
@@ -3978,10 +4845,11 @@
           "company": "ProMIS Neurosciences"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0152",
@@ -4002,10 +4870,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0153",
@@ -4016,10 +4885,11 @@
       "curated_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0154",
@@ -4040,10 +4910,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0155",
@@ -4064,10 +4935,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0156",
@@ -4092,7 +4964,11 @@
           "title": "Therini Bio Announces First Patient Dosed in Phase 1b Trial of THN391 in Alzheimer’s Disease",
           "source": "https://www.therinibio.com/therini-bio-announces-first-patient-dosed-in-phase-1b-trial-of-thn391-in-alzheimers-disease/",
           "published": "2025-07-29",
-          "company": "Therini Bio"
+          "company": "Therini Bio",
+          "unified_signal_types": [
+            "clinical_progress"
+          ],
+          "unified_excerpt": "The post Therini Bio Announces First Patient Dosed in Phase 1b Trial of THN391 in Alzheimer’s Disease appeared first on Therini Bio . "
         },
         {
           "title": "Therini Bio Initiates First-In-Human Dosing in Phase 1 Trial of THN391, a Fibrin-Targeting Therapeutic Candidate for Alzheimer’s Disease",
@@ -4125,10 +5001,11 @@
           "company": "Therini Bio"
         }
       ],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0157",
@@ -4149,10 +5026,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0158",
@@ -4173,10 +5051,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0159",
@@ -4187,10 +5066,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526338052/alec-20260630.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0160",
@@ -4201,10 +5081,11 @@
       "curated_source": "https://alzheon.com/science/pipeline/",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0161",
@@ -4215,10 +5096,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000062/ex991pressreleaseq12026.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0162",
@@ -4229,10 +5111,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526406063/nams-ex99_1.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0163",
@@ -4253,10 +5136,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0164",
@@ -4277,10 +5161,11 @@
         }
       ],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0165",
@@ -4291,10 +5176,11 @@
       "curated_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-third-quarter-2026-financial-and-operating",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0166",
@@ -4305,10 +5191,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0167",
@@ -4319,10 +5206,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0168",
@@ -4333,10 +5221,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0169",
@@ -4347,10 +5236,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0170",
@@ -4361,10 +5251,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0171",
@@ -4375,10 +5266,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0172",
@@ -4389,10 +5281,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0173",
@@ -4403,10 +5296,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0174",
@@ -4417,10 +5311,11 @@
       "curated_source": "https://www.bioarctic.com/en/research-strategy/pipeline/",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0175",
@@ -4431,10 +5326,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0176",
@@ -4445,10 +5341,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0177",
@@ -4459,10 +5356,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0178",
@@ -4473,10 +5371,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0179",
@@ -4487,10 +5386,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0180",
@@ -4501,10 +5401,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0181",
@@ -4515,10 +5416,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0182",
@@ -4529,10 +5431,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0183",
@@ -4543,10 +5446,11 @@
       "curated_source": "https://haliatx.com/halia-therapeutics-pipeline",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0184",
@@ -4557,10 +5461,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0185",
@@ -4571,10 +5476,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0186",
@@ -4585,10 +5491,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0187",
@@ -4599,10 +5506,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0188",
@@ -4613,10 +5521,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0189",
@@ -4627,10 +5536,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0190",
@@ -4641,10 +5551,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0191",
@@ -4655,10 +5566,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0192",
@@ -4669,10 +5581,11 @@
       "curated_source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0193",
@@ -4683,10 +5596,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0194",
@@ -4697,10 +5611,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0195",
@@ -4711,10 +5626,11 @@
       "curated_source": "https://scineuro.com/scineuro-and-novartis-enter-into-a-licensing-and-collaboration-agreement-for-next-generation-therapeutics-to-treat-alzheimers-disease/",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0196",
@@ -4725,10 +5641,11 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     },
     {
       "id": "AD-0197",
@@ -4739,27 +5656,33 @@
       "curated_source": "https://doi.org/10.1186/s13024-025-00872-7",
       "registry_evidence": [],
       "company_evidence_leads": [],
+      "reconciliation_flags": [],
       "proposed_stage": null,
       "proposed_status": null,
       "review_status": "Needs drug-level verification",
-      "checked_at": "2026-12-18T03:44:48.051677+00:00"
+      "checked_at": "2026-12-18T04:20:04.244218+00:00"
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "source_date": "2026-12-18T03:41:15.619278+00:00"
+      "source_date": "2026-12-18T04:17:03.860029+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 168,
-      "source_date": "2026-12-18T03:41:47.344735+00:00"
+      "count": 171,
+      "source_date": "2026-12-18T04:17:29.816178+00:00"
     },
     "normalized_entities.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:42:57.790005+00:00"
+      "source_date": "2026-12-18T04:20:04.186099+00:00"
+    },
+    "unified_intelligence.json": {
+      "status": "available",
+      "count": 26,
+      "source_date": "2026-12-18T04:19:52.460002+00:00"
     }
   },
   "note": "Registry phase and headline mentions are evidence leads, not program-level updates"

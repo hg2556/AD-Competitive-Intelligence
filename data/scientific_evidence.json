@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T03:42:43.747295+00:00",
-  "total_records": 83,
+  "last_updated": "2026-12-18T04:19:53.566536+00:00",
+  "total_records": 90,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -34,8 +34,11 @@
         "AD-0005"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "863e469553afa0712ae6bade"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "1390013582986254042c",
@@ -88,8 +91,11 @@
         "AD-0156"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "fa1f85cc9d741e205b0ab47e"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "0e587a2f8eb1040b522b",
@@ -140,8 +146,11 @@
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "c04bfa8908081dd6afad1737"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "ee04490d0961948d0883",
@@ -152,13 +161,16 @@
       "date": "2026-11-09",
       "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Mechanistic evidence lead",
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "e214632ac3090eb8f56f841e"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "219ca939dee3dd8acddd",
@@ -206,8 +218,11 @@
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "d72b8b10f9fcacca09a0243e"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "03ae6ff6ef78b89567b4",
@@ -290,15 +305,16 @@
       "date": "2025-11-17",
       "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Mechanistic evidence lead",
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Mechanistic evidence lead"
       ],
-      "possible_program_ids": [
-        "AD-0005"
-      ],
+      "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "f2c84b37b1a6760a74a7b1ab"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "b9284c287b3733dbdad8",
@@ -582,15 +598,18 @@
       "date": "2026-07-28",
       "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Mechanistic evidence lead",
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Mechanistic evidence lead"
       ],
       "possible_program_ids": [
         "AD-0151"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "1444eb9afa3b1697c39270ce"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "eeb9408ee5fe0ef70f74",
@@ -601,15 +620,18 @@
       "date": "2026-07-28",
       "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "categories": [
-        "Mechanistic evidence lead",
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Mechanistic evidence lead"
       ],
       "possible_program_ids": [
         "AD-0151"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "f35400160b65d5a9c6cb603c"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "dcf4b1193033af72320f",
@@ -711,8 +733,11 @@
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "692fc9dad5769cf531a88893"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "df0d1f6fc0d67ee7037d",
@@ -772,12 +797,16 @@
       "date": "2024-08-28",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "categories": [
-        "Clinical evidence lead"
+        "Clinical evidence lead",
+        "Potential regulatory event"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "b3b674d5384b9681cea2f34f"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "5bd365783d71e167b00c",
@@ -795,8 +824,11 @@
         "AD-0037"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "670816aba68cf4961565f4fd"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "d6b2f69e8ab369275f10",
@@ -830,8 +862,11 @@
         "AD-0037"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "b8c99acbe302a234c87933db"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "2ec440448652071de242",
@@ -913,12 +948,13 @@
         "Clinical evidence lead",
         "Potential clinical failure"
       ],
-      "possible_program_ids": [
-        "AD-0044"
-      ],
+      "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "251c428e4fb9f97c4e13ba2c"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "d832af4bd2fdf6aaf32d",
@@ -1004,8 +1040,12 @@
         "AD-0064"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "3fbe9905e54ceca13557fbf5",
+        "ae368a7e0669420d9facbe3c"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "5ba3a77929e0cdb84544",
@@ -1105,16 +1145,68 @@
       "date": "2026-05-14",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "categories": [
-        "Mechanistic evidence lead",
         "Clinical evidence lead",
+        "Mechanistic evidence lead",
         "Potential clinical failure"
       ],
       "possible_program_ids": [
         "AD-0051"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "32dc6fe05c0911254ad0fedc",
+        "d20a790b7e76c315349a10f3"
+      ],
+      "related_primary_source": null
+    },
+    {
+      "id": "4d4d4767ea6295774e09",
+      "title": "Voyager discontinues VY7523 after key secondary tau PET endpoint was not met",
+      "source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "source_type": "Company announcement",
+      "company": "Voyager Therapeutics",
+      "date": "2026-12-10",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Mechanistic evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0111"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "1d7df53efb77793c27f05956",
+        "961fb4294c107b9bd70a7e6f",
+        "7b187c357961497dddd2b575"
+      ],
+      "related_primary_source": null
+    },
+    {
+      "id": "cb7701d2cb36d1bb84dc",
+      "title": "Reuters: Voyager to discontinue VY7523 development",
+      "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/voyager-discontinue-development-experimental-alzheimers-drug-2026-12-10/",
+      "source_type": "Secondary news",
+      "company": "Voyager Therapeutics",
+      "date": "2026-12-10",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0111"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "1a71047cb0284fc8fe7a0cac",
+        "a99abf7d357bde1f622b17bf"
+      ],
+      "related_primary_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/"
     },
     {
       "id": "55772ebed9751c9ac4b8",
@@ -1283,15 +1375,18 @@
       "source": "https://pubmed.ncbi.nlm.nih.gov/43129870/",
       "source_type": "PubMed",
       "company": null,
-      "date": "2026 Dec 3",
-      "first_detected": null,
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "e9853c532006cbcf5d072695"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "d0eb8b8c076361ea647c",
@@ -1349,15 +1444,18 @@
       "source": "https://pubmed.ncbi.nlm.nih.gov/43181963/",
       "source_type": "PubMed",
       "company": null,
-      "date": "2026 Dec",
-      "first_detected": null,
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "5561b03942baf1915bb7e048"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "79fcef30939e0482d8ec",
@@ -1413,15 +1511,18 @@
       "source": "https://pubmed.ncbi.nlm.nih.gov/43197273/",
       "source_type": "PubMed",
       "company": null,
-      "date": "2026 Dec 16",
-      "first_detected": null,
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
       "categories": [
         "Mechanistic evidence lead"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "b81fee3390fe54222a7796d1"
+      ],
+      "related_primary_source": null
     },
     {
       "id": "264af366f239b1f00fd2",
@@ -1438,40 +1539,145 @@
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
       "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "4c68f50476c2f29a9f70",
+      "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
+      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
+      "source_type": "Company announcement",
+      "company": "AC Immune",
+      "date": "2022-09-26",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "9bddf8a769c49ab454e08f0d"
+      ],
+      "related_primary_source": null
+    },
+    {
+      "id": "d3e5c1d969e2f71f7b5d",
+      "title": "Acadia Pharmaceuticals — pipeline-page signal",
+      "source": "https://acadia.com/en-us/pipeline",
+      "source_type": "Company pipeline page",
+      "company": "Acadia Pharmaceuticals",
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0003"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "2ec41010ecc4b09149f309da",
+        "4649c87a926cb477b0a76323"
+      ],
+      "related_primary_source": null
+    },
+    {
+      "id": "76b0b03cffd1fada7f95",
+      "title": "Actinogen Medical — pipeline-page signal",
+      "source": "https://actinogen.com.au/clinical-development-pipeline/",
+      "source_type": "Company pipeline page",
+      "company": "Actinogen Medical",
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "eb04b8e07c984bfe1bb07128"
+      ],
+      "related_primary_source": null
+    },
+    {
+      "id": "99323e47f4bac700e9ee",
+      "title": "Voyager Therapeutics — pipeline-page signal",
+      "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
+      "source_type": "Company pipeline page",
+      "company": "Voyager Therapeutics",
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Mechanistic evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "80d5b280c44a7e4c3b89c84f",
+        "ddaac76223b346842039153e",
+        "33bd3f7cf235fc6c7b39023d"
+      ],
+      "related_primary_source": null
+    },
+    {
+      "id": "1d09a6b04cbc61f20488",
+      "title": "Korsana Biosciences — pipeline-page signal",
+      "source": "https://korsana.com/pipeline/",
+      "source_type": "Company pipeline page",
+      "company": "Korsana Biosciences",
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "557e05feb525a63e9b77a026"
+      ],
+      "related_primary_source": null
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:15.619278+00:00"
+      "timestamp": "2026-12-18T04:17:03.860029+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:47.344735+00:00"
+      "timestamp": "2026-12-18T04:17:29.816178+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:39.465182+00:00"
+      "timestamp": "2026-12-18T04:17:20.761734+00:00"
+    },
+    "unified_intelligence.json": {
+      "status": "available",
+      "timestamp": "2026-12-18T04:19:52.460002+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:58.709382+00:00"
+      "timestamp": "2026-12-18T03:42:43.747295+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:58.709382+00:00"
+      "timestamp": "2026-12-18T03:42:43.747295+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:40.442334+00:00"
+      "timestamp": "2026-12-18T04:17:25.113194+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:46.913239+00:00"
+      "timestamp": "2026-12-18T04:17:29.210787+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:42:43.712252+00:00"
+      "timestamp": "2026-12-18T04:19:53.529527+00:00"
     }
   }
 }

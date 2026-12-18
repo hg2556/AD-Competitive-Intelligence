@@ -1,14 +1,15 @@
 {
-  "last_updated": "2026-12-18T03:45:05.539731+00:00",
+  "last_updated": "2026-12-18T04:20:14.617586+00:00",
   "records": [],
   "errors": [],
   "warnings": [
     "company_sources.json: 98/125 entries lack pipeline URLs",
     "company_sources.json: 94/125 entries lack any configured collection source",
     "company_sources.json: Aliases retained; count canonical names separately",
-    "company_news.json: 105/125 entries without confirmed successful retrieval",
+    "company_news.json: 113/125 entries without confirmed successful retrieval",
     "company_news.json: 4 announcements lack parseable publication dates",
-    "company_pipeline_monitor.json: 23 pages checked; 4 failures",
+    "company_pipeline_monitor.json: 24 pages checked; 3 failures",
+    "unified_intelligence.json: Fierce Biotech",
     "weekly_digest.json: 0 historical and 3 undated deal leads; detection date is not transaction date"
   ],
   "passed": true,
@@ -16,79 +17,84 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "source_date": "2026-12-18T03:41:15.619278+00:00"
+      "source_date": "2026-12-18T04:17:03.860029+00:00"
     },
     "normalized_entities.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:42:57.790005+00:00"
+      "source_date": "2026-12-18T04:20:04.186099+00:00"
     },
     "pipeline_update_queue.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:44:48.051677+00:00"
+      "source_date": "2026-12-18T04:20:04.244218+00:00"
     },
     "target_network.json": {
       "status": "available",
       "count": 470,
-      "source_date": "2026-12-18T03:44:48.378376+00:00"
+      "source_date": "2026-12-18T04:20:04.591362+00:00"
     },
     "standardized_clinical_results.json": {
       "status": "available",
       "count": 41,
-      "source_date": "2026-12-18T03:44:48.246236+00:00"
+      "source_date": "2026-12-18T04:20:04.456094+00:00"
     },
     "fite_intelligence.json": {
       "status": "available",
-      "count": 273,
-      "source_date": "2026-12-18T03:42:45.931587+00:00"
+      "count": 296,
+      "source_date": "2026-12-18T04:19:55.770977+00:00"
     },
     "moa_analysis_queue.json": {
       "status": "available",
-      "count": 288,
-      "source_date": "2026-12-18T03:44:48.315643+00:00"
+      "count": 311,
+      "source_date": "2026-12-18T04:20:04.525160+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "source_date": "2026-12-18T03:41:15.699659+00:00"
+      "source_date": "2026-12-18T04:17:03.936399+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 168,
-      "source_date": "2026-12-18T03:41:47.344735+00:00"
+      "count": 171,
+      "source_date": "2026-12-18T04:17:29.816178+00:00"
     },
     "company_pipeline_monitor.json": {
       "status": "available",
       "count": 125,
-      "source_date": "2026-12-18T03:42:57.846895+00:00"
+      "source_date": "2026-12-18T04:18:08.603266+00:00"
     },
     "company_financials.json": {
       "status": "available",
       "count": 10,
-      "source_date": "2026-12-18T03:44:48.567534+00:00"
+      "source_date": "2026-12-18T04:20:04.787154+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:44:48.433290+00:00"
+      "source_date": "2026-12-18T04:20:04.647863+00:00"
+    },
+    "unified_intelligence.json": {
+      "status": "available",
+      "count": 354,
+      "source_date": "2026-12-18T04:19:52.460002+00:00"
     },
     "weekly_digest.json": {
       "status": "available",
-      "count": 454,
-      "source_date": "2026-12-18T03:44:48.487423+00:00"
+      "count": 450,
+      "source_date": "2026-12-18T04:20:04.703467+00:00"
     },
     "integrated_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-18T03:42:46.009259+00:00"
+      "source_date": "2026-12-18T04:19:55.853551+00:00"
     },
     "clinical_results.json": {
       "status": "available",
-      "source_date": "2026-12-18T03:42:46.009259+00:00"
+      "source_date": "2026-12-18T04:19:55.853551+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-18T03:42:45.871495+00:00"
+      "source_date": "2026-12-18T04:19:55.704623+00:00"
     }
   },
   "issues": [
@@ -114,7 +120,7 @@
       "severity": "warning",
       "code": "news_partial",
       "source": "company_news.json",
-      "message": "105/125 entries without confirmed successful retrieval"
+      "message": "113/125 entries without confirmed successful retrieval"
     },
     {
       "severity": "warning",
@@ -126,7 +132,13 @@
       "severity": "warning",
       "code": "pipeline_retrieval",
       "source": "company_pipeline_monitor.json",
-      "message": "23 pages checked; 4 failures"
+      "message": "24 pages checked; 3 failures"
+    },
+    {
+      "severity": "warning",
+      "code": "unified_feed_gaps",
+      "source": "unified_intelligence.json",
+      "message": "Fierce Biotech"
     },
     {
       "severity": "warning",
@@ -138,19 +150,21 @@
   "metrics": {
     "pipeline_without_proposals": 197,
     "curated_fite": 15,
-    "automated_fite": 273,
-    "moa_packets": 288,
+    "automated_fite": 296,
+    "moa_packets": 311,
     "company_entries": 125,
     "canonical_names": 122,
     "missing_pipeline_urls": 98,
     "unconfigured_news_sources": 94,
     "organizations": 501,
-    "successful_news_sources": 20,
-    "pipeline_sources_checked": 23,
-    "pipeline_fetch_failures": 4,
+    "successful_news_sources": 12,
+    "pipeline_sources_checked": 24,
+    "pipeline_fetch_failures": 3,
     "financial_issuers": 10,
     "stale_financial_facts": 0,
-    "mismatched_financial_facts": 0
+    "mismatched_financial_facts": 0,
+    "unified_leads": 354,
+    "unified_cases": 26
   },
   "note": "Structural and selected semantic checks only; warnings indicate coverage or review gaps, not scientific conclusions."
 }

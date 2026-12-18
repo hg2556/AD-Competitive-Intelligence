@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T03:42:43.747295+00:00",
-  "total_records": 270,
+  "last_updated": "2026-12-18T04:19:53.566536+00:00",
+  "total_records": 275,
   "records": [
     {
       "id": "41e9efc41dcad59682bb",
@@ -16,8 +16,11 @@
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "c04bfa8908081dd6afad1737"
+      ],
+      "related_primary_source": null,
       "screened_program_ids": [],
       "failure_signal_types": [
         "Efficacy / endpoint signal"
@@ -27,7 +30,7 @@
       "failure_explanation": null,
       "differentiation": null,
       "screening_excerpt": "− New analyses show a consistent efficacy signal with once-daily 60 mg remlifanserin across multiple measures of psychosis, with larger estimated treatment effects with increasing baseline psychosis severity Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today presented additional data from the Phase 2 RADIANT trial evaluating remlifanserin for the treatment of hallucinations and delusions associated with Alzheimer’s disease psychosis (ADP) during an oral presentation at the 2026 Clinical Trials on Alzheimer’s Disease (CTAD) conference in Boston. Building on previously announced topline results, new analyses provided further evidence of a consistent efficacy signal with once-daily 60 mg remlifanserin across multiple measures of psychosis and new insights into treatment effect by baseline psychosis severity. As previously reported, once-daily 60 mg remlifanserin narrowly missed the primary endpoint, with a −2.2-point improvement versus placebo on SAPS-H+D at Week 6 (p=0.0603), and achieved ",
-      "attribution_status": "Failure attribution unresolved; review source"
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
     },
     {
       "id": "36111812eec8d95603d8",
@@ -43,8 +46,11 @@
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "d72b8b10f9fcacca09a0243e"
+      ],
+      "related_primary_source": null,
       "screened_program_ids": [],
       "failure_signal_types": [
         "Efficacy / endpoint signal"
@@ -53,8 +59,8 @@
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "Meaningful and consistent efficacy trends across endpoints support continuing with Phase 3 development of 60 mg once daily remlifanserin in ADP, with demonstrated evidence of dose effect - Narrowly missed primary endpoint of SAPS H+D (p=0.0603) with significance (nominal) on key secondary endpoint of CGI-S-ADP (p=0.0077) - Favorable safety and tolerability profile across both doses - Detailed results to be presented at upcoming Clinical Trials on Alzheimer's Disease (CTAD) conference in November - Conference call and webcast to be held today at 8:00 a.m. Eastern Time Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced Phase 3 enabling topline results from the Phase 2 portion of the ongoing RADIANT clinical trial program evaluating remlifanserin for the treatment of hallucinations and delusions associated with Alzheimer’s disease psychosis (ADP). For the primary endpoint of change from baseline in the Scale for the Assessment of Positive Symptoms-Hallucinations and Delusions   ",
-      "attribution_status": "Failure attribution unresolved; review source"
+      "screening_excerpt": "Meaningful and consistent efficacy trends across endpoints support continuing with Phase 3 development of 60 mg once daily remlifanserin in ADP, with demonstrated evidence of dose effect - Narrowly missed primary endpoint of SAPS H+D (p=0.0603) with significance (nominal) on key secondary endpoint of CGI-S-ADP (p=0.0077) - Favorable safety and tolerability profile across both doses - Detailed results to be presented at upcoming Clinical Trials on Alzheimer's Disease (CTAD) conference in November - Conference call and webcast to be held today at 8:00 a.m. Eastern Time Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced Phase 3 enabling topline results from the Phase 2 portion of the ongoing RADIANT clinical trial program evaluating remlifanserin for the treatment of hallucinations and delusions associated with Alzheimer’s disease psychosis (ADP). For the primary endpoint of change from baseline in the Scale for the Assessment of Positive Symptoms-Hallucinations and Delusions ",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
     },
     {
       "id": "8d65df8a9563dc1a9fb2",
@@ -70,8 +76,11 @@
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "692fc9dad5769cf531a88893"
+      ],
+      "related_primary_source": null,
       "screened_program_ids": [],
       "failure_signal_types": [
         "Efficacy / endpoint signal"
@@ -80,8 +89,8 @@
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "PRImus-AD met its primary safety endpoint, with PRI-002 demonstrating a favorable safety and tolerability profile The study did not meet its primary efficacy endpoint of Clinical Dementia Rating - Sum of Boxes (CDR-SB) at Week 48 Positive clinical signals were observed across key efficacy measures of cognition and daily functioning In particular the Alzheimer's   ",
-      "attribution_status": "Failure attribution unresolved; review source"
+      "screening_excerpt": "PRImus-AD met its primary safety endpoint, with PRI-002 demonstrating a favorable safety and tolerability profile The study did not meet its primary efficacy endpoint of Clinical Dementia Rating - Sum of Boxes (CDR-SB) at Week 48 Positive clinical signals were observed across key efficacy measures of cognition and daily functioning In particular the Alzheimer's ",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
     },
     {
       "id": "b3e2add461733871f256",
@@ -95,22 +104,112 @@
         "Clinical evidence lead",
         "Potential clinical failure"
       ],
-      "possible_program_ids": [],
+      "possible_program_ids": [
+        "AD-0037"
+      ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "b8c99acbe302a234c87933db"
+      ],
+      "related_primary_source": null,
       "screened_program_ids": [
         "AD-0037"
       ],
       "failure_signal_types": [
         "Safety signal"
       ],
-      "possible_same_target_programs": [],
+      "possible_same_target_programs": [
+        {
+          "program_id": "AD-0013",
+          "candidate": "Lecanemab",
+          "company": "Eisai / Biogen",
+          "stage": "Approved for AD"
+        },
+        {
+          "program_id": "AD-0014",
+          "candidate": "Donanemab",
+          "company": "Eli Lilly",
+          "stage": "Approved for AD"
+        },
+        {
+          "program_id": "AD-0015",
+          "candidate": "Remternetug",
+          "company": "Eli Lilly",
+          "stage": "Phase 3"
+        },
+        {
+          "program_id": "AD-0016",
+          "candidate": "Solanezumab",
+          "company": "Eli Lilly",
+          "stage": "Phase 3 (legacy study)"
+        },
+        {
+          "program_id": "AD-0026",
+          "candidate": "Gantenerumab",
+          "company": "Roche",
+          "stage": "Phase 3 (legacy study)"
+        },
+        {
+          "program_id": "AD-0066",
+          "candidate": "SHR-1707",
+          "company": "Hengrui Pharmaceuticals",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0094",
+          "candidate": "Contraloid acetate",
+          "company": "PRInnovation",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0116",
+          "candidate": "RQC",
+          "company": "Zaparackas and Knepper LTD",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0131",
+          "candidate": "AV-1959D",
+          "company": "Institute for Molecular Medicine",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0135",
+          "candidate": "CM383",
+          "company": "Keymed Biosciences",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0143",
+          "candidate": "AV-1959R",
+          "company": "Nuravax",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0150",
+          "candidate": "DDN-A-0101",
+          "company": "Pharmacobio",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0175",
+          "candidate": "BAN1503",
+          "company": "BioArctic / BMS",
+          "stage": "Preclinical"
+        },
+        {
+          "program_id": "AD-0179",
+          "candidate": "DNL921",
+          "company": "Denali Therapeutics",
+          "stage": "Preclinical"
+        }
+      ],
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial ACI-24.060 elicited an anti-Abeta antibody response in ABATE’s first, low dose cohort ACI-24.060 was generally well tolerated with no safety concerns   ",
-      "attribution_status": "Failure attribution unresolved; review source"
+      "screening_excerpt": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial ACI-24.060 elicited an anti-Abeta antibody response in ABATE’s first, low dose cohort ACI-24.060 was generally well tolerated with no safety concerns ",
+      "attribution_status": "Unified candidate attribution; verify source"
     },
     {
       "id": "947b38180f4614649684",
@@ -124,49 +223,25 @@
         "Clinical evidence lead",
         "Potential clinical failure"
       ],
-      "possible_program_ids": [
-        "AD-0044"
-      ],
+      "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "251c428e4fb9f97c4e13ba2c"
+      ],
+      "related_primary_source": null,
       "screened_program_ids": [
         "AD-0044"
       ],
       "failure_signal_types": [
         "Efficacy / endpoint signal"
       ],
-      "possible_same_target_programs": [
-        {
-          "program_id": "AD-0004",
-          "candidate": "Valiltramiprosate (ALZ-801)",
-          "company": "Alzheon",
-          "stage": "Phase 3"
-        },
-        {
-          "program_id": "AD-0151",
-          "candidate": "PMN310",
-          "company": "ProMIS Neurosciences",
-          "stage": "Phase 1"
-        },
-        {
-          "program_id": "AD-0160",
-          "candidate": "ALZ-507",
-          "company": "Alzheon",
-          "stage": "Phase 1"
-        },
-        {
-          "program_id": "AD-0171",
-          "candidate": "ALZ-201",
-          "company": "Alzinova",
-          "stage": "Preclinical"
-        }
-      ],
+      "possible_same_target_programs": [],
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "-- Topline data show that ALTITUDE-AD did not meet the primary endpoint of change from baseline in cognitive and functional decline as measured by the Integrated Alzheimer’s Disease Rating Scale (iADRS) at 18 months compared to placebo at either dose; key secondary endpoints, including CDR-SB, also   ",
-      "attribution_status": "Candidate and failure signal in headline; verify"
+      "screening_excerpt": "-- Topline data show that ALTITUDE-AD did not meet the primary endpoint of change from baseline in cognitive and functional decline as measured by the Integrated Alzheimer’s Disease Rating Scale (iADRS) at 18 months compared to placebo at either dose; key secondary endpoints, including CDR-SB, also ",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
     },
     {
       "id": "c2208f0f95c6b02da70e",
@@ -184,20 +259,25 @@
         "AD-0064"
       ],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "3fbe9905e54ceca13557fbf5",
+        "ae368a7e0669420d9facbe3c"
+      ],
+      "related_primary_source": null,
       "screened_program_ids": [
         "AD-0064"
       ],
       "failure_signal_types": [
-        "Futility signal"
+        "Discontinuation signal — reason unverified",
+        "Efficacy / endpoint signal"
       ],
       "possible_same_target_programs": [],
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "--Independent data monitoring committee (IDMC) determined the trial unlikely to meet primary endpoint – --Alector remains focused on advancing its pipeline of novel ABC -enabled candidates, including an anti-Aβ antibody for Alzheimer’s disease (AD), a GCase enzyme replacement therapy (ERT) for   ",
-      "attribution_status": "Candidate and failure signal in headline; verify"
+      "screening_excerpt": "--Independent data monitoring committee (IDMC) determined the trial unlikely to meet primary endpoint – --Alector remains focused on advancing its pipeline of novel ABC -enabled candidates, including an anti-Aβ antibody for Alzheimer’s disease (AD), a GCase enzyme replacement therapy (ERT) for ",
+      "attribution_status": "Unified candidate attribution; verify source"
     },
     {
       "id": "ebf182c8d07602f5dce1",
@@ -208,14 +288,18 @@
       "date": "2026-05-14",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "categories": [
-        "Mechanistic evidence lead",
         "Clinical evidence lead",
+        "Mechanistic evidence lead",
         "Potential clinical failure"
       ],
       "possible_program_ids": [],
       "review_status": "Pending scientific review",
-      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "title",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "32dc6fe05c0911254ad0fedc",
+        "d20a790b7e76c315349a10f3"
+      ],
+      "related_primary_source": null,
       "screened_program_ids": [
         "AD-0051"
       ],
@@ -226,8 +310,263 @@
       "observed_failure": null,
       "failure_explanation": null,
       "differentiation": null,
-      "screening_excerpt": "- Based on the strength of the biomarker and efficacy data, Biogen plans to advance diranersen to registrational development; CELIA did not meet its primary endpoint assessing dose response - - Robust reductions in tau pathology were observed across all studied doses, with results generally   ",
-      "attribution_status": "Failure attribution unresolved; review source"
+      "screening_excerpt": "- Based on the strength of the biomarker and efficacy data, Biogen plans to advance diranersen to registrational development; CELIA did not meet its primary endpoint assessing dose response - - Robust reductions in tau pathology were observed across all studied doses, with results generally ",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
+    },
+    {
+      "id": "4d4d4767ea6295774e09",
+      "title": "Voyager discontinues VY7523 after key secondary tau PET endpoint was not met",
+      "source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "source_type": "Company announcement",
+      "company": "Voyager Therapeutics",
+      "date": "2026-12-10",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Mechanistic evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0111"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "1d7df53efb77793c27f05956",
+        "961fb4294c107b9bd70a7e6f",
+        "7b187c357961497dddd2b575"
+      ],
+      "related_primary_source": null,
+      "screened_program_ids": [
+        "AD-0111"
+      ],
+      "failure_signal_types": [
+        "Discontinuation signal — reason unverified",
+        "Efficacy / endpoint signal"
+      ],
+      "possible_same_target_programs": [
+        {
+          "program_id": "AD-0048",
+          "candidate": "AADvac1",
+          "company": "Axon Neuroscience",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0075",
+          "candidate": "Posdinemab",
+          "company": "Johnson & Johnson",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0083",
+          "candidate": "MK-2214",
+          "company": "Merck",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0120",
+          "candidate": "ADEL-Y01",
+          "company": "ADEL Pharma",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0132",
+          "candidate": "AV-1980R",
+          "company": "Institute for Molecular Medicine",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0146",
+          "candidate": "OLX-07010",
+          "company": "Oligomerix",
+          "stage": "Phase 1"
+        }
+      ],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development. ",
+      "attribution_status": "Unified candidate attribution; verify source",
+      "supporting_sources": [
+        {
+          "title": "Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+          "source": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/",
+          "source_type": "Secondary news"
+        },
+        {
+          "title": "Reuters: Voyager to discontinue VY7523 development",
+          "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/voyager-discontinue-development-experimental-alzheimers-drug-2026-12-10/",
+          "source_type": "Secondary news"
+        }
+      ]
+    },
+    {
+      "id": "e07246616b5bde72f473",
+      "title": "Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+      "source": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/",
+      "source_type": "Secondary news",
+      "company": "Voyager Therapeutics",
+      "date": "2026-12-10",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "0071e7f9ad1503193188fd8a",
+        "cdbadf735c026ea438d0fa54"
+      ],
+      "related_primary_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "screened_program_ids": [],
+      "failure_signal_types": [
+        "Discontinuation signal — reason unverified",
+        "Efficacy / endpoint signal"
+      ],
+      "possible_same_target_programs": [],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "Public excerpt reports a missed key endpoint and planned discontinuation of the tau antibody program. Full article is subscription-only. ",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
+    },
+    {
+      "id": "cb7701d2cb36d1bb84dc",
+      "title": "Reuters: Voyager to discontinue VY7523 development",
+      "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/voyager-discontinue-development-experimental-alzheimers-drug-2026-12-10/",
+      "source_type": "Secondary news",
+      "company": "Voyager Therapeutics",
+      "date": "2026-12-10",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0111"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "1a71047cb0284fc8fe7a0cac",
+        "a99abf7d357bde1f622b17bf"
+      ],
+      "related_primary_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "screened_program_ids": [
+        "AD-0111"
+      ],
+      "failure_signal_types": [
+        "Discontinuation signal — reason unverified",
+        "Efficacy / endpoint signal"
+      ],
+      "possible_same_target_programs": [
+        {
+          "program_id": "AD-0048",
+          "candidate": "AADvac1",
+          "company": "Axon Neuroscience",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0075",
+          "candidate": "Posdinemab",
+          "company": "Johnson & Johnson",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0083",
+          "candidate": "MK-2214",
+          "company": "Merck",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0120",
+          "candidate": "ADEL-Y01",
+          "company": "ADEL Pharma",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0132",
+          "candidate": "AV-1980R",
+          "company": "Institute for Molecular Medicine",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0146",
+          "candidate": "OLX-07010",
+          "company": "Oligomerix",
+          "stage": "Phase 1"
+        }
+      ],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective. ",
+      "attribution_status": "Unified candidate attribution; verify source"
+    },
+    {
+      "id": "7a4da0764b0a05e667b3",
+      "title": "Cognition Therapeutics — pipeline-page signal",
+      "source": "https://cogrx.com/pipeline/",
+      "source_type": "Company pipeline page",
+      "company": "Cognition Therapeutics",
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "9a10feacefbeffae028b42cb",
+        "d73d76d27a32525ce5f94a0c"
+      ],
+      "related_primary_source": null,
+      "screened_program_ids": [],
+      "failure_signal_types": [
+        "Discontinuation signal — reason unverified",
+        "Safety signal"
+      ],
+      "possible_same_target_programs": [],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "** NOTE: We made the strategic decision to voluntarily discontinue the MAGNIFY study to prioritize our resources on our ongoing programs in Alzheimer’s and dementia with Lewy bodies. The discontinuation was not the result of any safety concerns.​",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
+    },
+    {
+      "id": "99323e47f4bac700e9ee",
+      "title": "Voyager Therapeutics — pipeline-page signal",
+      "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
+      "source_type": "Company pipeline page",
+      "company": "Voyager Therapeutics",
+      "date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "categories": [
+        "Mechanistic evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "80d5b280c44a7e4c3b89c84f",
+        "ddaac76223b346842039153e",
+        "33bd3f7cf235fc6c7b39023d"
+      ],
+      "related_primary_source": null,
+      "screened_program_ids": [],
+      "failure_signal_types": [
+        "Discontinuation signal — reason unverified",
+        "Efficacy / endpoint signal"
+      ],
+      "possible_same_target_programs": [],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "Data demonstrated favorable safety and tolerability; no ARIA observed. Data demonstrated target engagement by robustly lowering CSF MTBR-tau levels (>70%) but did not slow pathological tau accumulation as measured by tau PET imaging; Voyager decided to discontinue further development (",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing"
     },
     {
       "id": "99a70580c332581248ae",
@@ -7622,35 +7961,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:15.619278+00:00"
+      "timestamp": "2026-12-18T04:17:03.860029+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:47.344735+00:00"
+      "timestamp": "2026-12-18T04:17:29.816178+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:39.465182+00:00"
+      "timestamp": "2026-12-18T04:17:20.761734+00:00"
+    },
+    "unified_intelligence.json": {
+      "status": "available",
+      "timestamp": "2026-12-18T04:19:52.460002+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:58.709382+00:00"
+      "timestamp": "2026-12-18T03:42:43.747295+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:58.709382+00:00"
+      "timestamp": "2026-12-18T03:42:43.747295+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:40.442334+00:00"
+      "timestamp": "2026-12-18T04:17:25.113194+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:41:46.913239+00:00"
+      "timestamp": "2026-12-18T04:17:29.210787+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:42:43.712252+00:00"
+      "timestamp": "2026-12-18T04:19:53.529527+00:00"
     }
   },
   "limitations": "Screening only; curated historical comparisons are separate, and trial stops do not prove efficacy failure."

@@ -1,7 +1,7 @@
 {
-  "last_checked": "2026-12-18T03:41:47.344735+00:00",
-  "total_articles": 168,
-  "new_articles": 67,
+  "last_checked": "2026-12-18T04:17:29.816178+00:00",
+  "total_articles": 171,
+  "new_articles": 0,
   "source_status": [
     {
       "company": "AB Science",
@@ -20,159 +20,27 @@
         {
           "url": "https://investors.abbvie.com/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 3
-        },
-        {
-          "url": "https://investors.abbvie.com/news-events/news-releases",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 12
-        },
-        {
-          "url": "https://investors.abbvie.com/news-events/events-presentations",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://investors.abbvie.com/sitemap.xml?page=1",
-          "method": "child sitemap",
-          "status": "Success",
-          "items_retrieved": 277
-        },
-        {
-          "url": "https://investors.abbvie.com/sitemap.xml?page=2",
-          "method": "child sitemap",
-          "status": "Success",
-          "items_retrieved": 0
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://investors.abbvie.com/sitemap.xml",
           "method": "sitemap",
-          "status": "Success",
-          "items_retrieved": 2
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.abbvie.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
           "error": "HTTP Error 403: Forbidden"
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-leerink-partners-global-healthcare-conference-0",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-td-cowen-46th-annual-health-care-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-full-year-and-fourth-quarter-2025-financial",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-host-full-year-and-fourth-quarter-2025-earnings",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-44th-annual-jp-morgan-healthcare-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-piper-sandler-37th-annual-healthcare-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2025-financial-results",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-host-third-quarter-2025-earnings-conference-call",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-morgan-stanley-23rd-annual-global-healthcare",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-second-quarter-2025-financial-results",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-host-second-quarter-2025-earnings-conference-call",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-goldman-sachs-46th-annual-global-healthcare",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-bank-america-securities-healthcare-conference-1",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-first-quarter-2025-financial-results",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-host-first-quarter-2025-earnings-conference-call",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-leerink-partners-global-healthcare-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-td-cowens-45th-annual-health-care-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-full-year-and-fourth-quarter-2024-financial",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 18,
-      "relevant_items": 1,
-      "candidate_links": 277,
-      "budget_remaining": 11,
-      "status": "Success"
+      "items_retrieved": 0,
+      "relevant_items": 0,
+      "candidate_links": 0,
+      "budget_remaining": 35,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "AC Immune",
@@ -181,26 +49,14 @@
         {
           "url": "https://ir.acimmune.com/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://ir.acimmune.com/news",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 10
-        },
-        {
-          "url": "https://ir.acimmune.com/news?page=0",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 10
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://ir.acimmune.com/sitemap.xml",
           "method": "sitemap",
-          "status": "Success",
-          "items_retrieved": 317
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.acimmune.com/post-sitemap1.xml",
@@ -225,121 +81,13 @@
           "method": "sitemap",
           "status": "Success",
           "items_retrieved": 4
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-announces-amendment-morphomer-r-tau-license-and-0",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-pi-2620-tau-pet-diagnostic-phase-3-receives-fast",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-receives-fda-fast-track-designation-anti-amyloid-beta",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-host-kol-webinar-amyloid-plaque-pet-imaging-alzheimers",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-aci-24060-anti-amyloid-beta-vaccine-alzheimers-shows",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/il-nest-pas-possible-de-soigner-alzheimer",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/biotech-jahrbuch-transkriptde-alzheimer-neu-im-lichtkegel",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-im-kampf-gegen-alzheimer-und-parkinson-eine",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/mark-worlds-alzheimer-day-andrea-pfeifer-shares-ac-immunes",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/phase-2-trial-tau-antibody-ro7105705-recruiting-patients",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-announces-first-positive-cognitive-results-tau",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-announces-expansion-phase-1b2a-phospho-tau-alzheimers",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-showcase-anti-tau-portfolio-hc-wainwright-22nd-annual",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-advances-phospho-tau-alzheimers-vaccine-phase-1b2a",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/tau-pet-tracer-pi-2620-could-set-new-standards-improved",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-hosts-key-opinion-leader-event-untangling-tau",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-host-key-opinion-leader-event-untangling-tau-pathology",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 18,
-      "relevant_items": 18,
-      "candidate_links": 317,
-      "budget_remaining": 10,
-      "status": "Success"
+      "items_retrieved": 0,
+      "relevant_items": 0,
+      "candidate_links": 0,
+      "budget_remaining": 32,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "Acadia Pharmaceuticals",
@@ -538,26 +286,14 @@
         {
           "url": "https://investors.acumenpharm.com/news-events/news-releases/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 10
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-events/events",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-events/presentations",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://investors.acumenpharm.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://acumenpharm.com/post-sitemap.xml",
@@ -582,73 +318,13 @@
           "method": "sitemap",
           "status": "Success",
           "items_retrieved": 10
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-present-preliminary-baseline",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-highlights-enhanced-brain-deliverytm-0",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-present-data-enhanced-brain-deliverytm",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-reports-third-quarter-2026-financial",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-report-third-quarter-financial-results-0",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-hold-virtual-investor-day-september-16",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-participate-upcoming-investor-1",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-reports-second-quarter-2026-financial",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-report-second-quarter-financial-results-0",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 10,
-      "relevant_items": 10,
-      "candidate_links": 10,
-      "budget_remaining": 18,
-      "status": "Success"
+      "items_retrieved": 0,
+      "relevant_items": 0,
+      "candidate_links": 0,
+      "budget_remaining": 32,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "ADEL Pharma",
@@ -687,26 +363,14 @@
         {
           "url": "https://investors.alector.com/news-events/news-releases",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 10
-        },
-        {
-          "url": "https://investors.alector.com/news-events/news-releases?page=0",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 10
-        },
-        {
-          "url": "https://investors.alector.com/news-events/news-releases?page=1",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 1
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://investors.alector.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://alector.com/post-sitemap.xml",
@@ -731,79 +395,13 @@
           "method": "sitemap",
           "status": "Success",
           "items_retrieved": 4
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-participate-9th-annual-evercore-healthcare-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-reports-third-quarter-2026-financial-results-and",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-announces-pricing-underwritten-offering",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-host-virtual-research-and-development-event-1",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-enters-global-license-agreement-genentech-brain",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-participate-upcoming-healthcare-conferences-9",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-reports-second-quarter-2026-financial-results-and",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-reports-first-quarter-2026-financial-results-and",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-reports-fourth-quarter-and-full-year-2025-financial",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.alector.com/news-releases/news-release-details/alector-participate-td-cowen-46th-annual-health-care-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 11,
-      "relevant_items": 11,
-      "candidate_links": 11,
-      "budget_remaining": 17,
-      "status": "Success"
+      "items_retrieved": 0,
+      "relevant_items": 0,
+      "candidate_links": 0,
+      "budget_remaining": 32,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "Alnylam Pharmaceuticals",
@@ -1278,26 +876,14 @@
         {
           "url": "https://investors.biogen.com/news/news-releases",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-chief-human-resources-officer-transition",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-report-fourth-quarter-and-full-year-2026-financial",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://investors.biogen.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.biogen.com/sitemap.xml",
@@ -1309,7 +895,7 @@
       "items_retrieved": 0,
       "relevant_items": 0,
       "candidate_links": 0,
-      "budget_remaining": 31,
+      "budget_remaining": 35,
       "status": "No article/feed retrieval confirmed"
     },
     {
@@ -1394,7 +980,7 @@
           "url": "https://cogrx.com/sitemap_index.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 504: Gateway Timeout"
         },
         {
           "url": "https://ir.cogrx.com/press_releases/cognition-therapeutics-announces-alignment-with-fda-on-pivotal-phase-3-trial-of-zervimesine-ct1812-in-dementia-with-lewy-bodies",
@@ -1518,26 +1104,14 @@
         {
           "url": "https://investors.denalitherapeutics.com/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/investors",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/press-releases",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 10
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://investors.denalitherapeutics.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.denalitherapeutics.com/post-sitemap.xml",
@@ -1562,73 +1136,13 @@
           "method": "sitemap",
           "status": "Success",
           "items_retrieved": 4
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-give-opening-plenary-address-alzheimers",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-announces-positive-topline-results-pivotal",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-reports-third-quarter-2026-financial-results",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-receives-2026-prix-galien-usa-award-avlayahr",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-report-third-quarter-2026-financial-results",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-reports-second-quarter-2026-financial",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-report-second-quarter-2026-financial-results",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-enters-agreement-sell-rare-pediatric-disease",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/biogen-and-denali-therapeutics-provide-update-phase-2b-luma",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-reports-first-quarter-2026-financial-results",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 10,
-      "relevant_items": 6,
-      "candidate_links": 10,
-      "budget_remaining": 18,
-      "status": "Success"
+      "items_retrieved": 0,
+      "relevant_items": 0,
+      "candidate_links": 0,
+      "budget_remaining": 32,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "Editas Medicine",
@@ -1796,17 +1310,11 @@
         {
           "url": "https://investor.lilly.com/rss/news-releases.xml?items=10",
           "method": "configured feed",
-          "status": "Success",
-          "items_retrieved": 10
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://investor.lilly.com/rss-news-feeds",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://www.lilly.com/news",
           "method": "HTML index",
           "status": "Collection failed",
           "error": "HTTP Error 403: Forbidden"
@@ -1815,26 +1323,20 @@
           "url": "https://investor.lilly.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://www.lilly.com/sitemap-index.xml",
-          "method": "sitemap",
-          "status": "Collection failed",
           "error": "HTTP Error 403: Forbidden"
         },
         {
-          "url": "https://www.lilly.com/it/sitemap-index.xml",
+          "url": "https://www.lilly.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "items_retrieved": 10,
+      "items_retrieved": 0,
       "relevant_items": 0,
       "candidate_links": 0,
-      "budget_remaining": 30,
-      "status": "Success"
+      "budget_remaining": 35,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "Elixiron Immunotherapeutics",
@@ -1993,141 +1495,21 @@
         {
           "url": "https://ir.ionis.com/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://ir.ionis.com/investor-news/press-releases",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 48
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 48
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://ir.ionis.com/sitemap.xml",
           "method": "sitemap",
           "status": "Collection failed",
-          "error": "HTTP Error 404: Not Found"
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/diranersen-demonstrates-increasing-clinical-benefit-two-years",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-biogen-presents-phase-2-celia-data-aaic",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/update-cardio-ttransform-phase-3-trial-eplontersen-adults",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-biogen-announces-topline-results-phase-2-celia",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-presents-positive-phase-3-data-ulefnersen-fus-als",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/tryngolzatm-olezarsen-approved-eu-severe-hypertriglyceridemia",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-presents-new-long-term-data-supporting-durable-efficacy",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-present-upcoming-investor-conferences-22",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-reports-third-quarter-2026-financial-results-and",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-hold-third-quarter-2026-financial-results-webcast",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-roche-announces-new-phase-3-data-showing",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-ranked-1-sciences-top-employers-list",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-gsk-announces-hibsago-bepirovirsen-approved-us",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/tryngolzar-olezarsen-recommended-approval-eu-chmp-severe",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-announces-positive-interim-data-partner-roches-phase-3",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-announces-positive-topline-results-phase-3-fusion-study",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-novartis-announces-lpahorizon-phase-3-topline",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://ir.ionis.com/news-releases/news-release-details/zanvastrotm-zilganersen-approved-fda-first-and-only-disease",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
+          "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "items_retrieved": 18,
-      "relevant_items": 8,
-      "candidate_links": 48,
-      "budget_remaining": 14,
-      "status": "Success"
+      "items_retrieved": 0,
+      "relevant_items": 0,
+      "candidate_links": 0,
+      "budget_remaining": 36,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "Ionis Pharmaceuticals",
@@ -3347,25 +2729,25 @@
     },
     {
       "company": "Voyager Therapeutics",
-      "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
+      "source": "https://ir.voyagertherapeutics.com/press-releases/",
       "attempts": [
         {
-          "url": "https://www.voyagertherapeutics.com/feed/",
-          "method": "discovered feed",
-          "status": "Success",
-          "items_retrieved": 10
-        },
-        {
-          "url": "https://www.voyagertherapeutics.com/comments/feed/",
-          "method": "discovered feed",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://www.voyagertherapeutics.com/pipeline-overview/",
+          "url": "https://ir.voyagertherapeutics.com/press-releases/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 3
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://ir.voyagertherapeutics.com/",
+          "method": "HTML index",
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://ir.voyagertherapeutics.com/sitemap.xml",
+          "method": "sitemap",
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.voyagertherapeutics.com/page-sitemap.xml",
@@ -3384,19 +2766,13 @@
           "method": "sitemap",
           "status": "Success",
           "items_retrieved": 2
-        },
-        {
-          "url": "https://www.voyagertherapeutics.com/sitemap.rss",
-          "method": "sitemap",
-          "status": "Success",
-          "items_retrieved": 0
         }
       ],
-      "items_retrieved": 10,
-      "relevant_items": 2,
+      "items_retrieved": 0,
+      "relevant_items": 0,
       "candidate_links": 0,
-      "budget_remaining": 29,
-      "status": "Success"
+      "budget_remaining": 33,
+      "status": "No article/feed retrieval confirmed"
     },
     {
       "company": "Wanbangde Pharmaceutical",
@@ -7668,12 +7044,80 @@
       "summary": "- Provides a clinically meaningful impact on motor function and a favorable impact on other symptoms seen in AxD, an ultra-rare, progressive and often fatal neurological disorder - - Priority Review Voucher (PRV) awarded in conjunction with approval - - ZANVASTRO marks Ionis’ first independent",
       "relevance_basis": "article body only; review relevance",
       "candidate_matches": []
+    },
+    {
+      "publisher": "Voyager Therapeutics",
+      "company": "Voyager Therapeutics",
+      "source_type": "Company announcement",
+      "source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "title": "Voyager discontinues VY7523 after key secondary tau PET endpoint was not met",
+      "published": "2026-12-10",
+      "summary": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development.",
+      "provenance": "Manually source-checked company release; paraphrased title and summary; scientific review still required",
+      "id": "6d7fc760d89a9e2c149b6785",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "review_status": "Pending review",
+      "matched_keywords": [],
+      "collection_method": "Unified source backfill",
+      "date_status": "reported publication date"
+    },
+    {
+      "publisher": "STAT",
+      "company": "Voyager Therapeutics",
+      "source_type": "Secondary news",
+      "source": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/",
+      "title": "Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+      "published": "2026-12-10",
+      "summary": "Public excerpt reports a missed key endpoint and planned discontinuation of the tau antibody program. Full article is subscription-only.",
+      "provenance": "Public headline and excerpt, not paywall bypass",
+      "related_primary_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "id": "c647e7ad8a6990540890a636",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "review_status": "Pending review — secondary news",
+      "matched_keywords": [],
+      "collection_method": "Unified source backfill",
+      "date_status": "reported publication date"
+    },
+    {
+      "publisher": "Reuters",
+      "company": "Voyager Therapeutics",
+      "source_type": "Secondary news",
+      "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/voyager-discontinue-development-experimental-alzheimers-drug-2026-12-10/",
+      "title": "Reuters: Voyager to discontinue VY7523 development",
+      "published": "2026-12-10",
+      "summary": "Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective.",
+      "provenance": "Manually source-checked public coverage; paraphrased title and synopsis; report based on company announcement",
+      "related_primary_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "id": "4aa0c68ad74c588bea66e460",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "review_status": "Pending review — secondary news",
+      "matched_keywords": [],
+      "collection_method": "Unified source backfill",
+      "date_status": "reported publication date"
     }
   ],
   "coverage": {
     "configured_entries": 125,
-    "successful_sources": 20,
+    "successful_sources": 12,
     "sources_without_configuration": 94,
-    "sources_without_confirmed_retrieval": 11
-  }
+    "sources_without_confirmed_retrieval": 19
+  },
+  "unified_added": 3,
+  "unified_feed_health": [
+    {
+      "publisher": "STAT",
+      "source": "https://www.statnews.com/category/biotech/feed",
+      "attempted_at": "2026-12-18T04:19:52.460002+00:00",
+      "status": "available",
+      "items": 20,
+      "relevant": 0
+    },
+    {
+      "publisher": "Fierce Biotech",
+      "source": "https://www.fiercebiotech.com/rss/biotech/xml",
+      "attempted_at": "2026-12-18T04:19:52.460002+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
 }

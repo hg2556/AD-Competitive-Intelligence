@@ -1,6 +1,338 @@
 {
-  "last_updated": "2026-12-18T03:44:48.487423+00:00",
+  "last_updated": "2026-12-18T04:20:04.703467+00:00",
   "records": [
+    {
+      "id": "b616fe082839742b477c19b6",
+      "category": "Screened alert",
+      "date": "2026-12-18T04:19:52.460002+00:00",
+      "title": "[Undated source lead] ProMIS Neurosciences — pipeline-page signal",
+      "source": "https://www.promisneurosciences.com/pipeline",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "49c571825b424534e243",
+        "title": "ProMIS Neurosciences — pipeline-page signal",
+        "source": "https://www.promisneurosciences.com/pipeline",
+        "source_type": "Company pipeline page",
+        "company": "ProMIS Neurosciences",
+        "date": null,
+        "first_detected": "2026-12-18T04:19:52.460002+00:00",
+        "categories": [
+          "Potential regulatory event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "60735c7a6d6ec7aa975dc9a2"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Undated source lead",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "source_type": "company pipeline page"
+    },
+    {
+      "id": "83406b6d539739c399dc3b9e",
+      "category": "Screened alert",
+      "date": "2026-12-18T04:19:52.460002+00:00",
+      "title": "[Newly discovered historical source] SEC filing — potential AD transaction",
+      "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "f23d524278ebc076b78d",
+        "title": "SEC filing — potential AD transaction",
+        "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm",
+        "source_type": "Deal lead",
+        "company": "Prothena",
+        "date": "2026-10-29",
+        "first_detected": "2026-12-18T04:19:52.460002+00:00",
+        "categories": [
+          "Potential corporate event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "019de11ea4de3bf9065a31c5"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-10-29T00:00:00+00:00",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "source_type": "deal lead"
+    },
+    {
+      "id": "721d29175812aab72d14aaa7",
+      "category": "Screened alert",
+      "date": "2026-12-18T04:19:52.460002+00:00",
+      "title": "[Newly discovered historical source] ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
+      "source": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "f1749f63efecc1e8a077",
+        "title": "ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
+        "source": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
+        "source_type": "Deal lead",
+        "company": "ProMIS Neurosciences",
+        "date": "2026-11-17",
+        "first_detected": "2026-12-18T04:19:52.460002+00:00",
+        "categories": [
+          "Potential corporate event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "e6e6b2003f0b07f1ff1a03a4"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-11-17T00:00:00+00:00",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "source_type": "deal lead"
+    },
+    {
+      "id": "637dffd9a5584d9768c9ed97",
+      "category": "Screened alert",
+      "date": "2026-12-18T04:19:52.460002+00:00",
+      "title": "[Newly discovered historical source] Voyager discontinues VY7523 after key secondary tau PET endpoint was not met",
+      "source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "4d4d4767ea6295774e09",
+        "title": "Voyager discontinues VY7523 after key secondary tau PET endpoint was not met",
+        "source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+        "source_type": "Company announcement",
+        "company": "Voyager Therapeutics",
+        "date": "2026-12-10",
+        "first_detected": "2026-12-18T04:19:52.460002+00:00",
+        "categories": [
+          "Clinical evidence lead",
+          "Mechanistic evidence lead",
+          "Potential clinical failure"
+        ],
+        "possible_program_ids": [
+          "AD-0111"
+        ],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "1d7df53efb77793c27f05956",
+          "961fb4294c107b9bd70a7e6f",
+          "7b187c357961497dddd2b575"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [
+          "AD-0111"
+        ],
+        "failure_signal_types": [
+          "Discontinuation signal — reason unverified",
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [
+          {
+            "program_id": "AD-0048",
+            "candidate": "AADvac1",
+            "company": "Axon Neuroscience",
+            "stage": "Phase 2"
+          },
+          {
+            "program_id": "AD-0075",
+            "candidate": "Posdinemab",
+            "company": "Johnson & Johnson",
+            "stage": "Phase 2"
+          },
+          {
+            "program_id": "AD-0083",
+            "candidate": "MK-2214",
+            "company": "Merck",
+            "stage": "Phase 2"
+          },
+          {
+            "program_id": "AD-0120",
+            "candidate": "ADEL-Y01",
+            "company": "ADEL Pharma",
+            "stage": "Phase 1"
+          },
+          {
+            "program_id": "AD-0132",
+            "candidate": "AV-1980R",
+            "company": "Institute for Molecular Medicine",
+            "stage": "Phase 1"
+          },
+          {
+            "program_id": "AD-0146",
+            "candidate": "OLX-07010",
+            "company": "Oligomerix",
+            "stage": "Phase 1"
+          }
+        ],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development. ",
+        "attribution_status": "Unified candidate attribution; verify source",
+        "supporting_sources": [
+          {
+            "title": "Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+            "source": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/",
+            "source_type": "Secondary news"
+          },
+          {
+            "title": "Reuters: Voyager to discontinue VY7523 development",
+            "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/voyager-discontinue-development-experimental-alzheimers-drug-2026-12-10/",
+            "source_type": "Secondary news"
+          }
+        ],
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-12-10T00:00:00+00:00",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "source_type": "company announcement"
+    },
+    {
+      "id": "32c7b923ac72ade01319b1e6",
+      "category": "Screened alert",
+      "date": "2026-12-18T04:19:52.460002+00:00",
+      "title": "[Undated source lead] Cognition Therapeutics — pipeline-page signal",
+      "source": "https://cogrx.com/pipeline/",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "7a4da0764b0a05e667b3",
+        "title": "Cognition Therapeutics — pipeline-page signal",
+        "source": "https://cogrx.com/pipeline/",
+        "source_type": "Company pipeline page",
+        "company": "Cognition Therapeutics",
+        "date": null,
+        "first_detected": "2026-12-18T04:19:52.460002+00:00",
+        "categories": [
+          "Potential clinical failure"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "9a10feacefbeffae028b42cb",
+          "d73d76d27a32525ce5f94a0c"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [],
+        "failure_signal_types": [
+          "Discontinuation signal — reason unverified",
+          "Safety signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "** NOTE: We made the strategic decision to voluntarily discontinue the MAGNIFY study to prioritize our resources on our ongoing programs in Alzheimer’s and dementia with Lewy bodies. The discontinuation was not the result of any safety concerns.​",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Undated source lead",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "source_type": "company pipeline page"
+    },
+    {
+      "id": "2fbc8539a10bba8f2a511dfa",
+      "category": "Screened alert",
+      "date": "2026-12-18T04:19:52.460002+00:00",
+      "title": "[Undated source lead] Voyager Therapeutics — pipeline-page signal",
+      "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "99323e47f4bac700e9ee",
+        "title": "Voyager Therapeutics — pipeline-page signal",
+        "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
+        "source_type": "Company pipeline page",
+        "company": "Voyager Therapeutics",
+        "date": null,
+        "first_detected": "2026-12-18T04:19:52.460002+00:00",
+        "categories": [
+          "Mechanistic evidence lead",
+          "Potential clinical failure"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "80d5b280c44a7e4c3b89c84f",
+          "ddaac76223b346842039153e",
+          "33bd3f7cf235fc6c7b39023d"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [],
+        "failure_signal_types": [
+          "Discontinuation signal — reason unverified",
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "Data demonstrated favorable safety and tolerability; no ARIA observed. Data demonstrated target engagement by robustly lowering CSF MTBR-tau levels (>70%) but did not slow pathological tau accumulation as measured by tau PET imaging; Voyager decided to discontinue further development (",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Undated source lead",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": null,
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "source_type": "company pipeline page"
+    },
+    {
+      "id": "2ae73aebbb049fb724d9fa9d",
+      "category": "Screened alert",
+      "date": "2026-12-18T04:19:52.460002+00:00",
+      "title": "[Newly discovered historical source] ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
+      "source": "https://www.promisneurosciences.com/news-media/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "1d78e9378d1c0717efc5",
+        "title": "ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
+        "source": "https://www.promisneurosciences.com/news-media/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
+        "source_type": "Deal lead",
+        "company": "ProMIS Neurosciences",
+        "date": "2026-11-17",
+        "first_detected": "2026-12-18T04:19:52.460002+00:00",
+        "categories": [
+          "Potential corporate event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "eabf55c7db850280cd1b978a"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-11-17T00:00:00+00:00",
+      "first_detected": "2026-12-18T04:19:52.460002+00:00",
+      "source_type": "deal lead"
+    },
     {
       "id": "fd8dd449ea1f43fd51b7b9c6",
       "category": "Company announcement",
@@ -199,16 +531,30 @@
         "date": "2026-05-14",
         "first_detected": "2026-12-18T03:41:47.344735+00:00",
         "categories": [
-          "Mechanistic evidence lead",
           "Clinical evidence lead",
+          "Mechanistic evidence lead",
           "Potential clinical failure"
         ],
-        "possible_program_ids": [
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "32dc6fe05c0911254ad0fedc",
+          "d20a790b7e76c315349a10f3"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [
           "AD-0051"
         ],
-        "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "title",
+        "failure_signal_types": [
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "- Based on the strength of the biomarker and efficacy data, Biogen plans to advance diranersen to registrational development; CELIA did not meet its primary endpoint assessing dose response - - Robust reductions in tau pathology were observed across all studied doses, with results generally ",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -372,6 +718,41 @@
       "source_type": ""
     },
     {
+      "id": "def7dc48b88cc8a06804287b",
+      "category": "Screened alert",
+      "date": "2026-12-18T03:41:47.344735+00:00",
+      "title": "[Newly discovered historical source] AC Immune’s PI-2620 Tau-PET Diagnostic in Phase 3 Receives Fast Track Designation in Three Neurodegenerative Conditions",
+      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-pi-2620-tau-pet-diagnostic-phase-3-receives-fast",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "2c31e7bdc3b20ad3d92b",
+        "title": "AC Immune’s PI-2620 Tau-PET Diagnostic in Phase 3 Receives Fast Track Designation in Three Neurodegenerative Conditions",
+        "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-pi-2620-tau-pet-diagnostic-phase-3-receives-fast",
+        "source_type": "Company announcement",
+        "company": "AC Immune",
+        "date": "2024-08-28",
+        "first_detected": "2026-12-18T03:41:47.344735+00:00",
+        "categories": [
+          "Clinical evidence lead",
+          "Potential regulatory event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "b3b674d5384b9681cea2f34f"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2024-08-28T00:00:00+00:00",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "source_type": "company announcement"
+    },
+    {
       "id": "dea1a9cd7ebb05ad7e7c060e",
       "category": "Company announcement",
       "date": "2026-12-18T03:41:47.344735+00:00",
@@ -466,8 +847,11 @@
           "AD-0037"
         ],
         "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "title",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "670816aba68cf4961565f4fd"
+        ],
+        "related_primary_source": null,
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -476,44 +860,6 @@
       "publication_date": "2023-06-27T00:00:00+00:00",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "source_type": "company announcement"
-    },
-    {
-      "id": "d06766ca41fc9e53e74b4b7d",
-      "category": "Company announcement",
-      "date": "2026-12-18T03:41:47.344735+00:00",
-      "title": "[Newly discovered historical source] AC Immune Receives FDA Fast Track Designation for Anti-Amyloid-beta Active Immunotherapy, ACI-24.060, to Treat Alzheimer’s Disease",
-      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-receives-fda-fast-track-designation-anti-amyloid-beta",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "ab8e3c66042f2d09abb9",
-        "company": "AC Immune",
-        "title": "AC Immune Receives FDA Fast Track Designation for Anti-Amyloid-beta Active Immunotherapy, ACI-24.060, to Treat Alzheimer’s Disease",
-        "published": "2023-06-27",
-        "published_raw": "2023-06-27T07:00:28-0400",
-        "first_detected": "2026-12-18T03:41:47.344735+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s",
-          "amyloid",
-          "ACI-24.060",
-          "Alzheimer disease"
-        ],
-        "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-receives-fda-fast-track-designation-anti-amyloid-beta",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "AC Immune Receives FDA Fast Track Designation for Anti-Amyloid- beta Active Immunotherapy , ACI-24.060, to Treat Alzheimer’s Disease Ongoing Phase 1b/2 ABATE study enrolling well and expanding to sites in USA with Investigational New Drug (IND) clearance for ACI-24.060 Dosed first individual",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "ACI-24.060"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2023-06-27T00:00:00+00:00",
-      "first_detected": "2026-12-18T03:41:47.344735+00:00",
-      "source_type": ""
     },
     {
       "id": "cf342d8e183e585ad10f60de",
@@ -652,8 +998,25 @@
           "AD-0064"
         ],
         "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "title",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "3fbe9905e54ceca13557fbf5",
+          "ae368a7e0669420d9facbe3c"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [
+          "AD-0064"
+        ],
+        "failure_signal_types": [
+          "Discontinuation signal — reason unverified",
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "--Independent data monitoring committee (IDMC) determined the trial unlikely to meet primary endpoint – --Alector remains focused on advancing its pipeline of novel ABC -enabled candidates, including an anti-Aβ antibody for Alzheimer’s disease (AD), a GCase enzyme replacement therapy (ERT) for ",
+        "attribution_status": "Unified candidate attribution; verify source",
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -698,43 +1061,6 @@
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
       "publication_date": "2026-09-16T00:00:00+00:00",
-      "first_detected": "2026-12-18T03:41:47.344735+00:00",
-      "source_type": ""
-    },
-    {
-      "id": "bda60f24fffc6e46765aa590",
-      "category": "Company announcement",
-      "date": "2026-12-18T03:41:47.344735+00:00",
-      "title": "[Newly discovered historical source] AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial",
-      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-aci-24060-anti-amyloid-beta-vaccine-alzheimers-shows",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "c1af68537b728fd66207",
-        "company": "AC Immune",
-        "title": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial",
-        "published": "2023-01-26",
-        "published_raw": "2023-01-26T07:01:04-0500",
-        "first_detected": "2026-12-18T03:41:47.344735+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s",
-          "amyloid",
-          "ACI-24.060"
-        ],
-        "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-aci-24060-anti-amyloid-beta-vaccine-alzheimers-shows",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial ACI-24.060 elicited an anti-Abeta antibody response in ABATE’s first, low dose cohort ACI-24.060 was generally well tolerated with no safety concerns",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "ACI-24.060"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2023-01-26T00:00:00+00:00",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "source_type": ""
     },
@@ -1124,12 +1450,25 @@
           "Clinical evidence lead",
           "Potential clinical failure"
         ],
-        "possible_program_ids": [
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "251c428e4fb9f97c4e13ba2c"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [
           "AD-0044"
         ],
-        "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "title",
+        "failure_signal_types": [
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "-- Topline data show that ALTITUDE-AD did not meet the primary endpoint of change from baseline in cognitive and functional decline as measured by the Integrated Alzheimer’s Disease Rating Scale (iADRS) at 18 months compared to placebo at either dose; key secondary endpoints, including CDR-SB, also ",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -1218,49 +1557,6 @@
       "source_type": ""
     },
     {
-      "id": "9341b71acf1253cf6cf872d7",
-      "category": "Company announcement",
-      "date": "2026-12-18T03:41:47.344735+00:00",
-      "title": "[Newly discovered historical source] Alector to Discontinue Phase 2 PROGRESS-AD Trial of Nivisnebart (AL101/GSK4527226) in Early Alzheimer’s Disease Following Interim Futility Analysis",
-      "source": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "aee87637c9e0adc2d894",
-        "company": "Alector",
-        "title": "Alector to Discontinue Phase 2 PROGRESS-AD Trial of Nivisnebart (AL101/GSK4527226) in Early Alzheimer’s Disease Following Interim Futility Analysis",
-        "published": "2026-04-29",
-        "published_raw": "2026-04-29T16:07:07-0400",
-        "first_detected": "2026-12-18T03:41:47.344735+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s",
-          "AL101",
-          "progranulin",
-          "amyloid",
-          "tau",
-          "AL137",
-          "AL164"
-        ],
-        "source": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "--Independent data monitoring committee (IDMC) determined the trial unlikely to meet primary endpoint – --Alector remains focused on advancing its pipeline of novel ABC -enabled candidates, including an anti-Aβ antibody for Alzheimer’s disease (AD), a GCase enzyme replacement therapy (ERT) for",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "AL101",
-          "AL137",
-          "AL164"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-04-29T00:00:00+00:00",
-      "first_detected": "2026-12-18T03:41:47.344735+00:00",
-      "source_type": ""
-    },
-    {
       "id": "90731a2230bc3498d7ab5f7d",
       "category": "Company announcement",
       "date": "2026-12-18T03:41:47.344735+00:00",
@@ -1324,45 +1620,6 @@
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
       "publication_date": "2026-11-25T00:00:00+00:00",
-      "first_detected": "2026-12-18T03:41:47.344735+00:00",
-      "source_type": ""
-    },
-    {
-      "id": "80765b0d2b5a98762d260869",
-      "category": "Company announcement",
-      "date": "2026-12-18T03:41:47.344735+00:00",
-      "title": "[Newly discovered historical source] AC Immune’s PI-2620 Tau-PET Diagnostic in Phase 3 Receives Fast Track Designation in Three Neurodegenerative Conditions",
-      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-pi-2620-tau-pet-diagnostic-phase-3-receives-fast",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "df6bc1b40c4e74a1a173",
-        "company": "AC Immune",
-        "title": "AC Immune’s PI-2620 Tau-PET Diagnostic in Phase 3 Receives Fast Track Designation in Three Neurodegenerative Conditions",
-        "published": "2024-08-28",
-        "published_raw": "2024-08-28T09:00:37-0400",
-        "first_detected": "2026-12-18T03:41:47.344735+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s",
-          "tau",
-          "ACI-24.060",
-          "ACI-35.030"
-        ],
-        "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-pi-2620-tau-pet-diagnostic-phase-3-receives-fast",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "AC Immune’s PI-2620 Tau-PET Diagnostic in Phase 3 Receives Fast Track Designation in Three Neurodegenerative Conditions PI-2620 is in Phase 3 development in Alzheimer’s disease by AC Immune’s partner, LMI This Fast Track designation applies across Alzheimer’s disease, progressive supranuclear",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "ACI-24.060",
-          "ACI-35.030"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2024-08-28T00:00:00+00:00",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "source_type": ""
     },
@@ -1654,8 +1911,108 @@
           "AD-0037"
         ],
         "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "title",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "b8c99acbe302a234c87933db"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [
+          "AD-0037"
+        ],
+        "failure_signal_types": [
+          "Safety signal"
+        ],
+        "possible_same_target_programs": [
+          {
+            "program_id": "AD-0013",
+            "candidate": "Lecanemab",
+            "company": "Eisai / Biogen",
+            "stage": "Approved for AD"
+          },
+          {
+            "program_id": "AD-0014",
+            "candidate": "Donanemab",
+            "company": "Eli Lilly",
+            "stage": "Approved for AD"
+          },
+          {
+            "program_id": "AD-0015",
+            "candidate": "Remternetug",
+            "company": "Eli Lilly",
+            "stage": "Phase 3"
+          },
+          {
+            "program_id": "AD-0016",
+            "candidate": "Solanezumab",
+            "company": "Eli Lilly",
+            "stage": "Phase 3 (legacy study)"
+          },
+          {
+            "program_id": "AD-0026",
+            "candidate": "Gantenerumab",
+            "company": "Roche",
+            "stage": "Phase 3 (legacy study)"
+          },
+          {
+            "program_id": "AD-0066",
+            "candidate": "SHR-1707",
+            "company": "Hengrui Pharmaceuticals",
+            "stage": "Phase 2"
+          },
+          {
+            "program_id": "AD-0094",
+            "candidate": "Contraloid acetate",
+            "company": "PRInnovation",
+            "stage": "Phase 2"
+          },
+          {
+            "program_id": "AD-0116",
+            "candidate": "RQC",
+            "company": "Zaparackas and Knepper LTD",
+            "stage": "Phase 2"
+          },
+          {
+            "program_id": "AD-0131",
+            "candidate": "AV-1959D",
+            "company": "Institute for Molecular Medicine",
+            "stage": "Phase 1"
+          },
+          {
+            "program_id": "AD-0135",
+            "candidate": "CM383",
+            "company": "Keymed Biosciences",
+            "stage": "Phase 1"
+          },
+          {
+            "program_id": "AD-0143",
+            "candidate": "AV-1959R",
+            "company": "Nuravax",
+            "stage": "Phase 1"
+          },
+          {
+            "program_id": "AD-0150",
+            "candidate": "DDN-A-0101",
+            "company": "Pharmacobio",
+            "stage": "Phase 1"
+          },
+          {
+            "program_id": "AD-0175",
+            "candidate": "BAN1503",
+            "company": "BioArctic / BMS",
+            "stage": "Preclinical"
+          },
+          {
+            "program_id": "AD-0179",
+            "candidate": "DNL921",
+            "company": "Denali Therapeutics",
+            "stage": "Preclinical"
+          }
+        ],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial ACI-24.060 elicited an anti-Abeta antibody response in ABATE’s first, low dose cohort ACI-24.060 was generally well tolerated with no safety concerns ",
+        "attribution_status": "Unified candidate attribution; verify source",
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -1704,46 +2061,6 @@
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
       "publication_date": "2026-08-12T00:00:00+00:00",
-      "first_detected": "2026-12-18T03:41:47.344735+00:00",
-      "source_type": ""
-    },
-    {
-      "id": "60f5a3b6e4b96f1e59473e20",
-      "category": "Company announcement",
-      "date": "2026-12-18T03:41:47.344735+00:00",
-      "title": "[Newly discovered historical source] Acumen Pharmaceuticals Announces Topline Results from Phase 2 ALTITUDE-AD Clinical Trial of Sabirnetug (ACU193) for the Treatment of Early Alzheimer’s Disease; Trial Did Not Meet Primary Endpoint",
-      "source": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "c50d51c7b4810896bc33",
-        "company": "Acumen Pharmaceuticals",
-        "title": "Acumen Pharmaceuticals Announces Topline Results from Phase 2 ALTITUDE-AD Clinical Trial of Sabirnetug (ACU193) for the Treatment of Early Alzheimer’s Disease; Trial Did Not Meet Primary Endpoint",
-        "published": "2026-10-30",
-        "published_raw": "2026-10-30T07:00:38-0400",
-        "first_detected": "2026-12-18T03:41:47.344735+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "sabirnetug",
-          "ACU193",
-          "Alzheimer’s",
-          "Sabirnetug",
-          "amyloid"
-        ],
-        "source": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "-- Topline data show that ALTITUDE-AD did not meet the primary endpoint of change from baseline in cognitive and functional decline as measured by the Integrated Alzheimer’s Disease Rating Scale (iADRS) at 18 months compared to placebo at either dose; key secondary endpoints, including CDR-SB, also",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "ACU193",
-          "Sabirnetug"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-10-30T00:00:00+00:00",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "source_type": ""
     },
@@ -2201,46 +2518,6 @@
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
       "publication_date": "2020-07-16T00:00:00+00:00",
-      "first_detected": "2026-12-18T03:41:47.344735+00:00",
-      "source_type": ""
-    },
-    {
-      "id": "2e7ace136d1a01d3e52744e9",
-      "category": "Company announcement",
-      "date": "2026-12-18T03:41:47.344735+00:00",
-      "title": "[Newly discovered historical source] Ionis partner Biogen announces topline results from Phase 2 CELIA study of diranersen (BIIB080): first study to show reduction in tau pathology and cognitive benefit in patients with early Alzheimer’s disease",
-      "source": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-biogen-announces-topline-results-phase-2-celia",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "5c1eed602c76161900f0",
-        "company": "Ionis Pharmaceuticals",
-        "title": "Ionis partner Biogen announces topline results from Phase 2 CELIA study of diranersen (BIIB080): first study to show reduction in tau pathology and cognitive benefit in patients with early Alzheimer’s disease",
-        "published": "2026-05-14",
-        "published_raw": "2026-05-14T07:05:22-0400",
-        "first_detected": "2026-12-18T03:41:47.344735+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s",
-          "tau",
-          "BIIB080",
-          "diranersen",
-          "amyloid"
-        ],
-        "source": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-biogen-announces-topline-results-phase-2-celia",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "- Based on the strength of the biomarker and efficacy data, Biogen plans to advance diranersen to registrational development; CELIA did not meet its primary endpoint assessing dose response - - Robust reductions in tau pathology were observed across all studied doses, with results generally",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "BIIB080",
-          "diranersen"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-05-14T00:00:00+00:00",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
       "source_type": ""
     },
@@ -15271,40 +15548,6 @@
       "source_type": ""
     },
     {
-      "id": "b77afbd603d1bfc7031bd7b0",
-      "category": "Company announcement",
-      "date": "2026-12-12T23:02:20.800742+00:00",
-      "title": "[Newly discovered historical source] ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
-      "source": "https://www.promisneurosciences.com/news-media/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "a68b8a0319df8a0bfaa2",
-        "company": "ProMIS Neurosciences",
-        "title": "ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
-        "published": "2026-11-17",
-        "published_raw": "Tue, 17 Nov 26 02:30:00 -0500",
-        "first_detected": "2026-12-12T23:02:20.800742+00:00",
-        "matched_keywords": [
-          "PMN310"
-        ],
-        "source": "https://www.promisneurosciences.com/news-media/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
-        "review_status": "Pending review",
-        "collection_method": "RSS/Atom",
-        "date_status": "reported publication date",
-        "summary": "",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "PMN310"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-11-17T00:00:00+00:00",
-      "first_detected": "2026-12-12T23:02:20.800742+00:00",
-      "source_type": ""
-    },
-    {
       "id": "b51458216a4bf8e0e785e93a",
       "category": "Company announcement",
       "date": "2026-12-12T23:02:20.800742+00:00",
@@ -15360,8 +15603,21 @@
         ],
         "possible_program_ids": [],
         "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "summary or unresolved",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "d72b8b10f9fcacca09a0243e"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [],
+        "failure_signal_types": [
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "Meaningful and consistent efficacy trends across endpoints support continuing with Phase 3 development of 60 mg once daily remlifanserin in ADP, with demonstrated evidence of dose effect - Narrowly missed primary endpoint of SAPS H+D (p=0.0603) with significance (nominal) on key secondary endpoint of CGI-S-ADP (p=0.0077) - Favorable safety and tolerability profile across both doses - Detailed results to be presented at upcoming Clinical Trials on Alzheimer's Disease (CTAD) conference in November - Conference call and webcast to be held today at 8:00 a.m. Eastern Time Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced Phase 3 enabling topline results from the Phase 2 portion of the ongoing RADIANT clinical trial program evaluating remlifanserin for the treatment of hallucinations and delusions associated with Alzheimer’s disease psychosis (ADP). For the primary endpoint of change from baseline in the Scale for the Assessment of Positive Symptoms-Hallucinations and Delusions ",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -15370,40 +15626,6 @@
       "publication_date": "2026-09-24T00:00:00+00:00",
       "first_detected": "2026-12-12T23:02:20.800742+00:00",
       "source_type": "company announcement"
-    },
-    {
-      "id": "b27b6eb56d8895f36b3c59c7",
-      "category": "Company announcement",
-      "date": "2026-12-12T23:02:20.800742+00:00",
-      "title": "[Newly discovered historical source] Acadia Pharmaceuticals Presents Additional Phase 2 RADIANT Study Results Evaluating Remlifanserin for the Treatment of Alzheimer's Disease Psychosis at the 2026 Clinical Trials on Alzheimer’s Disease (CTAD) Conference",
-      "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-presents-additional-phase-2-radiant-study-results-evaluating-remlifanserin-for-the-treatment-of-alzheimers-disease-psychosis-at-the-2026-clinical-trials-on-alzheimers-disease-ctad-conference",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "43d75bd2a252b8b08985",
-        "company": "Acadia Pharmaceuticals",
-        "title": "Acadia Pharmaceuticals Presents Additional Phase 2 RADIANT Study Results Evaluating Remlifanserin for the Treatment of Alzheimer's Disease Psychosis at the 2026 Clinical Trials on Alzheimer’s Disease (CTAD) Conference",
-        "published": "2026-11-17",
-        "published_raw": "2026-11-17T14:04:00.000Z",
-        "first_detected": "2026-12-12T23:02:20.800742+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s",
-          "Alzheimer disease"
-        ],
-        "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-presents-additional-phase-2-radiant-study-results-evaluating-remlifanserin-for-the-treatment-of-alzheimers-disease-psychosis-at-the-2026-clinical-trials-on-alzheimers-disease-ctad-conference",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "− New analyses show a consistent efficacy signal with once-daily 60 mg remlifanserin across multiple measures of psychosis, with larger estimated treatment effects with increasing baseline psychosis severity Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today presented additional data from the Phase 2 RADIANT trial evaluating remlifanserin for the treatment of hallucinations and delusions associated with Alzheimer’s disease psychosis (ADP) during an oral presentation at the 2026 Clinical Trials on Alzheimer’s Disease (CTAD) conference in Boston. Building on previously announced topline results, new analyses provided further evidence of a consistent efficacy signal with once-daily 60 mg remlifanserin across multiple measures of psychosis and new insights into treatment effect by baseline psychosis severity. As previously reported, once-daily 60 mg remlifanserin narrowly missed the primary endpoint, with a −2.2-point improvement versus placebo on SAPS-H+D at Week 6 (p=0.0603), and achieved",
-        "relevance_basis": "headline or description",
-        "candidate_matches": []
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-11-17T00:00:00+00:00",
-      "first_detected": "2026-12-12T23:02:20.800742+00:00",
-      "source_type": ""
     },
     {
       "id": "afc718aae2c91fb2ab9f5b6b",
@@ -16313,40 +16535,6 @@
       "source_type": ""
     },
     {
-      "id": "76aea6bd8b15caffe3fdf6db",
-      "category": "Company announcement",
-      "date": "2026-12-12T23:02:20.800742+00:00",
-      "title": "[Newly discovered historical source] ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
-      "source": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "ba2ab031cc1e3d1141df",
-        "company": "ProMIS Neurosciences",
-        "title": "ProMIS Neurosciences Licenses Next-Generation TXP1 Brain-Selective Shuttling Technology from Ossianix to Expand PMN310 Franchise and Pipeline",
-        "published": "2026-11-17",
-        "published_raw": "Tue, 17 Nov 26 02:30:00 -0500",
-        "first_detected": "2026-12-12T23:02:20.800742+00:00",
-        "matched_keywords": [
-          "PMN310"
-        ],
-        "source": "https://www.promisneurosciences.com/investors/news-events/press-releases/detail/280/promis-neurosciences-licenses-next-generation-txp1",
-        "review_status": "Pending review",
-        "collection_method": "RSS/Atom",
-        "date_status": "reported publication date",
-        "summary": "",
-        "relevance_basis": "headline or description",
-        "candidate_matches": [
-          "PMN310"
-        ]
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-11-17T00:00:00+00:00",
-      "first_detected": "2026-12-12T23:02:20.800742+00:00",
-      "source_type": ""
-    },
-    {
       "id": "766b78eea226f693ce53d0c9",
       "category": "Company announcement",
       "date": "2026-12-12T23:02:20.800742+00:00",
@@ -16629,40 +16817,6 @@
       "source_type": ""
     },
     {
-      "id": "60b7779cd5d4b371de89f674",
-      "category": "Company announcement",
-      "date": "2026-12-12T23:02:20.800742+00:00",
-      "title": "[Newly discovered historical source] Acadia Pharmaceuticals Announces Phase 3 Enabling Topline Results from Phase 2 RADIANT Study of Remlifanserin for the Treatment of Alzheimer’s Disease Psychosis (ADP)",
-      "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-announces-phase-3-enabling-topline-results-from-phase-2-radiant-study-of-remlifanserin-for-the-treatment-of-alzheimers-disease-psychosis-adp",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "50f49a2f6cc0a6541a16",
-        "company": "Acadia Pharmaceuticals",
-        "title": "Acadia Pharmaceuticals Announces Phase 3 Enabling Topline Results from Phase 2 RADIANT Study of Remlifanserin for the Treatment of Alzheimer’s Disease Psychosis (ADP)",
-        "published": "2026-09-24",
-        "published_raw": "2026-09-24T11:00:00.000Z",
-        "first_detected": "2026-12-12T23:02:20.800742+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s",
-          "Alzheimer disease"
-        ],
-        "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-announces-phase-3-enabling-topline-results-from-phase-2-radiant-study-of-remlifanserin-for-the-treatment-of-alzheimers-disease-psychosis-adp",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "Meaningful and consistent efficacy trends across endpoints support continuing with Phase 3 development of 60 mg once daily remlifanserin in ADP, with demonstrated evidence of dose effect - Narrowly missed primary endpoint of SAPS H+D (p=0.0603) with significance (nominal) on key secondary endpoint of CGI-S-ADP (p=0.0077) - Favorable safety and tolerability profile across both doses - Detailed results to be presented at upcoming Clinical Trials on Alzheimer's Disease (CTAD) conference in November - Conference call and webcast to be held today at 8:00 a.m. Eastern Time Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced Phase 3 enabling topline results from the Phase 2 portion of the ongoing RADIANT clinical trial program evaluating remlifanserin for the treatment of hallucinations and delusions associated with Alzheimer’s disease psychosis (ADP). For the primary endpoint of change from baseline in the Scale for the Assessment of Positive Symptoms-Hallucinations and Delusions",
-        "relevance_basis": "headline or description",
-        "candidate_matches": []
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-09-24T00:00:00+00:00",
-      "first_detected": "2026-12-12T23:02:20.800742+00:00",
-      "source_type": ""
-    },
-    {
       "id": "5d5068feab7ce8072083c032",
       "category": "Company announcement",
       "date": "2026-12-12T23:02:20.800742+00:00",
@@ -16792,8 +16946,21 @@
         ],
         "possible_program_ids": [],
         "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "summary or unresolved",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "c04bfa8908081dd6afad1737"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [],
+        "failure_signal_types": [
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "− New analyses show a consistent efficacy signal with once-daily 60 mg remlifanserin across multiple measures of psychosis, with larger estimated treatment effects with increasing baseline psychosis severity Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today presented additional data from the Phase 2 RADIANT trial evaluating remlifanserin for the treatment of hallucinations and delusions associated with Alzheimer’s disease psychosis (ADP) during an oral presentation at the 2026 Clinical Trials on Alzheimer’s Disease (CTAD) conference in Boston. Building on previously announced topline results, new analyses provided further evidence of a consistent efficacy signal with once-daily 60 mg remlifanserin across multiple measures of psychosis and new insights into treatment effect by baseline psychosis severity. As previously reported, once-daily 60 mg remlifanserin narrowly missed the primary endpoint, with a −2.2-point improvement versus placebo on SAPS-H+D at Week 6 (p=0.0603), and achieved ",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -17027,8 +17194,21 @@
         ],
         "possible_program_ids": [],
         "review_status": "Pending scientific review",
-        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-        "match_scope": "summary or unresolved",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "692fc9dad5769cf531a88893"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [],
+        "failure_signal_types": [
+          "Efficacy / endpoint signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "PRImus-AD met its primary safety endpoint, with PRI-002 demonstrating a favorable safety and tolerability profile The study did not meet its primary efficacy endpoint of Clinical Dementia Rating - Sum of Boxes (CDR-SB) at Week 48 Positive clinical signals were observed across key efficacy measures of cognition and daily functioning In particular the Alzheimer's ",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
@@ -17148,37 +17328,39 @@
       "source_type": ""
     },
     {
-      "id": "271cc3482a9c8ea241412044",
-      "category": "Company announcement",
+      "id": "2ad18873084b348ea44719fc",
+      "category": "Screened alert",
       "date": "2026-12-12T23:02:20.800742+00:00",
-      "title": "[Newly discovered historical source] Priavoid Announces Topline Phase 2 Data for Oral All-D-Peptide PRI-002 in Alzheimer’s Disease at CTAD 2026",
-      "source": "https://priavoid.com/2026/11/17/priavoid-announces-topline-phase-2-data-for-oral-all-d-peptide-pri-002-in-alzheimers-disease-at-ctad-2026",
-      "review_status": "Pending review",
+      "title": "[Newly discovered historical source] Voyager Therapeutics Reports Second Quarter 2023 Financial and Operating Results",
+      "source": "https://www.voyagertherapeutics.com/2023/08/03/voyager-therapeutics-reports-second-quarter-2023-financial-and-operating-results",
+      "review_status": "Pending scientific review",
       "detail": {
-        "id": "88cf0671fef34598ca7c",
-        "company": "Priavoid",
-        "title": "Priavoid Announces Topline Phase 2 Data for Oral All-D-Peptide PRI-002 in Alzheimer’s Disease at CTAD 2026",
-        "published": "2026-11-17",
-        "published_raw": "Tue, 17 Nov 2026 15:05:33 +0000",
+        "id": "a34e677674710e3a37db",
+        "title": "Voyager Therapeutics Reports Second Quarter 2023 Financial and Operating Results",
+        "source": "https://www.voyagertherapeutics.com/2023/08/03/voyager-therapeutics-reports-second-quarter-2023-financial-and-operating-results",
+        "source_type": "Company announcement",
+        "company": "Voyager Therapeutics",
+        "date": "2023-08-03",
         "first_detected": "2026-12-12T23:02:20.800742+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s"
+        "categories": [
+          "Potential corporate event",
+          "Preclinical lead"
         ],
-        "source": "https://priavoid.com/2026/11/17/priavoid-announces-topline-phase-2-data-for-oral-all-d-peptide-pri-002-in-alzheimers-disease-at-ctad-2026",
-        "review_status": "Pending review",
-        "collection_method": "RSS/Atom",
-        "date_status": "reported publication date",
-        "summary": "PRImus-AD met its primary safety endpoint, with PRI-002 demonstrating a favorable safety and tolerability profile The study did not meet its primary efficacy endpoint of Clinical Dementia Rating - Sum of Boxes (CDR-SB) at Week 48 Positive clinical signals were observed across key efficacy measures of cognition and daily functioning In particular the Alzheimer's",
-        "relevance_basis": "headline or description",
-        "candidate_matches": []
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "27dac35afdd6acb507fd8891"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
       },
       "classification": "Newly discovered historical source",
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
-      "publication_date": "2026-11-17T00:00:00+00:00",
+      "publication_date": "2023-08-03T00:00:00+00:00",
       "first_detected": "2026-12-12T23:02:20.800742+00:00",
-      "source_type": ""
+      "source_type": "company announcement"
     },
     {
       "id": "24448c2be70fb9a3ac0494e6",
@@ -17636,39 +17818,6 @@
       "source_type": ""
     },
     {
-      "id": "0d464e6f391521bdbc806ab2",
-      "category": "Company announcement",
-      "date": "2026-12-12T23:02:20.800742+00:00",
-      "title": "[Newly discovered historical source] Voyager Therapeutics Reports Second Quarter 2023 Financial and Operating Results",
-      "source": "https://www.voyagertherapeutics.com/2023/08/03/voyager-therapeutics-reports-second-quarter-2023-financial-and-operating-results",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "936a721ac56691c77407",
-        "company": "Voyager Therapeutics",
-        "title": "Voyager Therapeutics Reports Second Quarter 2023 Financial and Operating Results",
-        "published": "2023-08-03",
-        "published_raw": "Thu, 03 Aug 2023 15:00:00 +0000",
-        "first_detected": "2026-12-12T23:02:20.800742+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s"
-        ],
-        "source": "https://www.voyagertherapeutics.com/2023/08/03/voyager-therapeutics-reports-second-quarter-2023-financial-and-operating-results",
-        "review_status": "Pending review",
-        "collection_method": "RSS/Atom",
-        "date_status": "reported publication date",
-        "summary": "– Introduced new vectorized anti-Aβ antibody gene therapy research initiative, expanding Alzheimer’s disease portfolio – – Executed license agreement with Sangamo for prion disease treatment – – Presented validating preclinical results including increased brain transduction of IV-administered The post Voyager Therapeutics Reports Second Quarter 2023 Financial and Operating Results first appeared on Voyager Therapeutics .",
-        "relevance_basis": "headline or description",
-        "candidate_matches": []
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2023-08-03T00:00:00+00:00",
-      "first_detected": "2026-12-12T23:02:20.800742+00:00",
-      "source_type": ""
-    },
-    {
       "id": "0b6b6c84430df314d329ce24",
       "category": "Company announcement",
       "date": "2026-12-12T23:02:20.800742+00:00",
@@ -17893,15 +18042,20 @@
         "source_type": "Company announcement",
         "company": "Annovis Bio",
         "date": null,
+        "first_detected": "2026-12-12T22:23:53.906980+00:00",
         "categories": [
+          "Clinical evidence lead",
           "Potential corporate event"
         ],
         "possible_program_ids": [
           "AD-0005"
         ],
         "review_status": "Pending scientific review",
-        "method": "Title keyword screening; possible exact-name matches only",
-        "first_detected": "2026-12-12T22:23:53.906980+00:00",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "863e469553afa0712ae6bade"
+        ],
+        "related_primary_source": null,
         "priority": "Review promptly; not confirmed"
       },
       "classification": "Undated source lead",
@@ -17939,37 +18093,6 @@
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
       "publication_date": "2026-08-25T00:00:00+00:00",
-      "first_detected": "2026-12-12T22:23:41.628687+00:00",
-      "source_type": ""
-    },
-    {
-      "id": "fb7d5b3dec644e44c15644b3",
-      "category": "Company announcement",
-      "date": "2026-12-12T22:23:41.628687+00:00",
-      "title": "[Undated source lead] Annovis Announces Partnership with Weave Bio, AI Regulatory Platform, in Preparation of NDA for Buntanetap in Alzheimer’s Disease",
-      "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "bdc80bd98d130f4dd630",
-        "company": "Annovis Bio",
-        "title": "Annovis Announces Partnership with Weave Bio, AI Regulatory Platform, in Preparation of NDA for Buntanetap in Alzheimer’s Disease",
-        "published": "",
-        "published_raw": "",
-        "first_detected": "2026-12-12T22:23:41.628687+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s"
-        ],
-        "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "unknown",
-        "summary": "Press release from Annovis Bio, Inc. (NYSE: ANVS), a Phase 3 clinical-stage biotechnology company developing buntanetap for Alzheimer's and Parkinson's disease."
-      },
-      "classification": "Undated source lead",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": null,
       "first_detected": "2026-12-12T22:23:41.628687+00:00",
       "source_type": ""
     },
@@ -18231,36 +18354,36 @@
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
-      "count": 381,
-      "source_date": "2026-12-18T03:28:44.305990+00:00"
+      "count": 454,
+      "source_date": "2026-12-18T03:44:48.487423+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 168,
-      "source_date": "2026-12-18T03:41:47.344735+00:00"
+      "count": 171,
+      "source_date": "2026-12-18T04:17:29.816178+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 3,
-      "source_date": "2026-12-18T03:42:45.871495+00:00"
+      "source_date": "2026-12-18T04:19:55.704623+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:44:48.433290+00:00"
+      "source_date": "2026-12-18T04:20:04.647863+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 283,
-      "source_date": "2026-12-18T03:42:43.747295+00:00"
+      "count": 294,
+      "source_date": "2026-12-18T04:19:53.566536+00:00"
     }
   },
-  "window_start": "2026-12-11T03:44:48.487443+00:00",
-  "window_end": "2026-12-18T03:44:48.487443+00:00",
+  "window_start": "2026-12-11T04:20:04.703490+00:00",
+  "window_end": "2026-12-18T04:20:04.703490+00:00",
   "classification_counts": {
-    "Newly discovered historical source": 446,
-    "Undated transaction lead": 3,
-    "Undated source lead": 5
+    "Undated source lead": 7,
+    "Newly discovered historical source": 440,
+    "Undated transaction lead": 3
   },
   "first_seen_ledger": {
     "aaf45c6eec2b220665cf925a": "2026-12-12T22:23:41.628687+00:00",
@@ -18716,7 +18839,21 @@
     "9d664c3f904813e02b709e25": "2026-12-18T03:41:47.344735+00:00",
     "c8853a7979e090a39fba0685": "2026-12-18T03:41:47.344735+00:00",
     "f93913aa143ce5b2fe7897d6": "2026-12-18T03:41:47.344735+00:00",
-    "f4b64784c933dcc8e46eec8b": "2026-12-18T03:41:47.344735+00:00"
+    "f4b64784c933dcc8e46eec8b": "2026-12-18T03:41:47.344735+00:00",
+    "866bdecba809cef1ef97b151": "2026-12-18T04:19:52.460002+00:00",
+    "59d3890549d62d5fbf9654ff": "2026-12-18T04:19:52.460002+00:00",
+    "ce3a2f8f81bb55cbf8ef7f9f": "2026-12-18T04:19:52.460002+00:00",
+    "2ad18873084b348ea44719fc": "2026-12-12T23:02:20.800742+00:00",
+    "def7dc48b88cc8a06804287b": "2026-12-18T03:41:47.344735+00:00",
+    "637dffd9a5584d9768c9ed97": "2026-12-18T04:19:52.460002+00:00",
+    "6eec0d157e86131a2d30b2c3": "2026-12-18T04:19:52.460002+00:00",
+    "f8f7a634e658d39c03706f37": "2026-12-18T04:19:52.460002+00:00",
+    "32c7b923ac72ade01319b1e6": "2026-12-18T04:19:52.460002+00:00",
+    "b616fe082839742b477c19b6": "2026-12-18T04:19:52.460002+00:00",
+    "2fbc8539a10bba8f2a511dfa": "2026-12-18T04:19:52.460002+00:00",
+    "2ae73aebbb049fb724d9fa9d": "2026-12-18T04:19:52.460002+00:00",
+    "721d29175812aab72d14aaa7": "2026-12-18T04:19:52.460002+00:00",
+    "83406b6d539739c399dc3b9e": "2026-12-18T04:19:52.460002+00:00"
   },
   "note": "Rolling seven days. Publication, explicit event and detection dates are distinct. Deal leads remain unverified; missing transaction dates never inferred from SEC filing dates. No notification delivery."
 }
