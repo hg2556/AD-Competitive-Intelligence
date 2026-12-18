@@ -142,6 +142,17 @@ jobs:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/update_financials.py
 
+      - name: Screen EDGAR reports as an independent evidence stream
+        env:
+          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
+        run: python scripts/filing_news.py
+
+      - name: Check registered studies and reconcile trial links
+        run: python scripts/evidence_review.py
+
+      - name: Check ownership, history and evidence coverage
+        run: python scripts/continuity.py
+
       - name: Build organization profiles and evidence coverage
         run: python scripts/build_company_profiles.py
 
@@ -154,6 +165,7 @@ jobs:
         run: |
           python scripts/build_platform.py
           node --check scripts/platform.js
+          node --check scripts/evidence_center.js
           python scripts/check_release.py
 
       - name: Save database updates
