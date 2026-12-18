@@ -1,24 +1,420 @@
 {
- "website_lookups_per_run": 10,
- "homepages": {
-  "AB Science":"https://www.ab-science.com/",
-  "ADvantage Therapeutics":"https://advantagetherapeutics.com/",
-  "Alzheon":"https://alzheon.com/",
-  "Alzinova":"https://www.alzinova.com/",
-  "Axon Neuroscience":"https://www.axon-neuroscience.eu/",
-  "IGC Pharma":"https://igcpharma.com/",
-  "INmune Bio":"https://www.inmunebio.com/",
-  "SciNeuro Pharmaceuticals":"https://scineuro.com/",
-  "Oligomerix":"https://oligomerix.com/",
-  "Alpha Cognition":"https://www.alphacognition.com/",
-  "AlzeCure Pharma":"https://www.alzecurepharma.se/en/",
-  "Axsome Therapeutics":"https://www.axsome.com/investors",
-  "BioVie":"https://investors.bioviepharma.com/overview/"
- },
- "sources":{
-  "Alzheon":{"pipeline_url":"https://alzheon.com/science/pipeline/"},
-  "Oligomerix":{"pipeline_url":"https://oligomerix.com/pipeline/"}
- },
- "aliases":{},
- "reviews":[]
+  "website_lookups_per_run": 10,
+  "homepages": {
+    "AB Science": "https://www.ab-science.com/",
+    "ADvantage Therapeutics": "https://advantagetherapeutics.com/",
+    "Alzheon": "https://alzheon.com/",
+    "Alzinova": "https://www.alzinova.com/",
+    "Axon Neuroscience": "https://www.axon-neuroscience.eu/",
+    "IGC Pharma": "https://igcpharma.com/",
+    "INmune Bio": "https://www.inmunebio.com/",
+    "SciNeuro Pharmaceuticals": "https://scineuro.com/",
+    "Oligomerix": "https://oligomerix.com/",
+    "Alpha Cognition": "https://www.alphacognition.com/",
+    "AlzeCure Pharma": "https://www.alzecurepharma.se/en/",
+    "Axsome Therapeutics": "https://www.axsome.com/investors",
+    "BioVie": "https://investors.bioviepharma.com/overview/",
+    "Akeso": "https://akesobio.com/en/media/akeso-news",
+    "Allyx Therapeutics": "https://www.allyxthera.com/",
+    "Bristol Myers Squibb": "https://news.bms.com/news/default.aspx",
+    "GSK": "https://www.gsk.com/en-gb/media/",
+    "MapLight Therapeutics": "https://ir.maplightrx.com/news-events/news-releases",
+    "NewAmsterdam Pharma": "https://ir.newamsterdampharma.com/news-events/press-releases",
+    "APRINOIA Therapeutics": "https://aprinoia.com/news/",
+    "AltPep Corporation": "https://altpep.com/press/",
+    "AriBio": "https://aribio.aribiogroup.com/irpr/pressRelease",
+    "Editas Medicine": "https://ir.editasmedicine.com/press-releases",
+    "Genentech": "https://www.gene.com/media/press-releases",
+    "Grifols": "https://www.grifols.com/en/newsroom",
+    "JCR Pharma": "https://www.jcrpharm.co.jp/en/pressrelease/",
+    "Johnson & Johnson": "https://www.jnj.com/media-center/press-releases",
+    "Lycia Therapeutics": "https://ir.lyciatx.com/news-events/press-releases",
+    "Merck": "https://www.merck.com/media/news/",
+    "Neurimmune": "https://neurimmune.com/company/news",
+    "NeuroSense Therapeutics": "https://neurosense.investorroom.com/",
+    "NextCure": "https://ir.nextcure.com/news-releases/",
+    "Ono Pharmaceutical": "https://www.ono-pharma.com/en/news",
+    "uniQure": "https://www.uniqure.com/investors-media",
+    "T3D Therapeutics": "https://www.t3dtherapeutics.com/",
+    "Araclon Biotech": "https://www.araclon.com/en/home",
+    "Artery Therapeutics": "https://www.arterytx.com/news",
+    "Cenna Biosciences": "https://cennabiosciences.com/",
+    "Elixiron Immunotherapeutics": "https://elixiron.com/about.php",
+    "GABAeron": "https://gabaeron.com/press-publications/",
+    "Inventage Lab": "https://inventagelab.com/en",
+    "KeifeRx": "https://www.keiferx.com/media",
+    "Keymed Biosciences": "https://en.keymedbio.com/en/news.html",
+    "Lighthouse Pharmaceuticals": "https://www.lighthousepharma.com/",
+    "Luye Pharma": "https://www.luye.cn/lvye_en/news.php",
+    "Moleac": "https://moleac.com/news/",
+    "Neurim Pharmaceuticals": "https://neurim.com/news/",
+    "NeuroTherapia": "https://www.neurotherapia.com/press-releases",
+    "Origami Therapeutics": "https://origamitherapeutics.com/media/",
+    "Perha Pharmaceuticals": "https://www.perha-pharma.com/",
+    "Selonterra": "https://selonterra.com/",
+    "Suven Life Sciences": "https://www.suven.com/newsandevents.aspx",
+    "Lexeo Therapeutics": "https://ir.lexeotx.com/news-events/news-releases",
+    "Novo Nordisk": "https://www.novonordisk.com/news-and-media/latest-news.html",
+    "Novartis": "https://www.novartis.com/news",
+    "Roche": "https://www.roche.com/media/releases",
+    "Spinogenix": "https://spinogenix.com/media/press-releases/",
+    "Atalanta Therapeutics": "https://arexeratx.com/",
+    "Hengrui Pharmaceuticals": "https://www.hengrui.com/",
+    "Actinogen Medical": "https://investors.actinogen.com.au/activity-updates",
+    "Biogen": "https://investors.biogen.com/news",
+    "Korsana Biosciences": "https://investors.korsana.com/",
+    "Nuravax": "https://nuravax.com/",
+    "reMYND": "https://www.remynd.com/news-2",
+    "Rznomics": "https://www.rznomics.com/",
+    "Cerecin": "https://cerecin.com/",
+    "ADEL Pharma": "https://adelpharm.com/en/company-en/about/",
+    "Amyloid Solution": "https://amyloidsolution.com/",
+    "BeyondBio": "https://www.beyondbio.co.kr/",
+    "Bigespas LTD": "https://bigespas.com/",
+    "BnH Research": "https://www.bnhresearch.net/",
+    "General Biophysics": "https://generalbiophysics.com/",
+    "Halia Therapeutics": "https://haliatx.com/",
+    "Helse Stavanger HF": "https://www.helse-stavanger.no/",
+    "Innovimmune": "https://www.innovimmune.com/",
+    "Klotho Sciences": "https://www.klothosciences.com/",
+    "MTI Biotech": "https://www.mtibiotech.com/",
+    "NeuroBiogen": "https://neurobiogen.com/eng/main/",
+    "NeuroPro Therapeutics": "https://neuropro.io/",
+    "Noah Pharmaceuticals": "https://noah-pharma.com/",
+    "Protgen": "https://www.protgen.com/",
+    "Samsung Pharmaceutical": "https://www.sspharm.co.kr/",
+    "Shanghai Auzone Biological": "https://www.auzonebio.com/",
+    "Teikoku Pharma": "https://teikokuusa.com/",
+    "Wanbangde Pharmaceutical": "https://www.wanbang.com.cn/",
+    "Wavebreak Therapeutics": "https://wavebreaktx.com/",
+    "NSC Therapeutics": "https://www.nsctherapeutics.com/",
+    "Epoch Biotech": "https://epochbiotech.com/"
+  },
+  "sources": {
+    "Alzheon": {
+      "pipeline_url": "https://alzheon.com/science/pipeline/"
+    },
+    "Oligomerix": {
+      "pipeline_url": "https://oligomerix.com/pipeline/",
+      "news_sources": [
+        "https://oligomerix.com/news-publications/"
+      ]
+    },
+    "Akeso": {
+      "news_sources": [
+        "https://akesobio.com/en/media/akeso-news"
+      ]
+    },
+    "Allyx Therapeutics": {
+      "news_sources": [
+        "https://www.allyxthera.com/"
+      ]
+    },
+    "Bristol Myers Squibb": {
+      "news_sources": [
+        "https://news.bms.com/news/default.aspx"
+      ]
+    },
+    "GSK": {
+      "news_sources": [
+        "https://www.gsk.com/en-gb/media/"
+      ]
+    },
+    "MapLight Therapeutics": {
+      "news_sources": [
+        "https://ir.maplightrx.com/news-events/news-releases"
+      ]
+    },
+    "NewAmsterdam Pharma": {
+      "news_sources": [
+        "https://ir.newamsterdampharma.com/news-events/press-releases"
+      ]
+    },
+    "APRINOIA Therapeutics": {
+      "news_sources": [
+        "https://aprinoia.com/news/"
+      ]
+    },
+    "AltPep Corporation": {
+      "news_sources": [
+        "https://altpep.com/press/"
+      ]
+    },
+    "AriBio": {
+      "news_sources": [
+        "https://aribio.aribiogroup.com/irpr/pressRelease"
+      ]
+    },
+    "Editas Medicine": {
+      "news_sources": [
+        "https://ir.editasmedicine.com/press-releases"
+      ]
+    },
+    "Genentech": {
+      "news_sources": [
+        "https://www.gene.com/media/press-releases"
+      ]
+    },
+    "Grifols": {
+      "news_sources": [
+        "https://www.grifols.com/en/newsroom"
+      ]
+    },
+    "JCR Pharma": {
+      "news_sources": [
+        "https://www.jcrpharm.co.jp/en/pressrelease/"
+      ]
+    },
+    "Johnson & Johnson": {
+      "news_sources": [
+        "https://www.jnj.com/media-center/press-releases"
+      ]
+    },
+    "Lycia Therapeutics": {
+      "news_sources": [
+        "https://ir.lyciatx.com/news-events/press-releases"
+      ]
+    },
+    "Merck": {
+      "news_sources": [
+        "https://www.merck.com/media/news/"
+      ]
+    },
+    "Neurimmune": {
+      "news_sources": [
+        "https://neurimmune.com/company/news"
+      ]
+    },
+    "NeuroSense Therapeutics": {
+      "news_sources": [
+        "https://neurosense.investorroom.com/"
+      ]
+    },
+    "NextCure": {
+      "news_sources": [
+        "https://ir.nextcure.com/news-releases/"
+      ]
+    },
+    "Ono Pharmaceutical": {
+      "news_sources": [
+        "https://www.ono-pharma.com/en/news"
+      ]
+    },
+    "uniQure": {
+      "news_sources": [
+        "https://www.uniqure.com/investors-media"
+      ]
+    },
+    "T3D Therapeutics": {
+      "news_sources": [
+        "https://www.t3dtherapeutics.com/"
+      ]
+    },
+    "Araclon Biotech": {
+      "news_sources": [
+        "https://www.araclon.com/en/home"
+      ]
+    },
+    "Artery Therapeutics": {
+      "news_sources": [
+        "https://www.arterytx.com/news"
+      ]
+    },
+    "Cenna Biosciences": {
+      "news_sources": [
+        "https://cennabiosciences.com/"
+      ]
+    },
+    "Elixiron Immunotherapeutics": {
+      "news_sources": [
+        "https://elixiron.com/about.php"
+      ]
+    },
+    "GABAeron": {
+      "news_sources": [
+        "https://gabaeron.com/press-publications/"
+      ]
+    },
+    "Inventage Lab": {
+      "news_sources": [
+        "https://inventagelab.com/en/press-room",
+        "https://inventagelab.com/en"
+      ]
+    },
+    "KeifeRx": {
+      "news_sources": [
+        "https://www.keiferx.com/media"
+      ]
+    },
+    "Keymed Biosciences": {
+      "news_sources": [
+        "https://en.keymedbio.com/en/news.html"
+      ]
+    },
+    "Lighthouse Pharmaceuticals": {
+      "news_sources": [
+        "https://www.lighthousepharma.com/"
+      ]
+    },
+    "Luye Pharma": {
+      "news_sources": [
+        "https://www.luye.cn/lvye_en/news.php"
+      ]
+    },
+    "Moleac": {
+      "news_sources": [
+        "https://moleac.com/news/"
+      ]
+    },
+    "Neurim Pharmaceuticals": {
+      "news_sources": [
+        "https://neurim.com/news/"
+      ]
+    },
+    "NeuroTherapia": {
+      "news_sources": [
+        "https://www.neurotherapia.com/press-releases"
+      ]
+    },
+    "Origami Therapeutics": {
+      "news_sources": [
+        "https://origamitherapeutics.com/media/"
+      ]
+    },
+    "Perha Pharmaceuticals": {
+      "news_sources": [
+        "https://www.perha-pharma.com/"
+      ]
+    },
+    "Selonterra": {
+      "news_sources": [
+        "https://selonterra.com/"
+      ]
+    },
+    "Suven Life Sciences": {
+      "news_sources": [
+        "https://www.suven.com/newsandevents.aspx"
+      ]
+    },
+    "Lexeo Therapeutics": {
+      "news_sources": [
+        "https://ir.lexeotx.com/news-events/news-releases"
+      ]
+    },
+    "BioVie": {
+      "news_sources": [
+        "https://investors.bioviepharma.com/news/"
+      ]
+    },
+    "Novo Nordisk": {
+      "news_sources": [
+        "https://www.novonordisk.com/news-and-media/latest-news.html"
+      ]
+    },
+    "Novartis": {
+      "news_sources": [
+        "https://www.novartis.com/news"
+      ]
+    },
+    "Roche": {
+      "news_sources": [
+        "https://www.roche.com/media/releases"
+      ]
+    },
+    "Spinogenix": {
+      "news_sources": [
+        "https://spinogenix.com/media/press-releases/"
+      ]
+    },
+    "Atalanta Therapeutics": {
+      "news_sources": [
+        "https://arexeratx.com/"
+      ]
+    },
+    "Hengrui Pharmaceuticals": {
+      "news_sources": [
+        "https://www.hengrui.com/"
+      ]
+    },
+    "Actinogen Medical": {
+      "news_sources": [
+        "https://investors.actinogen.com.au/activity-updates"
+      ]
+    },
+    "Biogen": {
+      "news_sources": [
+        "https://investors.biogen.com/news"
+      ]
+    },
+    "Korsana Biosciences": {
+      "news_sources": [
+        "https://investors.korsana.com/"
+      ]
+    },
+    "Nuravax": {
+      "news_sources": [
+        "https://nuravax.com/"
+      ]
+    },
+    "reMYND": {
+      "news_sources": [
+        "https://www.remynd.com/news-2"
+      ]
+    },
+    "Rznomics": {
+      "news_sources": [
+        "https://www.rznomics.com/"
+      ]
+    },
+    "Cerecin": {
+      "news_sources": [
+        "https://cerecin.com/"
+      ]
+    },
+    "ADEL Pharma": {
+      "news_sources": [
+        "https://adelpharm.com/en/company-en/about/"
+      ]
+    },
+    "Alzinova": {
+      "news_sources": [
+        "https://www.alzinova.com/investors/press-releases/"
+      ]
+    },
+    "General Biophysics": {
+      "source_page": "https://generalbiophysics.com/blog/"
+    },
+    "Halia Therapeutics": {
+      "source_page": "https://haliatx.com/news"
+    },
+    "NeuroBiogen": {
+      "source_page": "https://neurobiogen.com/eng/communication/news.php"
+    },
+    "NeuroPro Therapeutics": {
+      "source_page": "https://neuropro.io/news/"
+    },
+    "Protgen": {
+      "source_page": "https://www.protgen.com/news_list.html"
+    },
+    "Shanghai Auzone Biological": {
+      "source_page": "https://www.auzonebio.com/news"
+    },
+    "Teikoku Pharma": {
+      "source_page": "https://teikokuusa.com/company/news-press/"
+    },
+    "Wanbangde Pharmaceutical": {
+      "source_page": "https://www.wanbang.com.cn/News.html"
+    },
+    "Wavebreak Therapeutics": {
+      "source_page": "https://wavebreaktx.com/news/"
+    },
+    "Epoch Biotech": {
+      "source_page": "https://epochbiotech.com/news/"
+    },
+    "Noah Pharmaceuticals": {
+      "pipeline_url": "https://noah-pharma.com/pipeline"
+    }
+  },
+  "aliases": {},
+  "reviews": []
 }
