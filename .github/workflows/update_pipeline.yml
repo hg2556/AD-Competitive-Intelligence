@@ -4,6 +4,8 @@ name: Update AD Intelligence Platform
 on:
   schedule:
     - cron: '17 11 * * *'
+  issues:
+    types: [opened]
   workflow_dispatch:
   push:
     branches: [main]
@@ -16,13 +18,24 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: ad-platform
-  cancel-in-progress: false
 
 jobs:
   update-and-deploy:
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'hg2556/AD-Competitive-Intelligence' &&
+      github.ref == 'refs/heads/main' &&
+      (
+        github.event_name == 'schedule' ||
+        (github.event_name != 'issues' && github.actor_id == '77214521') ||
+        (github.event_name == 'issues' &&
+         github.event.issue.title == 'Authorize AD review' &&
+         github.event.sender.id == github.event.issue.user.id &&
+         (github.actor_id == '77214521' ||
+          contains(format(',{0},', vars.AD_REVIEWER_IDS), format(',{0},', github.actor_id))))
+      )
+    concurrency:
+      group: ad-platform
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 85
 
@@ -51,6 +64,8 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Apply approved scientific updates
+        env:
+          AD_REVIEWER_IDS: ${{ vars.AD_REVIEWER_IDS }}
         run: |
           python scripts/apply_verified_updates.py --apply
           python scripts/review_center.py apply
