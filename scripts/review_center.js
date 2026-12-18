@@ -64,7 +64,7 @@ function mount(data){
  const title=r=>r.title+' '+r.company;
  const active=r=>['pending','deferred'].includes(r.state)&&!r.archived;
  const options=['Open','Baseline','Evidence changed','All','Pending','Approved','Rejected','Deferred','Staged','Prepared','Conflicts'];
- const status=r=>stale(r.key)?'Conflict':batch[r.key]?'Staged · '+batch[r.key].action:draft[r.key]?'Draft · '+r.state:r.state;
+ const status=r=>stale(r.key)?'Conflict':batch[r.key]?'Draft · '+batch[r.key].action:draft[r.key]?'Draft · '+r.state:r.state;
  function match(r){
   if(filter==='Evidence changed')return r.changed;
   if(filter==='Staged')return !!batch[r.key];
@@ -77,8 +77,8 @@ function mount(data){
  }
  const visible=()=>rows.filter(r=>match(r)&&(!query||[title(r),r.key,r.grade,...r.notes].join(' ').toLowerCase().includes(query.toLowerCase())));
  const label=(r)=>'<div class="row '+(id===r.key?'here':'')+'"><input type=checkbox aria-label="Select '+E(r.title)+'" data-sel="'+E(r.key)+'" '+(picked.has(r.key)?'checked':'')+'><button data-row="'+E(r.key)+'">'+E(r.title)+'<small>'+E(r.company)+' · '+E(status(r))+'</small></button></div>';
- $('rc').innerHTML='<div class=rp><h2>Scientific Review &amp; Approval Center</h2><p>Draft locally. Publish through a GitHub pull request. Only use public evidence. Reviewer names and comments become public after merge.</p><div class=rb><input id=rwho placeholder="Reviewer name" aria-label="Reviewer name" maxlength=90 value="'+E(bag.reviewer)+'"><label><input type=checkbox id=rauto '+(auto?'checked':'')+'> Auto-advance</label>'+button('rstage','Review batch')+button('rexport','Export JSON','yes')+button('rhistory','History')+'</div><div id=rtabs class=rb></div><div id=rmsg class=note role=status></div><div id=rdownload></div></div><div class=rb><input type=search id=rfind placeholder="Search records" aria-label="Search records" value="'+E(query)+'"><select id=rfilter aria-label="Review state">'+options.map(t=>'<option '+(filter===t?'selected':'')+'>'+t+'</option>').join('')+'</select><span id=rcount></span></div><div id=rwork class=rl><div class=rp><div class=rb>'+button('rselect','Select visible')+button('rclear','Clear')+'</div><div id=rmulti></div><div id=rlist></div></div><div class=rp id=rdetail></div></div><section id=rlog class=rp hidden></section>';
- $('rwho').oninput=e=>{bag.reviewer=e.target.value;save()};
+ $('rc').innerHTML='<div class=rp><h2>Scientific Review &amp; Approval Center</h2><p>Public draft workspace · Only hg2556 and designated GitHub accounts can publish review decisions. All submitted evidence and comments are public.</p><div class=rb><label><input type=checkbox id=rauto '+(auto?'checked':'')+'> Auto-advance</label>'+button('rstage','Review batch')+button('rexport','Authorize on GitHub','yes')+button('rhistory','History')+'</div><div id=rtabs class=rb></div><div id=rmsg class=note role=status></div><div id=rdownload></div></div><div class=rb><input type=search id=rfind placeholder="Search records" aria-label="Search records" value="'+E(query)+'"><select id=rfilter aria-label="Review state">'+options.map(t=>'<option '+(filter===t?'selected':'')+'>'+t+'</option>').join('')+'</select><span id=rcount></span></div><div id=rwork class=rl><div class=rp><div class=rb>'+button('rselect','Select visible')+button('rclear','Clear')+'</div><div id=rmulti></div><div id=rlist></div></div><div class=rp id=rdetail></div></div><section id=rlog class=rp hidden></section>';
+
  $('rauto').onchange=e=>auto=e.target.checked;
  function tabsBar(){
   $('rtabs').innerHTML=groupsList.map(t=>'<button data-group="'+t+'" class="'+(group===t&&!historyMode?'chosen':'')+'">'+t+' · '+rows.filter(r=>r.group===t&&active(r)&&!batch[r.key]).length+'</button>').join('')+'<button data-group="Programs" data-baseline="1">Baseline · '+rows.filter(r=>r.baseline&&active(r)&&!batch[r.key]).length+'</button>';
@@ -87,7 +87,7 @@ function mount(data){
   $('rhistory').textContent=historyMode?'Back to reviews':'History · '+data.entries.length;
  }
  function multi(){
-  $('rmulti').innerHTML=picked.size?'<strong>'+picked.size+' selected</strong><div class=rb>'+button('rbapprove','Approve selected','yes')+button('rbreject','Reject','no')+button('rbdefer','Defer','wait')+'</div><small>Approvals require individually confirmed evidence. Reject or defer uses a shared reason.</small>':''
+  $('rmulti').innerHTML=picked.size?'<strong>'+picked.size+' selected</strong><div class=rb>'+button('rbapprove','Propose approvals','yes')+button('rbreject','Propose rejection','no')+button('rbdefer','Propose deferral','wait')+'</div><small>Approvals require individually confirmed evidence. Reject or defer uses a shared reason.</small>':''
  }
  function draw(){
   tabsBar();const items=visible();
@@ -121,7 +121,7 @@ function mount(data){
   '<label>Primary evidence URL<input type=url id=rurl value="'+E(v.source)+'"></label><label>Source date<input id=rdate type=date max="'+today()+'" value="'+E(v.date)+'"></label>'+
   '<label>Scientific rationale<textarea id=rreason maxlength=1800 placeholder="What does the evidence support? Include any limitations.">'+E(v.reason)+'</textarea></label>'+
   '<label><input type=checkbox id=rchecked '+(v.checked?'checked':'')+'> I checked the source, identity, date and proposed interpretation.</label>'+
-  '<div class="rb foot">'+(locked?'':button('rapprove','✓ Approve','yes')+button('rreject','Reject','no')+button('rdefer','Defer','wait')+button('redit','Edit')+button('rprepare','Save & next'))+button('rskip','Next')+button('rdiscard',batch[id]?'Unstage & reset':'Reset draft')+(entry&&entry.action!=='undo'&&!stale(id)?button('rundo','Undo published decision'):'')+'</div><small id=rsaved>Decisions stay in this browser until exported and merged.</small>';
+  '<div class="rb foot">'+(locked?'':button('rapprove','Propose approval','yes')+button('rreject','Propose rejection','no')+button('rdefer','Propose deferral','wait')+button('redit','Edit')+button('rprepare','Save & next'))+button('rskip','Next')+button('rdiscard',batch[id]?'Unstage & reset':'Reset draft')+(entry&&entry.action!=='undo'&&!stale(id)?button('rundo','Propose reversal'):'')+'</div><small id=rsaved>Decisions stay in this browser until authorized via GitHub.</small>';
   function capture(ev){
    if(stale(id))return;
    if(ev.target.id!=='rchecked')$('rchecked').checked=false;
@@ -146,21 +146,21 @@ function mount(data){
  }
  function next(){const items=visible();id=items[(items.findIndex(x=>x.key===id)+1)%items.length]?.key||''}
  function stage(items,action,common){
-  const who=bag.reviewer.trim();
-  if(!who){$('rwho').focus();return msg('Add your reviewer name first.')}
+  
+  
   const mapped={};
   for(const r of items){
    const v=make(r),reason=(common||v.reason).trim();
    const fail=t=>msg(r.title+' — '+t);
    if(stale(r.key)||action!=='undo'&&(r.archived||r.state==='approved'))return fail('Review conflict or already approved. No items staged.');
-   if(!reason||reason.length>1800||/[<>]/.test(reason+who))return fail('Enter a reason. Avoid angle brackets.');
+   if(!reason||reason.length>1800||/[<>]/.test(reason))return fail('Enter a reason. Avoid angle brackets.');
    if(action==='approved'){
     if(reason.length<8)return fail('Provide a more specific rationale.');
     if(!v.checked||!v.date||v.date>today()||!/^https:\/\/[^\s]+$/.test(v.source)||Object.values(v.values).some(x=>!x||/[<>]/.test(x)))return fail('Fill the proposal, date and evidence URL, then confirm the evidence.');
     if(v.values.difference&&(v.values.difference.length<10||v.values.uncertainty.length<10))return fail('Add a meaningful difference and limitation.');
     if(r.pid&&v.values.stage&&(r.current['Latest documented stage']!==v.values.stage||r.current['Program status']!==v.values.status)&&v.date<r.current['Stage/status source date'])return fail('Evidence predates the existing stage.');
    }
-   mapped[r.key]={...v,reason,key:r.key,action,reviewer:who,at:new Date().toISOString(),reverse:r.last}
+   mapped[r.key]={...v,reason,key:r.key,action,at:new Date().toISOString(),reverse:r.last}
   }
   const linked=new Set();
   for(const x of Object.values({...batch,...mapped})){
@@ -173,12 +173,12 @@ function mount(data){
   if(auto)next();
   for(const [k,v] of Object.entries(mapped)){batch[k]=v;draft[k]=v;picked.delete(k)}
   if(!auto&&['Open','Baseline'].includes(filter))filter=$('rfilter').value='All';
-  save();$('rdownload').innerHTML='';draw();msg(items.length+' staged · '+action+'. Export when ready.')
+  save();$('rdownload').innerHTML='';draw();msg(items.length+' staged · '+action+'. Verify on GitHub when ready.')
  }
  function reset(){id='';picked.clear();page=40;draw()}
  function toggle(on){
   historyMode=on;$('rwork').hidden=on;$('rwork').style.display=on?'none':'';$('rlog').hidden=!on;tabsBar();
-  if(on)$('rlog').innerHTML='<h3>Published decisions</h3>'+([...data.entries].reverse().filter(e=>JSON.stringify(e).toLowerCase().includes(query.toLowerCase())).map(e=>'<details><summary>'+E(e.record.title)+' · '+E(e.action)+' · '+E(e.reviewer)+' · '+E(e.at)+'</summary><p>'+E(e.reason)+' '+link(e.source,'Evidence')+'</p><p>GitHub run by '+E(e.actor)+' · '+E(e.applied)+'</p><dl>'+vals({Before:JSON.stringify(e.before),After:JSON.stringify(e.after),Proposal:JSON.stringify(e.values),ID:e.id})+'</dl><button data-history="'+E(e.key)+'">Open record</button></details>').join('')||'No matching history yet.')
+  if(on)$('rlog').innerHTML='<h3>Published decisions</h3>'+([...data.entries].reverse().filter(e=>JSON.stringify(e).toLowerCase().includes(query.toLowerCase())).map(e=>'<details><summary>'+E(e.record.title)+' · '+E(e.action)+' · '+E(e.reviewer)+' · '+E(e.at)+'</summary><p>'+E(e.reason)+' '+link(e.source,'Evidence')+'</p><p>GitHub run by '+E(e.actor)+(e.authorization?' · account '+E(e.authorization.account_id)+' · '+link('https://github.com/hg2556/AD-Competitive-Intelligence/issues/'+e.authorization.issue,'Issue '+e.authorization.issue):'')+' · '+E(e.applied)+'</p><dl>'+vals({Before:JSON.stringify(e.before),After:JSON.stringify(e.after),Proposal:JSON.stringify(e.values),ID:e.id})+'</dl><button data-history="'+E(e.key)+'">Open record</button></details>').join('')||'No matching history yet.')
  }
  $('rfind').oninput=e=>{query=e.target.value;reset();if(historyMode)toggle(true)};
  $('rfilter').onchange=e=>{filter=e.target.value;toggle(false);reset()};
@@ -199,17 +199,22 @@ function mount(data){
    case 'rexport':{
     const items=Object.values(batch);
     if(items.some(x=>stale(x.key)||!index.has(x.key)))return msg('Stale decisions detected. Open Conflicts and reset affected drafts. If a record disappeared, use Clear local session after saving your other work.');
-    if(items.length>500)return msg('Keep each upload under 501 decisions.');
-    if(!confirm('Export '+items.length+' decisions for GitHub? Reviewer names and comments will be public after merge.'))return;
-    if(location.protocol==='file:')return msg('Preview only. Export from the live site after installation.');
+    if(items.length>50)return msg('Submit up to 50 decisions at a time.');
+    if(location.protocol==='file:')return msg('Use the published website.');
     const file='review-'+Date.now()+'-'+Math.random().toString(36).slice(2,10)+'.json';
-    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:1,file,head:data.head,items},null,2)],{type:'application/json'}));a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-    $('rdownload').innerHTML='<p>Upload only <b>'+file+'</b> into config. Choose a new branch, then create a pull request. Avoid submitting this batch twice.</p><a class=rbutton target=_blank rel=noopener href="https://github.com/hg2556/AD-Competitive-Intelligence/upload/main/config">Open GitHub upload ↗</a>';break
+    const payload=items.map(x=>{const v={...x,label:index.get(x.key).title};delete v.reviewer;return v});
+    const body='```json\n'+JSON.stringify({schema:1,file,head:data.head,items:payload},null,2)+'\n```';
+    if(new TextEncoder().encode(body).length>59000)return msg('Batch too large. Submit fewer decisions.');
+    const dest=$('rdownload');
+    dest.innerHTML='<div class=note><b>Review these public decisions before submitting</b><ol>'+payload.map(x=>'<li>'+E(x.label)+' · '+E(x.action)+' · '+E(x.reason)+'</li>').join('')+'</ol><p>Copy the full block. Open GitHub, paste into the issue body, verify the details and click Create. Creating this issue authorizes the decisions using your signed-in GitHub account. Only submit a block you generated yourself. Never include confidential data.</p><textarea readonly id=rpayload rows=5></textarea><div class=rb><button id=rcopy>Copy review</button><a class=rbutton target=_blank rel="noopener noreferrer" href="https://github.com/hg2556/AD-Competitive-Intelligence/issues/new?title=Authorize%20AD%20review">Open GitHub ↗</a></div></div>';
+    $('rpayload').value=body;
+    $('rcopy').onclick=async()=>{try{await navigator.clipboard.writeText(body);$('rcopy').textContent='Copied ✓'}catch{$('rpayload').select();$('rcopy').textContent='Press ⌘C or Ctrl+C'}};
+    dest.scrollIntoView({block:'nearest'});break
    }
    case 'rwipe':if(confirm('Clear all unmerged drafts and decisions from this browser?')){memory=null;try{localStorage.removeItem(storage)}catch{};picked.clear();mount(data)}break
   }
  };
- $('rc').insertAdjacentHTML('beforeend','<div class=rb>'+button('rwipe','Clear local session')+'<small>Changes are published only after GitHub validation, merge and deployment.</small></div>');
+ $('rc').insertAdjacentHTML('beforeend','<div class=rb>'+button('rwipe','Clear local session')+'<small>Publishing requires an authorized GitHub account. A local draft has no effect.</small></div>');
  draw();toggle(historyMode);
  if(Object.keys(batch).some(stale))msg('Some staged records changed. Review Conflicts before exporting.')
 }
@@ -225,5 +230,5 @@ overview=function(){
  const a=document.createElement('button');a.id='rcLaunch';a.type='button';a.textContent='Review evidence →';a.style.cssText='color:#096761;background:white;border:1px solid #bcd7d3;border-radius:8px;padding:8px 12px;cursor:pointer;margin-bottom:10px;font-weight:600';a.onclick=()=>go(name);home.after(a)
 };
 const guide=v5routes['User Guide'];
-v5routes['User Guide']=()=>{guide();const s=document.createElement('section');s.className='apx';s.innerHTML='<h3>Scientific review</h3><p>Check the evidence, edit the proposal and add your reason. Stage decisions privately in your browser. Export one JSON file and submit it to config via GitHub. The repository owner authorizes publication. Never include confidential information.</p><button>Open Review Center</button>';s.querySelector('button').onclick=()=>go(name);$('view').append(s)};
+v5routes['User Guide']=()=>{guide();const s=document.createElement('section');s.className='apx';s.innerHTML='<h3>Scientific review</h3><p>Check the evidence, edit the proposal and add your reason. Stage decisions privately in your browser. Select Authorize on GitHub and follow the prompts. Only the owner and explicitly authorized accounts can submit final decisions. Never include confidential information.</p><button>Open Review Center</button>';s.querySelector('button').onclick=()=>go(name);$('view').append(s)};
 })();

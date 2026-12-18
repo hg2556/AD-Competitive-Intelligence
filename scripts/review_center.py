@@ -70,13 +70,58 @@ def pending(log):
             require(re.fullmatch(r'review-[a-z0-9-]{8,80}\.json',name),'Keep original review filename')
             new.append((name,read(path)))
     return new
+# id checks below use GitHub event context, never input from the submitted JSON
+OWNER_ID='77214521'
+REPO_ID='1493194984'
+REPO='hg2556/AD-Competitive-Intelligence'
+ISSUE_TITLE='Authorize AD review'
+def authorized_issue(event, actor, actor_id, trigger, ids):
+    require(event.get('action')=='opened','Only new submissions can authorize')
+    repo=event['repository'];sender=event['sender'];issue=event['issue']
+    require(str(repo['id'])==REPO_ID and str(repo['owner']['id'])==OWNER_ID and repo['full_name']==REPO,'Wrong repository')
+    require(issue['title']==ISSUE_TITLE and 'pull_request' not in issue,'Invalid authorization title')
+    require(sender['type']=='User' and actor==sender['login']==issue['user']['login']==trigger,'User identity mismatch or third-party rerun')
+    require(actor_id==str(sender['id'])==str(issue['user']['id']),'GitHub account mismatch')
+    require(actor_id==OWNER_ID or (re.fullmatch('[1-9][0-9]*(,[1-9][0-9]*)*',ids) and actor_id in ids.split(',')),'Account is not on owner allowlist')
+    require(isinstance(issue['number'],int) and issue['number']>0,'Invalid issue')
+    return {'login':actor,'account_id':actor_id,'issue':issue['number'],'submitted':issue['created_at']}
+def parse_issue(body):
+    body=body.strip()
+    require(len(body.encode())<=60000 and body.startswith('```json\n') and body.endswith('\n```'),'Paste only the complete code block')
+    def unique(items):
+        require(len(items)==len(dict(items)),'Duplicate JSON field')
+        return dict(items)
+    b=json.loads(body[8:-4],object_pairs_hook=unique)
+    require(set(b)=={'schema','file','head','items'} and b['schema']==1 and re.fullmatch('review-[0-9]+-[a-z0-9]+[.]json',b['file']),'Unexpected submission format')
+    require(isinstance(b['items'],list) and 1<=len(b['items'])<=50,'Submit 1–50 decisions')
+    for x in b['items']:
+        require(set(x)<=set('version values source date reason checked key action at reverse label'.split()),'Unexpected field')
+        require(isinstance(x['values'],dict) and isinstance(x['label'],str),'Invalid proposal')
+    return b
+def principal():
+    actor=os.environ['GITHUB_ACTOR'];aid=os.environ.get('GITHUB_ACTOR_ID','')
+    trigger=os.getenv('GITHUB_TRIGGERING_ACTOR','')
+    require(os.getenv('GITHUB_REPOSITORY')==REPO and os.getenv('GITHUB_REF')=='refs/heads/main','Only main can publish')
+    require(os.getenv('GITHUB_RUN_ATTEMPT')=='1','Re-run blocked. Submit a new review after checking History.')
+    event=read(Path(os.environ['GITHUB_EVENT_PATH']))
+    return authorized_issue(event,actor,aid,trigger,os.getenv('AD_REVIEWER_IDS','')),parse_issue(event['issue']['body'].replace('\r\n','\n'))
+
 def apply():
     log=history();files=pending(log)
+    auth=None
+    if os.getenv('GITHUB_ACTIONS')=='true':
+        require(not files,'Direct review uploads disabled. Use the authenticated GitHub authorization flow.')
+        if os.getenv('GITHUB_EVENT_NAME')!='issues':return
+        auth,b=principal()
+        name=b['file']
+        seen=log.get('authorizations',{})
+        require(name not in seen and name not in log['batches'],'Previously processed review')
+        require(not any(x['issue']==auth['issue'] for x in seen.values()),'Already processed issue')
+        files=[(name,b)]
     if not files:return
-    require(DESK.exists(),'Install and deploy the center before reviewing')
-    if os.getenv('GITHUB_ACTIONS')=='true' and os.getenv('GITHUB_EVENT_NAME')!='pull_request':
-        require(os.getenv('GITHUB_ACTOR','').lower()==OWNER and os.getenv('GITHUB_EVENT_NAME') in ('push','workflow_dispatch'),'New decisions require the repository owner to merge or manually run the workflow')
+    require(DESK.exists(),'Deploy the center before reviewing')
     prior=latest(log);desk=read(DESK)
+    require(desk['head']==digest(log),'Review ledger changed')
     rows={r['key']:r for r in desk['rows']}
     require(desk['head']==digest(log),'Review ledger changed')
     html=INDEX.read_text();mat=PAT.search(html);db=json.loads(mat[2]);table=db['AD Pipeline']
@@ -90,12 +135,13 @@ def apply():
             k=item['key'];r=rows[k];prev=prior.get(k)
             require(k not in touched and r['version']==item['version'],'Conflict for '+k)
             touched.add(k)
+            if auth:require(item['label']==r['title'],'Displayed item does not match current record')
             action=item['action'];require(action in ['approved','rejected','deferred','undo'],'Invalid decision')
             require(action=='undo' or (r['state']!='approved' and not r.get('archived')),'Reverse the previous approval first')
-            reason=clean(item['reason']);who=clean(item['reviewer'],90)
+            reason=clean(item['reason']);who=auth['login'] if auth else clean(item['reviewer'],90)
             timestamp=datetime.fromisoformat(item['at'].replace('Z','+00:00'))
             require(timestamp.tzinfo and timestamp.timestamp()<=datetime.now(timezone.utc).timestamp()+300,'Invalid timestamp')
-            reviewed=timestamp.astimezone(timezone.utc).date().isoformat()
+            reviewed=auth['submitted'][:10] if auth else timestamp.astimezone(timezone.utc).date().isoformat()
             values=r['proposal'];state=action;before={};after={};source='';date=''
             record={field:v for field,v in r.items() if field not in ['version','last','state','archived']}
             pid=r.get('pid');row=programs.get(pid)
@@ -131,9 +177,13 @@ def apply():
                     require(len(values['difference'])>=10 and len(values['uncertainty'])>=10,'State the difference and limitations')
             rid=name[:-5]+'-'+str(i+1)
             entry=dict(id=rid,key=k,action=action,state=state,previous=r['state'],reviewer=who,at=item['at'],applied=now,reason=reason,source=source,date=date,values=values,before=before,after=after,record=record,reverse=prev['id'] if action=='undo' else '',actor=os.getenv('GITHUB_ACTOR','local'),revision=os.getenv('GITHUB_SHA','local'))
+            if auth:
+                entry['authorization']=auth
+                entry['reviewed_on']=auth['submitted'][:10]
             log['entries'].append(entry)
             if after:verified['records'].append(dict(review_id=rid,review_hash=digest(entry),program_id=pid,candidate=row[columns.index('Candidate / asset')],reviewer=who,reviewed_on=reviewed,rationale=reason,evidence=[dict(url=source,date=date,summary=reason)],before=before,after=after,applied_at=now))
-        log['batches'][name]=digest(b)
+        if auth:log.setdefault('authorizations',{})[name]=dict(auth,batch_hash=digest(b))
+        else:log['batches'][name]=digest(b)
     if changed:
         # Reject attempts to alter the same program with stale field values.
         content=json.dumps(db,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
