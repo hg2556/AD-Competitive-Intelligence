@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T16:53:34.259502+00:00",
+  "last_updated": "2026-12-18T19:07:38.481462+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -11,6 +11,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT05564169",
+          "master_results": null,
+          "countries": [
+            "France",
+            "Spain"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Masitinib in Patients With Mild Alzheimer's Disease",
           "company": "AB Science",
           "phase": [
@@ -149,6 +158,28 @@
       "registry_trials": [
         {
           "nct_id": "NCT04390646",
+          "master_results": null,
+          "countries": [
+            "Switzerland"
+          ],
+          "secondary": [
+            {
+              "id": "700779",
+              "type": "OTHER",
+              "domain": "Swissmedic"
+            },
+            {
+              "id": "2020-00270",
+              "type": "OTHER",
+              "domain": "Swissethics"
+            }
+          ],
+          "conditions": [
+            "Down Syndrome",
+            "Cognitive Decline",
+            "Alzheimer Disease, Early Onset",
+            "Olfaction Disorders"
+          ],
           "title": "GnRH Therapy on Cognition in Down Syndrome",
           "company": "Nelly Pitteloud",
           "phase": [
@@ -184,6 +215,25 @@
       "registry_trials": [
         {
           "nct_id": "NCT06159673",
+          "master_results": null,
+          "countries": [
+            "Brazil",
+            "Bulgaria",
+            "Chile",
+            "Czechia",
+            "France",
+            "Italy",
+            "Mexico",
+            "Serbia",
+            "South Korea",
+            "Spain",
+            "Taiwan",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease Psychosis"
+          ],
           "title": "ACP-204 in Adults With Alzheimer's Disease Psychosis",
           "company": "ACADIA Pharmaceuticals Inc.",
           "phase": [
@@ -219,6 +269,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT06304883",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Early Alzheimer's Disease"
+          ],
           "title": "Long-term Extension of Phase 3 Study of ALZ- 801 in APOE4/4 Early AD Subjects",
           "company": "Alzheon Inc.",
           "phase": [
@@ -254,6 +314,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06709014",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Early Alzheimers Disease"
+          ],
           "title": "A Double-blind Dual Study Assessing Safety and Efficacy of Buntanetap in Participants With Early AD",
           "company": "Annovis Bio Inc.",
           "phase": [
@@ -439,6 +507,26 @@
       "registry_trials": [
         {
           "nct_id": "NCT05531526",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "China",
+            "Czechia",
+            "Denmark",
+            "France",
+            "Germany",
+            "Italy",
+            "Netherlands",
+            "Poland",
+            "South Korea",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Phase 3, Double-blind, Randomized, Placebo-controlled Trial to Evaluate the Efficacy and Safety of AR1001 in Participants With Early Alzheimer's Disease (Polaris-AD)",
           "company": "AriBio Co., Ltd.",
           "phase": [
@@ -473,6 +561,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT07251023",
+          "master_results": null,
+          "countries": [
+            "Russia"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Type Dementia"
+          ],
           "title": "Efficacy and Safety of DMB-I (INN: Latrepirdine) in Patients With Alzheimer Type Dementia",
           "company": "Bigespas LTD",
           "phase": [
@@ -508,6 +604,44 @@
       "registry_trials": [
         {
           "nct_id": "NCT05511363",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Bulgaria",
+            "Canada",
+            "Croatia",
+            "Czechia",
+            "France",
+            "Germany",
+            "India",
+            "Italy",
+            "Serbia",
+            "Slovakia",
+            "South Korea",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "CN012-0026",
+              "type": "OTHER",
+              "domain": "Bristol-Myers Squibb Protocol ID"
+            },
+            {
+              "id": "KAR-031",
+              "type": "OTHER",
+              "domain": "Karuna Pharmaceuticals Protocol ID"
+            },
+            {
+              "id": "2024-511740-11",
+              "type": "OTHER",
+              "domain": "EU CTR"
+            }
+          ],
+          "conditions": [
+            "Psychosis Associated With Alzheimer's Disease"
+          ],
           "title": "A Study to Assess Efficacy and Safety of KarXT for the Treatment of Psychosis Associated With Alzheimer's Disease (ADEPT-1)",
           "company": "Karuna Therapeutics, Inc., a Bristol Myers Squibb company",
           "phase": [
@@ -542,6 +676,51 @@
       "registry_trials": [
         {
           "nct_id": "NCT06937229",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Chile",
+            "China",
+            "Croatia",
+            "Czechia",
+            "France",
+            "Germany",
+            "Greece",
+            "Hungary",
+            "India",
+            "Israel",
+            "Italy",
+            "Japan",
+            "Mexico",
+            "Poland",
+            "Portugal",
+            "Romania",
+            "South Korea",
+            "Spain",
+            "Taiwan",
+            "Ukraine",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2024-519994-20",
+              "type": "OTHER",
+              "domain": "EU CTR"
+            },
+            {
+              "id": "U1111-1316-3903",
+              "type": "OTHER",
+              "domain": "WHO"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Agitation"
+          ],
           "title": "A Study to Evaluate the Long-term Efficacy and Safety of KarXT + KarX-EC for Agitation in Alzheimer's Disease (ADAGIO-3)",
           "company": "Bristol-Myers Squibb",
           "phase": [
@@ -576,6 +755,12 @@
       "registry_trials": [
         {
           "nct_id": "NCT05809908",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Tricaprilin Phase 3 ALTER-AD (Alternative-Alzheimer Disease) Study",
           "company": "Cerecin",
           "phase": [
@@ -610,6 +795,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT04098666",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG062624",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG062624"
+            }
+          ],
+          "conditions": [
+            "Mild Cognitive Impairment"
+          ],
           "title": "Metformin in Alzheimer's Dementia Prevention",
           "company": "Columbia University",
           "phase": [
@@ -645,6 +844,105 @@
       "registry_trials": [
         {
           "nct_id": "NCT05269394",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Colombia",
+            "Germany",
+            "Ireland",
+            "Italy",
+            "Japan",
+            "Mexico",
+            "Netherlands",
+            "Puerto Rico",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN TTU-12-243040"
+            },
+            {
+              "id": "U01AG042791",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/U01AG042791"
+            },
+            {
+              "id": "2013-000307-17",
+              "type": "EUDRACT_NUMBER"
+            },
+            {
+              "id": "R01AG046179",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG046179"
+            },
+            {
+              "id": "REec-2014-0817",
+              "type": "REGISTRY",
+              "domain": "Spanish Clinical Studies Registry"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN-TU Tau-15-347219"
+            },
+            {
+              "id": "GHR Foundation",
+              "type": "OTHER_GRANT",
+              "domain": "File 4401"
+            },
+            {
+              "id": "Alzheimer's Association",
+              "type": "OTHER",
+              "domain": "HDE 18S84914"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN-TU NG-16-434362"
+            },
+            {
+              "id": "R56AG053267",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R56AG053267"
+            },
+            {
+              "id": "U01AG059798",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/U01AG059798"
+            },
+            {
+              "id": "R01AG053267",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG053267"
+            },
+            {
+              "id": "R01AG068319",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG068319"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN-TU Tau-21822987"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER",
+              "domain": "DIAN-TU OLE-21725093"
+            }
+          ],
+          "conditions": [
+            "Alzheimers Disease",
+            "Dementia",
+            "Alzheimers Disease, Familial"
+          ],
           "title": "Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation (DIAN-TU)",
           "company": "Washington University School of Medicine",
           "phase": [
@@ -666,6 +964,15 @@
         },
         {
           "nct_id": "NCT06602258",
+          "master_results": null,
+          "countries": [
+            "Japan",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "A Study of E2814 With Concurrent Lecanemab Treatment in Participants With Early Alzheimer's Disease",
           "company": "Eisai Inc.",
           "phase": [
@@ -701,6 +1008,36 @@
       "registry_trials": [
         {
           "nct_id": "NCT04468659",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Canada",
+            "Japan",
+            "Singapore",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG054029",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG054029"
+            },
+            {
+              "id": "R01AG061848",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG061848"
+            },
+            {
+              "id": "2020-004244-28",
+              "type": "EUDRACT_NUMBER"
+            }
+          ],
+          "conditions": [
+            "Preclinical Alzheimer's Disease",
+            "Early Preclinical Alzheimer's Disease"
+          ],
           "title": "AHEAD 3-45 Study: A Study to Evaluate Efficacy and Safety of Treatment With Lecanemab in Participants With Preclinical Alzheimer's Disease and Elevated Amyloid and Also in Participants With Early Preclinical Alzheimer's Disease and Intermediate Amyloid",
           "company": "Eisai Inc.",
           "phase": [
@@ -793,6 +1130,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT05026866",
+          "master_results": null,
+          "countries": [
+            "Japan",
+            "Puerto Rico",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "I5T-MC-AACM",
+              "type": "OTHER",
+              "domain": "Eli Lilly and Company"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Donanemab (LY3002813) Study in Participants With Preclinical Alzheimer's Disease (TRAILBLAZER-ALZ 3)",
           "company": "Eli Lilly and Company",
           "phase": [
@@ -836,6 +1189,33 @@
       "registry_trials": [
         {
           "nct_id": "NCT06653153",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Canada",
+            "China",
+            "Japan",
+            "Puerto Rico",
+            "South Korea",
+            "Spain",
+            "Taiwan",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "J1G-MC-LAKI",
+              "type": "OTHER",
+              "domain": "Eli Lilly and Company"
+            },
+            {
+              "id": "2024-515656-20-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "A Study of Remternetug (LY3372993) in Early Alzheimer's Disease (TRAILRUNNER-ALZ 3)",
           "company": "Eli Lilly and Company",
           "phase": [
@@ -872,6 +1252,90 @@
       "registry_trials": [
         {
           "nct_id": "NCT01760005",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Colombia",
+            "France",
+            "Germany",
+            "Ireland",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "Puerto Rico",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN TTU-12-243040"
+            },
+            {
+              "id": "U01AG042791",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/U01AG042791"
+            },
+            {
+              "id": "2013-000307-17",
+              "type": "EUDRACT_NUMBER"
+            },
+            {
+              "id": "R01AG046179",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG046179"
+            },
+            {
+              "id": "REec-2014-0817",
+              "type": "REGISTRY",
+              "domain": "Spanish Clinical Studies Registry"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN-TU Tau-15-347219"
+            },
+            {
+              "id": "GHR Foundation",
+              "type": "OTHER_GRANT",
+              "domain": "File 4401"
+            },
+            {
+              "id": "Alzheimer's Association",
+              "type": "OTHER",
+              "domain": "HDE 18S84914"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN-TU NG-16-434362"
+            },
+            {
+              "id": "R56AG053267",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R56AG053267"
+            },
+            {
+              "id": "U01AG059798",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/U01AG059798"
+            },
+            {
+              "id": "R01AG053267",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG053267"
+            }
+          ],
+          "conditions": [
+            "Alzheimers Disease",
+            "Dementia",
+            "Alzheimers Disease, Familial"
+          ],
           "title": "Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation. Master Protocol DIAN-TU-001",
           "company": "Washington University School of Medicine",
           "phase": [
@@ -915,6 +1379,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06702124",
+          "master_results": null,
+          "countries": [
+            "Italy"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Phase 3 Study of Rotigotine in Combination with Rivastigmine in Mild to Moderate Alzheimer's Disease",
           "company": "I.R.C.C.S. Fondazione Santa Lucia",
           "phase": [
@@ -949,6 +1421,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT04661280",
+          "master_results": null,
+          "countries": [
+            "France"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease, Early Onset"
+          ],
           "title": "Donepezil Versus Non-drug Treatment in Alzheimer's Disease.",
           "company": "Assistance Publique - Hôpitaux de Paris",
           "phase": [
@@ -982,6 +1462,28 @@
       "registry_trials": [
         {
           "nct_id": "NCT07234695",
+          "master_results": null,
+          "countries": [
+            "Spain"
+          ],
+          "secondary": [
+            {
+              "id": "2024-516148-24-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Down Syndrome",
+            "Down Syndrome (DS)",
+            "Down Syndrome (Trisomy 21)",
+            "Alzheimer Dementia",
+            "Alzheimer Dementia (AD)",
+            "Alzheimer Disease",
+            "Alzheimer Disease (AD)",
+            "Alzheimer Blood Biomarkers",
+            "Epilepsy",
+            "Seizures"
+          ],
           "title": "LEvetiracetam to Prevent Seizures in Symptomatic Alzheimer's Disease in Adults With Down Syndrome",
           "company": "Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau",
           "phase": [
@@ -1001,6 +1503,17 @@
         },
         {
           "nct_id": "NCT03875638",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Dementia",
+            "Alzheimer Disease",
+            "Dementia of Alzheimer Type",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Treating Hyperexcitability in AD With Levetiracetam",
           "company": "Beth Israel Deaconess Medical Center",
           "phase": [
@@ -1042,6 +1555,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT03116126",
+          "master_results": null,
+          "countries": [
+            "United Kingdom"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Noradrenergic Add-on Therapy With Guanfacine",
           "company": "Imperial College London",
           "phase": [
@@ -1076,6 +1597,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT03108846",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG052510",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG052510"
+            }
+          ],
+          "conditions": [
+            "Dementia"
+          ],
           "title": "Escitalopram for Agitation in Alzheimer's Disease",
           "company": "JHSPH Center for Clinical Trials",
           "phase": [
@@ -1110,6 +1646,12 @@
       "registry_trials": [
         {
           "nct_id": "NCT05143528",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Evaluating the Efficacy and Safety of Nilotinib BE in Subjects With Early Alzheimer's Disease",
           "company": "KeifeRx, LLC",
           "phase": [
@@ -1145,6 +1687,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT07191028",
+          "master_results": null,
+          "countries": [
+            "Singapore"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease Dementia"
+          ],
           "title": "Alzheimer's Disease THErapy With NEuroaid II",
           "company": "Moleac Pte Ltd.",
           "phase": [
@@ -1179,6 +1729,97 @@
       "registry_trials": [
         {
           "nct_id": "NCT05267535",
+          "master_results": {
+            "measures": [
+              {
+                "title": "Alzheimer's Disease Assessment Scale Cognitive Subscale (ADAS-cog 14)",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Piromelatine"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Placebo"
+                  }
+                ],
+                "time": "26 weeks",
+                "unit": "ADAS-Cog score",
+                "analyses": []
+              },
+              {
+                "title": "Alzheimer's Disease Cooperative Study - Instrumental Activities of Daily Living (ADCS-iADL)",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Piromelatine"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Placebo"
+                  }
+                ],
+                "time": "26 weeks",
+                "unit": "ADCS-iADL score",
+                "analyses": []
+              },
+              {
+                "title": "Mini-Mental State Examination (MMSE)",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Piromelatine"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Placebo"
+                  }
+                ],
+                "time": "26 weeks",
+                "unit": "MMSE score",
+                "analyses": []
+              }
+            ],
+            "timeFrame": "From baseline (randomization) until the end of the open-label 52-weeks treatment period",
+            "eventGroups": [
+              {
+                "title": "Placebo (Double Blind)",
+                "seriousNumAffected": 0,
+                "seriousNumAtRisk": 103,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 103
+              },
+              {
+                "title": "Piromelatine (Double Blind)",
+                "seriousNumAffected": 4,
+                "seriousNumAtRisk": 105,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 105
+              },
+              {
+                "title": "Placebo (Open Label)",
+                "seriousNumAffected": 5,
+                "seriousNumAtRisk": 96,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 96
+              },
+              {
+                "title": "Piromelatine (Open Label)",
+                "seriousNumAffected": 1,
+                "seriousNumAtRisk": 101,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 101
+              }
+            ]
+          },
+          "countries": [
+            "Canada",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "Piromelatine 20 mg in Participants With Mild Dementia Due to Alzheimer's Disease",
           "company": "Neurim Pharmaceuticals Ltd.",
           "phase": [
@@ -1214,6 +1855,61 @@
       "registry_trials": [
         {
           "nct_id": "NCT04777396",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Czechia",
+            "Denmark",
+            "Finland",
+            "France",
+            "Germany",
+            "Greece",
+            "Hungary",
+            "Ireland",
+            "Israel",
+            "Italy",
+            "Japan",
+            "Mexico",
+            "Netherlands",
+            "Norway",
+            "Poland",
+            "Portugal",
+            "Romania",
+            "Russia",
+            "Serbia",
+            "Slovakia",
+            "Slovenia",
+            "South Africa",
+            "South Korea",
+            "Spain",
+            "Sweden",
+            "Switzerland",
+            "Turkey (Türkiye)",
+            "Ukraine",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "U1111-1259-2929",
+              "type": "OTHER",
+              "domain": "World Health Organization (WHO)"
+            },
+            {
+              "id": "2023-506919-18",
+              "type": "OTHER",
+              "domain": "European Medical Agency (EMA)"
+            }
+          ],
+          "conditions": [
+            "Early Alzheimer's Disease"
+          ],
           "title": "A Research Study Investigating Semaglutide in People With Early Alzheimer's Disease (EVOKE)",
           "company": "Novo Nordisk A/S",
           "phase": [
@@ -1233,6 +1929,12 @@
         },
         {
           "nct_id": "NCT07135245",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease (AD)"
+          ],
           "title": "Improved Treatment and Monitoring of Alzheimer's Disease",
           "company": "Rune Skovgaard Rasmussen",
           "phase": [
@@ -1266,6 +1968,90 @@
       "registry_trials": [
         {
           "nct_id": "NCT01760005",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Colombia",
+            "France",
+            "Germany",
+            "Ireland",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "Puerto Rico",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN TTU-12-243040"
+            },
+            {
+              "id": "U01AG042791",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/U01AG042791"
+            },
+            {
+              "id": "2013-000307-17",
+              "type": "EUDRACT_NUMBER"
+            },
+            {
+              "id": "R01AG046179",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG046179"
+            },
+            {
+              "id": "REec-2014-0817",
+              "type": "REGISTRY",
+              "domain": "Spanish Clinical Studies Registry"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN-TU Tau-15-347219"
+            },
+            {
+              "id": "GHR Foundation",
+              "type": "OTHER_GRANT",
+              "domain": "File 4401"
+            },
+            {
+              "id": "Alzheimer's Association",
+              "type": "OTHER",
+              "domain": "HDE 18S84914"
+            },
+            {
+              "id": "The Alzheimer's Association",
+              "type": "OTHER_GRANT",
+              "domain": "DIAN-TU NG-16-434362"
+            },
+            {
+              "id": "R56AG053267",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R56AG053267"
+            },
+            {
+              "id": "U01AG059798",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/U01AG059798"
+            },
+            {
+              "id": "R01AG053267",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG053267"
+            }
+          ],
+          "conditions": [
+            "Alzheimers Disease",
+            "Dementia",
+            "Alzheimers Disease, Familial"
+          ],
           "title": "Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation. Master Protocol DIAN-TU-001",
           "company": "Washington University School of Medicine",
           "phase": [
@@ -1309,6 +2095,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT06996730",
+          "master_results": null,
+          "countries": [
+            "Colombia"
+          ],
+          "secondary": [
+            {
+              "id": "1R01AG086363-01",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R01AG086363-01"
+            }
+          ],
+          "conditions": [
+            "Autosomal Dominant Alzheimers Disease",
+            "Early Onset Alzheimer Disease",
+            "Alzheimers Disease"
+          ],
           "title": "A Study of Donanemab, RG6289, or the Combination of Donanemab and RG6289 in Presenilin 1 (PSEN1) E280A Mutation Carriers for the Treatment of Autosomal-Dominant Alzheimer's Disease",
           "company": "Banner Health",
           "phase": [
@@ -1346,6 +2148,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT06996730",
+          "master_results": null,
+          "countries": [
+            "Colombia"
+          ],
+          "secondary": [
+            {
+              "id": "1R01AG086363-01",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R01AG086363-01"
+            }
+          ],
+          "conditions": [
+            "Autosomal Dominant Alzheimers Disease",
+            "Early Onset Alzheimer Disease",
+            "Alzheimers Disease"
+          ],
           "title": "A Study of Donanemab, RG6289, or the Combination of Donanemab and RG6289 in Presenilin 1 (PSEN1) E280A Mutation Carriers for the Treatment of Autosomal-Dominant Alzheimer's Disease",
           "company": "Banner Health",
           "phase": [
@@ -1383,6 +2201,31 @@
       "registry_trials": [
         {
           "nct_id": "NCT07169578",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Brazil",
+            "Canada",
+            "China",
+            "France",
+            "Germany",
+            "Italy",
+            "Japan",
+            "Poland",
+            "Spain",
+            "Taiwan",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2024-518006-40-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimers Disease"
+          ],
           "title": "A Study of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease",
           "company": "Hoffmann-La Roche",
           "phase": [
@@ -1401,6 +2244,32 @@
         },
         {
           "nct_id": "NCT04639050",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Canada",
+            "Chile",
+            "Japan",
+            "Poland",
+            "South Korea",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2020-002477-98",
+              "type": "EUDRACT_NUMBER"
+            },
+            {
+              "id": "2023-509678-52-00",
+              "type": "OTHER",
+              "domain": "EU Trial Number"
+            }
+          ],
+          "conditions": [
+            "Alzheimers Disease"
+          ],
           "title": "Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intravenous Infusion in Participants With Prodromal or Mild to Moderate Alzheimer's Disease",
           "company": "Hoffmann-La Roche",
           "phase": [
@@ -1436,6 +2305,12 @@
       "registry_trials": [
         {
           "nct_id": "NCT05303701",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Moderate to Severe Alzheimer's Disease"
+          ],
           "title": "GV1001 Subcutaneous for the Treatment of Moderate to Severe Alzheimer's Disease(AD)",
           "company": "Samsung Pharmaceutical Co., Ltd.",
           "phase": [
@@ -1470,6 +2345,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06534723",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Dementia"
+          ],
           "title": "Phase 3 Clinical Trial of Wujia Yizhi Granules in the Treatment of Mild-to-moderate Alzheimer's Dementia (Syndrome of Deficiency of Spleen and Kidney)",
           "company": "Sichuan Jishengtang Pharmaceutical Co., Ltd.",
           "phase": [
@@ -1504,6 +2387,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT04516057",
+          "master_results": null,
+          "countries": [
+            "Canada"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Agitation"
+          ],
           "title": "Nabilone for Agitation Blinded Intervention Trial",
           "company": "Sunnybrook Health Sciences Centre",
           "phase": [
@@ -1537,6 +2429,23 @@
       "registry_trials": [
         {
           "nct_id": "NCT05397639",
+          "master_results": null,
+          "countries": [
+            "Croatia",
+            "Poland",
+            "Serbia",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2021-003405-22",
+              "type": "EUDRACT_NUMBER"
+            }
+          ],
+          "conditions": [
+            "Agitation",
+            "Alzheimer's Type Dementia"
+          ],
           "title": "Masupirdine for the Treatment of Agitation in Dementia of the Alzheimer's Type",
           "company": "Suven Life Sciences Limited",
           "phase": [
@@ -1572,6 +2481,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06964230",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "A Phase 2b/3 Clinical Study Evaluating T3D-959 in Mild-to-Moderate Alzheimer's Disease Subjects",
           "company": "T3D Therapeutics, Inc.",
           "phase": [
@@ -1679,6 +2596,19 @@
       "registry_trials": [
         {
           "nct_id": "NCT04570085",
+          "master_results": null,
+          "countries": [
+            "France"
+          ],
+          "secondary": [
+            {
+              "id": "2019-002360-27",
+              "type": "EUDRACT_NUMBER"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Effect of CAFfeine on Cognition in Alzheimer's Disease",
           "company": "University Hospital, Lille",
           "phase": [
@@ -1713,6 +2643,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT07066826",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Dementia"
+          ],
           "title": "Clinical Study to Evaluate the Efficacy and Safety of Huperzine A Controlled-Release Tablets in Patients With Mild-to-Moderate Dementia of the Alzheimer's Type",
           "company": "Wanbangde Pharmaceutical Group Co., LTD",
           "phase": [
@@ -1749,6 +2687,30 @@
       "registry_trials": [
         {
           "nct_id": "NCT05462106",
+          "master_results": null,
+          "countries": [
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2021-006195-17",
+              "type": "EUDRACT_NUMBER"
+            },
+            {
+              "id": "2022-500069-29-00",
+              "type": "OTHER",
+              "domain": "European Union Drug Regulatory Authorities Clinical Trial System"
+            }
+          ],
+          "conditions": [
+            "Amyloid Plaque",
+            "Beta-Amyloid",
+            "DSAD",
+            "Prodromal Alzheimer's Disease",
+            "Alzheimer's Disease"
+          ],
           "title": "A Study to Assess the Effects of ACI-24.060 in Alzheimer's Disease and in Down Syndrome (ABATE Study)",
           "company": "AC Immune SA",
           "phase": [
@@ -1821,6 +2783,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05468073",
+          "master_results": null,
+          "countries": [
+            "France"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Therapeutic Evaluation of Low-dose IL-2-based Immunomodulatory Approach in Patients With Early AD",
           "company": "Centre Hospitalier St Anne",
           "phase": [
@@ -1855,6 +2825,12 @@
       "registry_trials": [
         {
           "nct_id": "NCT07135245",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease (AD)"
+          ],
           "title": "Improved Treatment and Monitoring of Alzheimer's Disease",
           "company": "Rune Skovgaard Rasmussen",
           "phase": [
@@ -1888,6 +2864,23 @@
       "registry_trials": [
         {
           "nct_id": "NCT05331144",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "1R01AG076660-01",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R01AG076660-01"
+            }
+          ],
+          "conditions": [
+            "Cognitively Normal Older Adults",
+            "Hypertension",
+            "Subjective Cognitive Decline",
+            "Family History of Dementia"
+          ],
           "title": "Impact of Intensive Treatment of SBP on Brain Perfusion, Amyloid, and Tau (IPAT Study)",
           "company": "Rong Zhang",
           "phase": [
@@ -1921,6 +2914,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06862960",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Ozanimod in Patients With Alzheimer's Disease",
           "company": "ChenXiaoChun",
           "phase": [
@@ -1955,6 +2956,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06718686",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Dementia Alzheimer Type",
+            "Dementia Associated With Cerebrovascular Disease"
+          ],
           "title": "Rifaximin SSD in Dementia Trial",
           "company": "Jasmohan Bajaj",
           "phase": [
@@ -1990,6 +3000,17 @@
       "registry_trials": [
         {
           "nct_id": "NCT06125951",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Dementia Moderate",
+            "Dementia, Mild",
+            "Alzheimer Disease"
+          ],
           "title": "Effect of 10 mg Xanamem on Dementia Due to Alzheimer's Disease",
           "company": "Actinogen Medical",
           "phase": [
@@ -2025,6 +3046,24 @@
       "registry_trials": [
         {
           "nct_id": "NCT06335173",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "Germany",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2023-509807-34-00",
+              "type": "REGISTRY",
+              "domain": "EU CT Number"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Study to Evaluate Efficacy and Safety of Intravenous Sabirnetug in Participants With Early Alzheimer's Disease (ALTITUDE-AD)",
           "company": "Acumen Pharmaceuticals",
           "phase": [
@@ -2071,6 +3110,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06223360",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "1R01AG076634-01",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R01AG076634-01"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Trial to Evaluate the Safety and Efficacy of Benfotiamine in Patients With Early Alzheimer's Disease (BenfoTeam)",
           "company": "Weill Medical College of Cornell University",
           "phase": [
@@ -2106,6 +3159,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT07107074",
+          "master_results": null,
+          "countries": [
+            "Austria",
+            "Poland"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease, Early Onset"
+          ],
           "title": "Effects of a Widely Used Vaccine Adjuvant in Subjects With Early Alzheimer's Disease Double-blind Study to Assess the Safety and Efficacy of AD04 in Patients With Early Alzheimer's Disease - ADVANCE",
           "company": "ADvantage Therapeutics",
           "phase": [
@@ -2140,6 +3202,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT07221344",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Canada",
+            "New Zealand",
+            "United Kingdom"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Tauopathies",
+            "Frontotemporal Dementia",
+            "Progressive Supranuclear Palsy"
+          ],
           "title": "Trial of ARO-MAPT-SC in Healthy Participants and Participants With Early Alzheimer's Disease or Primary Tauopathies",
           "company": "Arrowhead Pharmaceuticals",
           "phase": [
@@ -2175,6 +3251,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT07167966",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG078457",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG078457"
+            }
+          ],
+          "conditions": [
+            "Preclinical Alzheimer's Disease",
+            "Prodromal Alzheimer's Disease",
+            "Alzheimer Disease"
+          ],
           "title": "Alzheimer's Tau Platform: Regimen A - AADvac1",
           "company": "Paul S. Aisen",
           "phase": [
@@ -2211,6 +3303,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT07167966",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG078457",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG078457"
+            }
+          ],
+          "conditions": [
+            "Preclinical Alzheimer's Disease",
+            "Prodromal Alzheimer's Disease",
+            "Alzheimer Disease"
+          ],
           "title": "Alzheimer's Tau Platform: Regimen A - AADvac1",
           "company": "Paul S. Aisen",
           "phase": [
@@ -2245,6 +3353,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06885567",
+          "master_results": null,
+          "countries": [
+            "South Korea"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Alzheimer&#39; Disease"
+          ],
           "title": "A Phase 2 Study to Evaluate the Safety and Efficacy of BEY2153 in Patients with Early Alzheimer's Disease",
           "company": "BeyondBio Inc.",
           "phase": [
@@ -2279,6 +3396,37 @@
       "registry_trials": [
         {
           "nct_id": "NCT05399888",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Belgium",
+            "Canada",
+            "Czechia",
+            "Denmark",
+            "Finland",
+            "France",
+            "Germany",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "Poland",
+            "Spain",
+            "Sweden",
+            "Switzerland",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2022-501644-15",
+              "type": "OTHER",
+              "domain": "EU CT Number"
+            }
+          ],
+          "conditions": [
+            "Mild Cognitive Impairment Due to Alzheimer's Disease",
+            "Alzheimer's Disease Dementia"
+          ],
           "title": "A Study to Learn About the Safety of Diranersen (BIIB080) Injections and Whether They Can Improve Symptoms of Participants With Mild Cognitive Impairment Due to Alzheimer's Disease (AD) or Mild AD Dementia Between 50 to 80 Years of Age",
           "company": "Biogen",
           "phase": [
@@ -2313,6 +3461,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT05040321",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "MIB-AD",
+              "type": "OTHER",
+              "domain": "Metro International Biotech, LLC"
+            }
+          ],
+          "conditions": [
+            "Alzheimer's Disease (Incl Subtypes)",
+            "Dementia"
+          ],
           "title": "Sirtuin-NAD Activator in Alzheimer's Disease",
           "company": "Brigham and Women's Hospital",
           "phase": [
@@ -2333,6 +3496,14 @@
         },
         {
           "nct_id": "NCT07278492",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Down Syndrome (DS)"
+          ],
           "title": "NAD Augmentation to Prevent or Reverse Alzheimer's Disease in People With Down Syndrome",
           "company": "Brigham and Women's Hospital",
           "phase": [
@@ -2367,6 +3538,24 @@
       "registry_trials": [
         {
           "nct_id": "NCT06808984",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Australia",
+            "China",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "U1111-1313-8997",
+              "type": "OTHER",
+              "domain": "WHO"
+            }
+          ],
+          "conditions": [
+            "Agitation",
+            "Alzheimer Disease"
+          ],
           "title": "Study to Evaluate the Efficacy, Safety, and Tolerability of BMS-986368, for the Treatment of Agitation in Participants With Alzheimer's Disease",
           "company": "Celgene",
           "phase": [
@@ -2401,6 +3590,23 @@
       "registry_trials": [
         {
           "nct_id": "NCT07212062",
+          "master_results": null,
+          "countries": [],
+          "secondary": [
+            {
+              "id": "CN012-0117",
+              "type": "OTHER_GRANT",
+              "domain": "Bristol-Myers Squibb"
+            },
+            {
+              "id": "CN012-0117",
+              "type": "OTHER",
+              "domain": "Neurology Offices of South Florida (NOSFL)"
+            }
+          ],
+          "conditions": [
+            "Alzheimers Disease"
+          ],
           "title": "The Purpose of This Study is to Evaluate the Safety and Tolerability of X/T+X-EC in Participants With Alzheimer's Disease Who Are Currently Treated With Lecanemab.",
           "company": "Neurology Office of South Florida",
           "phase": [
@@ -2436,6 +3642,34 @@
       "registry_trials": [
         {
           "nct_id": "NCT06268886",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Belgium",
+            "Canada",
+            "Japan",
+            "Singapore",
+            "South Korea",
+            "Spain",
+            "Sweden",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2023-504840-32",
+              "type": "OTHER",
+              "domain": "EU CTR"
+            },
+            {
+              "id": "U1111-1290-3539",
+              "type": "REGISTRY",
+              "domain": "WHO"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease, Early Onset"
+          ],
           "title": "Study to Evaluate the Efficacy, Safety, and Tolerability of an Anti-MTBR Tau Monoclonal Antibody (BMS-986446) in Participants With Early Alzheimer's Disease",
           "company": "Bristol-Myers Squibb",
           "phase": [
@@ -2469,6 +3703,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06467539",
+          "master_results": null,
+          "countries": [
+            "Taiwan"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Novel Augmentation of DAOIB and Antioxidant for Early Dementia",
           "company": "Chang Gung Memorial Hospital",
           "phase": [
@@ -2503,6 +3746,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT05531656",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG065248",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG065248"
+            }
+          ],
+          "conditions": [
+            "Early Alzheimer's Disease"
+          ],
           "title": "A Study to Evaluate the Safety and Efficacy of CT1812 in Early Alzheimer's Disease",
           "company": "Cognition Therapeutics",
           "phase": [
@@ -2610,6 +3867,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT07213349",
+          "master_results": null,
+          "countries": [
+            "Canada"
+          ],
+          "secondary": [
+            {
+              "id": "BH-10983",
+              "type": "OTHER_GRANT",
+              "domain": "Weston Family Foundation"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease (AD)"
+          ],
           "title": "Daridorexant for Alzheimer Disease Prevention",
           "company": "Douglas Mental Health University Institute",
           "phase": [
@@ -2644,6 +3915,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT06538116",
+          "master_results": null,
+          "countries": [
+            "Japan",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "I7S-MC-HBEO",
+              "type": "OTHER",
+              "domain": "Eli Lilly and Company"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Study of Mevidalen (LY3154207) in Participants With Alzheimer's Disease",
           "company": "Eli Lilly and Company",
           "phase": [
@@ -2678,6 +3964,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06745583",
+          "master_results": null,
+          "countries": [
+            "Taiwan"
+          ],
+          "secondary": [
+            {
+              "id": "PTC-22-973334",
+              "type": "OTHER_GRANT",
+              "domain": "Alzheimer's Association"
+            }
+          ],
+          "conditions": [
+            "Mild, Moderate, or Severe Alzheimer's Disease"
+          ],
           "title": "A Phase 2 Study to Assess the Safety of EI-1071 and the Effects of EI-1071 on Neuroinflammation in Alzheimer's Disease Patients",
           "company": "Elixiron Immunotherapeutics Inc.",
           "phase": [
@@ -2711,6 +4011,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05413655",
+          "master_results": null,
+          "countries": [
+            "Taiwan"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Study of Oral EX039 in Subjects with Mild Alzheimer's Disease",
           "company": "Excelsior",
           "phase": [
@@ -2745,6 +4053,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05578443",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "Efficacy, Safety and Response Predictors of Astragalus Membranaceus on the Improvement of Cognitive Function in Mild-to-Moderate Alzheimer's Disease",
           "company": "Fujian Medical University Union Hospital",
           "phase": [
@@ -2779,6 +4095,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05063851",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "The Use of Memantine for Prevention of Alzheimer's Disease",
           "company": "University of Virginia",
           "phase": [
@@ -2820,6 +4144,35 @@
       "registry_trials": [
         {
           "nct_id": "NCT06079190",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Australia",
+            "Canada",
+            "Finland",
+            "France",
+            "Germany",
+            "Italy",
+            "Netherlands",
+            "Norway",
+            "South Korea",
+            "Spain",
+            "Sweden",
+            "Taiwan",
+            "Turkey (Türkiye)",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2023-505083-11-00",
+              "type": "REGISTRY",
+              "domain": "EU CT Number"
+            }
+          ],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "Efficacy and Safety of GSK4527226 [AL101] in Participants With Early Alzheimer's Disease",
           "company": "GlaxoSmithKline",
           "phase": [
@@ -2862,6 +4215,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06362707",
+          "master_results": null,
+          "countries": [
+            "Norway"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Cognitive Decline, Mild",
+            "Alzheimer Disease"
+          ],
           "title": "Fasudil Trial for Treatment of Early Alzheimer's Disease (FEAD)",
           "company": "Helse Stavanger HF",
           "phase": [
@@ -2896,6 +4258,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06199037",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "Safety and Pharmacodynamics of SHR-1707 in Alzheimer's Disease Patients",
           "company": "Shanghai Hengrui Pharmaceutical Co., Ltd.",
           "phase": [
@@ -2932,6 +4302,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT05543681",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "Puerto Rico",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Agitation,Psychomotor",
+            "Care Giving Burden",
+            "NPS",
+            "Aggression"
+          ],
           "title": "Clinical Trial on Agitation in Alzheimer's Dementia",
           "company": "IGC Pharma, LLC",
           "phase": [
@@ -2973,6 +4357,12 @@
       "registry_trials": [
         {
           "nct_id": "NCT07172815",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "PDE5 Inhibitor for Alzheimer's Disease",
           "company": "Imperial College London",
           "phase": [
@@ -3007,6 +4397,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06582706",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Nicotinic Acid for the Treatment of Alzheimer's Disease",
           "company": "Indiana University",
           "phase": [
@@ -3042,6 +4440,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT05522387",
+          "master_results": null,
+          "countries": [
+            "Australia"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Dementia",
+            "Brain Diseases",
+            "Central Nervous System Diseases",
+            "Nervous System Diseases",
+            "Tauopathies",
+            "Neurodegenerative Diseases",
+            "Neurocognitive Disorders",
+            "Mental Disorders"
+          ],
           "title": "An Open-Label Extension of XPro1595 in Patients With Alzheimer's Disease",
           "company": "Inmune Bio, Inc.",
           "phase": [
@@ -3075,6 +4489,24 @@
       "registry_trials": [
         {
           "nct_id": "NCT06540833",
+          "master_results": null,
+          "countries": [
+            "Bulgaria",
+            "Croatia",
+            "Czechia",
+            "Italy",
+            "Poland",
+            "Romania",
+            "Serbia",
+            "Slovakia",
+            "Spain",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Psychotic Disorders",
+            "Alzheimer Disease"
+          ],
           "title": "A Study to Assess the Efficacy and Safety of ITI-1284 in the Treatment of Psychosis Associated With Alzheimer's Disease",
           "company": "Intra-Cellular Therapies, Inc.",
           "phase": [
@@ -3109,6 +4541,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05345509",
+          "master_results": null,
+          "countries": [
+            "Australia"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Clinical Trial to Access Pharmacokinetic Profiles and Safety of IVL3003.",
           "company": "Inventage Lab., Inc.",
           "phase": [
@@ -3145,6 +4585,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT04601038",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment",
+            "Alzheimer Disease",
+            "Memory Impairment"
+          ],
           "title": "Trial of CORT108297 to Attenuate the Effects of Acute Stress in the Allocortex (CORT-X)",
           "company": "Johns Hopkins University",
           "phase": [
@@ -3179,6 +4629,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT05282550",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG071522",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG071522"
+            }
+          ],
+          "conditions": [
+            "AMCI - Amnestic Mild Cognitive Impairment",
+            "Sleep Disturbance"
+          ],
           "title": "Targeting Cognition in Early Alzheimer's Disease by Improving Sleep With Trazodone",
           "company": "Johns Hopkins University",
           "phase": [
@@ -3213,6 +4678,303 @@
       "registry_trials": [
         {
           "nct_id": "NCT04619420",
+          "master_results": {
+            "measures": [
+              {
+                "title": "Double-blind (DB) Treatment Period: Change From Baseline in Integrated Alzheimer's Disease Rating Scale for Mild Cognitive Impairment (iADRS-MCI) Total Score at Week 104",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 1000 mg"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 3000 mg"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "Double-Blind (DB) Treatment Period: Placebo"
+                  }
+                ],
+                "time": "Baseline (Day 1), Week 104",
+                "unit": "Units on a score",
+                "analyses": [
+                  {
+                    "groupIds": [
+                      "OG000",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-2.01",
+                    "ciUpperLimit": "4.08",
+                    "paramValue": "1",
+                    "paramType": "Difference of LS Means",
+                    "pValue": "=0.986"
+                  },
+                  {
+                    "groupIds": [
+                      "OG001",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-3.09",
+                    "ciUpperLimit": "3.04",
+                    "paramValue": "0",
+                    "paramType": "Difference of LS Means",
+                    "pValue": "=0.986"
+                  }
+                ]
+              },
+              {
+                "title": "Double-blind (DB) Treatment Period: Change From Baseline in Alzheimer's Disease Assessment Scale - Cognitive, 13-item Version (ADAS-Cog13) Total Score at Week 104",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 1000 mg"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 3000 mg"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "Double-Blind (DB) Treatment Period: Placebo"
+                  }
+                ],
+                "time": "Baseline (Day 1), Week 104",
+                "unit": "Units on a score",
+                "analyses": [
+                  {
+                    "groupIds": [
+                      "OG000",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-1.94",
+                    "ciUpperLimit": "1.48",
+                    "paramValue": "-0.2",
+                    "paramType": "Difference of LS means",
+                    "pValue": "=0.790"
+                  },
+                  {
+                    "groupIds": [
+                      "OG001",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-1.13",
+                    "ciUpperLimit": "2.32",
+                    "paramValue": "0.6",
+                    "paramType": "Difference of LS means",
+                    "pValue": "=0.790"
+                  }
+                ]
+              },
+              {
+                "title": "Double-blind (DB) Treatment Period: Change From Baseline in Alzheimer's Disease Cooperative Study Activities of Daily Living for Mild Cognitive Impairment (ADCS-ADL-MCI) Total Score at Week 104",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 1000 mg"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 3000 mg"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "Double-Blind (DB) Treatment Period: Placebo"
+                  }
+                ],
+                "time": "Baseline (Day 1), Week 104",
+                "unit": "Units on a score",
+                "analyses": [
+                  {
+                    "groupIds": [
+                      "OG000",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-0.81",
+                    "ciUpperLimit": "2.99",
+                    "paramValue": "1.1",
+                    "paramType": "Difference of LS means",
+                    "pValue": "=0.492"
+                  },
+                  {
+                    "groupIds": [
+                      "OG001",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-1.24",
+                    "ciUpperLimit": "2.58",
+                    "paramValue": "0.7",
+                    "paramType": "Difference of LS means",
+                    "pValue": "=0.492"
+                  }
+                ]
+              },
+              {
+                "title": "Double-blind (DB) Treatment Period: Change From Baseline in Clinical Dementia Rating-Sum of Boxes (CDR-SB) Score at Week 104",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 1000 mg"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 3000 mg"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "Double-Blind (DB) Treatment Period: Placebo"
+                  }
+                ],
+                "time": "Baseline (Day 1), Week 104",
+                "unit": "Units on a score",
+                "analyses": [
+                  {
+                    "groupIds": [
+                      "OG000",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-0.888",
+                    "ciUpperLimit": "0.224",
+                    "paramValue": "-0.33",
+                    "paramType": "Difference of LS Means",
+                    "pValue": "=0.482"
+                  },
+                  {
+                    "groupIds": [
+                      "OG001",
+                      "OG002"
+                    ],
+                    "ciNumSides": "TWO_SIDED",
+                    "ciPctValue": "95",
+                    "ciLowerLimit": "-0.418",
+                    "ciUpperLimit": "0.697",
+                    "paramValue": "0.14",
+                    "paramType": "Difference of LS Means",
+                    "pValue": "=0.623"
+                  }
+                ]
+              },
+              {
+                "title": "Double-blind (DB) Treatment Period: Percentage of Participants With Progression From Clinical Dementia Rating-Global Score (CDR-GS) 0 to 0.5 or Higher, 0.5 to 1 or Higher, and 1 to 2 or Higher",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 1000 mg"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 3000 mg"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "Double-Blind (DB) Treatment Period: Placebo"
+                  }
+                ],
+                "time": "From baseline (Day 1) up to Week 104",
+                "unit": "Percentage of Participants",
+                "analyses": []
+              }
+            ],
+            "timeFrame": "All-cause mortality: DB treatment period: From screening (-13 weeks) up to Week 245; LTE treatment period: From Day 1 of LTE up to 57 weeks. Serious/other AEs: DB treatment period: From baseline (Day 1) up to 90 days after last dose of study intervention (up to Week 245); LTE treatment period: From Day 1 of LTE up to 57 weeks",
+            "eventGroups": [
+              {
+                "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 1000 mg",
+                "seriousNumAffected": 34,
+                "seriousNumAtRisk": 171,
+                "deathsNumAffected": 1,
+                "deathsNumAtRisk": 173
+              },
+              {
+                "title": "Double-Blind (DB) Treatment Period: JNJ-63733657 3000 mg",
+                "seriousNumAffected": 42,
+                "seriousNumAtRisk": 175,
+                "deathsNumAffected": 2,
+                "deathsNumAtRisk": 175
+              },
+              {
+                "title": "Double-Blind (DB) Treatment Period: Placebo",
+                "seriousNumAffected": 43,
+                "seriousNumAtRisk": 175,
+                "deathsNumAffected": 2,
+                "deathsNumAtRisk": 175
+              },
+              {
+                "title": "Long-Term Extension (LTE) Treatment Period: JNJ-63733657 1000 mg (Early Start)",
+                "seriousNumAffected": 10,
+                "seriousNumAtRisk": 130,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 130
+              },
+              {
+                "title": "Long-Term Extension (LTE) Treatment Period: JNJ-63733657 3000 mg (Early Start)",
+                "seriousNumAffected": 15,
+                "seriousNumAtRisk": 121,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 121
+              },
+              {
+                "title": "Long-Term Extension (LTE) Treatment Period: Placebo to JNJ-63733657 1000 mg (Delayed Start)",
+                "seriousNumAffected": 8,
+                "seriousNumAtRisk": 68,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 68
+              },
+              {
+                "title": "Long-Term Extension (LTE) Treatment Period: Placebo to JNJ-63733657 3000 mg (Delayed Start)",
+                "seriousNumAffected": 5,
+                "seriousNumAtRisk": 67,
+                "deathsNumAffected": 1,
+                "deathsNumAtRisk": 67
+              }
+            ]
+          },
+          "countries": [
+            "Australia",
+            "Belgium",
+            "Canada",
+            "France",
+            "Japan",
+            "Netherlands",
+            "Spain",
+            "Sweden",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "63733657ALZ2002",
+              "type": "OTHER",
+              "domain": "Janssen Research & Development, LLC"
+            },
+            {
+              "id": "2020-000116-30",
+              "type": "EUDRACT_NUMBER"
+            },
+            {
+              "id": "2022-501188-42-00",
+              "type": "REGISTRY",
+              "domain": "EUCT number"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Cognitive Dysfunction",
+            "Dementia"
+          ],
           "title": "A Study of JNJ-63733657 in Participants With Early Alzheimer's Disease",
           "company": "Janssen Research & Development, LLC",
           "phase": [
@@ -3249,6 +5011,28 @@
       "registry_trials": [
         {
           "nct_id": "NCT06544616",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Belgium",
+            "France",
+            "Germany",
+            "Japan",
+            "Spain",
+            "Sweden",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2023-505096-68-00",
+              "type": "REGISTRY",
+              "domain": "EUCT number"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Study of JNJ-64042056 in Participants With Preclinical Alzheimer's Disease",
           "company": "Janssen Pharmaceutica N.V., Belgium",
           "phase": [
@@ -3283,6 +5067,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06847321",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Alzheimer Disease Due to P. Gingivalis"
+          ],
           "title": "Study of LHP588 in Subjects With P. Gingivalis-Positive Alzheimer's Disease",
           "company": "Lighthouse Pharmaceuticals, Inc.",
           "phase": [
@@ -3318,6 +5111,33 @@
       "registry_trials": [
         {
           "nct_id": "NCT06887192",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Bulgaria",
+            "Canada",
+            "Chile",
+            "Czechia",
+            "France",
+            "Hungary",
+            "Italy",
+            "Poland",
+            "Portugal",
+            "Romania",
+            "Serbia",
+            "Slovakia",
+            "South Korea",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2024-519820-26-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Psychosis Associated With Alzheimer's Disease"
+          ],
           "title": "A Study to Assess the Efficacy and Safety of ML-007C-MA for the Treatment of Alzheimer's Disease Psychosis",
           "company": "MapLight Therapeutics",
           "phase": [
@@ -3359,6 +5179,42 @@
       "registry_trials": [
         {
           "nct_id": "NCT05189106",
+          "master_results": {
+            "measures": [],
+            "timeFrame": "From enrollment through study completion, an average of 1 year.",
+            "eventGroups": [
+              {
+                "title": "Participants With Alzheimer's Disease (AD)",
+                "seriousNumAffected": 0,
+                "seriousNumAtRisk": 7,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 7
+              },
+              {
+                "title": "Participants With Amyotrophic Lateral Sclerosis (ALS)",
+                "seriousNumAffected": 1,
+                "seriousNumAtRisk": 9,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 9
+              },
+              {
+                "title": "Participants That Are an Asymptomatic Gene Carrier (AGC) for an ALS-causative Gene",
+                "seriousNumAffected": 0,
+                "seriousNumAtRisk": 1,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 1
+              }
+            ]
+          },
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Amyotrophic Lateral Sclerosis",
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Neurodegenerative Alzheimer's Disease and Amyotrophic Lateral Sclerosis (NADALS) Basket Trial",
           "company": "Massachusetts General Hospital",
           "phase": [
@@ -3407,6 +5263,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT06850597",
+          "master_results": null,
+          "countries": [
+            "Poland"
+          ],
+          "secondary": [
+            {
+              "id": "2022-002171-11",
+              "type": "EUDRACT_NUMBER"
+            }
+          ],
+          "conditions": [
+            "MCI",
+            "MCI-AD, Early Stage Alzheimer's Disease",
+            "Alzheimer's Disease"
+          ],
           "title": "Efficacy and Safety of Dimethyl Fumarate Among Patients with Mild Cognitive Impairment and Dementia Due to Alzheimer's Disease",
           "company": "Medical University of Lodz",
           "phase": [
@@ -3440,6 +5311,44 @@
       "registry_trials": [
         {
           "nct_id": "NCT06721156",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Canada",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "South Korea",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2024-515539-31-00",
+              "type": "REGISTRY",
+              "domain": "EU CT"
+            },
+            {
+              "id": "U1111-1309-3391",
+              "type": "REGISTRY",
+              "domain": "UTN"
+            },
+            {
+              "id": "jRCT2031240682",
+              "type": "REGISTRY",
+              "domain": "jRCT"
+            },
+            {
+              "id": "MK-1167-008",
+              "type": "OTHER",
+              "domain": "MSD"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Dementia"
+          ],
           "title": "A Study to Evaluate the Efficacy and Safety of MK-1167 in Participants With Alzheimer's Disease Dementia (MK-1167-008)",
           "company": "Merck Sharp & Dohme LLC",
           "phase": [
@@ -3474,6 +5383,45 @@
       "registry_trials": [
         {
           "nct_id": "NCT07033494",
+          "master_results": null,
+          "countries": [
+            "Argentina",
+            "Australia",
+            "Belgium",
+            "Canada",
+            "Japan",
+            "Netherlands",
+            "Singapore",
+            "South Korea",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "MK-2214-004",
+              "type": "OTHER",
+              "domain": "MSD"
+            },
+            {
+              "id": "2024-519190-19-00",
+              "type": "REGISTRY",
+              "domain": "EU CT"
+            },
+            {
+              "id": "U1111-1314-8296",
+              "type": "REGISTRY",
+              "domain": "UTN"
+            },
+            {
+              "id": "jRCT2031250299",
+              "type": "REGISTRY",
+              "domain": "Japan Registry of Clinical Trial (jRCT)"
+            }
+          ],
+          "conditions": [
+            "Early Alzheimer's Disease"
+          ],
           "title": "A Clinical Study of MK-2214 in People With Early Alzheimer's Disease (MK-2214-004)",
           "company": "Merck Sharp & Dohme LLC",
           "phase": [
@@ -3510,6 +5458,26 @@
       "registry_trials": [
         {
           "nct_id": "NCT06432166",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "RC-201910-2019696",
+              "type": "OTHER_GRANT",
+              "domain": "Alzheimer's Drug Discovery Foundation"
+            },
+            {
+              "id": "IRB 231544",
+              "type": "OTHER",
+              "domain": "VUMC IRB"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "2-Hydroxybenzylamine (2-HOBA) Study in Early Alzheimer's Patients",
           "company": "MTI Biotech Inc",
           "phase": [
@@ -3544,6 +5512,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT07027072",
+          "master_results": null,
+          "countries": [
+            "South Korea"
+          ],
+          "secondary": [
+            {
+              "id": "KCT0010589",
+              "type": "REGISTRY",
+              "domain": "CRIS"
+            }
+          ],
+          "conditions": [
+            "Mild Cognitive Impairment (MCI)",
+            "Mild Dementia",
+            "Alzheimer&#39;s Disease"
+          ],
           "title": "Study to Evaluate the Efficacy and Safety of KDS2010 in Patients With Alzheimer's Disease With Mild Cognitive Impairment and Mild Dementia Due to Alzheimer's Disease",
           "company": "NeuroBiogen Co., Ltd",
           "phase": [
@@ -3578,6 +5562,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06185543",
+          "master_results": null,
+          "countries": [
+            "Israel"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Phase 2, Randomized, Prospective Double-Blind, Single-Center, Placebo-controlled Study to Evaluate Safety, Tolerability, Target Engagement, and Efficacy of PrimeC in Patients With Mild to Moderate Alzheimer's Disease.",
           "company": "NeuroSense Therapeutics Ltd.",
           "phase": [
@@ -3612,6 +5604,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT07058688",
+          "master_results": null,
+          "countries": [
+            "Czechia",
+            "Hungary",
+            "Poland"
+          ],
+          "secondary": [
+            {
+              "id": "2024-517957-29-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "A Study of NTRX-07 in Participants With Alzheimer's Disease",
           "company": "NeuroTherapia, Inc.",
           "phase": [
@@ -3646,6 +5654,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06597058",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Phase 2 Estimation Study of Fixed Dose Drugs Combination Type of Polypill",
           "company": "Noah Pharmaceuticals, Inc.",
           "phase": [
@@ -3679,6 +5695,19 @@
       "registry_trials": [
         {
           "nct_id": "NCT05068830",
+          "master_results": null,
+          "countries": [
+            "Norway"
+          ],
+          "secondary": [
+            {
+              "id": "2018-000148-24",
+              "type": "EUDRACT_NUMBER"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Safety and Efficacy of Plasma Transfusion From Exercise-trained Donors in Patients With Early Alzheimer's Disease",
           "company": "Norwegian University of Science and Technology",
           "phase": [
@@ -3714,6 +5743,28 @@
       "registry_trials": [
         {
           "nct_id": "NCT07094516",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Canada",
+            "China",
+            "Czechia",
+            "France",
+            "Germany",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "Poland",
+            "South Korea",
+            "Spain",
+            "Sweden",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "A Clinical Trial to Learn About the Effects of VHB937 in People With Early Alzheimer's Disease",
           "company": "Novartis Pharmaceuticals",
           "phase": [
@@ -3748,6 +5799,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06995573",
+          "master_results": null,
+          "countries": [
+            "Austria",
+            "Germany"
+          ],
+          "secondary": [
+            {
+              "id": "2024-518563-35-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Study to Assess Safety and Tolerability and to Explore Efficacy of NSC001 in Mild to Moderate Alzheimer's Disease",
           "company": "NSC-Therapeutics",
           "phase": [
@@ -3782,6 +5847,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06995573",
+          "master_results": null,
+          "countries": [
+            "Austria",
+            "Germany"
+          ],
+          "secondary": [
+            {
+              "id": "2024-518563-35-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Study to Assess Safety and Tolerability and to Explore Efficacy of NSC001 in Mild to Moderate Alzheimer's Disease",
           "company": "NSC-Therapeutics",
           "phase": [
@@ -3816,6 +5895,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06803823",
+          "master_results": null,
+          "countries": [
+            "Japan"
+          ],
+          "secondary": [
+            {
+              "id": "jRCT2041230153",
+              "type": "REGISTRY",
+              "domain": "Japan Registry of Clinical Trials"
+            }
+          ],
+          "conditions": [
+            "Agitation Associated With Alzheimer's Disease Dementia"
+          ],
           "title": "A Study of ONO-2020 in Patients With Agitation Associated With Alzheimer's Disease Dementia",
           "company": "Ono Pharmaceutical Co., Ltd.",
           "phase": [
@@ -3857,6 +5950,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06182085",
+          "master_results": null,
+          "countries": [
+            "Czechia",
+            "Germany",
+            "Italy",
+            "Netherlands",
+            "Poland",
+            "Spain"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment Due to Alzheimer's Disease",
+            "Alzheimer's Disease, Early Onset"
+          ],
           "title": "Study to Assess Safety and Efficacy of PRI-002 in Patients With MCI to Mild Dementia Due to Alzheimer's Disease (AD)",
           "company": "PRInnovation GmbH",
           "phase": [
@@ -3893,6 +6000,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT06402838",
+          "master_results": null,
+          "countries": [
+            "Chile",
+            "Denmark",
+            "France",
+            "Germany",
+            "Italy",
+            "Poland",
+            "South Korea",
+            "Spain",
+            "United Kingdom"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "A Study to Evaluate the Safety and Biomarker Effects of RO7269162 in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease (AD)",
           "company": "Hoffmann-La Roche",
           "phase": [
@@ -3927,6 +6050,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT07252440",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "AD",
+            "Early Alzheimer's Disease"
+          ],
           "title": "A Study to Evaluate the Efficacy and Safety of TTYP01 Tablets in Early Symptomatic Alzheimer's Disease",
           "company": "Shanghai Auzone Biological Technology Co., Ltd.",
           "phase": [
@@ -3962,6 +6094,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06427668",
+          "master_results": null,
+          "countries": [
+            "Australia"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Study of SPG302 in Adult Participants With Mild-to-Moderate Alzheimer's Disease (AD)",
           "company": "Spinogenix",
           "phase": [
@@ -3996,6 +6136,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT06177028",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Cognitive Impairment, Mild",
+            "Cognitive Dysfunction",
+            "Amyloid Plaque",
+            "Neurodegenerative Disease, Hereditary",
+            "Inflammation, Brain"
+          ],
           "title": "MCLENA-2: A Phase II Clinical Trial for the Assessment of Lenalidomide in Patients With Mild Cognitive Impairment",
           "company": "St. Joseph's Hospital and Medical Center, Phoenix",
           "phase": [
@@ -4029,6 +6179,23 @@
       "registry_trials": [
         {
           "nct_id": "NCT06639282",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "7R01AG073212-02",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/7R01AG073212-02"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Alzheimer Disease",
+            "MCI With Increased Risk for Alzheimer Disease",
+            "Cognitive Impairment, Mild"
+          ],
           "title": "Repurposing Siponimod for Alzheimer's Disease",
           "company": "St. Joseph's Hospital and Medical Center, Phoenix",
           "phase": [
@@ -4063,6 +6230,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06052163",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Bumetanide in Patients With Alzheimer's Disease",
           "company": "Stanford University",
           "phase": [
@@ -4097,6 +6272,19 @@
       "registry_trials": [
         {
           "nct_id": "NCT07279740",
+          "master_results": null,
+          "countries": [
+            "Canada"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer s Disease",
+            "Alzheimer Dementia (AD)",
+            "Alzheimer Dementia",
+            "Alzheimer Disease",
+            "Apathy",
+            "Apathy in Dementia"
+          ],
           "title": "Combined Brain Stimulation and Methylphenidate Treatment for Apathy in Dementia",
           "company": "Sunnybrook Health Sciences Centre",
           "phase": [
@@ -4130,6 +6318,12 @@
       "registry_trials": [
         {
           "nct_id": "NCT06840054",
+          "master_results": null,
+          "countries": [],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "The Safety and Efficacy of Sodium Pentaborate Pentahydrate in Patients With Mild to Moderate Alzheimer's Disease",
           "company": "Tabriz University of Medical Sciences",
           "phase": [
@@ -4164,6 +6358,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06052254",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Agitation"
+          ],
           "title": "Dexmedetomidine Transdermal Systems (DMTS) Treatment for Agitation Associated With Dementia of the Alzheimer's Type",
           "company": "Teikoku Pharma USA, Inc.",
           "phase": [
@@ -4199,6 +6401,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT06489548",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "TILS-024",
+              "type": "OTHER",
+              "domain": "FDA"
+            }
+          ],
+          "conditions": [
+            "Dementia",
+            "Alzheimers Disease",
+            "Mild Cognitive Impairment Due to Alzheimer's Disease"
+          ],
           "title": "Assessment of Foralumab Safety and Modulation of Microglial Activation in Alzheimer's Disease",
           "company": "Brigham and Women's Hospital",
           "phase": [
@@ -4233,6 +6451,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT04804241",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment",
+            "Alzheimer Disease"
+          ],
           "title": "Senicapoc in Alzheimer's Disease",
           "company": "University of California, Davis",
           "phase": [
@@ -4266,6 +6493,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT05899764",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Epileptic Hippocampus in Alzheimer's Disease",
           "company": "University of California, Los Angeles",
           "phase": [
@@ -4300,6 +6536,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT04838301",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG063826",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG063826"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Dementia",
+            "Late Onset Alzheimer Disease",
+            "Neurodegenerative Diseases"
+          ],
           "title": "Allopregnanolone Regenerative Therapeutic for Mild Alzheimer's Disease",
           "company": "University of Arizona",
           "phase": [
@@ -4333,6 +6585,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT04902703",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "1R01AG071151-01",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R01AG071151-01"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Phase II Trial to Evaluate Safety and Efficacy of GM-CSF/Sargramostim in Alzheimer's Disease",
           "company": "University of Colorado, Denver",
           "phase": [
@@ -4367,6 +6633,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05822362",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment"
+          ],
           "title": "CBD for Individuals at Risk for Alzheimer's Disease",
           "company": "University of Colorado, Denver",
           "phase": [
@@ -4385,6 +6659,17 @@
         },
         {
           "nct_id": "NCT04075435",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Anxiety",
+            "Agitation,Psychomotor",
+            "Mild Cognitive Impairment (MCI) Due to Alzheimer's Disease"
+          ],
           "title": "Cannabidiol Solution for the Treatment of Behavioral Symptoms in Older Adults With Mild Cognitive Impairment or Alzheimer's Dementia",
           "company": "Mclean Hospital",
           "phase": [
@@ -4418,6 +6703,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT04629495",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment",
+            "Alzheimer Disease"
+          ],
           "title": "Rapamycin - Effects on Alzheimer's and Cognitive Health",
           "company": "The University of Texas Health Science Center at San Antonio",
           "phase": [
@@ -4451,6 +6745,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06874621",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer&#39;s Disease (AD)"
+          ],
           "title": "VY7523-102: Randomized, Placebo-Controlled, Double-Blind, Multiple Ascending Dose Study in Participants With Early Alzheimer's Disease",
           "company": "Voyager Therapeutics",
           "phase": [
@@ -4512,6 +6815,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06274528",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG080551",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG080551"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "DORA and LP in Alzheimer's Disease Biomarkers",
           "company": "University of Minnesota",
           "phase": [
@@ -4547,6 +6864,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT04629547",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Sleep",
+            "Alzheimer Disease"
+          ],
           "title": "Sleep Trial to Prevent Alzheimer's Disease",
           "company": "University of Minnesota",
           "phase": [
@@ -4581,6 +6907,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT04685590",
+          "master_results": null,
+          "countries": [
+            "Spain",
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease, Early Onset",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Senolytic Therapy to Modulate the Progression of Alzheimer's Disease (SToMP-AD) Study",
           "company": "Washington University School of Medicine",
           "phase": [
@@ -4614,6 +6950,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT03649724",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG057681-01A1",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG057681-01A1"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "The LUCINDA Trial: LeUprolide Plus Cholinesterase Inhibition to Reduce Neurological Decline in Alzheimer's",
           "company": "Weill Medical College of Cornell University",
           "phase": [
@@ -4648,6 +6999,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT06470061",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment",
+            "Cognitive Decline"
+          ],
           "title": "RQC for the Prevention of Alzheimer's Disease and Retinal Amyloid-β",
           "company": "Zaparackas and Knepper LTD",
           "phase": [
@@ -4684,6 +7045,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06938763",
+          "master_results": null,
+          "countries": [
+            "Taiwan"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Evaluation of the Safety, Tolerability, and Pharmacokinetics of J4 in Healthy Adults",
           "company": "Academia Sinica, Taiwan",
           "phase": [
@@ -4718,6 +7087,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06078891",
+          "master_results": null,
+          "countries": [
+            "Israel"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease, Late Onset"
+          ],
           "title": "Does BCG Vaccination Reduce Biomarkers of Alzheimer's Disease?",
           "company": "Tamir Ben-Hur",
           "phase": [
@@ -4751,6 +7128,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05880849",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Choline Effects - Pre-symptomatic AD",
           "company": "Paul E Schulz",
           "phase": [
@@ -4784,6 +7169,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06247345",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Phase Ia/Ib, First-in-human (FIH) Study for Safety, Tolerability, Pharmacokinetics (PK), and Clinical Activity Evaluation of ADEL-Y01",
           "company": "Alzheimer's Disease Expert Lab (ADEL), Inc.",
           "phase": [
@@ -4829,6 +7222,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT07301502",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer' s Disease"
+          ],
           "title": "A Clinical Trial of AK152 in Healthy Volunteers and Patients With Alzheimer' s Disease",
           "company": "Akeso",
           "phase": [
@@ -4863,6 +7264,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT07214727",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "Netherlands",
+            "Spain",
+            "United Kingdom"
+          ],
+          "secondary": [
+            {
+              "id": "2025-522582-30-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "A Study to Evaluate ALN-5288 in Patients With Alzheimer's Disease",
           "company": "Alnylam Pharmaceuticals",
           "phase": [
@@ -4897,6 +7314,23 @@
       "registry_trials": [
         {
           "nct_id": "NCT05231785",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "Netherlands",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2023-508363-79-00",
+              "type": "OTHER",
+              "domain": "EU CT Number"
+            }
+          ],
+          "conditions": [
+            "Early-Onset Alzheimer Disease"
+          ],
           "title": "A Study to Evaluate the Safety and Tolerability of ALN-APP in Patients With EOAD",
           "company": "Alnylam Pharmaceuticals",
           "phase": [
@@ -4931,6 +7365,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06786676",
+          "master_results": null,
+          "countries": [
+            "South Korea"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Healthy"
+          ],
           "title": "A Phase 1 Clinical Trial to Investigate the Safety, Tolerability, and Pharmacokinetics of AS-S603 in Healthy Participants",
           "company": "Amyloid Solution Inc",
           "phase": [
@@ -4965,6 +7407,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06535308",
+          "master_results": null,
+          "countries": [
+            "South Korea"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "BnH-015B Clinical Trial in Moderate Alzheimer's Disease",
           "company": "BnH Research",
           "phase": [
@@ -5009,6 +7459,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT04500847",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease, Early Onset",
+            "Mild Cognitive Impairment",
+            "Moderate Dementia"
+          ],
           "title": "Repurposing Nucleoside Reverse Transcriptase Inhibitors for Treatment of AD",
           "company": "Butler Hospital",
           "phase": [
@@ -5043,6 +7503,32 @@
       "registry_trials": [
         {
           "nct_id": "NCT06297590",
+          "master_results": null,
+          "countries": [
+            "Japan",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "J4T-MC-OLAA",
+              "type": "OTHER",
+              "domain": "Eli Lilly and Company"
+            },
+            {
+              "id": "2024-510604-37-00",
+              "type": "OTHER",
+              "domain": "EU Trial Number"
+            },
+            {
+              "id": "U1111-1302-6222",
+              "type": "OTHER",
+              "domain": "Universal Trial Number"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A First-In-Human Study of LY3954068 in Participants With Early Symptomatic Alzheimer's Disease",
           "company": "Eli Lilly and Company",
           "phase": [
@@ -5078,6 +7564,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT06657768",
+          "master_results": null,
+          "countries": [
+            "Japan",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "J5K-MC-OQAA",
+              "type": "OTHER",
+              "domain": "Eli Lilly and Company"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Healthy"
+          ],
           "title": "A Study of LY4006895 in Healthy Participants With Early Symptomatic Alzheimer's Disease (AD)",
           "company": "Eli Lilly and Company",
           "phase": [
@@ -5112,6 +7614,25 @@
       "registry_trials": [
         {
           "nct_id": "NCT06945614",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R42AG073059",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R42AG073059"
+            },
+            {
+              "id": "HLW-ALZ-Xen-001",
+              "type": "OTHER",
+              "domain": "FDA"
+            }
+          ],
+          "conditions": [
+            "Healthy Volunteer Study"
+          ],
           "title": "Exploratory Clinical Study to Assess Safety and Efficacy of Xenon Gas Inhalation to Control Neuroinflammation",
           "company": "General Biophysics LLC",
           "phase": [
@@ -5188,6 +7709,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06774261",
+          "master_results": null,
+          "countries": [
+            "Norway"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Phenserine on the Alzheimer's Treatment Horizon, Study 1",
           "company": "Helse Stavanger HF",
           "phase": [
@@ -5222,6 +7752,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT05642429",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "R01AG074983",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/R01AG074983"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Study of AV-1959D, an Amyloid Beta Vaccine",
           "company": "Institute for Molecular Medicine",
           "phase": [
@@ -5258,6 +7802,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT07158905",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "1R01AG092949-01",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R01AG092949-01"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Preclinical Alzheimer's Disease"
+          ],
           "title": "AV-1980R (Tau Vaccine) in Preclinical Alzheimer's Disease (TAURUS-1980)",
           "company": "Institute for Molecular Medicine",
           "phase": [
@@ -5295,6 +7854,26 @@
       "registry_trials": [
         {
           "nct_id": "NCT06673069",
+          "master_results": null,
+          "countries": [
+            "Spain",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2023-509257-31-00",
+              "type": "CTIS"
+            },
+            {
+              "id": "U1111-1306-9498",
+              "type": "OTHER",
+              "domain": "WHO Number"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Down Syndrome"
+          ],
           "title": "Hero: A Study to Evaluate the Safety, Tolerability, and Pharmacokinetics (PK) and Pharmacodynamics (PD) of ION269 in Participants With Down Syndrome (DS) at Risk for Alzheimer's Disease (AD)",
           "company": "Ionis Pharmaceuticals, Inc.",
           "phase": [
@@ -5328,6 +7907,17 @@
       "registry_trials": [
         {
           "nct_id": "NCT04123314",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Depressive Symptoms",
+            "Depression",
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Psilocybin for Depression in People With Mild Cognitive Impairment or Early Alzheimer's Disease",
           "company": "Johns Hopkins University",
           "phase": [
@@ -5361,6 +7951,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06412185",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Single Dose Escalation Study of CM383 in Healthy Volunteers",
           "company": "Keymed Biosciences Co.Ltd",
           "phase": [
@@ -5396,6 +7994,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT07143331",
+          "master_results": null,
+          "countries": [
+            "Australia"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Healthy Participants",
+            "Alzheimer Disease",
+            "Chronic Kidney Disease"
+          ],
           "title": "A Phase 1 Study to Assess the Safety and Effects of Single and Multiple Doses of KS101 in Healthy Volunteers",
           "company": "Klotho Sciences Australia Pty Ltd.",
           "phase": [
@@ -5433,6 +8041,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05400330",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Long-Term Follow-up of Gene Therapy for APOE4 Homozygote Alzheimer's Disease",
           "company": "Lexeo Therapeutics",
           "phase": [
@@ -5466,6 +8082,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT06388551",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Hallucinations and Delusions Associated With Alzheimer's Disease Psychosis",
+            "Hallucinations and Delusions Associated With Parkinson Disease Psychosis",
+            "Negative Symptoms of Schizophrenia"
+          ],
           "title": "A Phase 1, SAD Study to Evaluate the Safety and Tolerability of LY03017",
           "company": "Luye Pharma Group Ltd.",
           "phase": [
@@ -5500,6 +8126,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT04430517",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "1R01AG066670",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R01AG066670"
+            }
+          ],
+          "conditions": [
+            "Mild Cognitive Impairment",
+            "Mild Alzheimer Disease"
+          ],
           "title": "Effects of Nicotinamide Riboside on Bioenergetics and Oxidative Stress in Mild Cognitive Impairment/Alzheimer's Dementia",
           "company": "Mclean Hospital",
           "phase": [
@@ -5533,6 +8174,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT07210528",
+          "master_results": null,
+          "countries": [
+            "Singapore"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment (MCI)",
+            "Alzheimer Dementia (AD)"
+          ],
           "title": "Safety Of Nrtis for Alzheimer's Therapeutic Advancement in Singapore Study",
           "company": "National University Hospital, Singapore",
           "phase": [
@@ -5569,6 +8219,16 @@
       "registry_trials": [
         {
           "nct_id": "NCT07222878",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Epilepsy",
+            "Alzheimer Disease",
+            "Epilepsy Intractable"
+          ],
           "title": "Study to Evaluate the Relative Bioavailability of a New Formulation of NPT 2042 Soft-Gelatin Capsules Compared to the Original Formulation of NPT 2042",
           "company": "NeuroPro Therapeutics, Inc.",
           "phase": [
@@ -5604,6 +8264,24 @@
       "registry_trials": [
         {
           "nct_id": "NCT05469360",
+          "master_results": null,
+          "countries": [
+            "Finland",
+            "France",
+            "Spain",
+            "Sweden"
+          ],
+          "secondary": [
+            {
+              "id": "2024-514004-14",
+              "type": "OTHER",
+              "domain": "EU CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "Study of Safety, Tolerability, Pharmacodynamics and Pharmacokinetics of NIO752 in Early Alzheimer's Disease Participants",
           "company": "Novartis Pharmaceuticals",
           "phase": [
@@ -5643,6 +8321,49 @@
       "registry_trials": [
         {
           "nct_id": "NCT06831812",
+          "master_results": {
+            "measures": [],
+            "timeFrame": "From first dose through Week 26",
+            "eventGroups": [
+              {
+                "title": "Arm 1: AV-1959R (100 µg) + Adjuvant - Cohort 1",
+                "seriousNumAffected": 0,
+                "seriousNumAtRisk": 6,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 6
+              },
+              {
+                "title": "Arm 2: Placebo (Adjuvant Only) - Cohort 1",
+                "seriousNumAffected": 0,
+                "seriousNumAtRisk": 2,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 2
+              },
+              {
+                "title": "Arm 3: AV-1959R (300 µg) + Adjuvant - Cohort 2",
+                "seriousNumAffected": 0,
+                "seriousNumAtRisk": 6,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 6
+              },
+              {
+                "title": "Arm 4: Placebo (Adjuvant Only) - Cohort 2",
+                "seriousNumAffected": 0,
+                "seriousNumAtRisk": 2,
+                "deathsNumAffected": 0,
+                "deathsNumAtRisk": 2
+              }
+            ]
+          },
+          "countries": [
+            "Australia"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease",
+            "Alzheimer Disease (AD)",
+            "Alzheimers Disease Prevention"
+          ],
           "title": "Phase I Clinical Study of AV-1959R: Abeta-targeting Anti-Alzheimer's Vaccine",
           "company": "Nuravax, Inc.",
           "phase": [
@@ -5678,6 +8399,22 @@
       "registry_trials": [
         {
           "nct_id": "NCT07142278",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "1R44AG091903",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/1R44AG091903"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease",
+            "Alzheimer Disease (AD)",
+            "Preclinical Alzheimer&#39;s Disease"
+          ],
           "title": "DUVAX: A Phase 1 Alzheimer's Vaccine Study Targeting Amyloid-Beta and Tau",
           "company": "Nuravax, Inc.",
           "phase": [
@@ -5713,6 +8450,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT05606341",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment",
+            "Alzheimer Dementia"
+          ],
           "title": "Innate Immunity Stimulation Via TLR9 in Early AD",
           "company": "NYU Langone Health",
           "phase": [
@@ -5749,6 +8495,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT05696483",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Phase 1 Study of OLX-07010 in Healthy Adult and Elderly Participants",
           "company": "Oligomerix, Inc",
           "phase": [
@@ -5785,6 +8539,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT05591027",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Mild Cognitive Impairment",
+            "Alzheimer's Disease"
+          ],
           "title": "Safety and Target Engagement of Centella Asiatica in Cognitive Impairment",
           "company": "Oregon Health and Science University",
           "phase": [
@@ -5819,6 +8582,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06234436",
+          "master_results": null,
+          "countries": [
+            "Norway"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "Plasma Dilution and Infusion to Improve Cognition in Mild Cognitive Impairment (MCI)",
           "company": "Oslo University Hospital",
           "phase": [
@@ -5852,6 +8623,21 @@
       "registry_trials": [
         {
           "nct_id": "NCT06206824",
+          "master_results": null,
+          "countries": [
+            "France"
+          ],
+          "secondary": [
+            {
+              "id": "2023-507075-22",
+              "type": "EUDRACT_NUMBER"
+            }
+          ],
+          "conditions": [
+            "Healthy Volunteers",
+            "Down Syndrome",
+            "Alzheimer's Disease"
+          ],
           "title": "Leucettinib-21 First-in-Human Phase 1 in Healthy Volunteers and Subjects With Down Syndrome and Alzheimer's Disease",
           "company": "Perha Pharmaceuticals",
           "phase": [
@@ -5885,6 +8671,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06367426",
+          "master_results": null,
+          "countries": [
+            "South Korea"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Phase I Study of DDN-A-0101 in Healthy Volunteers and Elder People",
           "company": "Pharmacobio",
           "phase": [
@@ -5923,6 +8717,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06750432",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease, Early Onset"
+          ],
           "title": "PMN310 in Patients With Early Alzheimer's Disease (PRECISE-AD)",
           "company": "ProMis Neurosciences, Inc",
           "phase": [
@@ -5997,6 +8799,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06489015",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease (AD)"
+          ],
           "title": "Recombinant Human Serum Albumin in the Treatment of Mild-to-moderate AD (Alzheimer's Disease) Exploratory Clinical Trial",
           "company": "Shenzhen Protgen Co., Ltd.",
           "phase": [
@@ -6044,6 +8854,24 @@
       "registry_trials": [
         {
           "nct_id": "NCT07234942",
+          "master_results": null,
+          "countries": [
+            "Canada",
+            "Netherlands",
+            "Poland",
+            "Spain",
+            "Sweden",
+            "United Kingdom"
+          ],
+          "secondary": [
+            {
+              "id": "2025-522101-37-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "A Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7812653 in Participants With Early Symptomatic Alzheimer's Disease (eAD)",
           "company": "Hoffmann-La Roche",
           "phase": [
@@ -6078,6 +8906,14 @@
       "registry_trials": [
         {
           "nct_id": "NCT06373094",
+          "master_results": null,
+          "countries": [
+            "China"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer Disease"
+          ],
           "title": "A Single Dose Escalation Study of HHT201 in Healthy Subjects",
           "company": "Shanghai Synergy Pharmaceutical Sciences Co., Ltd.",
           "phase": [
@@ -6111,6 +8947,20 @@
       "registry_trials": [
         {
           "nct_id": "NCT06814730",
+          "master_results": null,
+          "countries": [
+            "Netherlands",
+            "United Kingdom"
+          ],
+          "secondary": [
+            {
+              "id": "2024-519899-72-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer Disease, Early Onset"
+          ],
           "title": "A Study to Assess THN391 in Subjects With Alzheimer's Disease",
           "company": "Therini Bio, Inc.",
           "phase": [
@@ -6184,6 +9034,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT05040217",
+          "master_results": null,
+          "countries": [
+            "United States"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Alzheimer's Disease",
+            "Mild Cognitive Impairment"
+          ],
           "title": "A Clinical Trial of AAV2-BDNF Gene Therapy in Early Alzheimer's Disease and Mild Cognitive Impairment",
           "company": "Mark Tuszynski",
           "phase": [
@@ -6218,6 +9077,15 @@
       "registry_trials": [
         {
           "nct_id": "NCT06181513",
+          "master_results": null,
+          "countries": [
+            "Cyprus"
+          ],
+          "secondary": [],
+          "conditions": [
+            "Neurodegenerative Diseases",
+            "Cognition Disorders in Old Age"
+          ],
           "title": "Probiotics in Mild Alzheimer's Disease",
           "company": "University of Nicosia",
           "phase": [
@@ -6348,6 +9216,23 @@
       "registry_trials": [
         {
           "nct_id": "NCT07781657",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "France",
+            "Germany",
+            "Poland",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2026-526158-14-00",
+              "type": "CTIS"
+            }
+          ],
+          "conditions": [
+            "Alzheimer's Disease"
+          ],
           "title": "Study to Test Effects and Safety of RO7568282 in Early Symptomatic Alzheimer's Disease",
           "company": "Hoffmann-La Roche",
           "phase": [
@@ -6382,6 +9267,33 @@
       "registry_trials": [
         {
           "nct_id": "NCT07688213",
+          "master_results": null,
+          "countries": [
+            "Australia",
+            "Canada",
+            "China",
+            "Germany",
+            "Japan",
+            "Spain",
+            "United Kingdom",
+            "United States"
+          ],
+          "secondary": [
+            {
+              "id": "2025-524581-14",
+              "type": "REGISTRY",
+              "domain": "CTIS"
+            },
+            {
+              "id": "U1111-1328-4936",
+              "type": "REGISTRY",
+              "domain": "ICTRP"
+            }
+          ],
+          "conditions": [
+            "Dementia, Alzheimer's Type",
+            "Alzheimer's Disease"
+          ],
           "title": "A Study to Investigate the Safety and Effectiveness of SAR448851 in Participants With Early Alzheimer's Disease",
           "company": "Sanofi",
           "phase": [
@@ -7366,27 +10278,27 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "timestamp": "2026-12-18T16:47:19.810832+00:00"
+      "timestamp": "2026-12-18T18:58:21.529842+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 453,
-      "timestamp": "2026-12-18T16:48:39.865685+00:00"
+      "timestamp": "2026-12-18T19:01:22.495608+00:00"
     },
     "pubmed.json": {
       "status": "available",
       "count": 1008,
-      "timestamp": "2026-12-18T16:47:36.951191+00:00"
+      "timestamp": "2026-12-18T18:58:45.368314+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "timestamp": "2026-12-18T16:53:34.039222+00:00"
+      "timestamp": "2026-12-18T19:07:38.290041+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 324,
-      "timestamp": "2026-12-18T16:53:29.495655+00:00"
+      "timestamp": "2026-12-18T19:07:34.861458+00:00"
     },
     "latest_changes.json": {
       "status": "available",
@@ -7396,12 +10308,12 @@
     "fite_intelligence.json": {
       "status": "available",
       "count": 296,
-      "timestamp": "2026-12-18T16:53:34.143152+00:00"
+      "timestamp": "2026-12-18T19:07:38.373532+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "timestamp": "2026-12-18T16:47:19.919391+00:00"
+      "timestamp": "2026-12-18T18:58:21.676204+00:00"
     }
   },
   "registry_changes": [],
