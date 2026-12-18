@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T03:19:32.531780+00:00",
+  "last_updated": "2026-12-18T03:27:58.709382+00:00",
   "total_records": 17,
   "records": [
     {
@@ -282,19 +282,19 @@
     {
       "source": "ClinicalTrials.gov",
       "file": "clinical_trials.json",
-      "timestamp": "2026-12-18T03:18:19.497509+00:00",
+      "timestamp": "2026-12-18T03:26:44.821350+00:00",
       "count": 1744
     },
     {
       "source": "PubMed",
       "file": "pubmed.json",
-      "timestamp": "2026-12-18T03:18:42.899282+00:00",
+      "timestamp": "2026-12-18T03:27:06.407185+00:00",
       "count": 972
     },
     {
       "source": "Company announcements",
       "file": "company_news.json",
-      "timestamp": "2026-12-18T03:18:52.072484+00:00",
+      "timestamp": "2026-12-18T03:27:14.738675+00:00",
       "count": 101,
       "details": [
         {
@@ -1982,14 +1982,122 @@
             {
               "url": "https://www.novartis.com/sitemap.xml",
               "method": "sitemap",
+              "status": "Success",
+              "items_retrieved": 1776
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-european-commission-approval-cosentyx-adolescents-aged-12-hidradenitis-suppurativa-hs",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-adolescents-chronic-spontaneous-urticaria-csu",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-pelabresib-shows-sustained-clinical-benefit-nearly-3-years-phase-iii-manifest-2-study-first-line-myelofibrosis",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-projects-5-cc1-sales-cagr-through-2031-and-sustained-mid-single-digit-growth-over-long-term",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-ash-and-sabcs",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-cosentyx-becomes-first-and-only-fda-approved-anti-il-17-biologic-people-polymyalgia-rheumatica-pmr",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-positive-chmp-opinion-cosentyx-adolescents-aged-12-hidradenitis-suppurativa-hs",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/new-long-term-rhapsido-remibrutinib-phase-iii-data-show-sustained-efficacy-through-week-52-chronic-inducible-urticaria-cindu",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-two-year-data-acr-show-further-improvements-sjogrens-disease-activity",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-ranks-first-place-2026-access-medicine-index",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-verzeichnete-im-dritten-quartal-steigerungen-der-umsatze-und-der-kerngewinnmarge-prognose-fur-das-operative-kernergebnis-im-geschaftsjahr-erhoht",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/kisqali-shows-clinically-meaningful-overall-survival-broadest-hrher2-early-breast-cancer-population-high-risk-recurrence",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-remibrutinib-delivered-comprehensive-disease-control-phase-iii-rms-trials-proven-robust-safety-profile",
+              "method": "article",
+              "status": "Collection failed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-european-commission-approval-cosentyx-polymyalgia-rheumatica-pmr",
+              "method": "article",
               "status": "Collection failed",
               "error": "HTTP Error 403: Forbidden"
             }
           ],
           "items_retrieved": 0,
           "relevant_items": 0,
-          "candidate_links": 0,
-          "budget_remaining": 34,
+          "candidate_links": 1776,
+          "budget_remaining": 16,
           "status": "No article/feed retrieval confirmed"
         },
         {
@@ -3461,54 +3569,54 @@
     {
       "source": "fda.json",
       "file": "fda.json",
-      "timestamp": "2026-12-18T03:18:45.965693+00:00",
+      "timestamp": "2026-12-18T03:27:09.555896+00:00",
       "count": 78
     },
     {
       "source": "sec_filings.json",
       "file": "sec_filings.json",
-      "timestamp": "2026-12-18T03:18:51.950510+00:00",
+      "timestamp": "2026-12-18T03:27:14.612853+00:00",
       "count": 2189
     },
     {
       "source": "review_queue.json",
       "file": "review_queue.json",
-      "timestamp": "2026-12-18T03:19:32.494766+00:00",
+      "timestamp": "2026-12-18T03:27:58.668222+00:00",
       "count": 397
     }
   ],
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:18:19.497509+00:00"
+      "timestamp": "2026-12-18T03:26:44.821350+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:18:52.072484+00:00"
+      "timestamp": "2026-12-18T03:27:14.738675+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:18:42.899282+00:00"
+      "timestamp": "2026-12-18T03:27:06.407185+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:07:50.196133+00:00"
+      "timestamp": "2026-12-18T03:19:32.531780+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:07:50.196133+00:00"
+      "timestamp": "2026-12-18T03:19:32.531780+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:18:45.965693+00:00"
+      "timestamp": "2026-12-18T03:27:09.555896+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:18:51.950510+00:00"
+      "timestamp": "2026-12-18T03:27:14.612853+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:19:32.494766+00:00"
+      "timestamp": "2026-12-18T03:27:58.668222+00:00"
     }
   }
 }
