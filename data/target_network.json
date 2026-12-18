@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T03:28:44.193858+00:00",
+  "last_updated": "2026-12-18T03:44:48.378376+00:00",
   "records": [
     {
       "id": "AD-0001",
@@ -4716,18 +4716,46 @@
       "target": "company:uniqure",
       "relationship": "recorded_developer",
       "evidence": "https://doi.org/10.1186/s13024-025-00872-7"
+    },
+    {
+      "source": "AD-0044",
+      "target": "AD-0171",
+      "relationship": "potential FITE peer",
+      "comparison_id": "7258e44b1c103b41c8659926",
+      "review_status": "Unverified relationship"
+    },
+    {
+      "source": "AD-0044",
+      "target": "AD-0004",
+      "relationship": "potential FITE peer",
+      "comparison_id": "965ebcf1bf61802e441d50e1",
+      "review_status": "Unverified relationship"
+    },
+    {
+      "source": "AD-0044",
+      "target": "AD-0160",
+      "relationship": "potential FITE peer",
+      "comparison_id": "99654d7da920f6cf32737c8f",
+      "review_status": "Unverified relationship"
+    },
+    {
+      "source": "AD-0044",
+      "target": "AD-0151",
+      "relationship": "potential FITE peer",
+      "comparison_id": "e53d099e60f2a800d1d66c81",
+      "review_status": "Unverified relationship"
     }
   ],
   "source_health": {
     "normalized_entities.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:28:11.669943+00:00"
+      "source_date": "2026-12-18T03:42:57.790005+00:00"
     },
     "fite_intelligence.json": {
       "status": "available",
-      "count": 266,
-      "source_date": "2026-12-18T03:28:00.518241+00:00"
+      "count": 273,
+      "source_date": "2026-12-18T03:42:45.931587+00:00"
     }
   }
 }

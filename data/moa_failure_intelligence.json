@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T03:27:58.709382+00:00",
-  "total_records": 266,
+  "last_updated": "2026-12-18T03:42:43.747295+00:00",
+  "total_records": 270,
   "records": [
     {
       "id": "41e9efc41dcad59682bb",
@@ -81,6 +81,152 @@
       "failure_explanation": null,
       "differentiation": null,
       "screening_excerpt": "PRImus-AD met its primary safety endpoint, with PRI-002 demonstrating a favorable safety and tolerability profile The study did not meet its primary efficacy endpoint of Clinical Dementia Rating - Sum of Boxes (CDR-SB) at Week 48 Positive clinical signals were observed across key efficacy measures of cognition and daily functioning In particular the Alzheimer's   ",
+      "attribution_status": "Failure attribution unresolved; review source"
+    },
+    {
+      "id": "b3e2add461733871f256",
+      "title": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial",
+      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-aci-24060-anti-amyloid-beta-vaccine-alzheimers-shows",
+      "source_type": "Company announcement",
+      "company": "AC Immune",
+      "date": "2023-01-26",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "screened_program_ids": [
+        "AD-0037"
+      ],
+      "failure_signal_types": [
+        "Safety signal"
+      ],
+      "possible_same_target_programs": [],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial ACI-24.060 elicited an anti-Abeta antibody response in ABATE’s first, low dose cohort ACI-24.060 was generally well tolerated with no safety concerns   ",
+      "attribution_status": "Failure attribution unresolved; review source"
+    },
+    {
+      "id": "947b38180f4614649684",
+      "title": "Acumen Pharmaceuticals Announces Topline Results from Phase 2 ALTITUDE-AD Clinical Trial of Sabirnetug (ACU193) for the Treatment of Early Alzheimer’s Disease; Trial Did Not Meet Primary Endpoint",
+      "source": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2",
+      "source_type": "Company announcement",
+      "company": "Acumen Pharmaceuticals",
+      "date": "2026-10-30",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0044"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "screened_program_ids": [
+        "AD-0044"
+      ],
+      "failure_signal_types": [
+        "Efficacy / endpoint signal"
+      ],
+      "possible_same_target_programs": [
+        {
+          "program_id": "AD-0004",
+          "candidate": "Valiltramiprosate (ALZ-801)",
+          "company": "Alzheon",
+          "stage": "Phase 3"
+        },
+        {
+          "program_id": "AD-0151",
+          "candidate": "PMN310",
+          "company": "ProMIS Neurosciences",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0160",
+          "candidate": "ALZ-507",
+          "company": "Alzheon",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0171",
+          "candidate": "ALZ-201",
+          "company": "Alzinova",
+          "stage": "Preclinical"
+        }
+      ],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "-- Topline data show that ALTITUDE-AD did not meet the primary endpoint of change from baseline in cognitive and functional decline as measured by the Integrated Alzheimer’s Disease Rating Scale (iADRS) at 18 months compared to placebo at either dose; key secondary endpoints, including CDR-SB, also   ",
+      "attribution_status": "Candidate and failure signal in headline; verify"
+    },
+    {
+      "id": "c2208f0f95c6b02da70e",
+      "title": "Alector to Discontinue Phase 2 PROGRESS-AD Trial of Nivisnebart (AL101/GSK4527226) in Early Alzheimer’s Disease Following Interim Futility Analysis",
+      "source": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart",
+      "source_type": "Company announcement",
+      "company": "Alector",
+      "date": "2026-04-29",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0064"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "screened_program_ids": [
+        "AD-0064"
+      ],
+      "failure_signal_types": [
+        "Futility signal"
+      ],
+      "possible_same_target_programs": [],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "--Independent data monitoring committee (IDMC) determined the trial unlikely to meet primary endpoint – --Alector remains focused on advancing its pipeline of novel ABC -enabled candidates, including an anti-Aβ antibody for Alzheimer’s disease (AD), a GCase enzyme replacement therapy (ERT) for   ",
+      "attribution_status": "Candidate and failure signal in headline; verify"
+    },
+    {
+      "id": "ebf182c8d07602f5dce1",
+      "title": "Ionis partner Biogen announces topline results from Phase 2 CELIA study of diranersen (BIIB080): first study to show reduction in tau pathology and cognitive benefit in patients with early Alzheimer’s disease",
+      "source": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-biogen-announces-topline-results-phase-2-celia",
+      "source_type": "Company announcement",
+      "company": "Ionis Pharmaceuticals",
+      "date": "2026-05-14",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Mechanistic evidence lead",
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "screened_program_ids": [
+        "AD-0051"
+      ],
+      "failure_signal_types": [
+        "Efficacy / endpoint signal"
+      ],
+      "possible_same_target_programs": [],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "- Based on the strength of the biomarker and efficacy data, Biogen plans to advance diranersen to registrational development; CELIA did not meet its primary endpoint assessing dose response - - Robust reductions in tau pathology were observed across all studied doses, with results generally   ",
       "attribution_status": "Failure attribution unresolved; review source"
     },
     {
@@ -7476,35 +7622,35 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:26:44.821350+00:00"
+      "timestamp": "2026-12-18T03:41:15.619278+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:14.738675+00:00"
+      "timestamp": "2026-12-18T03:41:47.344735+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:06.407185+00:00"
+      "timestamp": "2026-12-18T03:41:39.465182+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:19:32.531780+00:00"
+      "timestamp": "2026-12-18T03:27:58.709382+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:19:32.531780+00:00"
+      "timestamp": "2026-12-18T03:27:58.709382+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:09.555896+00:00"
+      "timestamp": "2026-12-18T03:41:40.442334+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:14.612853+00:00"
+      "timestamp": "2026-12-18T03:41:46.913239+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-18T03:27:58.668222+00:00"
+      "timestamp": "2026-12-18T03:42:43.712252+00:00"
     }
   },
   "limitations": "Screening only; curated historical comparisons are separate, and trial stops do not prove efficacy failure."

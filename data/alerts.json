@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T03:27:58.709382+00:00",
-  "total_records": 277,
+  "last_updated": "2026-12-18T03:42:43.747295+00:00",
+  "total_records": 283,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -7968,6 +7968,126 @@
       "screened_program_ids": [],
       "attribution_status": "Trial-level signal; verify AD population, intervention and outcome",
       "first_detected": "2026-12-12T23:31:53.066894+00:00",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "5bd365783d71e167b00c",
+      "title": "AC Immune Receives FDA Fast Track Designation for Anti-Amyloid-beta Active Immunotherapy, ACI-24.060, to Treat Alzheimer’s Disease",
+      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-receives-fda-fast-track-designation-anti-amyloid-beta",
+      "source_type": "Company announcement",
+      "company": "AC Immune",
+      "date": "2023-06-27",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0037"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "b3e2add461733871f256",
+      "title": "AC Immune’s ACI-24.060 Anti-Amyloid Beta Vaccine for Alzheimer’s Shows Positive Initial Interim Safety and Immunogenicity in Phase 1b/2 ABATE Trial",
+      "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-aci-24060-anti-amyloid-beta-vaccine-alzheimers-shows",
+      "source_type": "Company announcement",
+      "company": "AC Immune",
+      "date": "2023-01-26",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0037"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "947b38180f4614649684",
+      "title": "Acumen Pharmaceuticals Announces Topline Results from Phase 2 ALTITUDE-AD Clinical Trial of Sabirnetug (ACU193) for the Treatment of Early Alzheimer’s Disease; Trial Did Not Meet Primary Endpoint",
+      "source": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2",
+      "source_type": "Company announcement",
+      "company": "Acumen Pharmaceuticals",
+      "date": "2026-10-30",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0044"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "c2208f0f95c6b02da70e",
+      "title": "Alector to Discontinue Phase 2 PROGRESS-AD Trial of Nivisnebart (AL101/GSK4527226) in Early Alzheimer’s Disease Following Interim Futility Analysis",
+      "source": "https://investors.alector.com/news-releases/news-release-details/alector-discontinue-phase-2-progress-ad-trial-nivisnebart",
+      "source_type": "Company announcement",
+      "company": "Alector",
+      "date": "2026-04-29",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0064"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "9f17d9cad918f569e2ce",
+      "title": "Update on FDA Priority Review of LEQEMBI® IQLIK™ (lecanemab-irmb) Subcutaneous Injection as a Starting Dose for Early Alzheimer’s Disease | News ReleaseNews Release：2026 | Eisai Co., Ltd.",
+      "source": "https://www.eisai.com/news/2026/news202625.html",
+      "source_type": "Company announcement",
+      "company": "Eisai",
+      "date": "2026-05-08",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0013"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "ebf182c8d07602f5dce1",
+      "title": "Ionis partner Biogen announces topline results from Phase 2 CELIA study of diranersen (BIIB080): first study to show reduction in tau pathology and cognitive benefit in patients with early Alzheimer’s disease",
+      "source": "https://ir.ionis.com/news-releases/news-release-details/ionis-partner-biogen-announces-topline-results-phase-2-celia",
+      "source_type": "Company announcement",
+      "company": "Ionis Pharmaceuticals",
+      "date": "2026-05-14",
+      "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "categories": [
+        "Mechanistic evidence lead",
+        "Clinical evidence lead",
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [
+        "AD-0051"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
       "priority": "Review promptly; not confirmed"
     }
   ],
