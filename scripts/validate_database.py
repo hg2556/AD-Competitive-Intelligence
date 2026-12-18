@@ -140,6 +140,19 @@ def validate():
     metrics.update(financial_issuers=len(finance),stale_financial_facts=stale,mismatched_financial_facts=mismatched)
     _,hist=load('pipeline_history.json')
     if not ids.issubset({r.get('id') for r in hist}): err('history_coverage','pipeline_history.json','Missing baseline program history')
+    unified,unified_rows=load('unified_intelligence.json',ids='id')
+    unified_ids={r.get('id') for r in unified_rows}
+    cases=unified.get('cases',[])
+    if not isinstance(cases,list) or any(not isinstance(c,dict) or c.get('program_id') not in ids or not set(c.get('evidence_ids',[]))<=unified_ids for c in cases):
+        err('unified_case_links','unified_intelligence.json','Invalid case or evidence link')
+    if any(not set(r.get('possible_program_ids',[]))<=ids or len(r.get('possible_program_ids',[]))>1 or not r.get('source') for r in unified_rows):
+        err('unified_attribution','unified_intelligence.json','Invalid candidate attribution or source')
+    missing_sources=[k for k,v in unified.get('source_health',{}).items() if k!='unified_intelligence.json' and v.get('status')!='available']
+    if missing_sources:warn('unified_source_gaps','unified_intelligence.json',', '.join(missing_sources))
+    failed_feeds=[r.get('publisher','Unknown') for r in unified.get('feed_health',[]) if r.get('status')!='available']
+    if failed_feeds:warn('unified_feed_gaps','unified_intelligence.json',', '.join(failed_feeds))
+    metrics['unified_leads']=len(unified_rows)
+    metrics['unified_cases']=len(cases) if isinstance(cases,list) else 0
     digest,events=load('weekly_digest.json',ids='id')
     cutoff=dateval(digest.get('window_start')) or NOW-timedelta(days=7)
     historical=0; uncertain=0

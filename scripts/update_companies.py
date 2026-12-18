@@ -218,7 +218,13 @@ def enrich(sources):
     return sources
 
 def main():
-    sources=enrich(json.loads(Path('config/company_sources.json').read_text())); old=json.loads(PATH.read_text()) if PATH.exists() else {}; prev={r['id']:r for r in old.get('articles',[])}; existing={(r.get('company'),norm(r.get('source',''))) for r in prev.values()}; aliases={c['company']:c.get('canonical_company') or c['company'] for c in sources}; existing={(aliases.get(n,n),u) for n,u in existing}; statuses=[]; count=0
+    sources=json.loads(Path('config/company_sources.json').read_text()); override_path=Path('config/unified_sources.json')
+    if override_path.exists():
+        overrides=json.loads(override_path.read_text()).get('company_source_overrides',{})
+        for c in sources:
+            for k,v in overrides.get(c.get('canonical_company') or c['company'],{}).items():
+                if k in ('source_page','rss','news_sources','source_page_verification','rss_verification'):c[k]=v
+    sources=enrich(sources); old=json.loads(PATH.read_text()) if PATH.exists() else {}; prev={r['id']:r for r in old.get('articles',[])}; existing={(r.get('company'),norm(r.get('source',''))) for r in prev.values()}; aliases={c['company']:c.get('canonical_company') or c['company'] for c in sources}; existing={(aliases.get(n,n),u) for n,u in existing}; statuses=[]; count=0
     with ThreadPoolExecutor(max_workers=6) as pool:
         for st,rows in pool.map(collect,sources):
             statuses.append(st)

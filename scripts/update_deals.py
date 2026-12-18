@@ -70,7 +70,7 @@ def screen(text, source, company, date, kind, aliases):
             snippets.append(text[max(0,m.start()-110):m.end()+170])
     nearby = ' '.join(snippets)
     return dict(id=hashlib.sha256(source.encode()).hexdigest()[:24],
-                company=company, title=text[:250] if kind=='Company announcement' else 'SEC filing — potential AD transaction',
+                company=company, title=text[:250] if kind!='SEC filing' else 'SEC filing — potential AD transaction',
                 date=date, source=source, source_type=kind, categories=cats,
                 possible_programs=[{'program_id':p,'candidate':n} for p,n in sorted(matched,key=str)],
                 amount_mentions=list(dict.fromkeys(MONEY.findall(nearby)))[:15],
@@ -90,7 +90,7 @@ def main():
     news=load('company_news.json'); sec=load('sec_filings.json')
     for a in news.get('articles',[]):
         if a.get('source') and a.get('title'):
-            add(screen(clean(a['title']), a['source'], a.get('company'), a.get('published'), 'Company announcement',aliases))
+            add(screen(clean(a['title']), a['source'], a.get('company'), a.get('published'), a.get('source_type') or 'Company announcement',aliases))
     email=os.getenv('SEC_EMAIL','').strip(); attempted=0; successful=0
     cutoff=(NOW-timedelta(days=90)).date().isoformat()
     if email:

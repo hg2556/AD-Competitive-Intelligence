@@ -82,6 +82,9 @@ def build(now=None):
             if not include:
                 continue
             rows.append(dict(id=ident,category=kind,date=display.isoformat(),title=f'[{bucket}] {title}',source=x.get('source'),review_status=x.get('review_status','Review required'),detail=x,classification=bucket,date_basis=basis,event_date=event.isoformat() if event else None,publication_date=publication.isoformat() if publication else None,first_detected=detected.isoformat(),source_type=source_type))
+    # Prefer material screened alert over a duplicate announcement/article URL in the digest.
+    alert_urls={r['source'] for r in rows if r.get('source') and r['category']=='Screened alert' and r['detail'].get('unified_event_ids')}
+    rows=[r for r in rows if not (r['category']=='Company announcement' and r.get('source') in alert_urls) and not (r['detail'].get('related_primary_source') in alert_urls)]
     rows.sort(key=lambda r:(r['date'],r['id']),reverse=True)
     counts={}
     for r in rows:

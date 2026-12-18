@@ -88,7 +88,7 @@ def main():
                 'linked_registry_trials': [{k: trials[n].get(k) for k in ('nct_id', 'phase', 'status', 'source', 'last_update')} for n in sorted(set(re.findall(r'NCT\d{8}', str(p.get('NCT IDs') or '')))) if n in trials]}
 
     def source_record(r):
-        return {k: r.get(k) for k in ('id','title','source','source_type','date','company','categories')}
+        return {k: r.get(k) for k in ('id','title','source','source_type','date','company','categories','supporting_sources')}
 
     def links(pid):
         return {'possible_evidence': [source_record(r) for r in evidence if pid in ids(r) and len(ids(r)) == 1],
@@ -116,7 +116,10 @@ def main():
             rec['human_review'] = decisions[rid]
         records[rid] = rec
 
+    failure_urls={r.get('source') for r in failures if r.get('source')}
     for r in failures:
+        if r.get('related_primary_source') in failure_urls and r.get('source_type')=='Secondary news':
+            continue  # Explicitly curated same-event references are attached to primary source.
         if not r.get('source'):
             continue
         matched = ids(r)

@@ -3,7 +3,7 @@ Uses existing local data only; no API keys or extra packages. AD_ROOT supports t
 """
 import json, re, hashlib, os
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from collections import defaultdict
 ROOT=Path(os.getenv('AD_ROOT',Path(__file__).resolve().parents[1])); DATA=ROOT/'data'; DATA.mkdir(parents=True,exist_ok=True)
 STAMP=datetime.now(timezone.utc).isoformat(); health={}
@@ -65,7 +65,7 @@ failure_patterns={
  'Futility signal':r'\bfutil(?:ity|e)\b',
  'Safety signal':r'\b(?:unacceptable safety|safety concerns|dose[- ]limiting toxicit\w*|clinical hold|stopp\w+ due to adverse events)\b',
  'Operational / commercial signal':r'\b(?:lack of funding|financial constraints|business decision|strategic decision|portfolio prioritization|slow recruitment|poor enrollment)\b',
- 'Discontinuation signal — reason unverified':r'\b(?:discontinu(?:ed|ation|ing)|terminat(?:ed|ion)|suspend(?:ed|s)|deprioriti[sz](?:ed|ation)|halted|withdrawn|stopped)\b'}
+ 'Discontinuation signal — reason unverified':r'\b(?:discontinu(?:e|es|ed|ation|ing)|terminat(?:ed|ion)|suspend(?:ed|s)|deprioriti[sz](?:ed|ation)|halted|withdrawn|stopped)\b'}
 patterns={
  'Preclinical lead':r'preclinical|drug discovery|ind.enabling|development candidate|mouse model|murine|organoid|lead optimization',
  'Mechanistic evidence lead':r'target engagement|biomarker|mechanism|blood.brain barrier|pharmacodynamic',
@@ -91,13 +91,14 @@ for source,items in [('Company announcement',rows(news,'articles')),('PubMed',ro
         if not title or not link: continue
         summary=' '.join(text(a.get(k)) for k in ('summary','description','abstract','snippet'))[:12000]
         content=title+' '+summary; ids=links(content); title_ids=links(title)
+        source_type=a.get('source_type') or source
         # Require AD context or a known program; target words alone are not disease proof.
         if not ids and not re.search(AD,content,re.I): continue
         cats=[k for k,v in patterns.items() if re.search(v,content,re.I)]
         sig=signals(content)
         if sig: cats.append('Potential clinical failure')
         if not cats: continue
-        r=dict(id=uid(link),title=title,source=link,source_type=source,company=a.get('company'),date=a.get('published') or a.get('date'),first_detected=a.get('first_detected'),categories=cats,possible_program_ids=ids,review_status='Pending scientific review',method='Title and available summary keyword screening; candidate/NCT links are unverified',match_scope='title' if title_ids else 'summary or unresolved')
+        r=dict(id=uid(link),title=title,source=link,source_type=source_type,company=a.get('company'),date=a.get('published') or a.get('date'),first_detected=a.get('first_detected'),categories=cats,possible_program_ids=ids,review_status='Pending scientific review',method='Title and available summary keyword screening; candidate/NCT links are unverified',match_scope='title' if title_ids else 'summary or unresolved')
         records.append(r)
         if sig:
             # Summary-only failure language may describe a comparator or background study.
@@ -105,6 +106,42 @@ for source,items in [('Company announcement',rows(news,'articles')),('PubMed',ro
             fid=ids if len(ids)==1 and title_ids==ids and signals(title) else []
             f=dict(r,possible_program_ids=fid,screened_program_ids=ids)
             failures[r['id']]=failrow(f,sig,screening_excerpt=summary[:1000],attribution_status='Candidate and failure signal in headline; verify' if fid else 'Failure attribution unresolved; review source')
+
+# Unified event routing. Consolidate at source level, with conservative candidate attribution.
+unified=load('unified_intelligence.json')
+unified_groups=defaultdict(list)
+for u in rows(unified,'records'):
+    # Historical FDA submission inventory is retained in the unified ledger, not flooded into fresh alerts.
+    if u.get('source_type')=='FDA record' and (u.get('date') or '')<(datetime.now(timezone.utc)-timedelta(days=90)).date().isoformat():continue
+    if u.get('current_input') and u.get('event_type') in {'discontinuation','endpoint_failure','safety','clinical_progress','mechanistic','regulatory','corporate'} and url(u.get('source')):
+        unified_groups[u['source']].append(u)
+u_cats={'discontinuation':'Potential clinical failure','endpoint_failure':'Potential clinical failure','safety':'Potential clinical failure','clinical_progress':'Clinical evidence lead','mechanistic':'Mechanistic evidence lead','regulatory':'Potential regulatory event','corporate':'Potential corporate event'}
+u_failure={'discontinuation':'Discontinuation signal — reason unverified','endpoint_failure':'Efficacy / endpoint signal','safety':'Safety signal'}
+for link,group in unified_groups.items():
+    # One source may describe multiple candidates. Never combine conflicting candidate attributions.
+    group.sort(key=lambda r:(r.get('event_type') not in u_failure,not bool(r.get('possible_program_ids')),r['id']))
+    u=group[0]; cats=sorted({u_cats[g['event_type']] for g in group})
+    allids=sorted({pid for g in group for pid in g.get('screened_program_ids',[]) if pid in byid})
+    ids=sorted({pid for g in group for pid in g.get('possible_program_ids',[]) if pid in byid})
+    rid=uid(link)
+    r=dict(id=rid,title=u['title'],source=link,source_type=u['source_type'],company=u.get('company'),date=u.get('date'),first_detected=u.get('first_detected'),categories=cats,possible_program_ids=ids if len(ids)==1 and len(allids)==1 else [],review_status='Pending scientific review',method='Unified cross-source screening; not a verified outcome',unified_event_ids=[g['id'] for g in group],related_primary_source=u.get('related_primary_source'))
+    # Preserve richer native evidence categories, and replace duplicate source rows in final dedup.
+    native=next((z for z in reversed(records) if z['id']==rid),None)
+    if native:r['categories']=sorted(set(native['categories'])|set(cats))
+    records.append(r)
+    fg=[g for g in group if g['event_type'] in u_failure]
+    if fg:
+        fids=sorted({pid for g in fg for pid in g.get('possible_program_ids',[]) if pid in byid})
+        # Every asset-specific failure signal must refer to one candidate; unresolved signals cannot establish a FITE pairing.
+        fid=fids if len(fids)==1 and all(g.get('possible_program_ids')==fids for g in fg) and len(allids)==1 else []
+        f=dict(r,possible_program_ids=fid,screened_program_ids=allids)
+        failures[rid]=failrow(f,sorted({u_failure[g['event_type']] for g in fg}),screening_excerpt=' | '.join(dict.fromkeys(g.get('excerpt','') for g in fg))[:1000],attribution_status='Unified candidate attribution; verify source' if fid else 'Unresolved unified signal; no automatic candidate pairing')
+
+# Manual source equivalence is recorded in the supplemental source file; retain each source
+# but pass the explicitly linked references into FITE to avoid duplicate comparisons.
+for r in failures.values():
+    refs=[dict(title=g['title'],source=g['source'],source_type=g['source_type']) for g in rows(unified,'records') if g.get('current_input') and g.get('related_primary_source')==r.get('source')]
+    if refs:r['supporting_sources']=list({x['source']:x for x in refs}.values())
 
 # Registry stops are trial-level signals, never automatic program discontinuations.
 for n,t in trials.items():
@@ -139,7 +176,10 @@ for pid,p in byid.items():
 old_alerts=load('alerts.json'); alerts={r['id']:r for r in rows(old_alerts,'records') if r.get('id')}
 for r in records+list(failures.values()):
     if any(c in r.get('categories',[]) for c in ('Potential clinical failure','Potential regulatory event','Potential corporate event')):
-        alerts.setdefault(r['id'],dict(r,first_detected=r.get('first_detected') or STAMP,priority='Review promptly; not confirmed'))
+        if r.get('unified_event_ids'):
+            prior=alerts.get(r['id'],{})
+            alerts[r['id']]=dict(r,first_detected=prior.get('first_detected') or r.get('first_detected') or STAMP,priority='Review promptly; not confirmed')
+        else: alerts.setdefault(r['id'],dict(r,first_detected=r.get('first_detected') or STAMP,priority='Review promptly; not confirmed'))
 coverage=[dict(source='ClinicalTrials.gov',file='clinical_trials.json',timestamp=registry.get('last_updated'),count=len(trials)),dict(source='PubMed',file='pubmed.json',timestamp=pub.get('last_updated'),count=len(rows(pub,'articles'))),dict(source='Company announcements',file='company_news.json',timestamp=news.get('last_checked'),count=len(rows(news,'articles')),details=news.get('source_status',[]))]
 for fn in ('fda.json','sec_filings.json','review_queue.json'):
     x=load(fn); coverage.append(dict(source=fn,file=fn,timestamp=x.get('last_updated'),count=len(x.get('records',x.get('filings',x.get('events',[]))))))
