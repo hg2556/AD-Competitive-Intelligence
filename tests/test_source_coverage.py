@@ -24,4 +24,15 @@ class TestSourceCoverage(unittest.TestCase):
             self.assertEqual(rows[0]['news_status'],status);self.assertEqual(rows[1]['news_status'],'unconfigured')
         sc.save('company_news.json',{'last_checked':'2000','source_status':[]})
         with self.assertRaises(ValueError):sc.report(False)
+ def test_retry(self):
+    lag=(b'{"error":{"code":"maxlag"}}','')
+    with patch.object(sc,'get',side_effect=[lag,(b'{"search":[]}',''),(b'{"pages":[]}','')]),patch.object(sc.time,'sleep') as sleep:
+        self.assertEqual(sc.lookup('X')['status'],'no match')
+        sleep.assert_any_call(5)
+ def test_fallback(self):
+    lag=(b'{"error":{"code":"maxlag"}}','')
+    with patch.object(sc,'get',side_effect=[lag]*3+[(b'{"pages":[{"key":"X","title":"X"}]}','')]),patch.object(sc.time,'sleep') as sleep:
+        r=sc.lookup('X')
+        self.assertEqual((r['status'],r['fallback_status'],r['suggestions']),('unavailable','review',[]))
+        sleep.assert_any_call(10)
 if __name__=='__main__':unittest.main()
