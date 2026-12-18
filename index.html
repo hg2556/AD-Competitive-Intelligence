@@ -143,7 +143,7 @@ async function v5load(){const read=async file=>{const r=await fetch('./data/'+fi
 
 // Scientific verification: live, read-only views of the new backend outputs.
 const v51spec={
- 'Pipeline history':['pipeline_history.json','Observed curated changes, not historical trial events.',['candidate','event','recorded_at','stage','status','company','evidence_date','source','previous']],
+ 'Pipeline history':['pipeline_history.json','Observed curated changes, not historical trial events. Initial baseline observations are excluded from change counts; unavailable sources do not establish an absence of activity.',['candidate','event','recorded_at','stage','status','company','evidence_date','source','previous']],
  'Weekly digest':['weekly_digest.json','Dates may represent discovery rather than occurrence. No event is automatically verified.',['category','date','title','review_status','source','detail']],
  'Entity directory':['normalized_entities.json','Exact normalized labels; aliases and ownership require review.',['candidate','id','aliases','company_label','company_key','target_label','nct_ids','source']],
  'Pipeline verification':['pipeline_update_queue.json','Registry and company leads do not automatically change curated stages.',['candidate','curated_stage','curated_status','curated_evidence_date','review_status','company_evidence_leads','registry_evidence','proposed_stage','proposed_status','curated_source']],
@@ -168,7 +168,27 @@ function v51view(name){const [file,note,cols0]=v51spec[name],d=v51data[file],v=$
 const v51groups={Overview:['Pipeline history','Weekly digest','Database validation'],Pipeline:['Entity directory','Pipeline verification'],Mechanisms:['MOA scientific review','Target network'],Clinical:['Standardized outcomes'],Companies:['Pipeline monitoring','Financial intelligence'],Intelligence:['Weekly digest','Database validation']};
 // Shared screens use one canonical route to keep primary navigation unambiguous.
 for(const [g,names] of Object.entries(v51groups)){for(const name of names){const route=g==='Intelligence'?name+' report':name;groups[g].push(route);tabs.push(route);v5routes[route]=()=>v51view(name)}}
-const v51oldOverview=overview;overview=function(){v51oldOverview();const hist=v51data['pipeline_history.json'],digest=v51data['weekly_digest.json'],valid=v51data['validation_report.json'],now=Date.now(),changes=hist?.records.filter(r=>r.event!=='Baseline observed'&&Date.parse(r.recorded_at)<=now&&Date.parse(r.recorded_at)>=now-30*86400000);const el=document.createElement('section');el.className='panel';el.innerHTML='<h2>Verification and historical intelligence</h2>'+v51metrics([[changes?changes.length:'—','Observed curated changes / 30 days'],[digest?digest.records.length:'—','Rolling digest records'],[valid?valid.passed?'Passed':'Failed':'—','Structural validation'],[Object.keys(v51data).length+'/10','Intelligence databases loaded']])+`<p class="muted">Baseline observations excluded from change counts. Missing sources are not zero activity.</p>${v51table(['database','status','generated'],Object.values(v51spec).map(([f])=>({database:f,status:v51state[f]||'Loading',generated:v51data[f]?.last_updated})))}`;$('view').prepend(el)};
+const v51oldOverview=overview;
+overview=function(){
+  v51oldOverview();
+  const hist=v51data['pipeline_history.json'],
+        digest=v51data['weekly_digest.json'],
+        valid=v51data['validation_report.json'],
+        now=Date.now();
+  const changes=hist?.records.filter(r=>
+    r.event!=='Baseline observed' &&
+    Date.parse(r.recorded_at)<=now &&
+    Date.parse(r.recorded_at)>=now-30*86400000);
+  const el=document.createElement('section');
+  el.className='panel';
+  el.innerHTML='<h2>Intelligence Summary</h2>'+v51metrics([
+    [changes?changes.length:'—','Observed curated changes / 30 days'],
+    [digest?digest.records.length:'—','Rolling digest records'],
+    [valid?valid.passed===true?'Passed':valid.passed===false?'Failed':'Unknown':'—','Database validation'],
+    [Object.keys(v51data).length+'/10','Databases loaded']
+  ]);
+  $('view').prepend(el);
+};
 const v51oldDetail=showDetail;showDetail=function(i){v51oldDetail(i);const id=P.rows[i][0],e=v51data['normalized_entities.json']?.records.find(r=>r.id===id),q=v51data['pipeline_update_queue.json']?.records.find(r=>r.id===id);$('details').insertAdjacentHTML('beforeend',`<h3>Identity and verification</h3>${e?v51table(['aliases','company_key','target_key','source'],[e]):'<p>Entity snapshot unavailable.</p>'}${q?v51table(['review_status','curated_evidence_date','company_evidence_leads','registry_evidence'],[q]):'<p>Verification snapshot unavailable.</p>'}`)};
 async function v51load(){if(v51busy)return;v51busy=true;await Promise.all(Object.values(v51spec).map(async ([f])=>{try{const r=await fetch('./data/'+f,{cache:'no-store',signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.records))throw Error('Unexpected records schema');v51data[f]=d;v51state[f]='Loaded'}catch(e){delete v51data[f];v51state[f]='Unavailable: '+e.message}}));v51busy=false;if(tab==='Overview'||groups[Object.keys(groups).find(g=>groups[g].includes(tab))]?.includes(tab)&&Object.keys(v51spec).some(k=>tab===k||tab===k+' report'))render()}
 
