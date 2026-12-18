@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T18:58:46.899206+00:00",
-  "total_records": 78,
+  "last_updated": "2026-12-18T22:47:05.591487+00:00",
+  "total_records": 76,
   "tracked_drugs": [
     "lecanemab",
     "donanemab",
@@ -425,21 +425,314 @@
     },
     {
       "drug": "donepezil",
-      "application_number": "ANDA202782",
-      "sponsor": "LUPIN",
+      "application_number": "ANDA201146",
+      "sponsor": "MACLEODS PHARMS LTD",
+      "submissions": [
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "3",
+          "submission_status": "AP",
+          "submission_status_date": "20141106",
+          "review_priority": "UNKNOWN",
+          "submission_class_code": "MANUF (CMC)",
+          "submission_class_code_description": "Manufacturing (CMC)"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "15",
+          "submission_status": "AP",
+          "submission_status_date": "20201113",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "8",
+          "submission_status": "AP",
+          "submission_status_date": "20161108",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "2",
+          "submission_status": "AP",
+          "submission_status_date": "20131107",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "22",
+          "submission_status": "AP",
+          "submission_status_date": "20230607",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20120817",
+          "submission_class_code": "N/A",
+          "submission_class_code_description": "Not Applicable"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "5MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "10MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "donepezil",
+      "application_number": "ANDA200292",
+      "sponsor": "PRINSTON INC",
       "submissions": [
         {
           "submission_type": "ORIG",
           "submission_number": "1",
           "submission_status": "AP",
-          "submission_status_date": "20151030",
-          "submission_class_code": "UNKNOWN"
+          "submission_status_date": "20110531",
+          "submission_class_code": "N/A",
+          "submission_class_code_description": "Not Applicable"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "8",
+          "submission_status": "AP",
+          "submission_status_date": "20200921",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "6",
+          "submission_status": "AP",
+          "submission_status_date": "20151120",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "11",
+          "submission_status": "AP",
+          "submission_status_date": "20240917",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "9",
+          "submission_status": "AP",
+          "submission_status_date": "20240917",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
         },
         {
           "submission_type": "SUPPL",
           "submission_number": "3",
           "submission_status": "AP",
-          "submission_status_date": "20190423",
+          "submission_status_date": "20151120",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20120406",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "5MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "10MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "donepezil",
+      "application_number": "ANDA203034",
+      "sponsor": "HETERO LABS LTD V",
+      "submissions": [
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20150130",
+          "submission_class_code": "UNKNOWN"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "10",
+          "submission_status": "AP",
+          "submission_status_date": "20250402",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20161004",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "10MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "5MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "donepezil",
+      "application_number": "ANDA090686",
+      "sponsor": "TORRENT PHARMS",
+      "submissions": [
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20110531"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "12",
+          "submission_status": "AP",
+          "submission_status_date": "20190520",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "4",
+          "submission_status": "AP",
+          "submission_status_date": "20150501",
+          "submission_class_code": "MANUF (CMC)",
+          "submission_class_code_description": "Manufacturing (CMC)"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "5",
+          "submission_status": "AP",
+          "submission_status_date": "20170928",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "3",
+          "submission_status": "AP",
+          "submission_status_date": "20150720",
           "review_priority": "STANDARD",
           "submission_class_code": "LABELING",
           "submission_class_code_description": "Labeling"
@@ -453,13 +746,29 @@
           "active_ingredients": [
             {
               "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "23MG"
+              "strength": "5MG"
             }
           ],
           "reference_standard": "No",
           "dosage_form": "TABLET",
           "route": "ORAL",
-          "marketing_status": "Discontinued",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "10MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
           "te_code": "AB"
         }
       ],
@@ -782,6 +1091,49 @@
     },
     {
       "drug": "donepezil",
+      "application_number": "ANDA202782",
+      "sponsor": "LUPIN",
+      "submissions": [
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20151030",
+          "submission_class_code": "UNKNOWN"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "3",
+          "submission_status": "AP",
+          "submission_status_date": "20190423",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "DONEPEZIL HYDROCHLORIDE",
+              "strength": "23MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Discontinued",
+          "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "donepezil",
       "application_number": "ANDA203907",
       "sponsor": "SCIEGEN PHARMS",
       "submissions": [
@@ -850,200 +1202,6 @@
     },
     {
       "drug": "donepezil",
-      "application_number": "NDA022568",
-      "sponsor": "EISAI INC",
-      "submissions": [
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20100723",
-          "review_priority": "STANDARD",
-          "submission_class_code": "TYPE 3",
-          "submission_class_code_description": "Type 3 - New Dosage Form",
-          "application_docs": [
-            {
-              "id": "38843",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2010/022568s000lbl.pdf",
-              "date": "20100730",
-              "type": "Label"
-            },
-            {
-              "id": "42559",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/022568_aricept_toc.html",
-              "date": "20101201",
-              "type": "Review"
-            },
-            {
-              "id": "7541",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2010/022568s000ltr.pdf",
-              "date": "20100728",
-              "type": "Letter"
-            },
-            {
-              "id": "24343",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/022568Orig1s000SumR.pdf",
-              "date": "20110217",
-              "type": "Summary Review"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "7",
-          "submission_status": "AP",
-          "submission_status_date": "20130906",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "38846",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/020690s037,021720s010,022568s007lbl.pdf",
-              "date": "20130909",
-              "type": "Label"
-            },
-            {
-              "id": "7543",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/020690Orig1s037,021720Origs010,022568Orig1s007ltr.pdf",
-              "date": "20130910",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "5",
-          "submission_status": "AP",
-          "submission_status_date": "20120307",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "38845",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020690s035,021720s008,022568s005lbl.pdf",
-              "date": "20120309",
-              "type": "Label"
-            },
-            {
-              "id": "7542",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2012/022568s005,020690s035,021720s008ltr_corrected.pd",
-              "date": "20120305",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "11",
-          "submission_status": "AP",
-          "submission_status_date": "20181218",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "56790",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020690s042,021720s014,022568s011lbl.pdf",
-              "date": "20181219",
-              "type": "Label"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "8",
-          "submission_status": "AP",
-          "submission_status_date": "20150720",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "38847",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020690s039,021720s012,022568s008lbl.pdf",
-              "date": "20150722",
-              "type": "Label"
-            },
-            {
-              "id": "7544",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/022568Orig1s008,021720Orig1s012,020690Orig1s039ltr.pdf",
-              "date": "20150722",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "6",
-          "submission_status": "AP",
-          "submission_status_date": "20120904",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "17719",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020690s036,021720s009,022568s006lbl.pdf",
-              "date": "20120926",
-              "type": "Label"
-            },
-            {
-              "id": "29867",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2012/020690Orig1s036,021720Orig1s009,022568Orig1s006ltr.pdf",
-              "date": "20120906",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "4",
-          "submission_status": "AP",
-          "submission_status_date": "20101202",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "38844",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2010/022568s004,020690s033,021720s006lbl.pdf",
-              "date": "20101201",
-              "type": "Label"
-            },
-            {
-              "id": "29866",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2010/022568s004,020690s033,021720s006ltr.pdf",
-              "date": "20101130",
-              "type": "Letter"
-            }
-          ]
-        }
-      ],
-      "products": [
-        {
-          "product_number": "001",
-          "reference_drug": "Yes",
-          "brand_name": "ARICEPT",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "23MG"
-            }
-          ],
-          "reference_standard": "Yes",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "donepezil",
       "application_number": "ANDA208237",
       "sponsor": "ANI PHARMS",
       "submissions": [
@@ -1089,402 +1247,6 @@
           ],
           "reference_standard": "No",
           "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "donepezil",
-      "application_number": "NDA020690",
-      "sponsor": "EISAI INC",
-      "submissions": [
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "17",
-          "submission_status": "AP",
-          "submission_status_date": "20011003",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "31",
-          "submission_status": "AP",
-          "submission_status_date": "20130404",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "25516",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/021720Orig1s007,020690Orig1s031ltr.pdf",
-              "date": "20130409",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "8",
-          "submission_status": "AP",
-          "submission_status_date": "20000228",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "19961125",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "TYPE 1",
-          "submission_class_code_description": "Type 1 - New Molecular Entity",
-          "application_docs": [
-            {
-              "id": "57466",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/97/020690Orig1s000rev.pdf",
-              "date": "19970411",
-              "type": "Review"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "15",
-          "submission_status": "AP",
-          "submission_status_date": "20000921",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "6",
-          "submission_status": "AP",
-          "submission_status_date": "19981016",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "13",
-          "submission_status": "AP",
-          "submission_status_date": "20000328",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "4",
-          "submission_status": "AP",
-          "submission_status_date": "19980813",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "11",
-          "submission_status": "AP",
-          "submission_status_date": "20040504",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "20826",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2004/020690_s011_aricept.pdf",
-              "date": "20110215",
-              "type": "Review"
-            },
-            {
-              "id": "25514",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2004/20690slr011ltr.pdf",
-              "date": "20040507",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "36",
-          "submission_status": "AP",
-          "submission_status_date": "20120904",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "13210",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020690s036,021720s009,022568s006lbl.pdf",
-              "date": "20120926",
-              "type": "Label"
-            },
-            {
-              "id": "25517",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2012/020690Orig1s036,021720Orig1s009,022568Orig1s006ltr.pdf",
-              "date": "20120906",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "42",
-          "submission_status": "AP",
-          "submission_status_date": "20181218",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "56792",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020690s042,021720s014,022568s011lbl.pdf",
-              "date": "20181219",
-              "type": "Label"
-            },
-            {
-              "id": "56932",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2018/021720Orig1s014, 022568Orig1s011, 020690Orig1s042ltr.pdf",
-              "date": "20181221",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "26",
-          "submission_status": "AP",
-          "submission_status_date": "20061013",
-          "review_priority": "UNKNOWN",
-          "submission_class_code": "EFFICACY",
-          "submission_class_code_description": "Efficacy",
-          "application_docs": [
-            {
-              "id": "25515",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2006/020690s026,021720s003LTR.pdf",
-              "date": "20061018",
-              "type": "Letter"
-            },
-            {
-              "id": "35140",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2006/020690s026,021720s003lbl.pdf",
-              "date": "20061018",
-              "type": "Label"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "18",
-          "submission_status": "AP",
-          "submission_status_date": "20020107",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "9",
-          "submission_status": "AP",
-          "submission_status_date": "19990210",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "16",
-          "submission_status": "AP",
-          "submission_status_date": "20010620",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "7",
-          "submission_status": "AP",
-          "submission_status_date": "19981104",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "5",
-          "submission_status": "AP",
-          "submission_status_date": "19980818",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "12",
-          "submission_status": "AP",
-          "submission_status_date": "20000228",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "3",
-          "submission_status": "AP",
-          "submission_status_date": "19980813",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "10",
-          "submission_status": "AP",
-          "submission_status_date": "19990818",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "39",
-          "submission_status": "AP",
-          "submission_status_date": "20150720",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "25519",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/022568Orig1s008,021720Orig1s012,020690Orig1s039ltr.pdf",
-              "date": "20150722",
-              "type": "Letter"
-            },
-            {
-              "id": "35143",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020690s039,021720s012,022568s008lbl.pdf",
-              "date": "20150722",
-              "type": "Label"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "37",
-          "submission_status": "AP",
-          "submission_status_date": "20130906",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "25518",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/020690Orig1s037,021720Origs010,022568Orig1s007ltr.pdf",
-              "date": "20130910",
-              "type": "Letter"
-            },
-            {
-              "id": "35142",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/020690s037,021720s010,022568s007lbl.pdf",
-              "date": "20130909",
-              "type": "Label"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "35",
-          "submission_status": "AP",
-          "submission_status_date": "20120307",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "3087",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2012/022568s005,020690s035,021720s008ltr_corrected.pdf",
-              "date": "20120305",
-              "type": "Letter"
-            },
-            {
-              "id": "35141",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020690s035,021720s008,022568s005lbl.pdf",
-              "date": "20120309",
-              "type": "Label"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "19",
-          "submission_status": "AP",
-          "submission_status_date": "20020107",
-          "review_priority": "PRIORITY",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "33",
-          "submission_status": "AP",
-          "submission_status_date": "20101202",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling",
-          "application_docs": [
-            {
-              "id": "13209",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2010/022568s004,020690s033,021720s006lbl.pdf",
-              "date": "20101201",
-              "type": "Label"
-            },
-            {
-              "id": "3086",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2010/022568s004,020690s033,021720s006ltr.pdf",
-              "date": "20101130",
-              "type": "Letter"
-            }
-          ]
-        }
-      ],
-      "products": [
-        {
-          "product_number": "001",
-          "reference_drug": "Yes",
-          "brand_name": "ARICEPT",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "10MG"
-            }
-          ],
-          "reference_standard": "Yes",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "002",
-          "reference_drug": "Yes",
-          "brand_name": "ARICEPT",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "5MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
@@ -2273,72 +2035,34 @@
       "review_status": "Pending indication verification"
     },
     {
-      "drug": "donepezil",
-      "application_number": "ANDA201146",
-      "sponsor": "MACLEODS PHARMS LTD",
+      "drug": "memantine",
+      "application_number": "ANDA090961",
+      "sponsor": "ZYDUS LIFESCIENCES",
       "submissions": [
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "3",
-          "submission_status": "AP",
-          "submission_status_date": "20141106",
-          "review_priority": "UNKNOWN",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "15",
-          "submission_status": "AP",
-          "submission_status_date": "20201113",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "8",
-          "submission_status": "AP",
-          "submission_status_date": "20161108",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "2",
-          "submission_status": "AP",
-          "submission_status_date": "20131107",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "22",
-          "submission_status": "AP",
-          "submission_status_date": "20230607",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
         {
           "submission_type": "ORIG",
           "submission_number": "1",
           "submission_status": "AP",
-          "submission_status_date": "20120817",
-          "submission_class_code": "N/A",
-          "submission_class_code_description": "Not Applicable"
+          "submission_status_date": "20170710"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20190628",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
         }
       ],
       "products": [
         {
           "product_number": "001",
           "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
           "active_ingredients": [
             {
-              "name": "DONEPEZIL HYDROCHLORIDE",
+              "name": "MEMANTINE HYDROCHLORIDE",
               "strength": "5MG"
             }
           ],
@@ -2351,10 +2075,10 @@
         {
           "product_number": "002",
           "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
           "active_ingredients": [
             {
-              "name": "DONEPEZIL HYDROCHLORIDE",
+              "name": "MEMANTINE HYDROCHLORIDE",
               "strength": "10MG"
             }
           ],
@@ -2365,223 +2089,27 @@
           "te_code": "AB"
         }
       ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
       "review_status": "Pending indication verification"
     },
     {
-      "drug": "donepezil",
-      "application_number": "ANDA200292",
-      "sponsor": "PRINSTON INC",
+      "drug": "memantine",
+      "application_number": "ANDA206528",
+      "sponsor": "AJANTA PHARMA LTD",
       "submissions": [
         {
           "submission_type": "ORIG",
           "submission_number": "1",
           "submission_status": "AP",
-          "submission_status_date": "20110531",
-          "submission_class_code": "N/A",
-          "submission_class_code_description": "Not Applicable"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "8",
-          "submission_status": "AP",
-          "submission_status_date": "20200921",
+          "submission_status_date": "20151130",
           "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "6",
-          "submission_status": "AP",
-          "submission_status_date": "20151120",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "11",
-          "submission_status": "AP",
-          "submission_status_date": "20240917",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "9",
-          "submission_status": "AP",
-          "submission_status_date": "20240917",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "3",
-          "submission_status": "AP",
-          "submission_status_date": "20151120",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20120406",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "5MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "10MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "donepezil",
-      "application_number": "ANDA203034",
-      "sponsor": "HETERO LABS LTD V",
-      "submissions": [
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20150130",
           "submission_class_code": "UNKNOWN"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "10",
-          "submission_status": "AP",
-          "submission_status_date": "20250402",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20161004",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "10MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "5MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "donepezil",
-      "application_number": "ANDA090686",
-      "sponsor": "TORRENT PHARMS",
-      "submissions": [
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20110531"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "12",
-          "submission_status": "AP",
-          "submission_status_date": "20190520",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "4",
-          "submission_status": "AP",
-          "submission_status_date": "20150501",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
         },
         {
           "submission_type": "SUPPL",
           "submission_number": "5",
           "submission_status": "AP",
-          "submission_status_date": "20170928",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "3",
-          "submission_status": "AP",
-          "submission_status_date": "20150720",
+          "submission_status_date": "20210125",
           "review_priority": "STANDARD",
           "submission_class_code": "LABELING",
           "submission_class_code_description": "Labeling"
@@ -2589,28 +2117,12 @@
       ],
       "products": [
         {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "DONEPEZIL HYDROCHLORIDE",
-              "strength": "5MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
           "product_number": "002",
           "reference_drug": "No",
-          "brand_name": "DONEPEZIL HYDROCHLORIDE",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
           "active_ingredients": [
             {
-              "name": "DONEPEZIL HYDROCHLORIDE",
+              "name": "MEMANTINE HYDROCHLORIDE",
               "strength": "10MG"
             }
           ],
@@ -2619,9 +2131,25 @@
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
+        },
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "5MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
         }
       ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22donepezil%22&limit=99",
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
       "review_status": "Pending indication verification"
     },
     {
@@ -2818,6 +2346,72 @@
     },
     {
       "drug": "memantine",
+      "application_number": "ANDA090051",
+      "sponsor": "LUPIN",
+      "submissions": [
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20150410",
+          "application_docs": [
+            {
+              "id": "31447",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/090051Orig1s000ltr.pdf",
+              "date": "20160218",
+              "type": "Letter"
+            }
+          ]
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "2",
+          "submission_status": "AP",
+          "submission_status_date": "20190628",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "5MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "10MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "memantine",
       "application_number": "ANDA090048",
       "sponsor": "DR REDDYS LABS LTD",
       "submissions": [
@@ -2986,72 +2580,6 @@
           "dosage_form": "CAPSULE, EXTENDED RELEASE",
           "route": "ORAL",
           "marketing_status": "Discontinued",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "memantine",
-      "application_number": "ANDA090051",
-      "sponsor": "LUPIN",
-      "submissions": [
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20150410",
-          "application_docs": [
-            {
-              "id": "31447",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/090051Orig1s000ltr.pdf",
-              "date": "20160218",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "2",
-          "submission_status": "AP",
-          "submission_status_date": "20190628",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "5MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "10MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
           "te_code": "AB"
         }
       ],
@@ -4009,40 +3537,6 @@
     },
     {
       "drug": "memantine",
-      "application_number": "ANDA204033",
-      "sponsor": "CHARTWELL MOLECULAR",
-      "submissions": [
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20151013",
-          "submission_class_code": "UNKNOWN"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "2MG/ML"
-            }
-          ],
-          "reference_standard": "Yes",
-          "dosage_form": "SOLUTION",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AA"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "memantine",
       "application_number": "ANDA200022",
       "sponsor": "UNICHEM",
       "submissions": [
@@ -4096,6 +3590,40 @@
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "memantine",
+      "application_number": "ANDA204033",
+      "sponsor": "CHARTWELL MOLECULAR",
+      "submissions": [
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20151013",
+          "submission_class_code": "UNKNOWN"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "2MG/ML"
+            }
+          ],
+          "reference_standard": "Yes",
+          "dosage_form": "SOLUTION",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AA"
         }
       ],
       "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
@@ -4262,6 +3790,62 @@
     },
     {
       "drug": "memantine",
+      "application_number": "ANDA090244",
+      "sponsor": "CHARTWELL",
+      "submissions": [
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20190628",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20180711"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "5MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Discontinued"
+        },
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "10MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "TABLET",
+          "route": "ORAL",
+          "marketing_status": "Discontinued"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "memantine",
       "application_number": "ANDA208328",
       "sponsor": "AMNEAL",
       "submissions": [
@@ -4377,62 +3961,6 @@
           "route": "ORAL",
           "marketing_status": "Discontinued",
           "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "memantine",
-      "application_number": "ANDA090244",
-      "sponsor": "CHARTWELL",
-      "submissions": [
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20190628",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20180711"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "5MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Discontinued"
-        },
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "10MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Discontinued"
         }
       ],
       "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
@@ -4797,124 +4325,6 @@
     },
     {
       "drug": "memantine",
-      "application_number": "ANDA206032",
-      "sponsor": "RISING",
-      "submissions": [
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20200315",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20160928",
-          "review_priority": "STANDARD",
-          "submission_class_code": "UNKNOWN",
-          "application_docs": [
-            {
-              "id": "45446",
-              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2016/206032Orig1s000ltr.pdf",
-              "date": "20161003",
-              "type": "Letter"
-            }
-          ]
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "6",
-          "submission_status": "AP",
-          "submission_status_date": "20250418",
-          "review_priority": "UNKNOWN",
-          "submission_class_code": "MANUF (CMC)",
-          "submission_class_code_description": "Manufacturing (CMC)"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "4",
-          "submission_status": "AP",
-          "submission_status_date": "20200315",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "003",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "21MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "7MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "004",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "28MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
-          "active_ingredients": [
-            {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "14MG"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "memantine",
       "application_number": "NDA206439",
       "sponsor": "ABBVIE",
       "submissions": [
@@ -5082,20 +4492,48 @@
     },
     {
       "drug": "memantine",
-      "application_number": "ANDA090961",
-      "sponsor": "ZYDUS LIFESCIENCES",
+      "application_number": "ANDA206032",
+      "sponsor": "RISING",
       "submissions": [
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20170710"
-        },
         {
           "submission_type": "SUPPL",
           "submission_number": "1",
           "submission_status": "AP",
-          "submission_status_date": "20190628",
+          "submission_status_date": "20200315",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20160928",
+          "review_priority": "STANDARD",
+          "submission_class_code": "UNKNOWN",
+          "application_docs": [
+            {
+              "id": "45446",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2016/206032Orig1s000ltr.pdf",
+              "date": "20161003",
+              "type": "Letter"
+            }
+          ]
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "6",
+          "submission_status": "AP",
+          "submission_status_date": "20250418",
+          "review_priority": "UNKNOWN",
+          "submission_class_code": "MANUF (CMC)",
+          "submission_class_code_description": "Manufacturing (CMC)"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "4",
+          "submission_status": "AP",
+          "submission_status_date": "20200315",
           "review_priority": "STANDARD",
           "submission_class_code": "LABELING",
           "submission_class_code_description": "Labeling"
@@ -5103,17 +4541,49 @@
       ],
       "products": [
         {
+          "product_number": "003",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "21MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "CAPSULE, EXTENDED RELEASE",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
           "product_number": "001",
           "reference_drug": "No",
           "brand_name": "MEMANTINE HYDROCHLORIDE",
           "active_ingredients": [
             {
               "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "5MG"
+              "strength": "7MG"
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "TABLET",
+          "dosage_form": "CAPSULE, EXTENDED RELEASE",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "004",
+          "reference_drug": "No",
+          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "active_ingredients": [
+            {
+              "name": "MEMANTINE HYDROCHLORIDE",
+              "strength": "28MG"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "CAPSULE, EXTENDED RELEASE",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
@@ -5125,11 +4595,11 @@
           "active_ingredients": [
             {
               "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "10MG"
+              "strength": "14MG"
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "TABLET",
+          "dosage_form": "CAPSULE, EXTENDED RELEASE",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
@@ -5139,23 +4609,31 @@
       "review_status": "Pending indication verification"
     },
     {
-      "drug": "memantine",
-      "application_number": "ANDA206528",
-      "sponsor": "AJANTA PHARMA LTD",
+      "drug": "rivastigmine",
+      "application_number": "ANDA204572",
+      "sponsor": "AUROBINDO PHARMA",
       "submissions": [
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20151130",
-          "review_priority": "STANDARD",
-          "submission_class_code": "UNKNOWN"
-        },
         {
           "submission_type": "SUPPL",
           "submission_number": "5",
           "submission_status": "AP",
-          "submission_status_date": "20210125",
+          "submission_status_date": "20190404",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20160325",
+          "submission_class_code": "UNKNOWN"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "2",
+          "submission_status": "AP",
+          "submission_status_date": "20190404",
           "review_priority": "STANDARD",
           "submission_class_code": "LABELING",
           "submission_class_code_description": "Labeling"
@@ -5165,15 +4643,31 @@
         {
           "product_number": "002",
           "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "brand_name": "RIVASTIGMINE TARTRATE",
           "active_ingredients": [
             {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "10MG"
+              "name": "RIVASTIGMINE TARTRATE",
+              "strength": "EQ 3MG BASE"
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "TABLET",
+          "dosage_form": "CAPSULE",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "003",
+          "reference_drug": "No",
+          "brand_name": "RIVASTIGMINE TARTRATE",
+          "active_ingredients": [
+            {
+              "name": "RIVASTIGMINE TARTRATE",
+              "strength": "EQ 4.5MG BASE"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "CAPSULE",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
@@ -5181,21 +4675,122 @@
         {
           "product_number": "001",
           "reference_drug": "No",
-          "brand_name": "MEMANTINE HYDROCHLORIDE",
+          "brand_name": "RIVASTIGMINE TARTRATE",
           "active_ingredients": [
             {
-              "name": "MEMANTINE HYDROCHLORIDE",
-              "strength": "5MG"
+              "name": "RIVASTIGMINE TARTRATE",
+              "strength": "EQ 1.5MG BASE"
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "TABLET",
+          "dosage_form": "CAPSULE",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "004",
+          "reference_drug": "No",
+          "brand_name": "RIVASTIGMINE TARTRATE",
+          "active_ingredients": [
+            {
+              "name": "RIVASTIGMINE TARTRATE",
+              "strength": "EQ 6MG BASE"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "CAPSULE",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
         }
       ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22memantine%22&limit=99",
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22rivastigmine%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "rivastigmine",
+      "application_number": "ANDA207308",
+      "sponsor": "AMNEAL PHARMS",
+      "submissions": [
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20190321",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20190108",
+          "review_priority": "STANDARD",
+          "submission_class_code": "UNKNOWN"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "10",
+          "submission_status": "AP",
+          "submission_status_date": "20250122",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "RIVASTIGMINE",
+          "active_ingredients": [
+            {
+              "name": "RIVASTIGMINE",
+              "strength": "9.5MG/24HR"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "FILM, EXTENDED RELEASE",
+          "route": "TRANSDERMAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "003",
+          "reference_drug": "No",
+          "brand_name": "RIVASTIGMINE",
+          "active_ingredients": [
+            {
+              "name": "RIVASTIGMINE",
+              "strength": "13.3MG/24HR"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "FILM, EXTENDED RELEASE",
+          "route": "TRANSDERMAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "RIVASTIGMINE",
+          "active_ingredients": [
+            {
+              "name": "RIVASTIGMINE",
+              "strength": "4.6MG/24HR"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "FILM, EXTENDED RELEASE",
+          "route": "TRANSDERMAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22rivastigmine%22&limit=99",
       "review_status": "Pending indication verification"
     },
     {
@@ -6346,15 +5941,24 @@
       "review_status": "Pending indication verification"
     },
     {
-      "drug": "rivastigmine",
-      "application_number": "ANDA207308",
-      "sponsor": "AMNEAL PHARMS",
+      "drug": "galantamine",
+      "application_number": "ANDA204895",
+      "sponsor": "AUROBINDO PHARMA",
       "submissions": [
         {
           "submission_type": "SUPPL",
-          "submission_number": "1",
+          "submission_number": "8",
           "submission_status": "AP",
-          "submission_status_date": "20190321",
+          "submission_status_date": "20230117",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "6",
+          "submission_status": "AP",
+          "submission_status_date": "20220317",
           "review_priority": "STANDARD",
           "submission_class_code": "LABELING",
           "submission_class_code_description": "Labeling"
@@ -6363,83 +5967,154 @@
           "submission_type": "ORIG",
           "submission_number": "1",
           "submission_status": "AP",
-          "submission_status_date": "20190108",
-          "review_priority": "STANDARD",
+          "submission_status_date": "20160805",
           "submission_class_code": "UNKNOWN"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "7",
+          "submission_status": "AP",
+          "submission_status_date": "20220317",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "5",
+          "submission_status": "AP",
+          "submission_status_date": "20220317",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "3",
+          "submission_status": "AP",
+          "submission_status_date": "20191024",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        }
+      ],
+      "products": [
+        {
+          "product_number": "003",
+          "reference_drug": "No",
+          "brand_name": "GALANTAMINE HYDROBROMIDE",
+          "active_ingredients": [
+            {
+              "name": "GALANTAMINE HYDROBROMIDE",
+              "strength": "EQ 24MG BASE"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "CAPSULE, EXTENDED RELEASE",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "001",
+          "reference_drug": "No",
+          "brand_name": "GALANTAMINE HYDROBROMIDE",
+          "active_ingredients": [
+            {
+              "name": "GALANTAMINE HYDROBROMIDE",
+              "strength": "EQ 8MG BASE"
+            }
+          ],
+          "reference_standard": "Yes",
+          "dosage_form": "CAPSULE, EXTENDED RELEASE",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        },
+        {
+          "product_number": "002",
+          "reference_drug": "No",
+          "brand_name": "GALANTAMINE HYDROBROMIDE",
+          "active_ingredients": [
+            {
+              "name": "GALANTAMINE HYDROBROMIDE",
+              "strength": "EQ 16MG BASE"
+            }
+          ],
+          "reference_standard": "No",
+          "dosage_form": "CAPSULE, EXTENDED RELEASE",
+          "route": "ORAL",
+          "marketing_status": "Prescription",
+          "te_code": "AB"
+        }
+      ],
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22galantamine%22&limit=99",
+      "review_status": "Pending indication verification"
+    },
+    {
+      "drug": "galantamine",
+      "application_number": "ANDA090957",
+      "sponsor": "AUROBINDO PHARMA LTD",
+      "submissions": [
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "14",
+          "submission_status": "AP",
+          "submission_status_date": "20230202",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
         },
         {
           "submission_type": "SUPPL",
           "submission_number": "10",
           "submission_status": "AP",
-          "submission_status_date": "20250122",
+          "submission_status_date": "20160419",
           "review_priority": "STANDARD",
           "submission_class_code": "LABELING",
           "submission_class_code_description": "Labeling"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "RIVASTIGMINE",
-          "active_ingredients": [
-            {
-              "name": "RIVASTIGMINE",
-              "strength": "9.5MG/24HR"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "FILM, EXTENDED RELEASE",
-          "route": "TRANSDERMAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
         },
-        {
-          "product_number": "003",
-          "reference_drug": "No",
-          "brand_name": "RIVASTIGMINE",
-          "active_ingredients": [
-            {
-              "name": "RIVASTIGMINE",
-              "strength": "13.3MG/24HR"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "FILM, EXTENDED RELEASE",
-          "route": "TRANSDERMAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "RIVASTIGMINE",
-          "active_ingredients": [
-            {
-              "name": "RIVASTIGMINE",
-              "strength": "4.6MG/24HR"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "FILM, EXTENDED RELEASE",
-          "route": "TRANSDERMAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22rivastigmine%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "rivastigmine",
-      "application_number": "ANDA204572",
-      "sponsor": "AUROBINDO PHARMA",
-      "submissions": [
         {
           "submission_type": "SUPPL",
-          "submission_number": "5",
+          "submission_number": "9",
           "submission_status": "AP",
-          "submission_status_date": "20190404",
+          "submission_status_date": "20151026",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "7",
+          "submission_status": "AP",
+          "submission_status_date": "20130929",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "3",
+          "submission_status": "AP",
+          "submission_status_date": "20121012",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "13",
+          "submission_status": "AP",
+          "submission_status_date": "20230202",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling"
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "11",
+          "submission_status": "AP",
+          "submission_status_date": "20171214",
           "review_priority": "STANDARD",
           "submission_class_code": "LABELING",
           "submission_class_code_description": "Labeling"
@@ -6448,32 +6123,22 @@
           "submission_type": "ORIG",
           "submission_number": "1",
           "submission_status": "AP",
-          "submission_status_date": "20160325",
-          "submission_class_code": "UNKNOWN"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "2",
-          "submission_status": "AP",
-          "submission_status_date": "20190404",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
+          "submission_status_date": "20110329"
         }
       ],
       "products": [
         {
           "product_number": "002",
           "reference_drug": "No",
-          "brand_name": "RIVASTIGMINE TARTRATE",
+          "brand_name": "GALANTAMINE HYDROBROMIDE",
           "active_ingredients": [
             {
-              "name": "RIVASTIGMINE TARTRATE",
-              "strength": "EQ 3MG BASE"
+              "name": "GALANTAMINE HYDROBROMIDE",
+              "strength": "EQ 8MG BASE"
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "CAPSULE",
+          "dosage_form": "TABLET",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
@@ -6481,15 +6146,15 @@
         {
           "product_number": "003",
           "reference_drug": "No",
-          "brand_name": "RIVASTIGMINE TARTRATE",
+          "brand_name": "GALANTAMINE HYDROBROMIDE",
           "active_ingredients": [
             {
-              "name": "RIVASTIGMINE TARTRATE",
-              "strength": "EQ 4.5MG BASE"
+              "name": "GALANTAMINE HYDROBROMIDE",
+              "strength": "EQ 12MG BASE"
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "CAPSULE",
+          "dosage_form": "TABLET",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
@@ -6497,37 +6162,21 @@
         {
           "product_number": "001",
           "reference_drug": "No",
-          "brand_name": "RIVASTIGMINE TARTRATE",
+          "brand_name": "GALANTAMINE HYDROBROMIDE",
           "active_ingredients": [
             {
-              "name": "RIVASTIGMINE TARTRATE",
-              "strength": "EQ 1.5MG BASE"
+              "name": "GALANTAMINE HYDROBROMIDE",
+              "strength": "EQ 4MG BASE"
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "CAPSULE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "004",
-          "reference_drug": "No",
-          "brand_name": "RIVASTIGMINE TARTRATE",
-          "active_ingredients": [
-            {
-              "name": "RIVASTIGMINE TARTRATE",
-              "strength": "EQ 6MG BASE"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "CAPSULE",
+          "dosage_form": "TABLET",
           "route": "ORAL",
           "marketing_status": "Prescription",
           "te_code": "AB"
         }
       ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22rivastigmine%22&limit=99",
+      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22galantamine%22&limit=99",
       "review_status": "Pending indication verification"
     },
     {
@@ -6825,245 +6474,6 @@
             }
           ],
           "reference_standard": "No",
-          "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "GALANTAMINE HYDROBROMIDE",
-          "active_ingredients": [
-            {
-              "name": "GALANTAMINE HYDROBROMIDE",
-              "strength": "EQ 16MG BASE"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22galantamine%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "galantamine",
-      "application_number": "ANDA090957",
-      "sponsor": "AUROBINDO PHARMA LTD",
-      "submissions": [
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "14",
-          "submission_status": "AP",
-          "submission_status_date": "20230202",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "10",
-          "submission_status": "AP",
-          "submission_status_date": "20160419",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "9",
-          "submission_status": "AP",
-          "submission_status_date": "20151026",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "7",
-          "submission_status": "AP",
-          "submission_status_date": "20130929",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "3",
-          "submission_status": "AP",
-          "submission_status_date": "20121012",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "13",
-          "submission_status": "AP",
-          "submission_status_date": "20230202",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "11",
-          "submission_status": "AP",
-          "submission_status_date": "20171214",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20110329"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "002",
-          "reference_drug": "No",
-          "brand_name": "GALANTAMINE HYDROBROMIDE",
-          "active_ingredients": [
-            {
-              "name": "GALANTAMINE HYDROBROMIDE",
-              "strength": "EQ 8MG BASE"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "003",
-          "reference_drug": "No",
-          "brand_name": "GALANTAMINE HYDROBROMIDE",
-          "active_ingredients": [
-            {
-              "name": "GALANTAMINE HYDROBROMIDE",
-              "strength": "EQ 12MG BASE"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "GALANTAMINE HYDROBROMIDE",
-          "active_ingredients": [
-            {
-              "name": "GALANTAMINE HYDROBROMIDE",
-              "strength": "EQ 4MG BASE"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "TABLET",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        }
-      ],
-      "source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22galantamine%22&limit=99",
-      "review_status": "Pending indication verification"
-    },
-    {
-      "drug": "galantamine",
-      "application_number": "ANDA204895",
-      "sponsor": "AUROBINDO PHARMA",
-      "submissions": [
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "8",
-          "submission_status": "AP",
-          "submission_status_date": "20230117",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "6",
-          "submission_status": "AP",
-          "submission_status_date": "20220317",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "ORIG",
-          "submission_number": "1",
-          "submission_status": "AP",
-          "submission_status_date": "20160805",
-          "submission_class_code": "UNKNOWN"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "7",
-          "submission_status": "AP",
-          "submission_status_date": "20220317",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "5",
-          "submission_status": "AP",
-          "submission_status_date": "20220317",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        },
-        {
-          "submission_type": "SUPPL",
-          "submission_number": "3",
-          "submission_status": "AP",
-          "submission_status_date": "20191024",
-          "review_priority": "STANDARD",
-          "submission_class_code": "LABELING",
-          "submission_class_code_description": "Labeling"
-        }
-      ],
-      "products": [
-        {
-          "product_number": "003",
-          "reference_drug": "No",
-          "brand_name": "GALANTAMINE HYDROBROMIDE",
-          "active_ingredients": [
-            {
-              "name": "GALANTAMINE HYDROBROMIDE",
-              "strength": "EQ 24MG BASE"
-            }
-          ],
-          "reference_standard": "No",
-          "dosage_form": "CAPSULE, EXTENDED RELEASE",
-          "route": "ORAL",
-          "marketing_status": "Prescription",
-          "te_code": "AB"
-        },
-        {
-          "product_number": "001",
-          "reference_drug": "No",
-          "brand_name": "GALANTAMINE HYDROBROMIDE",
-          "active_ingredients": [
-            {
-              "name": "GALANTAMINE HYDROBROMIDE",
-              "strength": "EQ 8MG BASE"
-            }
-          ],
-          "reference_standard": "Yes",
           "dosage_form": "CAPSULE, EXTENDED RELEASE",
           "route": "ORAL",
           "marketing_status": "Prescription",

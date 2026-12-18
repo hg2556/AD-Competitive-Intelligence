@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T19:07:38.290041+00:00",
+  "last_updated": "2026-12-18T22:57:04.283541+00:00",
   "total_records": 6,
   "new_records": 0,
   "records": [
@@ -175,6 +175,7 @@
     "https://www.sec.gov/Archives/edgar/data/1576885/000162828026068425/abos-20261030.htm",
     "https://www.sec.gov/Archives/edgar/data/1576885/000162828026070987/abos-20261101.htm",
     "https://www.sec.gov/Archives/edgar/data/1576885/000162828026075994/abos-20261123.htm",
+    "https://www.sec.gov/Archives/edgar/data/1576885/000162828026080412/abos-20261214.htm",
     "https://www.sec.gov/Archives/edgar/data/1653087/000119312526413090/alec-20260930.htm",
     "https://www.sec.gov/Archives/edgar/data/1653087/000119312526421080/alec-20261013.htm",
     "https://www.sec.gov/Archives/edgar/data/1653087/000119312526424204/d417912d8k.htm",
@@ -192,8 +193,8 @@
     "company_news_available": true,
     "sec_filings_available": true,
     "sec_fetch_enabled": true,
-    "sec_attempted": 0,
-    "sec_successful": 0,
+    "sec_attempted": 1,
+    "sec_successful": 1,
     "errors": []
   },
   "limitations": "Company headlines and selected recent SEC primary documents only; not complete deal coverage. No exhibit retrieval. Review all amounts, dates, counterparties, AD relevance and stage at transaction before publication."
