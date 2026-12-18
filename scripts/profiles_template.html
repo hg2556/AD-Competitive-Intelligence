@@ -1,0 +1,46 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AD intelligence · Company evidence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui;color:#132e40;background:#f2f6f7}header{background:#103347;color:white;padding:22px 4%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}header b{color:#76d8ca;letter-spacing:2px;font-size:11px}h1,h2,p{margin:4px 0 12px}h1{font-size:24px}main{display:grid;grid-template-columns:280px minmax(0,1fr);max-width:1560px;margin:auto}aside,article{padding:22px;min-width:0}aside{background:white}button,input,select{font:inherit;background:white;border:1px solid #c5d5db;padding:9px 12px;border-radius:7px;color:#163d50;max-width:100%}button,summary{cursor:pointer}button:hover,button[aria-pressed=true]{background:#006c69;color:white}input,select{width:100%;margin-bottom:8px}#names{max-height:72vh;overflow:auto}#names button{display:block;text-align:left;width:100%;border:none;margin:3px 0;overflow-wrap:anywhere}small,.muted{color:#506979}nav{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}details,.box{border:1px solid #d8e2e5;background:white;padding:14px 17px;margin:8px 0;border-radius:10px;overflow-wrap:anywhere}summary{font-weight:600}summary small{display:block;font-weight:400;margin:5px 14px}dl{display:grid;grid-template-columns:minmax(110px,25%) minmax(0,1fr);gap:7px}dt{color:#527080}dd{margin:0}a{color:#00675e}pre{white-space:pre-wrap;max-height:360px;overflow:auto;font-size:13px}.warn{background:#fff2d8;border-left:4px solid #c58116;padding:12px}.row{display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:7px}.cards button{text-align:left;padding:12px}.cards strong{font-size:23px;display:block}.bar{display:block;height:4px;background:#49b9ae;margin-top:8px}#count{display:block;margin:8px 0}@media(max-width:740px){main{display:block}#names{max-height:135px}aside,article{padding:13px}h1{font-size:21px}}
+</style>
+<header><div><b>ALZHEIMER’S DISEASE &nbsp; / &nbsp; COMPETITIVE INTELLIGENCE</b><h1>Company evidence explorer</h1><span id=stamp></span></div><button id=audit>Coverage & review</button></header>
+<main><aside><input type=search id=q placeholder="Name or ticker" aria-label="Name or ticker"><select id=scope aria-label="Filter directory"><option value="">All organizations & sponsors</option><option>Pipeline</option><option>USD metrics</option><option>News</option><option>Trials</option><option>Deals</option><option>Review</option></select><small id=count></small><div id=names></div></aside><article id=view></article></main>
+<script>
+const db=/*PROFILE_DATA*/;
+const el=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),view=el('view');
+let selected,kind;
+const label=s=>s.replaceAll('_',' '), count=(p,k)=>p.items[k]?.length||0;
+el('stamp').textContent=db.updated.slice(0,10)+' · '+db.profiles.length+' named profiles including trial sponsors';
+function value(v){if(Array.isArray(v)&&v.length&&v.length<16&&v.every(x=>x&&typeof x==='object'&&!Array.isArray(x)))return v.map(x=>'<div class=box>'+details(x)+'</div>').join('');if(typeof v==='object')return '<pre>'+esc(JSON.stringify(v,null,2))+'</pre>';if(/^https?:\/\//i.test(v))return '<a target="_blank" rel="noopener" href="'+esc(v)+'">Open source ↗</a>';return esc(v)}
+function details(r){return '<dl>'+Object.entries(r).filter(([k,v])=>v!=null&&v!=='').map(([k,v])=>'<dt>'+esc(label(k))+'</dt><dd>'+value(v)+'</dd>').join('')+'</dl>'}
+function renderRows(){
+ let filter=el('within').value.toLowerCase(),rows=selected.items[kind].filter(r=>!filter||JSON.stringify(r).toLowerCase().includes(filter));
+ el('records').innerHTML=rows.map((r,i)=>{
+ let title=r.Metric||r.title||r['Candidate / asset']||r.Asset||r.candidate||r.endpoint||r.form||r.company||r.Transaction||r.Pathway||r['Company / named development partner']||r.nct_id||'Record';
+ let date=r.filed||r.published||r.date||r.Date||r.end||r.last_update||r['Stage/status source date'];
+ let info=[date,r.nct_id,r.phase,r.role,r.status,r['Latest documented stage'],r['Program status'],r['Buyer or investor'],r['Seller or recipient'],r['Stage at deal'],r.period_type,r.review_status,r.Metric?'USD '+Number(r.val).toLocaleString('en-US'):null].filter(Boolean);
+ return '<details><summary>'+esc(title)+'<small>'+esc(info.join(' · '))+'</small></summary></details>'
+ }).join('')||'<p>No matches in this section.</p>';
+ el('records').querySelectorAll('details').forEach((d,i)=>d.ontoggle=()=>{if(d.open&&!d.querySelector('dl'))d.insertAdjacentHTML('beforeend',details(rows[i]))})
+}
+function show(p,k){
+ selected=p;let g=p.items;kind=k||['Review','Pipeline','USD metrics','Identity','Trials'].find(x=>g[x])||Object.keys(g)[0];
+ const m=g['SEC matching']?.[0],fin=g.Financials?.[0],cards=['Pipeline','Trials','News','Deals','USD metrics'];
+ view.innerHTML='<div class=row><h2>'+esc(p.name)+'</h2><button id=download>Export profile ↓</button></div><p class=muted>'+esc([m?.ticker,m?.classification,m?.status,m?.reason].filter(Boolean).join(' · '))+'</p>'+
+ (g.Review?'<p class=warn>Evidence requires review. Check linked evidence and reporting dates. Open Review for details.</p>':'')+
+ '<div class=cards>'+cards.map(x=>'<button data-k="'+x+'" '+(!g[x]?'disabled':'')+'><strong>'+(count(p,x)||'—')+'</strong>'+x+'<span class=bar style="width:'+100*count(p,x)/Math.max(1,...cards.map(c=>count(p,c)))+'%"></span></button>').join('')+'</div>'+
+ '<p class=muted>Counts reflect linked records. A dash means no linked evidence. Trial participation alone does not establish development or ownership.</p>'+
+ '<nav>'+Object.keys(g).map(x=>'<button data-k="'+esc(x)+'" aria-pressed="'+(x===kind)+'">'+esc(x)+' '+g[x].length+'</button>').join('')+'</nav>'+
+ '<p>'+esc(({Financials:'Expand for reporting periods, historical facts and missing fields.',Deals:'Selected historical transactions. Check announced ceilings and paid amounts separately.',Signals:'Screening evidence can overlap with news and filings.',News:'Source announcements. Dates may be unavailable.',Results:'Raw and standardized outcomes may describe the same trial.','Deal leads':'Unverified leads. Amount mentions may be unrelated to transaction value.','USD metrics':'Reported USD. Check start, end and duration. Related revenue concepts can overlap.'})[kind]||kind)+'</p><input id=within aria-label="Filter records" placeholder="Search within this section"><div id=records></div>';
+ view.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>show(p,b.dataset.k));el('within').oninput=renderRows;
+ el('download').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({updated:db.updated,profile:p,source_dates:db.source_dates},null,2)],{type:'application/json'}));a.download=p.name.replace(/[^a-z0-9]+/ig,'_')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+ renderRows();directory()
+}
+function directory(){
+ let q=el('q').value.trim().toLowerCase(),k=el('scope').value;
+ let rows=db.profiles.filter(p=>(!k||p.items[k])&&[p.name,p.items['SEC matching']?.[0]?.ticker,...(p.items['SEC matching']?.[0]?.tickers||[]),p.items.Identity?.[0]?.['Listing identifier (verify)']].some(s=>String(s||'').toLowerCase().includes(q)));
+ el('count').textContent=rows.length+' matches';el('names').replaceChildren(...rows.map(p=>{let b=document.createElement('button');b.textContent=p.name;b.setAttribute('aria-pressed',p===selected);b.onclick=()=>{location.hash=encodeURIComponent(p.name);show(p)};return b}));return rows
+}
+el('q').oninput=el('scope').onchange=()=>{let a=directory();if(a.length===1)show(a[0]);else if(!a.length)view.textContent='No matching profile.';else if(!a.includes(selected)||!el('records'))show(a[0])};
+el('audit').onclick=()=>{view.innerHTML='<h2>Coverage & review</h2><p>Profiles include aliases, investigators and institutions. Counts are evidence records, not a census of active developers.</p><div class=box>'+details(db.source_dates)+'</div>'+[...new Set(db.issues.map(a=>a[0]))].map(k=>{let rows=db.issues.filter(a=>a[0]===k);return '<details><summary>'+esc(k)+' · '+rows.length+'</summary>'+rows.map(a=>'<p>'+esc(a.slice(1).join(' · '))+'</p>').join('')+'</details>'}).join('')};
+function initial(){let n='';try{n=decodeURIComponent(location.hash.slice(1))}catch{}let p=db.profiles.find(p=>p.name.toLowerCase()===n.toLowerCase());if(n&&!p){directory();view.textContent='No exact profile match. Search by name.';return}show(p||db.profiles.find(p=>p.items.Review)||db.profiles[0])}window.onhashchange=initial;initial();
+</script></html>

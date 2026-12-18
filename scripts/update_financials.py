@@ -11,6 +11,10 @@ BAL={
  'LongTermDebtCurrent':['LongTermDebtCurrent'],
  'LongTermDebtNoncurrent':['LongTermDebtNoncurrent']}
 FLOW={k:[k] for k in ('NetCashProvidedByUsedInOperatingActivities','ResearchAndDevelopmentExpense','OperatingExpenses')}
+for k in ('Assets','AssetsCurrent','Liabilities','LiabilitiesCurrent','StockholdersEquity','AccountsPayableCurrent','AccumulatedDeficit','MarketableSecuritiesNoncurrent'):
+    BAL[k]=[k]
+for k in ('Revenues','RevenueFromContractWithCustomerExcludingAssessedTax','NetIncomeLoss','GeneralAndAdministrativeExpense','SellingGeneralAndAdministrativeExpense','OperatingIncomeLoss','NetCashProvidedByUsedInInvestingActivities','NetCashProvidedByUsedInFinancingActivities','PaymentsToAcquirePropertyPlantAndEquipment','ShareBasedCompensation'):
+    FLOW[k]=[k]
 TODAY=date.today()
 
 def day(s):
@@ -24,12 +28,12 @@ def reports(sub):
             out.append(dict(form=f,end=e,filed=d,accn=a))
     return sorted(out,key=lambda x:(x['end'],x['filed']),reverse=True)
 
-def candidates(facts,tags,end,accessions):
+def candidates(facts,tags,end,accessions,unit='USD'):
     for tag in tags:
-        for r in facts.get(tag,{}).get('units',{}).get('USD',[]):
+        for r in facts.get(tag,{}).get('units',{}).get(unit,[]):
             v=r.get('val'); filed=day(r.get('filed'))
             if r.get('end')==end and r.get('accn') in accessions and r.get('form') in FORMS and filed and filed<=TODAY and isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v):
-                yield dict(r,concept=tag,unit='USD')
+                yield dict(r,concept=tag,unit=unit)
 
 def choose(rows,kind):
     valid=[]
@@ -81,27 +85,228 @@ def aligned(facts,filings):
         if k not in flat:warnings.append(k+' unavailable for current reporting period; not zero')
     return flat,groups,anchor,warnings
 
+import csv
+from collections import Counter
+from urllib.parse import quote
+
+INDEX='https://www.sec.gov/files/company_tickers.json'
+# Short or particularly ambiguous names need a known SEC identity.
+PINS={'Merck':310158,'GSK':1131399,'Prothena':1559053,'Novo Nordisk':353278,
+      'uniQure':1590560,'Voyager Therapeutics':1640266}
+PRIMARY={'BioVie':('BIVI',1580149),'Bristol Myers Squibb':('BMY',14272),
+         'Grifols':('GRFS',1438569),'NeuroSense Therapeutics':('NRSN',1875091),
+         'NewAmsterdam Pharma':('NAMS',1936258),'Eli Lilly':('LLY',59478)}
+def legal(s):
+    s=norm(s.replace('&',' and '))
+    suffix=r' (?:incorporated|inc|corporation|corp|plc|public ltd co|limited|ltd|company|co|ag|s a|sa|n v|nv|a s|llc)$'
+    while re.search(suffix,s):s=re.sub(suffix,'',s)
+    return s
+
+def inputs():
+    manual=config('companies.json',[])
+    directory=read('source_directory.json')
+    if not directory:directory=config('company_sources.json',[])
+    universe=read('company_universe.json')
+    if not directory and not universe:raise ValueError('Missing company discovery inputs')
+    people={}
+    for origin,items in [('manual',manual),('monitored',directory),('registry',universe)]:
+        for r in items:
+            n=(r.get('canonical_company') if origin=='monitored' else None) or r.get('company')
+            if not n or not n.strip():continue
+            n=n.strip()
+            p=people.setdefault(norm(n),dict(company=n,origins=[],tickers=[],classification='',listing='',parent=''))
+            if origin not in p['origins']:p['origins'].append(origin)
+            t=str(r.get('ticker') or '').strip().upper()
+            if t and t not in ('—','-','UNKNOWN','N/A') and t not in p['tickers']:p['tickers'].append(t)
+            for field,key in [('classification','classification'),('listing','listing_status'),('parent','parent_company')]:
+                if r.get(key):p[field]=r[key]
+    # Other named parties and registry investigators are identity leads only.
+    extra=set()
+    if (ROOT/'index.html').exists():
+        for tab,col in [('Company Index',0),('AD Pipeline',2),('Preclinical Watch',1),('Change Log',2),('MOA Failure Comparisons',2),('MOA Failure Comparisons',7)]:
+            for r in sheet(tab):
+                extra.update(re.split(r'\s+/\s+|\s*;\s*',list(r.values())[col] or ''))
+        html=(ROOT/'index.html').read_text()
+        if 'const dealRows = ' in html:
+            for row in json.JSONDecoder().raw_decode(html.split('const dealRows = ')[1])[0]:
+                extra.update(row[1:3])
+    for filename,key in [('company_news','articles'),('unified_intelligence','records'),('clinical_trials','trials'),('deal_intelligence','records'),('sec_filings','filings')]:
+        extra.update(r.get('company') for r in read(filename+'.json',key))
+    for n in sorted(str(x).strip() for x in extra if x):
+        if norm(n) in ('bms','ionis','j j','public market investors','unknown','n a','not disclosed','not specified','none',''):continue
+        people.setdefault(norm(n),dict(company=n,origins=['website lead'],tickers=[],classification='',listing='',parent=''))
+    return list(people.values())
+
+def resolve(people,index,prior=None,overrides=None):
+    names=defaultdict(set); byid=defaultdict(dict); symbols=defaultdict(set)
+    for x in index.values():
+        i=int(x['cik_str']);t=x['ticker'].upper()
+        names[legal(x['title'])].add(i);byid[i][t]=x['title'];symbols[t].add(i)
+    if not byid:raise ValueError('Empty SEC ticker index')
+    out=[]
+    for p in people:
+        n=p['company'];key=legal(n); ids=names.get(key,set())
+        ticks=set(p['tickers']); hinted=set().union(*(symbols[t] for t in ticks))
+        pin=(overrides or {}).get(n,PINS.get(n))
+        if n in PRIMARY and n not in (overrides or {}):
+            ticker,pin=PRIMARY[n]
+            if pin not in symbols[ticker]:pin=-1
+            else:ticks.add(ticker)
+        reason='exact legal name'
+        issue=''
+        if pin is not None:
+            if pin==0:issue='excluded by review'
+            elif pin not in byid:issue='approved CIK absent from SEC index'
+            else:ids={pin};reason='approved CIK'
+        elif p['parent'] or re.search('acquired|private',str(p['classification'])+' '+str(p['listing']),re.I):
+            issue='review ownership or listing'
+        elif not ids:issue='ticker and name disagree' if hinted else 'no exact SEC identity'
+        elif len(ids)!=1:issue='ambiguous legal name'
+        elif len(key.replace(' ',''))<6 and hinted!=ids:issue='short name requires confirmation'
+        if not issue and hinted and hinted!=ids:issue='ticker conflict'
+        if not issue and (prior or {}).get(norm(n)) not in (None,str(next(iter(ids)))):issue='CIK changed'
+        if not issue and p['origins'] in (['registry'],['website lead']) and n not in (overrides or {}):
+            issue='confirm relevance and identity'
+        r=dict(p,status='review',reason=issue or reason,candidates=[
+            dict(cik=str(i),title=next(iter(byid[i].values())),tickers=sorted(byid[i])) for i in sorted(ids|hinted)])
+        if not issue:
+            i=next(iter(ids));options=sorted(byid[i]);matching=sorted(ticks.intersection(options))
+            if len(options)>1 and len(matching)!=1:r['reason']='multiple securities'
+            else:
+                t=(matching or sorted(options,key=lambda v:(len(v),v)))[0]
+                r.update(status='matched',cik=str(i),ticker=t,issuer=byid[i][t],
+                         sec_url=f'https://www.sec.gov/edgar/browse/?CIK={i}')
+        out.append(r)
+    return out
+
+def links(sub,cik):
+    recent=sub['filings']['recent'];result=[]
+    for j,form in enumerate(recent['form']):
+        if form.split('/')[0] not in ('10-Q','10-K','20-F','40-F'):continue
+        acc=recent['accessionNumber'][j];filed=recent['filingDate'][j]
+        if not day(filed) or day(filed)>TODAY or not re.fullmatch(r'\d{10}-\d{2}-\d{6}',acc):continue
+        doc=recent['primaryDocument'][j]
+        if not doc:continue
+        result.append(dict(form=form,filed=filed,end=recent['reportDate'][j],accn=acc,
+            url=f'https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace("-","")}/{quote(doc)}'))
+    return sorted(result,key=lambda x:x['filed'],reverse=True)[:12]
+
+def collect(p,get,old):
+    i=p['cik'];base=f'CIK{int(i):010d}.json'
+    url='https://data.sec.gov/api/xbrl/companyfacts/'+base
+    suburl='https://data.sec.gov/submissions/'+base
+    row=dict(id=i,company=p['company'],ticker=p['ticker'],checked_at=NOW,reported_facts={},
+             source=url,submissions_source=suburl,issuer=p['issuer'],filings=[])
+    try:
+        sub=get(suburl)
+        if int(sub['cik'])!=int(i) or p['ticker'] not in sub.get('tickers',[]):
+            raise ValueError('SEC submissions identity mismatch')
+        row['filings']=links(sub,i)
+        periodic=reports(sub)
+        row['source_status']='retrieved'
+        if not periodic or (row['filings'] and row['filings'][0]['form'].startswith(('20-F','40-F')) and row['filings'][0]['end']>=periodic[0]['end']):
+            row['review_status']='Filing links only' if row['filings'] else 'No supported periodic reports'
+        else:
+            data=get(url)
+            if int(data['cik'])!=int(i):raise ValueError('SEC facts identity mismatch')
+            flat,groups,anchor,warnings=aligned(data['facts'].get('us-gaap',{}),periodic)
+            row.update(reported_facts=flat,period_groups=groups,latest_report=anchor,warnings=warnings,
+                       review_status='Period aligned' if flat else 'No current supported financial facts')
+            row['history']=[]
+            for end in sorted({x['end'] for x in periodic},reverse=True)[:8]:
+                selected=[x for x in periodic if x['end']==end]
+                accessions={x['accn'] for x in selected}
+                kinds=['annual'] if selected[0]['form'].startswith('10-K') else ['quarter','ytd']
+                history={}
+                for metric,tags in {**BAL,**FLOW}.items():
+                    for tag in tags:
+                        choices=list(candidates(data['facts'].get('us-gaap',{}),[tag],end,accessions))
+                        if not choices:continue
+                        for kind in (['instant'] if metric in BAL else kinds):
+                            v=choose(choices,kind)
+                            if v:history.setdefault(kind,{})[metric]=v
+                        break
+                shares=choose(candidates(data['facts'].get('us-gaap',{}),['CommonStockSharesOutstanding'],end,accessions,'shares'),'instant')
+                if shares:history.setdefault('instant',{})['CommonStockSharesOutstanding']=shares
+                if history:row['history'].append(dict(end=end,periods=history))
+            for v in flat.values():
+                v['filing_url']=next((f['url'] for f in row['filings'] if f['accn']==v['accn']),None)
+    except Exception as exc:
+        row.update(source_status='fetch_failed',review_status='Retrieval failed',error=str(exc)[:220],reported_facts={})
+    if not row['reported_facts']:
+        row['prior_snapshot']=old.get('reported_facts') or old.get('prior_snapshot',{})
+    return row
+
+def export(rows,issuers,preview=False):
+    for r in rows:
+        if 'cik' not in r:continue
+        a=issuers.get(r['cik'],{})
+        r['status']='identity only' if preview else ('current facts' if a.get('reported_facts') else a.get('review_status','Pending'))
+        r['metrics_available']=len(a.get('reported_facts',{}))
+        r['latest_filing']=next(iter(a.get('filings',[])),{})
+    tracked=[r for r in rows if 'monitored' in r['origins']]
+    summary=dict(organizations=len(rows),monitored=len(tracked),monitored_matched=sum('cik' in r for r in tracked),
+                 distinct_issuers=len({r['cik'] for r in rows if 'cik' in r}),
+                 review_entries=sum(r['status']=='review' for r in rows),
+                 current_issuers=None if preview else sum(bool(r['reported_facts']) for r in issuers.values()),
+                 retrieval_failures=None if preview else sum(r['source_status']=='fetch_failed' for r in issuers.values()))
+    if preview:(DATA/"financial_discovery.json").write_text(json.dumps(dict(records=rows,metrics=summary,index=INDEX,preview=True),indent=2))
+    else:write("financial_discovery.json",rows,metrics=summary,index=INDEX,preview=False)
+    target=DATA/'financial_coverage.csv'
+    tmp=target.with_suffix('.tmp')
+    with tmp.open('w',encoding='utf-8-sig',newline='') as f:
+        writer=csv.writer(f)
+        writer.writerow(['Company','Scope','Status','Reason','Ticker','CIK','Issuer','SEC profile','Latest filing','Candidates'])
+        for r in rows:
+            values=[r['company'],', '.join(r['origins']),r['status'],r['reason'],r.get('ticker',''),r.get('cik',''),
+                    r.get('issuer',''),r.get('sec_url',''),r.get('latest_filing',{}).get('url',''),
+                    ' | '.join(x['title']+' '+x['cik'] for x in r['candidates'])]
+            writer.writerow(["'"+v if v.lstrip().startswith(('=','+','-','@')) else v for v in values])
+    tmp.replace(target)
+    print(summary)
+
+def run(get,preview=False):
+    old={str(r['id']):r for r in read('company_financials.json')}
+    previous={norm(r['company']):i for i,r in old.items()}
+    for r in read('financial_discovery.json'):
+        if r.get('cik'):previous.setdefault(norm(r['company']),r['cik'])
+    overrides=config('financial_overrides.json',{})
+    if not isinstance(overrides,dict) or any(type(i)!=int or i<0 for i in overrides.values()):
+        raise ValueError('Overrides must map names to numeric SEC CIKs or 0')
+    rows=resolve(inputs(),get(INDEX),previous,overrides)
+    issuers={}
+    if preview:export(rows,issuers,True);return
+    for p in rows:
+        i=p.get('cik')
+        if i and i not in issuers:
+            issuers[i]=collect(p,get,old.get(i,{}))
+    errors=[dict(company=r['company'],error=r['error']) for r in issuers.values() if 'error' in r]
+    export(rows,issuers)
+    if not any(r['reported_facts'] for r in issuers.values()):
+        raise RuntimeError('No current SEC facts. Prior financial file retained. Check discovery report.')
+    write('company_financials.json',list(issuers.values()),errors=errors,
+          skipped=[dict(company=r['company'],ticker=', '.join(r['tickers']),reason=r['reason']) for r in rows if 'cik' not in r and r['origins'] not in (['registry'],['website lead'])],
+          note='USD US-GAAP 10-K/10-Q. Check reporting durations. Missing facts are not zero. International annual reports linked separately.',
+          freshness_limit_days=180)
+    if errors:print(f'::warning::{len(errors)} SEC retrieval failures. See data/financial_discovery.json')
+
 def main():
-    email=os.environ.get('SEC_EMAIL'); errors=[]; rows=[]; skipped=[]
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--preview',action='store_true',help='Resolve identities in a temporary workspace only')
+    args=parser.parse_args()
+    email=os.environ.get('SEC_EMAIL','').strip()
     if not email:raise SystemExit('SEC_EMAIL required')
     headers={'User-Agent':'ADIntelligenceResearch '+email,'Accept':'application/json'}
-    lookup={x['ticker'].upper():x['cik_str'] for x in json.loads(fetch('https://www.sec.gov/files/company_tickers.json',headers)).values()}
-    seen=set(); old={str(r.get('id')):r for r in read('company_financials.json')}
-    for c in config('companies.json',[]):
-        name=c['company']; ticker=str(c.get('ticker') or '').upper(); cik=lookup.get(ticker)
-        if not cik:skipped.append({'company':name,'ticker':ticker,'reason':'No exact SEC ticker match'});continue
-        key=str(cik)
-        if key in seen:continue
-        seen.add(key); url=f'https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json'
-        row=dict(id=key,company=name,ticker=ticker,source=url,checked_at=NOW,reported_facts={})
-        try:
-            suburl=f'https://data.sec.gov/submissions/CIK{cik:010d}.json'; sub=json.loads(fetch(suburl,headers));time.sleep(.3)
-            facts=json.loads(fetch(url,headers,limit=50000000)).get('facts',{}).get('us-gaap',{});time.sleep(.3)
-            flat,groups,anchor,warnings=aligned(facts,reports(sub))
-            row.update(reported_facts=flat,period_groups=groups,latest_report=anchor,warnings=warnings,review_status='Period aligned; verify XBRL facts and durations' if flat else 'No current supported financial facts',source_status='retrieved',submissions_source=suburl)
-        except Exception as e:
-            errors.append(dict(company=name,error=str(e))); row.update(source_status='fetch_failed',review_status='Retrieval failed; prior values withheld from current view',prior_snapshot=old.get(key,{}).get('reported_facts',{}) or old.get(key,{}).get('prior_snapshot',{}))
-        rows.append(row)
-    write('company_financials.json',rows,errors=errors,skipped=skipped,note='USD US-GAAP 10-K/10-Q only. Exact report period and accession matching; missing values are not zero. Quarterly, YTD and annual groups are separate; legacy view prefers quarter, then YTD. No inferred cash runway.',freshness_limit_days=180)
-    print(f'Financials: {len(rows)} issuers, {len(errors)} retrieval failures, {len(skipped)} unmatched entries')
+    def get(url):
+        time.sleep(.35)
+        return json.loads(fetch(url,headers,limit=100000000))
+    if args.preview:
+        import tempfile
+        global DATA
+        DATA=Path(tempfile.mkdtemp(prefix='ad-finance-'))
+        print('Preview output:',DATA)
+        # Keep inputs in the repository while redirecting writes.
+        run(get,True)
+    else:run(get)
 if __name__=='__main__':main()

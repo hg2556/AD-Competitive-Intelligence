@@ -7,11 +7,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - 'index.html'
-      - 'scripts/**'
-      - '.github/workflows/**'
-      - 'config/**'
+    paths-ignore:
+      - 'docs/**'
+      - '*.md'
 
 permissions:
   contents: write
@@ -24,7 +22,9 @@ concurrency:
 
 jobs:
   update-and-deploy:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 60
 
     environment:
       name: github-pages
@@ -33,11 +33,19 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Record source revision
+        run: echo "AD_BASE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Run regression checks
+        run: python -m unittest discover -s tests -v
 
       - name: Apply approved scientific updates
         run: python scripts/apply_verified_updates.py --apply
@@ -46,20 +54,24 @@ jobs:
         run: python scripts/update_clinical_trials.py
         
       - name: Discover global AD companies
+        id: discovery
         continue-on-error: true
         run: python scripts/discover_companies.py
     
       - name: Update PubMed publications
+        id: pubmed
         continue-on-error: true
         env:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
         run: python scripts/update_pubmed.py
 
       - name: Update FDA regulatory data
+        id: fda
         continue-on-error: true
         run: python scripts/update_fda.py
 
       - name: Update SEC company filings
+        id: sec
         continue-on-error: true
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
@@ -81,6 +93,7 @@ jobs:
         run: python scripts/build_unified_intelligence.py
 
       - name: Classify intelligence events
+        id: events
         continue-on-error: true
         run: python scripts/classify_intelligence.py
 
@@ -88,6 +101,7 @@ jobs:
         run: python scripts/build_intelligence.py
          
       - name: Update business development intelligence
+        id: deals
         continue-on-error: true
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
@@ -122,23 +136,28 @@ jobs:
         run: python scripts/build_weekly_digest.py
 
       - name: Update company financial intelligence
+        id: finance
         continue-on-error: true
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/update_financials.py
 
+      - name: Build organization profiles and evidence coverage
+        run: python scripts/build_company_profiles.py
+
       - name: Validate AD database before publication
         run: python scripts/validate_database.py
       
-      - name: Save database updates
+      - name: Build and verify intelligence views
+        env:
+          AD_STEP_HEALTH: '{"discovery":"${{ steps.discovery.outcome }}","pubmed":"${{ steps.pubmed.outcome }}","fda":"${{ steps.fda.outcome }}","sec":"${{ steps.sec.outcome }}","events":"${{ steps.events.outcome }}","deals":"${{ steps.deals.outcome }}","finance":"${{ steps.finance.outcome }}"}'
         run: |
-          git config user.name "AD Intelligence Bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/ index.html
-          if ! git diff --cached --quiet; then
-            git commit -m "Automated AD clinical trial update"
-            git push
-          fi
+          python scripts/build_platform.py
+          node --check scripts/platform.js
+          python scripts/check_release.py
+
+      - name: Save database updates
+        run: bash scripts/publish_checked.sh
 
       - name: Prepare website
         run: |
@@ -156,6 +175,11 @@ jobs:
           name: github-pages
           path: site
           retention-days: 7
+
+      - name: Confirm revision before deployment
+        run: |
+          git fetch --no-tags origin refs/heads/main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)" || { echo "::error::A newer revision is waiting. Stopping outdated deployment."; exit 1; }
 
       - name: Deploy website
         id: deployment
