@@ -1,6 +1,292 @@
 {
-  "last_updated": "2026-12-18T05:56:44.916205+00:00",
+  "last_updated": "2026-12-18T15:08:01.060108+00:00",
   "records": [
+    {
+      "id": "583c656ef1a88826759f7c45",
+      "category": "Screened alert",
+      "date": "2026-12-18T15:07:44.034799+00:00",
+      "title": "[Newly discovered historical source] Adel raises ₩17B in series B bridge round for Alzheimer’s therapy",
+      "source": "https://adelpharm.com/?kboard_content_redirect=29",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "cffd458819f03655ae65",
+        "title": "Adel raises ₩17B in series B bridge round for Alzheimer’s therapy",
+        "source": "https://adelpharm.com/?kboard_content_redirect=29",
+        "source_type": "Deal lead",
+        "company": "ADEL Pharma",
+        "date": "2024-09-03",
+        "first_detected": "2026-12-18T15:07:44.034799+00:00",
+        "categories": [
+          "Potential corporate event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "4608fec7d38349ad79379c3e"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2024-09-03T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:07:44.034799+00:00",
+      "source_type": "deal lead"
+    },
+    {
+      "id": "fd653343e432f0809121a44c",
+      "category": "Company announcement",
+      "date": "2026-12-18T15:02:31.912672+00:00",
+      "title": "[Newly discovered historical source] AB Science receives notice of allowance for Unites States patent covering masitinib until 2040 in the treatment of sickle cell disease",
+      "source": "https://www.ab-science.com/ab-science-receives-notice-of-allowance-for-unites-states-patent-covering-masitinib-until-2040-in-the-treatment-of-sickle-cell-disease",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "21a8108e19f6d54daf39",
+        "company": "AB Science",
+        "title": "AB Science receives notice of allowance for Unites States patent covering masitinib until 2040 in the treatment of sickle cell disease",
+        "published": "2025-04-14",
+        "published_raw": "2025-04-14T16:02:47+00:00",
+        "first_detected": "2026-12-18T15:02:31.912672+00:00",
+        "matched_keywords": [
+          "Masitinib",
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://www.ab-science.com/ab-science-receives-notice-of-allowance-for-unites-states-patent-covering-masitinib-until-2040-in-the-treatment-of-sickle-cell-disease",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "The USPTO issues a Notice of Allowance for an AB Science patent covering masitinib treatment of sickle cell disease until 2040.",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "Masitinib"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2025-04-14T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:02:31.912672+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "aa2087806f24c666e90673c0",
+      "category": "Company announcement",
+      "date": "2026-12-18T15:02:31.912672+00:00",
+      "title": "[Newly discovered historical source] AB Science receives notice of allowance for European patent covering masitinib until 2040 in the treatment of sickle cell disease",
+      "source": "https://www.ab-science.com/ab-science-receives-notice-of-allowance-for-european-patent-covering-masitinib-until-2040-in-the-treatment-of-sickle-cell-disease",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "da05bfb3c2e5148708c7",
+        "company": "AB Science",
+        "title": "AB Science receives notice of allowance for European patent covering masitinib until 2040 in the treatment of sickle cell disease",
+        "published": "2024-10-28",
+        "published_raw": "2024-10-28T16:44:41+00:00",
+        "first_detected": "2026-12-18T15:02:31.912672+00:00",
+        "matched_keywords": [
+          "Masitinib",
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://www.ab-science.com/ab-science-receives-notice-of-allowance-for-european-patent-covering-masitinib-until-2040-in-the-treatment-of-sickle-cell-disease",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "Masitinib"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2024-10-28T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:02:31.912672+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "88ef52a6bb3d0e6aa6f3a3bd",
+      "category": "Company announcement",
+      "date": "2026-12-18T15:02:31.912672+00:00",
+      "title": "[Newly discovered historical source] Article from the leading publication Life Sciences Magazine featuring AB Science’s masitinib and its Phase 3 principal investigator, the neurologist Patrick Vermersch",
+      "source": "https://www.ab-science.com/article-from-the-leading-publication-life-sciences-magazine-featuring-ab-sciences-masitinib-and-its-phase-3-principal-investigator-the-neurologist-patrick-vermersch",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "876b9bf9b9ce82ea596c",
+        "company": "AB Science",
+        "title": "Article from the leading publication Life Sciences Magazine featuring AB Science’s masitinib and its Phase 3 principal investigator, the neurologist Patrick Vermersch",
+        "published": "2025-03-04",
+        "published_raw": "2025-03-04T07:35:12+00:00",
+        "first_detected": "2026-12-18T15:02:31.912672+00:00",
+        "matched_keywords": [
+          "Masitinib",
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://www.ab-science.com/article-from-the-leading-publication-life-sciences-magazine-featuring-ab-sciences-masitinib-and-its-phase-3-principal-investigator-the-neurologist-patrick-vermersch",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "Life Sciences Magazine features AB Science’s masitinib and Phase 3 principal investigator Patrick Vermersch.",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "Masitinib"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2025-03-04T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:02:31.912672+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "4f417ae44fde95e779484ac1",
+      "category": "Company announcement",
+      "date": "2026-12-18T15:02:31.912672+00:00",
+      "title": "[Newly discovered historical source] AB Science will present new data from masitinib clinical program in ALS in two presentations at the 2025 ENCALS Annual Meeting",
+      "source": "https://www.ab-science.com/ab-science-will-present-new-data-from-masitinib-clinical-program-in-als-in-two-presentations-at-the-2025-encals-annual-meeting",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "ff699b55a8a62683cbb3",
+        "company": "AB Science",
+        "title": "AB Science will present new data from masitinib clinical program in ALS in two presentations at the 2025 ENCALS Annual Meeting",
+        "published": "2025-05-05",
+        "published_raw": "2025-05-05T16:00:37+00:00",
+        "first_detected": "2026-12-18T15:02:31.912672+00:00",
+        "matched_keywords": [
+          "Masitinib",
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://www.ab-science.com/ab-science-will-present-new-data-from-masitinib-clinical-program-in-als-in-two-presentations-at-the-2025-encals-annual-meeting",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "AB Science will present new clinical and preclinical data from its masitinib ALS program at the 2025 ENCALS annual meeting.",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "Masitinib"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2025-05-05T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:02:31.912672+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "4d79ee73a5e82755689aa2dc",
+      "category": "Company announcement",
+      "date": "2026-12-18T15:02:31.912672+00:00",
+      "title": "[Newly discovered historical source] AB Science provides an update on the application for conditional marketing authorisation of masitinib in ALS",
+      "source": "https://www.ab-science.com/ab-science-provides-an-update-on-the-application-for-conditional-marketing-authorisation-of-masitinib-in-als-3",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "d4517fbe585cbb48f73b",
+        "company": "AB Science",
+        "title": "AB Science provides an update on the application for conditional marketing authorisation of masitinib in ALS",
+        "published": "2024-10-17",
+        "published_raw": "2024-10-17T17:25:50+00:00",
+        "first_detected": "2026-12-18T15:02:31.912672+00:00",
+        "matched_keywords": [
+          "Masitinib",
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://www.ab-science.com/ab-science-provides-an-update-on-the-application-for-conditional-marketing-authorisation-of-masitinib-in-als-3",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "Masitinib"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2024-10-17T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:02:31.912672+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "42a302fc9f64500a690e580a",
+      "category": "Company announcement",
+      "date": "2026-12-18T15:02:31.912672+00:00",
+      "title": "[Newly discovered historical source] AB Science receives Chinese patent protecting masitinib in the treatment of Covid-19 until 2041",
+      "source": "https://www.ab-science.com/ab-science-receives-chinese-patent-protecting-masitinib-in-the-treatment-of-covid-19-until-2041",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "6443584164b2fcfd5d72",
+        "company": "AB Science",
+        "title": "AB Science receives Chinese patent protecting masitinib in the treatment of Covid-19 until 2041",
+        "published": "2025-05-19",
+        "published_raw": "2025-05-19T06:00:43+00:00",
+        "first_detected": "2026-12-18T15:02:31.912672+00:00",
+        "matched_keywords": [
+          "Masitinib",
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://www.ab-science.com/ab-science-receives-chinese-patent-protecting-masitinib-in-the-treatment-of-covid-19-until-2041",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "Masitinib"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2025-05-19T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:02:31.912672+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "418ff1d142a800b67efa03b5",
+      "category": "Company announcement",
+      "date": "2026-12-18T15:02:31.912672+00:00",
+      "title": "[Newly discovered historical source] New peer-reviewed data provide strong evidence supporting masitinib potential for the treatment of Alzheimer’s disease",
+      "source": "https://www.ab-science.com/new-peer-reviewed-data-provide-strong-evidence-supporting-masitinib-potential-for-the-treatment-of-alzheimers-disease",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "608978eae29e9e7e8580",
+        "company": "AB Science",
+        "title": "New peer-reviewed data provide strong evidence supporting masitinib potential for the treatment of Alzheimer’s disease",
+        "published": "2025-06-23",
+        "published_raw": "2025-06-23T06:13:31+00:00",
+        "first_detected": "2026-12-18T15:02:31.912672+00:00",
+        "matched_keywords": [
+          "Alzheimer",
+          "Alzheimer’s",
+          "Masitinib"
+        ],
+        "source": "https://www.ab-science.com/new-peer-reviewed-data-provide-strong-evidence-supporting-masitinib-potential-for-the-treatment-of-alzheimers-disease",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "Masitinib"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2025-06-23T00:00:00+00:00",
+      "first_detected": "2026-12-18T15:02:31.912672+00:00",
+      "source_type": ""
+    },
     {
       "id": "8f3700b43f7fad45e11fba0d",
       "category": "Deal lead",
@@ -3607,39 +3893,6 @@
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
       "publication_date": "2026-11-02T00:00:00+00:00",
-      "first_detected": "2026-12-18T05:51:03.555068+00:00",
-      "source_type": ""
-    },
-    {
-      "id": "5a0af32f2be3656c360db448",
-      "category": "Company announcement",
-      "date": "2026-12-18T05:51:03.555068+00:00",
-      "title": "[Newly discovered historical source] Adel raises ₩17B in series B bridge round for Alzheimer’s therapy",
-      "source": "https://adelpharm.com/?kboard_content_redirect=29",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "0b67c8651aafe98de3d3",
-        "company": "ADEL Pharma",
-        "title": "Adel raises ₩17B in series B bridge round for Alzheimer’s therapy",
-        "published": "2024-09-03",
-        "published_raw": "Tue, 03 Sep 2024 11:09:42 +0000",
-        "first_detected": "2026-12-18T05:51:03.555068+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s"
-        ],
-        "source": "https://adelpharm.com/?kboard_content_redirect=29",
-        "review_status": "Pending review",
-        "collection_method": "RSS/Atom",
-        "date_status": "reported publication date",
-        "summary": "",
-        "relevance_basis": "headline or description",
-        "candidate_matches": []
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2024-09-03T00:00:00+00:00",
       "first_detected": "2026-12-18T05:51:03.555068+00:00",
       "source_type": ""
     },
@@ -28408,35 +28661,35 @@
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
-      "count": 574,
-      "source_date": "2026-12-18T05:12:55.414980+00:00"
+      "count": 739,
+      "source_date": "2026-12-18T05:56:44.916205+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 443,
-      "source_date": "2026-12-18T05:51:03.555068+00:00"
+      "count": 450,
+      "source_date": "2026-12-18T15:02:31.912672+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "source_date": "2026-12-18T05:56:32.242915+00:00"
+      "source_date": "2026-12-18T15:07:49.939359+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T05:56:44.863329+00:00"
+      "source_date": "2026-12-18T15:08:00.986889+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 323,
-      "source_date": "2026-12-18T05:56:29.402399+00:00"
+      "count": 324,
+      "source_date": "2026-12-18T15:07:46.014491+00:00"
     }
   },
-  "window_start": "2026-12-11T05:56:44.916223+00:00",
-  "window_end": "2026-12-18T05:56:44.916223+00:00",
+  "window_start": "2026-12-11T15:08:01.060136+00:00",
+  "window_end": "2026-12-18T15:08:01.060136+00:00",
   "classification_counts": {
+    "Newly discovered historical source": 727,
     "Undated transaction lead": 6,
-    "Newly discovered historical source": 720,
     "Undated source lead": 11,
     "Recent publication": 2
   },
@@ -29212,7 +29465,15 @@
     "aa0fe9d77a6367905b21acd9": "2026-12-18T05:51:03.555068+00:00",
     "94def3c75e4c718f256c703f": "2026-12-18T05:51:03.555068+00:00",
     "c052fc9b3d6950a4fbc2ff12": "2026-12-18T05:51:03.555068+00:00",
-    "628e0dbda87931e01151d32f": "2026-12-18T05:56:27.874965+00:00"
+    "628e0dbda87931e01151d32f": "2026-12-18T05:56:27.874965+00:00",
+    "418ff1d142a800b67efa03b5": "2026-12-18T15:02:31.912672+00:00",
+    "42a302fc9f64500a690e580a": "2026-12-18T15:02:31.912672+00:00",
+    "4f417ae44fde95e779484ac1": "2026-12-18T15:02:31.912672+00:00",
+    "fd653343e432f0809121a44c": "2026-12-18T15:02:31.912672+00:00",
+    "88ef52a6bb3d0e6aa6f3a3bd": "2026-12-18T15:02:31.912672+00:00",
+    "aa2087806f24c666e90673c0": "2026-12-18T15:02:31.912672+00:00",
+    "4d79ee73a5e82755689aa2dc": "2026-12-18T15:02:31.912672+00:00",
+    "583c656ef1a88826759f7c45": "2026-12-18T15:07:44.034799+00:00"
   },
   "note": "Rolling seven days. Publication, explicit event and detection dates are distinct. Deal leads remain unverified; missing transaction dates never inferred from SEC filing dates. No notification delivery."
 }
