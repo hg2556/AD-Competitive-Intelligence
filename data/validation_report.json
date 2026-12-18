@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T03:08:38.033308+00:00",
+  "last_updated": "2026-12-18T03:20:41.915610+00:00",
   "records": [],
   "errors": [],
   "warnings": [
@@ -8,7 +8,7 @@
     "company_sources.json: Aliases retained; count canonical names separately",
     "company_news.json: 112/125 entries without confirmed successful retrieval",
     "company_news.json: 4 announcements lack parseable publication dates",
-    "company_pipeline_monitor.json: 25 pages checked; 2 failures",
+    "company_pipeline_monitor.json: 24 pages checked; 3 failures",
     "weekly_digest.json: 0 historical and 3 undated deal leads; detection date is not transaction date"
   ],
   "passed": true,
@@ -16,79 +16,79 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "source_date": "2026-12-18T03:06:49.764116+00:00"
+      "source_date": "2026-12-18T03:18:19.497509+00:00"
     },
     "normalized_entities.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:08:01.220348+00:00"
+      "source_date": "2026-12-18T03:19:46.416079+00:00"
     },
     "pipeline_update_queue.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:08:27.264563+00:00"
+      "source_date": "2026-12-18T03:20:18.309147+00:00"
     },
     "target_network.json": {
       "status": "available",
       "count": 470,
-      "source_date": "2026-12-18T03:08:27.589869+00:00"
+      "source_date": "2026-12-18T03:20:18.564034+00:00"
     },
     "standardized_clinical_results.json": {
       "status": "available",
       "count": 41,
-      "source_date": "2026-12-18T03:08:27.427689+00:00"
+      "source_date": "2026-12-18T03:20:18.437429+00:00"
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 266,
-      "source_date": "2026-12-18T03:07:52.533731+00:00"
+      "source_date": "2026-12-18T03:19:34.263320+00:00"
     },
     "moa_analysis_queue.json": {
       "status": "available",
       "count": 281,
-      "source_date": "2026-12-18T03:08:27.516667+00:00"
+      "source_date": "2026-12-18T03:20:18.504400+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "source_date": "2026-12-18T03:06:49.853463+00:00"
+      "source_date": "2026-12-18T03:18:19.567308+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 101,
-      "source_date": "2026-12-18T03:07:17.166554+00:00"
+      "source_date": "2026-12-18T03:18:52.072484+00:00"
     },
     "company_pipeline_monitor.json": {
       "status": "available",
       "count": 125,
-      "source_date": "2026-12-18T03:08:01.288945+00:00"
+      "source_date": "2026-12-18T03:19:46.469798+00:00"
     },
     "company_financials.json": {
       "status": "available",
       "count": 10,
-      "source_date": "2026-12-18T03:08:27.810734+00:00"
+      "source_date": "2026-12-18T03:20:18.747208+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T03:08:27.656190+00:00"
+      "source_date": "2026-12-18T03:20:18.617367+00:00"
     },
     "weekly_digest.json": {
       "status": "available",
       "count": 381,
-      "source_date": "2026-12-18T03:08:27.720312+00:00"
+      "source_date": "2026-12-18T03:20:18.671401+00:00"
     },
     "integrated_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-18T03:07:52.623678+00:00"
+      "source_date": "2026-12-18T03:19:34.333398+00:00"
     },
     "clinical_results.json": {
       "status": "available",
-      "source_date": "2026-12-18T03:07:52.623678+00:00"
+      "source_date": "2026-12-18T03:19:34.333398+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-18T03:07:52.468288+00:00"
+      "source_date": "2026-12-18T03:19:34.207106+00:00"
     }
   },
   "issues": [
@@ -126,7 +126,7 @@
       "severity": "warning",
       "code": "pipeline_retrieval",
       "source": "company_pipeline_monitor.json",
-      "message": "25 pages checked; 2 failures"
+      "message": "24 pages checked; 3 failures"
     },
     {
       "severity": "warning",
@@ -146,8 +146,8 @@
     "unconfigured_news_sources": 94,
     "organizations": 501,
     "successful_news_sources": 13,
-    "pipeline_sources_checked": 25,
-    "pipeline_fetch_failures": 2,
+    "pipeline_sources_checked": 24,
+    "pipeline_fetch_failures": 3,
     "financial_issuers": 10,
     "stale_financial_facts": 0,
     "mismatched_financial_facts": 0
