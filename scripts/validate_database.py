@@ -86,9 +86,17 @@ def validate():
     try:
         cfg=json.loads((ROOT/'config/company_sources.json').read_text())
         if not isinstance(cfg,list) or not all(isinstance(c,dict) and c.get('company') for c in cfg): raise ValueError('Expected list of named companies')
+        if (DATA/'source_directory.json').exists():
+            _,cfg=load('source_directory.json',ids='company',nonempty=True)
+            report,coverage_rows=load('source_coverage.json',ids='company',nonempty=True)
+            _,review_rows=load('source_review_queue.json',ids='company')
+            expected={c['company'] for c in cfg}
+            if report.get('offline') or expected!={x['company'] for x in coverage_rows if x.get('collector_entry')} or {x['company'] for x in review_rows}!={x['company'] for x in coverage_rows if x.get('issues')}:
+                err('source_directory_mismatch','source_coverage.json','Offline report or inconsistent source coverage')
+            metrics['coverage_summary']=report.get('metrics',{})
         names=[c['company'] for c in cfg]; canon=[c.get('canonical_company') or c['company'] for c in cfg]
         if len(set(names))!=len(names): err('duplicate_config','company_sources.json','Duplicate exact company entries')
-        missing=sum(not c.get('pipeline_url') for c in cfg); no_news=sum(not (c.get('rss') or c.get('source_page') or c.get('pipeline_url')) for c in cfg)
+        missing=sum(not c.get('pipeline_url') for c in cfg); no_news=sum(not (c.get('rss') or c.get('source_page') or c.get('pipeline_url') or c.get('news_sources')) for c in cfg)
         metrics.update(company_entries=len(cfg),canonical_names=len(set(canon)),missing_pipeline_urls=missing,unconfigured_news_sources=no_news)
         if missing: warn('pipeline_coverage','company_sources.json',f'{missing}/{len(cfg)} entries lack pipeline URLs')
         if no_news: warn('news_coverage','company_sources.json',f'{no_news}/{len(cfg)} entries lack any configured collection source')

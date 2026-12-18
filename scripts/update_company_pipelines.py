@@ -9,7 +9,7 @@ class Text(HTMLParser):
     def handle_data(self,d):
         if not self.skip and d.strip(): self.parts.append(' '.join(d.split()))
 old={r['id']:r for r in read('company_pipeline_monitor.json')}; rows=[]; errors=[]
-for c in config('company_sources.json',[]):
+for c in (read('source_directory.json',required=True) if (DATA/'source_directory.json').exists() else config('company_sources.json',[])):
     name=c['company']; url=c.get('pipeline_url'); key=uid(name,url); prev=old.get(key,{})
     if not url:
         rows.append(dict(id=key,company=name,source=None,status='Verified pipeline URL needed')); continue

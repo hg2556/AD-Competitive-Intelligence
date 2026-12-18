@@ -1,0 +1,179 @@
+"""Prepare shared collection inputs, then reconcile actual retrieval outcomes."""
+import argparse, json, os, re, time, urllib.request, urllib.robotparser, urllib.error
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urljoin,urlsplit,urlencode
+from concurrent.futures import ThreadPoolExecutor
+from update_companies import Page, UA
+ROOT=Path(__file__).resolve().parents[1]
+D=ROOT/'data'
+def now():return datetime.now(timezone.utc).isoformat()
+def read(file,default=None):
+    path=ROOT/file
+    if not path.exists() and default is not None:return default
+    return json.loads(path.read_text(encoding='utf8'))
+def save(name,obj):
+    path=D/name
+    tmp=path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf8')
+    tmp.replace(path)
+def host(url):
+    try:
+        p=urlsplit(url or '')
+        if p.scheme=='https' and p.hostname and not p.username and not p.password and p.port in (443,None) and re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}',p.hostname):
+            return p.hostname.removeprefix('www.')
+    except ValueError:pass
+    return ''
+class Redirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        if not host(newurl) or host(req.full_url)!=host(newurl):raise ValueError('Redirect requires source review')
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+def get(url):
+    if not host(url):raise ValueError('Invalid HTTPS origin')
+    with urllib.request.build_opener(Redirect).open(urllib.request.Request(url,headers={'User-Agent':UA+' (+https://github.com/hg2556/AD-Competitive-Intelligence)'}),timeout=8) as r:
+        b=r.read(2000001)
+        if len(b)>2000000:raise ValueError('Size limit')
+        return b,r.geturl()
+def links(raw,base):
+    page=Page(raw);found=[]
+    def add(kind,url):
+        url=urljoin(base,url).split('#')[0]
+        if host(url) and (kind,url) not in found:found.append((kind,url))
+    for url in page.feeds:
+        if url and 'comment' not in url.lower():add('rss',url)
+    for url,label in page.links:
+        if not url:continue
+        for key,pattern in [('pipeline_url',r'(?:our |product |clinical |research |development |r&d )?pipeline'),('source_page',r'(?:press releases?|news(?:room| and events| & events| releases)?|media center)'),('investor',r'investors?(?: relations)?')]:
+            if re.fullmatch(pattern,label.strip(),re.I):add(key,url)
+    return [dict(field=k,url=u,same_host=host(u)==host(base)) for k,u in found[:20]]
+def inspect(site):
+    try:
+        robots=urllib.robotparser.RobotFileParser()
+        try:robots.parse(get(urljoin(site,'/robots.txt'))[0].decode(errors='replace').splitlines())
+        except urllib.error.HTTPError as e:
+            if e.code!=404:raise
+            robots.allow_all=True
+        if not robots.can_fetch(UA,site):raise ValueError('Robots restriction')
+        raw,base=get(site)
+        return {'checked_at':now(),'links':links(raw,base),'status':'checked'}
+    except Exception as e:return {'status':'unavailable','error':str(e)[:140],'checked_at':now(),'links':[]}
+def lookup(name):
+    def api(**kw):
+        time.sleep(1)
+        obj=json.loads(get('https://www.wikidata.org/w/api.php?'+urlencode(dict(format='json',maxlag=5,**kw)))[0])
+        if 'error' in obj:raise ValueError(obj['error']['code'])
+        return obj
+    result={'attempted_at':now(),'suggestions':[]}
+    try:
+        matches=api(action='wbsearchentities',search=name,language='en',limit=3)['search']
+        ids=[x['id'] for x in matches if re.fullmatch('Q[0-9]+',x['id'])]
+        if ids:
+            entities=api(action='wbgetentities',ids='|'.join(ids),props='claims')['entities']
+            for m in matches:
+                for claim in entities.get(m['id'],{}).get('claims',{}).get('P856',[]):
+                    url=claim['mainsnak'].get('datavalue',{}).get('value')
+                    if isinstance(url,str) and host(url):result['suggestions'].append(dict(label=m.get('label'),url=url,evidence='https://www.wikidata.org/wiki/'+m['id']))
+        result['status']='review' if result['suggestions'] else 'no match'
+    except Exception as e:result.update(status='unavailable',error=str(e)[:120])
+    return result
+def prepare(offline):
+    start=now();cfg=read('config/source_discovery.json');raw=read('config/company_sources.json')
+    universe=read('data/company_universe.json')['records']
+    if not raw or not universe:raise ValueError('Missing company inputs')
+    aliases=dict(cfg['aliases']);reviews={}
+    for r in cfg['reviews']:
+        if r['decision'] not in ('approved','rejected') or not r.get('reviewer') or not host(r.get('evidence')):raise ValueError('Review requires reviewer, decision, HTTPS evidence')
+        reviews[r['company']]=r
+    companies={};names={}
+    for x in raw:
+        n=x['company'];k=aliases.get(n,x.get('canonical_company') or n);names[n]=k
+        row=companies.setdefault(k,dict(x,company=k,canonical_company=k))
+        for f in ('source_page','rss','pipeline_url'):
+            if not row.get(f):row[f]=x.get(f)
+        for f in ('keywords','candidate_keywords','news_sources'):row[f]=sorted(set(row.get(f,[])+x.get(f,[])))
+    for x in universe:
+        n=x['company'];names.setdefault(n,aliases.get(n,n))
+    overrides=read('config/unified_sources.json',{}).get('company_source_overrides',{})
+    sites={}
+    for n in set(companies)|set(cfg['homepages'])|set(cfg['sources'])|set(reviews):
+        rev=reviews.get(n,{})
+        if rev.get('decision')=='rejected' and n not in companies:continue
+        row=companies.setdefault(n,dict(company=n,canonical_company=n,keywords=['Alzheimer','amyloid','tau']))
+        for obj in (overrides.get(n,{}),cfg['sources'].get(n,{}),rev.get('sources',{}) if rev.get('decision')=='approved' else {}):
+            for f in ('rss','pipeline_url','source_page','news_sources'):
+                if f in obj:row[f]=obj[f]
+        site=(rev.get('homepage') if rev.get('decision')=='approved' else None) or cfg['homepages'].get(n)
+        if not site:
+            url=row.get('pipeline_url') or row.get('source_page') or row.get('rss')
+            if url:site=urljoin(url,'/')
+        if site:
+            if not host(site):raise ValueError('Check homepage for '+n)
+            sites[n]=site
+        for url in [row.get('rss'),row.get('pipeline_url'),row.get('source_page'),*row.get('news_sources',[])]:
+            if url and not host(url):raise ValueError('Check configured HTTPS source for '+n)
+    old=read('data/source_directory.json',{});cache=old.get('discovery',{});previous=old.get('website_candidates',{})
+    if not offline:
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            urls=sorted(set(sites.values()))
+            for site,res in zip(urls,pool.map(inspect,urls)):
+                if res['status']=='unavailable':res['links']=cache.get(site,{}).get('links',[])
+                cache[site]=res
+    for n,site in sites.items():
+        row=companies[n];more=row.get('news_sources',[])
+        for item in cache.get(site,{}).get('links',[]):
+            f=item['field'];u=item['url']
+            if host(u)!=host(site):continue
+            if f in ('pipeline_url','rss','source_page') and not row.get(f):row[f]=u
+            elif f in ('source_page','investor') and u!=row.get('source_page'):more.append(u)
+        if site in cfg['homepages'].values() or n in reviews:more.append(site)
+        row['news_sources']=list(dict.fromkeys(more))
+    active={names[x['company']] for x in universe if x.get('ongoing_trial_count')}
+    unknown=(set(names.values())|set(companies))-set(sites)-set(reviews)
+    todo=sorted(unknown,key=lambda n:(previous.get(n,{}).get('attempted_at',''),n not in companies,n not in active,n))
+    if not offline:
+        for n in todo[:min(30,max(0,int(cfg['website_lookups_per_run'])))]:
+            res=lookup(n)
+            if res['status']=='unavailable':res['suggestions']=previous.get(n,{}).get('suggestions',[])
+            previous[n]=res
+    save('source_directory.json',dict(started_at=start,last_updated=now(),records=[companies[n] for n in sorted(companies)],names=names,sites=sites,discovery=cache,website_candidates=previous,reviews=reviews,offline=offline))
+    print('Directory:',len(companies),'canonical collector entries,',len(sites),'known roots,',len(unknown),'website gaps')
+def report(offline):
+    src=read('data/source_directory.json');news=read('data/company_news.json');pipe=read('data/company_pipeline_monitor.json')
+    uni=read('data/company_universe.json');names=src['names']
+    def key(n):return names.get(n,n)
+    cfg={x['company']:x for x in src['records']}
+    ns={key(x['company']):x for x in news['source_status']};ps={key(x['company']):x for x in pipe['records']}
+    objs={key(x['company']):x for x in uni['records']}
+    old=read('data/source_coverage.json',{'records':[]});prior={r['company']:r for r in old['records']}
+    fresh=lambda d,k:bool(not offline and (d.get(k) or '')>=src['started_at'])
+    nf=fresh(news,'last_checked');pf=fresh(pipe,'last_updated')
+    if not offline and (not nf or not pf):raise ValueError('Collector snapshot stale. Prior published report retained.')
+    rows=[];queue=[]
+    for n in sorted(set(objs)|set(cfg)):
+        c=cfg.get(n,{});x=objs.get(n,{});a=ns.get(n,{});b=ps.get(n,{})
+        site=src['sites'].get(n);scan=src['discovery'].get(site,{})
+        has=bool(c.get('source_page') or c.get('rss') or c.get('news_sources') or c.get('pipeline_url'))
+        newsstate='unconfigured' if not has else 'unchecked' if not nf or not a else 'retrieved' if a.get('items_retrieved',0)>0 else 'no items' if a.get('status') in ('Success','Empty feed') else 'failed'
+        pipestate='unconfigured' if not c.get('pipeline_url') else 'unchecked' if not pf or not b else 'checked' if b.get('status','').startswith('Page checked') else 'failed'
+        before=prior.get(n,{});issues=[]
+        if newsstate!='retrieved':issues.append('News '+newsstate)
+        if pipestate!='checked':issues.append('Pipeline '+pipestate)
+        if scan.get('status')=='unavailable':issues.append('Homepage unavailable')
+        external=[l for l in scan.get('links',[]) if not l['same_host']]
+        if external:issues.append('Review linked domains')
+        if x.get('parent_company'):issues.append('Check parent coverage')
+        if len([k for k,v in names.items() if v==n])>1:issues.append('Check aliases')
+        r=dict(company=n,collector_entry=n in cfg,classification=x.get('classification'),listing=x.get('listing_status'),ticker=x.get('ticker'),parent=x.get('parent_company'),ongoing_trials=x.get('ongoing_trial_count'),aliases=[k for k,v in names.items() if v==n and k!=n],homepage=site,news_status=newsstate,pipeline_status=pipestate,relevant_news=a.get('relevant_items') if nf else None,issues=issues,review=src['reviews'].get(n,{}).get('decision'),news_failures=(before.get('news_failures',0)+1 if newsstate=='failed' else 0),last_news_success=news.get('last_checked') if newsstate=='retrieved' else before.get('last_news_success'),source_links={k:c.get(k) for k in ('source_page','rss','news_sources','pipeline_url')})
+        rows.append(r)
+        if issues:queue.append(dict(r,external_links=external,website_lookup=src['website_candidates'].get(n),errors=[t.get('error') for t in a.get('attempts',[]) if t.get('error')][:3]))
+    queue.sort(key=lambda r:(not r['collector_entry'],not r['ongoing_trials'],-r['news_failures'],r['company']))
+    metrics=dict(organizations=len(rows),collector_entries=len(cfg),news_retrieved=sum(r['news_status']=='retrieved' for r in rows),pipeline_checked=sum(r['pipeline_status']=='checked' for r in rows),review_rows=len(queue))
+    if len(rows)<len(cfg) or not rows:raise ValueError('Incomplete coverage report')
+    save('source_coverage.json',dict(last_updated=now(),metrics=metrics,records=rows,registry_snapshot=uni.get('last_updated'),offline=offline))
+    save('source_review_queue.json',dict(last_updated=now(),records=queue))
+    print(metrics)
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write('### Company source coverage\n'+'\n'.join(f'- {k.replace("_"," ")}: {v}' for k,v in metrics.items())+'\n')
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('mode',choices=['prepare','report']);parser.add_argument('--offline',action='store_true');args=parser.parse_args()
+    (prepare if args.mode=='prepare' else report)(args.offline)
