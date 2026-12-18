@@ -7,7 +7,6 @@ Akeso,No article/feed retrieval confirmed,,{'robots.txt disallows retrieval': 2}
 Aliada Therapeutics,Manual review required,,{},,False
 Allyx Therapeutics,No article/feed retrieval confirmed,,{},https://www.allyxthera.com/,False
 AltPep Corporation,Empty feed,,{'not well-formed (invalid token)': 3},https://altpep.com/press/,False
-Alzinova,No article/feed retrieval confirmed,2026-12-18T15:07:43.944488+00:00,{'mismatched tag': 1},https://www.alzinova.com/investors/press-releases/,True
 Amyloid Solution,No article/feed retrieval confirmed,,{'Redirect outside configured hosts': 1},https://amyloidsolution.com/,False
 Araclon Biotech,No article/feed retrieval confirmed,,{},https://www.araclon.com/en/home,False
 Artery Therapeutics,No article/feed retrieval confirmed,,{'HTTP Error 404': 2},https://www.arterytx.com/news,False
@@ -29,7 +28,7 @@ Elixiron Immunotherapeutics,No article/feed retrieval confirmed,,{},https://elix
 Epoch Biotech,Empty feed,,{},https://epochbiotech.com/news/,False
 Excelsior,Manual review required,,{},,False
 GSK,No article/feed retrieval confirmed,,{'Article identity/date not established': 18},https://www.gsk.com/en-gb/media/press-releases/,False
-Grifols,No article/feed retrieval confirmed,,"{'Article identity/date not established': 16, 'robots.txt disallows retrieval': 2}",https://www.grifols.com/en/press-releases,False
+Grifols,No article/feed retrieval confirmed,,"{'The read operation timed out': 1, 'Article identity/date not established': 16, 'robots.txt disallows retrieval': 2}",https://www.grifols.com/en/press-releases,False
 Intra-Cellular Therapies,Manual review required,,{},,False
 Inventage Lab,No article/feed retrieval confirmed,,{},https://inventagelab.com/en/press-room,False
 Ionis Pharmaceuticals,No article/feed retrieval confirmed,2026-12-18T05:56:27.808985+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 1}",https://ir.ionis.com/,False
@@ -45,7 +44,7 @@ Luye Pharma,No article/feed retrieval confirmed,,{'HTTP Error 404': 1},https://w
 Lycia Therapeutics,No article/feed retrieval confirmed,2026-12-18T05:56:27.808985+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 3}",https://ir.lyciatx.com/news-events/press-releases,False
 MapLight Therapeutics,No article/feed retrieval confirmed,2026-12-18T05:56:27.808985+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 1}",https://ir.maplightrx.com/news-events/news-releases,False
 NSC Therapeutics,No article/feed retrieval confirmed,,{'duplicate attribute': 3},https://www.nsctherapeutics.com/,False
-NeuroBiogen,No article/feed retrieval confirmed,,"{'HTTP Error 404': 1, 'Article identity/date not established': 13}",https://neurobiogen.com/eng/communication/news.php,False
+NeuroBiogen,No article/feed retrieval confirmed,,"{'robots.txt unavailable': 1, 'Origin paused after robots access failure': 3}",https://neurobiogen.com/eng/communication/news.php,False
 NeuroPro Therapeutics,No article/feed retrieval confirmed,,{},https://neuropro.io/news/,False
 NeuroSense Therapeutics,No article/feed retrieval confirmed,,"{'HTTP Error 403': 1, 'HTTP Error 404': 1}",https://neurosense.investorroom.com/,False
 NeuroTherapia,No article/feed retrieval confirmed,,{},https://www.neurotherapia.com/press-releases,False
@@ -60,10 +59,10 @@ Perha Pharmaceuticals,No article/feed retrieval confirmed,,{'robots.txt disallow
 Pharmacobio,Manual review required,,{},,False
 Protgen,No article/feed retrieval confirmed,,"{'HTTP Error 403': 2, 'Article identity/date not established': 9}",https://www.protgen.com/news_list.html,False
 RAMO,Manual review required,,{},,False
-Roche,No article/feed retrieval confirmed,,{'Article identity/date not established': 3},https://www.roche.com/investors,False
+Roche,No article/feed retrieval confirmed,,{'Article identity/date not established': 18},https://www.roche.com/investors,False
 Rznomics,No article/feed retrieval confirmed,,{'not well-formed (invalid token)': 1},https://www.rznomics.com/,False
 Samsung Pharmaceutical,No article/feed retrieval confirmed,,"{'HTTP Error 404': 1, 'Article identity/date not established': 5}",https://www.sspharm.co.kr/new/sub_customer/news.php,False
-Selonterra,No article/feed retrieval confirmed,,{'mismatched tag': 1},https://selonterra.com/,False
+Selonterra,Empty feed,,{'Outside configured source hosts': 1},https://selonterra.com/,False
 Shanghai Auzone Biological,No article/feed retrieval confirmed,,"{'HTTP Error 404': 1, 'Article identity/date not established': 13}",https://www.auzonebio.com/news,False
 Shanghai Synergy Pharmaceutical,Manual review required,,{},,False
 Sichuan Jishengtang Pharma,Manual review required,,{},,False
