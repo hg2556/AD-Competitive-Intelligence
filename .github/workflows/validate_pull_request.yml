@@ -1,0 +1,26 @@
+name: Validate AD upgrade
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check paths and run offline tests
+        run: |
+          python scripts/master_check.py
+          python -m unittest discover -s tests -v
+          python scripts/build_platform.py
+          python scripts/master_build.py
+          python scripts/master_check.py --built
+          python scripts/check_release.py
