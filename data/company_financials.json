@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-18T15:08:01.194800+00:00",
+  "last_updated": "2026-12-18T16:20:37.997342+00:00",
   "records": [
     {
       "id": "875045",
       "company": "Biogen",
       "ticker": "BIIB",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -293,6 +293,29 @@
           "end": "2023-12-31",
           "accn": "0000875045-24-000009",
           "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000009/biib-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-10-28",
+          "accession": "0000875045-26-000094",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-29",
+          "accession": "0000875045-26-000073",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/biib-20260729.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-01",
+          "accession": "0000875045-26-000068",
+          "items": "2.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000068/biib-20260701.htm"
         }
       ],
       "source_status": "retrieved",
@@ -2720,7 +2743,7 @@
       "id": "59478",
       "company": "Eli Lilly",
       "ticker": "LLY",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -3023,6 +3046,29 @@
           "end": "2023-12-31",
           "accn": "0000059478-24-000065",
           "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-07",
+          "accession": "0000059478-26-000127",
+          "items": "8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-29",
+          "accession": "0000059478-26-000104",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-05",
+          "accession": "0000059478-26-000077",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000077/lly-20260805.htm"
         }
       ],
       "source_status": "retrieved",
@@ -5556,7 +5602,7 @@
       "id": "1114448",
       "company": "Novartis",
       "ticker": "NVS",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001114448.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001114448.json",
@@ -5647,15 +5693,433 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746917000338/a2230622z20-f.htm"
         }
       ],
+      "current_reports": [
+        {
+          "form": "6-K",
+          "date": "2026-12-15",
+          "accession": "0001171843-26-008043",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-30",
+          "accession": "0001171843-26-007768",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-19",
+          "accession": "0001171843-26-007584",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-12",
+          "accession": "0001104659-26-126289",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-27",
+          "accession": "0001114448-26-000014",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-08",
+          "accession": "0001171843-26-005908",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-04",
+          "accession": "0001171843-26-005896",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005896/f6k_090426.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-01",
+          "accession": "0001171843-26-005824",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005824/f6k_090126.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-21",
+          "accession": "0001114448-26-000012",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000012/nvs-20260630.htm"
+        }
+      ],
       "source_status": "retrieved",
-      "review_status": "Filing links only",
+      "review_status": "International annual figures, separate from current 10-Q/10-K",
+      "international": [
+        {
+          "form": "20-F",
+          "filed": "2026-02-04",
+          "end": "2025-12-31",
+          "accn": "0001114448-26-000004",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 11435000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 110949000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 64400000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 46549000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 11200000000,
+              "start": "2025-01-01"
+            },
+            "ProfitLoss": {
+              "value": 13967000000,
+              "start": "2025-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 19144000000,
+              "start": "2025-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2025-01-31",
+          "end": "2024-12-31",
+          "accn": "0001370368-25-000004",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 11459000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 102246000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 58120000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 44126000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 10022000000,
+              "start": "2024-01-01"
+            },
+            "ProfitLoss": {
+              "value": 11939000000,
+              "start": "2024-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 17619000000,
+              "start": "2024-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2024-01-31",
+          "end": "2023-12-31",
+          "accn": "0001370368-24-000004",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 13393000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 99945000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 53195000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 46750000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 11371000000,
+              "start": "2023-01-01"
+            },
+            "ProfitLoss": {
+              "value": 14854000000,
+              "start": "2023-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 14458000000,
+              "start": "2023-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F/A",
+          "filed": "2023-05-15",
+          "end": "2022-12-31",
+          "accn": "0001370368-23-000048",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000048/nvs-20221231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 7517000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 117453000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 58030000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 59423000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 9996000000,
+              "start": "2022-01-01"
+            },
+            "ProfitLoss": {
+              "value": 6955000000,
+              "start": "2022-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 14236000000,
+              "start": "2022-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2023-02-01",
+          "end": "2022-12-31",
+          "accn": "0001370368-23-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000006/nvs-20221231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 7517000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 117453000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 58030000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 59423000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 9996000000,
+              "start": "2022-01-01"
+            },
+            "ProfitLoss": {
+              "value": 6955000000,
+              "start": "2022-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 14236000000,
+              "start": "2022-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2022-02-02",
+          "end": "2021-12-31",
+          "accn": "0001370368-22-000010",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036822000010/nvs-20211231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 12407000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 131795000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 63973000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 67822000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 9540000000,
+              "start": "2021-01-01"
+            },
+            "ProfitLoss": {
+              "value": 24018000000,
+              "start": "2021-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 15071000000,
+              "start": "2021-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2021-01-26",
+          "end": "2020-12-31",
+          "accn": "0001370368-21-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036821000006/a21012620f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 9658000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 132059000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 75393000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 56666000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 8980000000,
+              "start": "2020-01-01"
+            },
+            "ProfitLoss": {
+              "value": 8071000000,
+              "start": "2020-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 13650000000,
+              "start": "2020-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2020-01-29",
+          "end": "2019-12-31",
+          "accn": "0001370368-20-000003",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036820000003/a20012920f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 11112000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 118370000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 62819000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 55551000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 9402000000,
+              "start": "2019-01-01"
+            },
+            "ProfitLoss": {
+              "value": 11737000000,
+              "start": "2019-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 13625000000,
+              "start": "2019-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2019-01-30",
+          "end": "2018-12-31",
+          "accn": "0001370368-19-000002",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036819000002/a19013020f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 13271000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 145563000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 66871000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 78692000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 9074000000,
+              "start": "2018-01-01"
+            },
+            "ProfitLoss": {
+              "value": 12614000000,
+              "start": "2018-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 14272000000,
+              "start": "2018-01-01"
+            }
+          }
+        }
+      ],
       "prior_snapshot": {}
     },
     {
       "id": "1653087",
       "company": "Alector",
       "ticker": "ALEC",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -6066,6 +6530,50 @@
           "end": "2023-12-31",
           "accn": "0000950170-24-021183",
           "url": "https://www.sec.gov/Archives/edgar/data/1653087/000095017024021183/alec-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001193125-26-449813",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449813/alec-20261105.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-16",
+          "accession": "0001193125-26-424204",
+          "items": "1.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526424204/d417912d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-14",
+          "accession": "0001193125-26-421080",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526421080/alec-20261013.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-05",
+          "accession": "0001193125-26-413090",
+          "items": "1.01,2.02,7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526413090/alec-20260930.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-06",
+          "accession": "0001193125-26-338008",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526338008/alec-20260806.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-08",
+          "accession": "0001193125-26-298526",
+          "items": "1.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526298526/alec-20260706.htm"
         }
       ],
       "source_status": "retrieved",
@@ -9982,7 +10490,7 @@
       "id": "1576885",
       "company": "Acumen Pharmaceuticals",
       "ticker": "ABOS",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -10347,6 +10855,50 @@
           "end": "2023-12-31",
           "accn": "0001576885-24-000047",
           "url": "https://www.sec.gov/Archives/edgar/data/1576885/000157688524000047/abos-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-25",
+          "accession": "0001628280-26-075994",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026075994/abos-20261123.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001628280-26-070987",
+          "items": "1.02,2.05,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026070987/abos-20261101.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-30",
+          "accession": "0001628280-26-068425",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026068425/abos-20261030.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-26",
+          "accession": "0001628280-26-067129",
+          "items": "2.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026067129/abos-20261026.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-16",
+          "accession": "0001628280-26-062137",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026062137/abos-20260916.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-12",
+          "accession": "0001628280-26-055940",
+          "items": "2.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026055940/abos-20260812.htm"
         }
       ],
       "source_status": "retrieved",
@@ -13688,7 +14240,7 @@
       "id": "1559053",
       "company": "Prothena",
       "ticker": "PRTA",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -14040,6 +14592,36 @@
           "end": "2023-12-31",
           "accn": "0001559053-24-000008",
           "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905324000008/prta-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001559053-26-000030",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/prta-20261105.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-29",
+          "accession": "0001559053-26-000026",
+          "items": "1.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-02",
+          "accession": "0001559053-26-000024",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000024/prta-20261002.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-06",
+          "accession": "0001559053-26-000021",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000021/prta-20260806.htm"
         }
       ],
       "source_status": "retrieved",
@@ -17420,7 +18002,7 @@
       "id": "874015",
       "company": "Ionis Pharmaceuticals",
       "ticker": "IONS",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -17769,6 +18351,85 @@
           "end": "2023-12-31",
           "accn": "0000874015-24-000116",
           "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401524000116/form10k.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-10",
+          "accession": "0001140361-26-047707",
+          "items": "5.03,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/ef20087508_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-09",
+          "accession": "0001140361-26-042598",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126042598/ef20085128_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-23",
+          "accession": "0001140361-26-040631",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126040631/ef20084325_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-21",
+          "accession": "0001140361-26-040388",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126040388/ef20084189_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-23",
+          "accession": "0001140361-26-037371",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126037371/ef20082626_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-04",
+          "accession": "0001140361-26-035802",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126035802/ef20081690_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-04",
+          "accession": "0001140361-26-035657",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126035657/ef20081649_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-29",
+          "accession": "0001140361-26-029960",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126029960/ef20078953_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-10",
+          "accession": "0001140361-26-028154",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126028154/ef20077783_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-09",
+          "accession": "0001140361-26-028092",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126028092/ef20077664_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-24",
+          "accession": "0001140361-26-026232",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126026232/ef20076807_8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -20970,7 +21631,7 @@
       "id": "1455365",
       "company": "Cognition Therapeutics",
       "ticker": "CGTX",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -21320,6 +21981,43 @@
           "end": "2023-12-31",
           "accn": "0001558370-24-003949",
           "url": "https://www.sec.gov/Archives/edgar/data/1455365/000155837024003949/cgtx-20231231x10k.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-10",
+          "accession": "0001104659-26-136050",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1455365/000110465926136050/tm2631520d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001104659-26-122952",
+          "items": "2.02,3.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1455365/000110465926122952/tm2629072d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-22",
+          "accession": "0001104659-26-117948",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1455365/000110465926117948/tm2628101d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-06",
+          "accession": "0001104659-26-092037",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1455365/000110465926092037/tm2622462d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-24",
+          "accession": "0001104659-26-077060",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1455365/000110465926077060/tm2618699d1_8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -24349,7 +25047,7 @@
       "id": "1314052",
       "company": "Anavex Life Sciences",
       "ticker": "AVXL",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-06-30",
@@ -24624,6 +25322,106 @@
           "end": "2024-03-31",
           "accn": "0001731122-24-000760",
           "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112224000760/e5644_10q.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-03",
+          "accession": "0001731122-26-001395",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001395/e8038_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-02",
+          "accession": "0001731122-26-001392",
+          "items": "5.02,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001392/e8035_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-20",
+          "accession": "0001731122-26-001351",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001351/e8011_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-15",
+          "accession": "0001731122-26-001348",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001348/e8009_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-28",
+          "accession": "0001731122-26-001294",
+          "items": "5.01,5.07",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001294/e7977_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-09",
+          "accession": "0001731122-26-001211",
+          "items": "8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001211/e7928_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-02",
+          "accession": "0001731122-26-001179",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001179/e7909_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-25",
+          "accession": "0001731122-26-001143",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001143/e7897_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-17",
+          "accession": "0001731122-26-001078",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001078/e7862_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-11",
+          "accession": "0001731122-26-001042",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001042/e7842_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-03",
+          "accession": "0001731122-26-001000",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001000/e7823_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-30",
+          "accession": "0001731122-26-000988",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226000988/e7813_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-20",
+          "accession": "0001731122-26-000957",
+          "items": "8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226000957/e7790_8-k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-26",
+          "accession": "0001731122-26-000889",
+          "items": "8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226000889/e7745_8-k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -27381,7 +28179,7 @@
       "id": "1121404",
       "company": "Sanofi",
       "ticker": "SNY",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121404.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001121404.json",
@@ -27472,15 +28270,446 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312516493072/d246196d20f.htm"
         }
       ],
+      "current_reports": [
+        {
+          "form": "6-K",
+          "date": "2026-12-10",
+          "accession": "0001193125-26-492860",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526492860/d203112d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-12-09",
+          "accession": "0001193125-26-491732",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/d98484d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-27",
+          "accession": "0001193125-26-479101",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526479101/d168002d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-24",
+          "accession": "0001193125-26-473314",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526473314/d130092d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-30",
+          "accession": "0001121404-26-000009",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/a6kcoverpagepressreleaseq3.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-26",
+          "accession": "0001193125-26-431012",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526431012/d104191d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-01",
+          "accession": "0001193125-26-410232",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526410232/d143371d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-17",
+          "accession": "0001193125-26-393653",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526393653/d517247d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-06",
+          "accession": "0001193125-26-336497",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526336497/d143789d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-30",
+          "accession": "0001628280-26-050803",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026050803/sny-20260630.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-30",
+          "accession": "0001121404-26-000008",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000008/a6kcoverpagepressreleaseq2.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-27",
+          "accession": "0001193125-26-316771",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526316771/d150377d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-17",
+          "accession": "0001193125-26-306689",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526306689/d106024d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-07",
+          "accession": "0001193125-26-296990",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526296990/d102781d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-06-24",
+          "accession": "0001193125-26-280319",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526280319/d118903d6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-06-22",
+          "accession": "0001193125-26-276766",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526276766/d104835d6k.htm"
+        }
+      ],
       "source_status": "retrieved",
-      "review_status": "Filing links only",
+      "review_status": "International annual figures, separate from current 10-Q/10-K",
+      "international": [
+        {
+          "form": "20-F",
+          "filed": "2026-02-17",
+          "end": "2025-12-31",
+          "accn": "0001628280-26-008403",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/sny-20251231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 7657000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 126805000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 71710000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 7842000000,
+              "start": "2025-01-01"
+            },
+            "ProfitLoss": {
+              "value": 7851000000,
+              "start": "2025-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 10750000000,
+              "start": "2025-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2025-02-13",
+          "end": "2024-12-31",
+          "accn": "0001121404-25-000010",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140425000010/sny-20241231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 7441000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 132798000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 77857000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 7394000000,
+              "start": "2024-01-01"
+            },
+            "ProfitLoss": {
+              "value": 5618000000,
+              "start": "2024-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 9081000000,
+              "start": "2024-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2024-02-23",
+          "end": "2023-12-31",
+          "accn": "0001121404-24-000009",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140424000009/sny-20231231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 8710000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 126464000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 74353000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 6728000000,
+              "start": "2023-01-01"
+            },
+            "ProfitLoss": {
+              "value": 5436000000,
+              "start": "2023-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 10258000000,
+              "start": "2023-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2023-02-24",
+          "end": "2022-12-31",
+          "accn": "0001121404-23-000008",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140423000008/sny-20221231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 12736000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 126722000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 75152000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 6706000000,
+              "start": "2022-01-01"
+            },
+            "ProfitLoss": {
+              "value": 8484000000,
+              "start": "2022-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 10526000000,
+              "start": "2022-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2022-02-23",
+          "end": "2021-12-31",
+          "accn": "0001121404-22-000007",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140422000007/sny-20211231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 10098000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 120242000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 69031000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 5692000000,
+              "start": "2021-01-01"
+            },
+            "ProfitLoss": {
+              "value": 6279000000,
+              "start": "2021-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 10522000000,
+              "start": "2021-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2021-03-04",
+          "end": "2020-12-31",
+          "accn": "0001121404-21-000004",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140421000004/sny-20201231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 13915000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 114529000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 63147000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 5529000000,
+              "start": "2020-01-01"
+            },
+            "ProfitLoss": {
+              "value": 12350000000,
+              "start": "2020-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 7449000000,
+              "start": "2020-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2020-03-05",
+          "end": "2019-12-31",
+          "accn": "0001121404-20-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140420000006/sanofi20-f2019.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 9427000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 112736000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 59108000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 6018000000,
+              "start": "2019-01-01"
+            },
+            "ProfitLoss": {
+              "value": 2837000000,
+              "start": "2019-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 7744000000,
+              "start": "2019-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2019-03-08",
+          "end": "2018-12-31",
+          "accn": "0001193125-19-068926",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312519068926/d614161d20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 6925000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 111408000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 59035000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 5894000000,
+              "start": "2018-01-01"
+            },
+            "ProfitLoss": {
+              "value": 4410000000,
+              "start": "2018-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 5547000000,
+              "start": "2018-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F/A",
+          "filed": "2018-03-16",
+          "end": "2017-12-31",
+          "accn": "0001193125-18-084834",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518084834/d466787d20fa.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 10315000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 99826000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 58258000000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 5472000000,
+              "start": "2017-01-01"
+            },
+            "ProfitLoss": {
+              "value": 8555000000,
+              "start": "2017-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 7379000000,
+              "start": "2017-01-01"
+            }
+          }
+        }
+      ],
       "prior_snapshot": {}
     },
     {
       "id": "1651625",
       "company": "AC Immune",
       "ticker": "ACIU",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001651625.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001651625.json",
@@ -27564,15 +28793,505 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010317002540/dp74065_20f.htm"
         }
       ],
+      "current_reports": [
+        {
+          "form": "6-K",
+          "date": "2026-12-10",
+          "accession": "0000950103-26-019074",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-04",
+          "accession": "0001651625-26-000027",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000027/aciu-20261103x6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-02",
+          "accession": "0001651625-26-000023",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000023/aciu-20261002x6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-23",
+          "accession": "0001651625-26-000020",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000020/aciu-20260923x6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-03",
+          "accession": "0000950103-26-013536",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326013536/dp252870_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-20",
+          "accession": "0001651625-26-000018",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000018/aciu-20260820x6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-11",
+          "accession": "0001651625-26-000016",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000165162526000016/aciu-20260811x6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-05",
+          "accession": "0001104659-26-090704",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d1.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-06-30",
+          "accession": "0000950103-26-009745",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326009745/dp249254_6k.htm"
+        }
+      ],
       "source_status": "retrieved",
-      "review_status": "Filing links only",
+      "review_status": "International annual figures, separate from current 10-Q/10-K",
+      "international": [
+        {
+          "form": "20-F",
+          "filed": "2026-03-13",
+          "end": "2025-12-31",
+          "accn": "0001104659-26-027342",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/aciu-20251231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 26795000,
+              "start": null
+            },
+            "Assets": {
+              "value": 154251000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 109367000,
+              "start": null
+            },
+            "Equity": {
+              "value": 44884000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 3573000,
+              "start": "2025-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 3573000,
+              "start": "2025-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 56436000,
+              "start": "2025-01-01"
+            },
+            "ProfitLoss": {
+              "value": -70447000,
+              "start": "2025-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -69262000,
+              "start": "2025-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2025-03-13",
+          "end": "2024-12-31",
+          "accn": "0001558370-25-002855",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000155837025002855/aciu-20241231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 36275000,
+              "start": null
+            },
+            "Assets": {
+              "value": 230913000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 118643000,
+              "start": null
+            },
+            "Equity": {
+              "value": 112270000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 27309000,
+              "start": "2024-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 27309000,
+              "start": "2024-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 62570000,
+              "start": "2024-01-01"
+            },
+            "ProfitLoss": {
+              "value": -50916000,
+              "start": "2024-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 65842000,
+              "start": "2024-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2024-03-14",
+          "end": "2023-12-31",
+          "accn": "0001558370-24-003164",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000155837024003164/aciu-20231231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 78494000,
+              "start": null
+            },
+            "Assets": {
+              "value": 182814000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 22171000,
+              "start": null
+            },
+            "Equity": {
+              "value": 160643000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 14801000,
+              "start": "2023-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 14801000,
+              "start": "2023-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 54606000,
+              "start": "2023-01-01"
+            },
+            "ProfitLoss": {
+              "value": -54233000,
+              "start": "2023-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -60408000,
+              "start": "2023-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2023-03-16",
+          "end": "2022-12-31",
+          "accn": "0001558370-23-003963",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000155837023003963/aciu-20221231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 31586000,
+              "start": null
+            },
+            "Assets": {
+              "value": 185938000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 16947000,
+              "start": null
+            },
+            "Equity": {
+              "value": 168991000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 3935000,
+              "start": "2022-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 3935000,
+              "start": "2022-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 60336000,
+              "start": "2022-01-01"
+            },
+            "ProfitLoss": {
+              "value": -70753000,
+              "start": "2022-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -73568000,
+              "start": "2022-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2022-03-22",
+          "end": "2021-12-31",
+          "accn": "0001140361-22-010439",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000114036122010439/brhc10035387_20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 82216000,
+              "start": null
+            },
+            "Assets": {
+              "value": 261443000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 29464000,
+              "start": null
+            },
+            "Equity": {
+              "value": 231979000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 0,
+              "start": "2021-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 0,
+              "start": "2021-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 62282000,
+              "start": "2021-01-01"
+            },
+            "ProfitLoss": {
+              "value": -72996000,
+              "start": "2021-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -65689000,
+              "start": "2021-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2021-03-23",
+          "end": "2020-12-31",
+          "accn": "0000950103-21-004378",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010321004378/dp148007_20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 160893000,
+              "start": null
+            },
+            "Assets": {
+              "value": 238740000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 23262000,
+              "start": null
+            },
+            "Equity": {
+              "value": 215478000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 15431000,
+              "start": "2020-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 15431000,
+              "start": "2020-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 59487000,
+              "start": "2020-01-01"
+            },
+            "ProfitLoss": {
+              "value": -61921000,
+              "start": "2020-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -59517000,
+              "start": "2020-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2020-03-30",
+          "end": "2019-12-31",
+          "accn": "0000950103-20-006219",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010320006219/dp124295_20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 193587000,
+              "start": null
+            },
+            "Assets": {
+              "value": 299250000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 26808000,
+              "start": null
+            },
+            "Equity": {
+              "value": 272442000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 111026000,
+              "start": "2019-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 111026000,
+              "start": "2019-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 50432000,
+              "start": "2019-01-01"
+            },
+            "ProfitLoss": {
+              "value": 45442000,
+              "start": "2019-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 55220000,
+              "start": "2019-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2019-03-21",
+          "end": "2018-12-31",
+          "accn": "0000950103-19-003578",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010319003578/dp103711_20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 156462000,
+              "start": null
+            },
+            "Assets": {
+              "value": 196556000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 18933000,
+              "start": null
+            },
+            "Equity": {
+              "value": 177623000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 7194000,
+              "start": "2018-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 7194000,
+              "start": "2018-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 44277000,
+              "start": "2018-01-01"
+            },
+            "ProfitLoss": {
+              "value": -50951000,
+              "start": "2018-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -44078000,
+              "start": "2018-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2018-03-20",
+          "end": "2017-12-31",
+          "accn": "0000950103-18-003508",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010318003508/dp88149_20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "CHF",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 124377000,
+              "start": null
+            },
+            "Assets": {
+              "value": 132013000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 15174000,
+              "start": null
+            },
+            "Equity": {
+              "value": 116839000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 20255000,
+              "start": "2017-01-01"
+            },
+            "RevenueFromContractsWithCustomers": {
+              "value": 20255000,
+              "start": "2017-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 32663000,
+              "start": "2017-01-01"
+            },
+            "ProfitLoss": {
+              "value": -26411000,
+              "start": "2017-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -22094000,
+              "start": "2017-01-01"
+            }
+          }
+        }
+      ],
       "prior_snapshot": {}
     },
     {
       "id": "1551152",
       "company": "AbbVie",
       "ticker": "ABBV",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -27891,6 +29610,78 @@
           "end": "2023-12-31",
           "accn": "0001551152-24-000011",
           "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115224000011/abbv-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-02",
+          "accession": "0001104659-26-121322",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926121322/tm2628215d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-30",
+          "accession": "0001551152-26-000033",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20261030.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-15",
+          "accession": "0001104659-26-116227",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926116227/tm2627361d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-05",
+          "accession": "0001551152-26-000030",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000030/abbv-20261005.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-03",
+          "accession": "0001104659-26-104940",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926104940/tm2624674d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-18",
+          "accession": "0001104659-26-098367",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926098367/tm2623337d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-05",
+          "accession": "0001104659-26-091269",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926091269/tm2621452d4_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-31",
+          "accession": "0001551152-26-000023",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000023/abbv-20260731.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-06",
+          "accession": "0001551152-26-000021",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000021/abbv-20260706.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-22",
+          "accession": "0001104659-26-076067",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926076067/tm2618365d1_8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -30784,7 +32575,7 @@
       "id": "1070494",
       "company": "Acadia Pharmaceuticals",
       "ticker": "ACAD",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -31134,6 +32925,43 @@
           "end": "2023-12-31",
           "accn": "0000950170-24-021473",
           "url": "https://www.sec.gov/Archives/edgar/data/1070494/000095017024021473/acad-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-04",
+          "accession": "0001193125-26-447276",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447276/acad-20261104.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-23",
+          "accession": "0001193125-26-430596",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526430596/acad-20261023.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-24",
+          "accession": "0001193125-26-401157",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526401157/d168737d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-11",
+          "accession": "0001193125-26-389400",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526389400/d143428d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-04",
+          "accession": "0001193125-26-332858",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1070494/000119312526332858/acad-20260804.htm"
         }
       ],
       "source_status": "retrieved",
@@ -34338,7 +36166,7 @@
       "id": "1178670",
       "company": "Alnylam Pharmaceuticals",
       "ticker": "ALNY",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -34688,6 +36516,36 @@
           "end": "2023-12-31",
           "accn": "0001178670-24-000008",
           "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867024000008/alny-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-03",
+          "accession": "0001178670-26-000095",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000095/alny-20261203.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001178670-26-000080",
+          "items": "5.02,8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000080/alny-20261102.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-29",
+          "accession": "0001178670-26-000074",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000074/alny-20261029.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-30",
+          "accession": "0001178670-26-000060",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000060/alny-20260730.htm"
         }
       ],
       "source_status": "retrieved",
@@ -37497,7 +39355,7 @@
       "id": "1655923",
       "company": "Alpha Cognition",
       "ticker": "ACOG",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -37849,6 +39707,22 @@
           "end": "2024-06-30",
           "accn": "0001213900-24-067658",
           "url": "https://www.sec.gov/Archives/edgar/data/1655923/000121390024067658/ea0210457-10q_alpha.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-12",
+          "accession": "0001213900-26-118958",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1655923/000121390026118958/ea0311984-8k_alpha.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-23",
+          "accession": "0001213900-26-070903",
+          "items": "5.02,5.07,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1655923/000121390026070903/ea0295376-8k_alpha.htm"
         }
       ],
       "source_status": "retrieved",
@@ -41231,7 +43105,7 @@
       "id": "1477845",
       "company": "Annovis Bio",
       "ticker": "ANVS",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -41551,6 +43425,71 @@
           "end": "2023-12-31",
           "accn": "0001558370-24-004393",
           "url": "https://www.sec.gov/Archives/edgar/data/1477845/000155837024004393/anvs-20231231x10k.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-30",
+          "accession": "0001104659-26-132551",
+          "items": "3.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926132551/tm2630781d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-13",
+          "accession": "0001104659-26-127094",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127094/tm2629728d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001104659-26-123467",
+          "items": "1.01,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926123467/tm2628844d3_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-04",
+          "accession": "0001104659-26-122665",
+          "items": "2.02,7.01,8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926122665/tm2628733d2_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-04",
+          "accession": "0001104659-26-122656",
+          "items": "5.03,5.07,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926122656/tm2628733d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-30",
+          "accession": "0001104659-26-120732",
+          "items": "3.01,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926120732/tm2628596d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-20",
+          "accession": "0001104659-26-116995",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926116995/tm2627875d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-14",
+          "accession": "0001104659-26-097091",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926097091/tm2623272d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-10",
+          "accession": "0001104659-26-082341",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926082341/tm2620172d1_8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -44495,7 +46434,7 @@
       "id": "879407",
       "company": "Arrowhead Pharmaceuticals",
       "ticker": "ARWR",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -44836,6 +46775,43 @@
           "end": "2024-03-31",
           "accn": "0001628280-24-022215",
           "url": "https://www.sec.gov/Archives/edgar/data/879407/000162828024022215/arwr-20240331.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-14",
+          "accession": "0000879407-26-000086",
+          "items": "1.01,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-20261214.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-12-11",
+          "accession": "0000879407-26-000082",
+          "items": "5.08,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000082/arwr-20261211.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-12",
+          "accession": "0000879407-26-000077",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000077/arwr-20261112.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-04",
+          "accession": "0000879407-26-000063",
+          "items": "1.01,2.03",
+          "source": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000063/arwr-20261104.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-04",
+          "accession": "0000879407-26-000058",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000058/arwr-20260804.htm"
         }
       ],
       "source_status": "retrieved",
@@ -47760,7 +49736,7 @@
       "id": "1579428",
       "company": "Axsome Therapeutics",
       "ticker": "AXSM",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -48157,6 +50133,36 @@
           "end": "2023-12-31",
           "accn": "0000950170-24-019118",
           "url": "https://www.sec.gov/Archives/edgar/data/1579428/000095017024019118/axsm-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-15",
+          "accession": "0001193125-26-497577",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/axsm-20261210.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-02",
+          "accession": "0001193125-26-442628",
+          "items": "2.02,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526442628/axsm-20261102.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-10",
+          "accession": "0001193125-26-341206",
+          "items": "2.02,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526341206/axsm-20260810.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-15",
+          "accession": "0001193125-26-304039",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526304039/axsm-20260715.htm"
         }
       ],
       "source_status": "retrieved",
@@ -51922,7 +53928,7 @@
       "id": "1580149",
       "company": "BioVie",
       "ticker": "BIVI",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -52245,6 +54251,43 @@
           "end": "2023-12-31",
           "accn": "0001520138-24-000069",
           "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013824000069/bivi-20231231_10q.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-08",
+          "accession": "0001520138-26-000564",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/bivi-20261208_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-10",
+          "accession": "0001520138-26-000471",
+          "items": "5.07",
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000471/bivi-20261110_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-06",
+          "accession": "0001520138-26-000460",
+          "items": "1.01,3.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000460/bivi-20261105_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-14",
+          "accession": "0001520138-26-000391",
+          "items": "1.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000391/bivi-20260911_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-06",
+          "accession": "0001520138-26-000312",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000312/bivi-20260806_8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -55183,7 +57226,7 @@
       "id": "14272",
       "company": "Bristol Myers Squibb",
       "ticker": "BMY",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -55562,6 +57605,36 @@
           "end": "2023-12-31",
           "accn": "0000014272-24-000044",
           "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000044/bmy-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-04",
+          "accession": "0001140361-26-047053",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-23",
+          "accession": "0001140361-26-045300",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/14272/000114036126045300/ef20086209_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-29",
+          "accession": "0000014272-26-000022",
+          "items": "2.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/bmy-20261029.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-30",
+          "accession": "0000014272-26-000018",
+          "items": "2.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/bmy-20260730.htm"
         }
       ],
       "source_status": "retrieved",
@@ -58821,7 +60894,7 @@
       "id": "1714899",
       "company": "Denali Therapeutics",
       "ticker": "DNLI",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -59201,6 +61274,36 @@
           "end": "2023-12-31",
           "accn": "0001714899-24-000086",
           "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489924000086/dnli-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-07",
+          "accession": "0001714899-26-000123",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-03",
+          "accession": "0001714899-26-000107",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000107/dnli-20261103.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-06",
+          "accession": "0001714899-26-000096",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000096/dnli-20260806.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-28",
+          "accession": "0001714899-26-000086",
+          "items": "2.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000086/dnli-20260727.htm"
         }
       ],
       "source_status": "retrieved",
@@ -62772,7 +64875,7 @@
       "id": "1650664",
       "company": "Editas Medicine",
       "ticker": "EDIT",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -63183,6 +65286,29 @@
           "end": "2023-12-31",
           "accn": "0001650664-24-000008",
           "url": "https://www.sec.gov/Archives/edgar/data/1650664/000165066424000008/edit-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-09",
+          "accession": "0001650664-26-000100",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000100/edit-20261109.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-08",
+          "accession": "0001650664-26-000093",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000093/edit-20261008.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-05",
+          "accession": "0001650664-26-000082",
+          "items": "2.02,5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000082/edit-20260803.htm"
         }
       ],
       "source_status": "retrieved",
@@ -67023,7 +69149,7 @@
       "id": "1438569",
       "company": "Grifols",
       "ticker": "GRFS",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001438569.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001438569.json",
@@ -67114,15 +69240,412 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465916109722/a16-7190_120f.htm"
         }
       ],
+      "current_reports": [
+        {
+          "form": "6-K",
+          "date": "2026-12-01",
+          "accession": "0001104659-26-133292",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926133292/tm2631027d1_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-27",
+          "accession": "0001104659-26-132321",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926132321/tm2630738d1_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-02",
+          "accession": "0001104659-26-121157",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926121157/tm2628724d2_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-02",
+          "accession": "0001104659-26-121154",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926121154/tm2628724d1_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-30",
+          "accession": "0001104659-26-088529",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926088529/tm2621687d1_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-29",
+          "accession": "0001104659-26-087634",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926087634/tm2621481d1_6k.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-06-22",
+          "accession": "0001104659-26-076294",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926076294/tm2618474d1_6k.htm"
+        }
+      ],
       "source_status": "retrieved",
-      "review_status": "Filing links only",
+      "review_status": "International annual figures, separate from current 10-Q/10-K",
+      "international": [
+        {
+          "form": "20-F",
+          "filed": "2025-04-11",
+          "end": "2024-12-31",
+          "accn": "0001104659-25-034245",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465925034245/grfs-20241231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 979780000,
+              "start": null
+            },
+            "Assets": {
+              "value": 21405241000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 12798216000,
+              "start": null
+            },
+            "Equity": {
+              "value": 8607025000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 7212382000,
+              "start": "2024-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 384036000,
+              "start": "2024-01-01"
+            },
+            "ProfitLoss": {
+              "value": 212806000,
+              "start": "2024-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 902168000,
+              "start": "2024-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2024-04-19",
+          "end": "2023-12-31",
+          "accn": "0001104659-24-049471",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465924049471/grfs-20231231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 529577000,
+              "start": null
+            },
+            "Assets": {
+              "value": 21441054000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 13468569000,
+              "start": null
+            },
+            "Equity": {
+              "value": 7972485000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 6591977000,
+              "start": "2023-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 395282000,
+              "start": "2023-01-01"
+            },
+            "ProfitLoss": {
+              "value": 180669000,
+              "start": "2023-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 208283000,
+              "start": "2023-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2023-04-18",
+          "end": "2022-12-31",
+          "accn": "0001104659-23-046470",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465923046470/grfs-20221231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 547979000,
+              "start": null
+            },
+            "Assets": {
+              "value": 21533977000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 13076433000,
+              "start": null
+            },
+            "Equity": {
+              "value": 8457544000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 6063967000,
+              "start": "2022-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 361140000,
+              "start": "2022-01-01"
+            },
+            "ProfitLoss": {
+              "value": 271146000,
+              "start": "2022-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -10867000,
+              "start": "2022-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2022-04-29",
+          "end": "2021-12-31",
+          "accn": "0001104659-22-053197",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465922053197/grfs-20211231x20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 655493000,
+              "start": null
+            },
+            "Assets": {
+              "value": 19233835000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 11916737000,
+              "start": null
+            },
+            "Equity": {
+              "value": 7317098000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 4933118000,
+              "start": "2021-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 354881000,
+              "start": "2021-01-01"
+            },
+            "ProfitLoss": {
+              "value": 265327000,
+              "start": "2021-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 596975000,
+              "start": "2021-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2021-04-09",
+          "end": "2020-12-31",
+          "accn": "0001104659-21-048385",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465921048385/tm211749d1_20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 579647000,
+              "start": null
+            },
+            "Assets": {
+              "value": 15274776000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 8554721000,
+              "start": null
+            },
+            "Equity": {
+              "value": 6720055000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 5340038000,
+              "start": "2020-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 294216000,
+              "start": "2020-01-01"
+            },
+            "ProfitLoss": {
+              "value": 708990000,
+              "start": "2020-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 1110336000,
+              "start": "2020-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2020-04-06",
+          "end": "2019-12-31",
+          "accn": "0001104659-20-043470",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465920043470/tm1919375d1-20f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 741982000,
+              "start": null
+            },
+            "Assets": {
+              "value": 15542611000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 8696843000,
+              "start": null
+            },
+            "Equity": {
+              "value": 6845768000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 5098691000,
+              "start": "2019-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 276018000,
+              "start": "2019-01-01"
+            },
+            "ProfitLoss": {
+              "value": 648644000,
+              "start": "2019-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 568933000,
+              "start": "2019-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2019-04-05",
+          "end": "2018-12-31",
+          "accn": "0001104659-19-020063",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465919020063/a19-3375_120f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 1033792000,
+              "start": null
+            },
+            "Assets": {
+              "value": 12477046000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 7780442000,
+              "start": null
+            },
+            "Equity": {
+              "value": 4696604000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 4486724000,
+              "start": "2018-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 240661000,
+              "start": "2018-01-01"
+            },
+            "ProfitLoss": {
+              "value": 594406000,
+              "start": "2018-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 737428000,
+              "start": "2018-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2018-04-06",
+          "end": "2017-12-31",
+          "accn": "0001104659-18-022787",
+          "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465918022787/a18-3837_120f.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "EUR",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 886521000,
+              "start": null
+            },
+            "Assets": {
+              "value": 10920264000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 7286299000,
+              "start": null
+            },
+            "Equity": {
+              "value": 3633965000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 4318073000,
+              "start": "2017-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 288320000,
+              "start": "2017-01-01"
+            },
+            "ProfitLoss": {
+              "value": 661314000,
+              "start": "2017-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 841746000,
+              "start": "2017-01-01"
+            }
+          }
+        }
+      ],
       "prior_snapshot": {}
     },
     {
       "id": "1326205",
       "company": "IGC Pharma",
       "ticker": "IGC",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -67487,6 +70010,43 @@
           "end": "2023-09-30",
           "accn": "0001185185-23-001163",
           "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518523001163/igcpharma20230930_10q.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-15",
+          "accession": "0001185185-26-006052",
+          "items": "3.03,5.03,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006052/igc8k121526.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-12-04",
+          "accession": "0001185185-26-005796",
+          "items": "1.01,2.03,3.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005796/igc8k120326.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-12-03",
+          "accession": "0001185185-26-005766",
+          "items": "5.02,5.07,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005766/igc8k120326.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-14",
+          "accession": "0001185185-26-002922",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526002922/igc8k071326.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-06",
+          "accession": "0001185185-26-002808",
+          "items": "1.01,3.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526002808/igc8k070626.htm"
         }
       ],
       "source_status": "retrieved",
@@ -70856,7 +73416,7 @@
       "id": "1711754",
       "company": "INmune Bio",
       "ticker": "INMB",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -71145,6 +73705,57 @@
           "end": "2023-12-31",
           "accn": "0001213900-24-033418",
           "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390024033418/ea0203836-10ka1_inmune.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-15",
+          "accession": "0001213900-26-129692",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026129692/ea0315591-8k_inmune.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-29",
+          "accession": "0001213900-26-113535",
+          "items": "1.01,3.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026113535/ea0309967-8k_inmune.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-21",
+          "accession": "0001213900-26-111207",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026111207/ea0309223-8k_inmune.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-14",
+          "accession": "0001213900-26-099700",
+          "items": "5.02,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026099700/ea0305404-8k_inmune.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-31",
+          "accession": "0001213900-26-083961",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026083961/ea0300069-8k_inmune.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-01",
+          "accession": "0001213900-26-073983",
+          "items": "1.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026073983/ea0296624-8k_inmune.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-23",
+          "accession": "0001213900-26-071082",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026071082/ea0295635-8k_inmune.htm"
         }
       ],
       "source_status": "retrieved",
@@ -74001,7 +76612,7 @@
       "id": "200406",
       "company": "Johnson & Johnson",
       "ticker": "JNJ",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-27",
@@ -74364,6 +76975,64 @@
           "end": "2023-12-31",
           "accn": "0000200406-24-000013",
           "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/jnj-20231231.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-14",
+          "accession": "0000200406-26-000221",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-12-08",
+          "accession": "0000200406-26-000207",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-12-01",
+          "accession": "0000200406-26-000201",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-13",
+          "accession": "0000200406-26-000189",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/jnj-20261013.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-04",
+          "accession": "0000200406-26-000167",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000167/jnj-20260804.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-29",
+          "accession": "0000200406-26-000163",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000163/jnj-20260729.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-28",
+          "accession": "0000200406-26-000155",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000155/jnj-20260727.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-15",
+          "accession": "0000200406-26-000146",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000146/jnj-20260715.htm"
         }
       ],
       "source_status": "retrieved",
@@ -77425,7 +80094,7 @@
       "id": "1755237",
       "company": "Korsana Biosciences",
       "ticker": "KRSA",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -77775,6 +80444,50 @@
           "end": "2024-06-30",
           "accn": "0000950170-24-092257",
           "url": "https://www.sec.gov/Archives/edgar/data/1755237/000095017024092257/cycn-20240630.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-04",
+          "accession": "0001193125-26-488341",
+          "items": "1.01,3.03,5.03,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526488341/krsa-20261203.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-19",
+          "accession": "0001193125-26-468661",
+          "items": "5.07",
+          "source": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526468661/krsa-20261113.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001193125-26-448535",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526448535/krsa-20261105.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-11",
+          "accession": "0001193125-26-389318",
+          "items": "1.01,2.01,2.02,3.02,3.03,5.01,5.02,5.03,5.05,5.06,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526389318/d178159d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-27",
+          "accession": "0001193125-26-369426",
+          "items": "5.07,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526369426/d264301d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-25",
+          "accession": "0001193125-26-365150",
+          "items": "8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526365150/d376250d8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -80843,7 +83556,7 @@
       "id": "1907108",
       "company": "Lexeo Therapeutics",
       "ticker": "LXEO",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -81193,6 +83906,43 @@
           "end": "2024-03-31",
           "accn": "0000950170-24-056247",
           "url": "https://www.sec.gov/Archives/edgar/data/1907108/000095017024056247/lxeo-20240331.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-16",
+          "accession": "0001193125-26-462015",
+          "items": "2.02,7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-20261116.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-29",
+          "accession": "0001193125-26-407555",
+          "items": "2.01,3.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526407555/lxeo-20260929.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-22",
+          "accession": "0001193125-26-397221",
+          "items": "1.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526397221/lxeo-20260916.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-12",
+          "accession": "0001193125-26-345722",
+          "items": "2.02,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526345722/lxeo-20260812.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-29",
+          "accession": "0001193125-26-288703",
+          "items": "5.07",
+          "source": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526288703/lxeo-20260625.htm"
         }
       ],
       "source_status": "retrieved",
@@ -84424,7 +87174,7 @@
       "id": "1806540",
       "company": "Lycia Therapeutics",
       "ticker": "LYCA",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -84743,6 +87493,22 @@
           "end": "2026-09-30",
           "accn": "0001628280-26-076820",
           "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076820/lyca-20260930.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-02",
+          "accession": "0001628280-26-076810",
+          "items": "2.02,5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyca-20261201.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-26",
+          "accession": "0001628280-26-067312",
+          "items": "5.03,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026067312/lycia-8xk.htm"
         }
       ],
       "source_status": "retrieved",
@@ -85589,7 +88355,7 @@
       "id": "1770069",
       "company": "MapLight Therapeutics",
       "ticker": "MPLT",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -85905,6 +88671,50 @@
           "end": "2025-09-30",
           "accn": "0001193125-25-307453",
           "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312525307453/mplt-20250930.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-16",
+          "accession": "0001193125-26-462385",
+          "items": "1.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462385/d491937d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-16",
+          "accession": "0001193125-26-462061",
+          "items": "2.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462061/mplt-20261116.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-13",
+          "accession": "0001193125-26-349490",
+          "items": "1.01,2.02,3.02,7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526349490/d48818d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-27",
+          "accession": "0001193125-26-316820",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526316820/d139086d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-24",
+          "accession": "0001193125-26-280243",
+          "items": "5.07",
+          "source": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526280243/d119921d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-22",
+          "accession": "0001193125-26-276691",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526276691/d31456d8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -88234,7 +91044,7 @@
       "id": "310158",
       "company": "Merck",
       "ticker": "MRK",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -88598,6 +91408,43 @@
           "end": "2023-12-31",
           "accn": "0001193125-24-093194",
           "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312524093194/d807955d10ka.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-04",
+          "accession": "0000310158-26-000257",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-18",
+          "accession": "0000310158-26-000255",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000255/mrk-20261116.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-29",
+          "accession": "0001104659-26-119825",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-13",
+          "accession": "0000310158-26-000237",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000237/mrk-20261009.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-04",
+          "accession": "0001104659-26-090045",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -91759,7 +94606,7 @@
       "id": "1875091",
       "company": "NeuroSense Therapeutics",
       "ticker": "NRSN",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875091.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001875091.json",
@@ -91801,15 +94648,335 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390022019888/f20f2021_neurosense.htm"
         }
       ],
+      "current_reports": [
+        {
+          "form": "6-K",
+          "date": "2026-12-11",
+          "accession": "0001213900-26-128669",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-12-01",
+          "accession": "0001213900-26-125222",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026125222/ea0313864-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-30",
+          "accession": "0001213900-26-124702",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026124702/ea0313830-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-18",
+          "accession": "0001213900-26-121806",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026121806/ea0312752-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-02",
+          "accession": "0001213900-26-114732",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026114732/ea0310480-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-26",
+          "accession": "0001213900-26-112379",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026112379/ea0309668-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-19",
+          "accession": "0001213900-26-110516",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026110516/ea0308988-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-13",
+          "accession": "0001213900-26-108759",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026108759/ea0308436-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-02",
+          "accession": "0001213900-26-106388",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026106388/ea0307501-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-25",
+          "accession": "0001213900-26-103534",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026103534/ea0306564-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-09",
+          "accession": "0001213900-26-098414",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026098414/ea0304823-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-27",
+          "accession": "0001213900-26-094389",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026094389/ea0303658-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-13",
+          "accession": "0001213900-26-088851",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026088851/ea0301974-6k_neuro.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-06",
+          "accession": "0001213900-26-086007",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026086007/ea0300915-6k_neuro.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-31",
+          "accession": "0001213900-26-083987",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083987/ea0299821-6k_neuro.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-31",
+          "accession": "0001213900-26-083984",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026083984/ea0300019-6k_neuro.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-07-22",
+          "accession": "0001213900-26-080203",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026080203/ea0298841-6k_neuro.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-06-29",
+          "accession": "0001213900-26-072907",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026072907/ea0296232-6k_neurosense.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-06-25",
+          "accession": "0001213900-26-071799",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026071799/ea0295909-6k_neurosense.htm"
+        }
+      ],
       "source_status": "retrieved",
-      "review_status": "Filing links only",
+      "review_status": "International annual figures, separate from current 10-Q/10-K",
+      "international": [
+        {
+          "form": "20-F",
+          "filed": "2024-04-04",
+          "end": "2023-12-31",
+          "accn": "0001213900-24-030439",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390024030439/ea0202964-20f_neuro.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 2640000,
+              "start": null
+            },
+            "Assets": {
+              "value": 3176000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 5050000,
+              "start": null
+            },
+            "Equity": {
+              "value": -1874000,
+              "start": null
+            },
+            "ProfitLoss": {
+              "value": -11280000,
+              "start": "2023-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -8452000,
+              "start": "2023-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2023-03-22",
+          "end": "2022-12-31",
+          "accn": "0001213900-23-021883",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390023021883/f20f2022_neurosense.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 3543000,
+              "start": null
+            },
+            "Assets": {
+              "value": 7710000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 2091000,
+              "start": null
+            },
+            "Equity": {
+              "value": 5619000,
+              "start": null
+            },
+            "ProfitLoss": {
+              "value": -12340000,
+              "start": "2022-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -7586000,
+              "start": "2022-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2022-04-14",
+          "end": "2021-12-31",
+          "accn": "0001213900-22-019888",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390022019888/f20f2021_neurosense.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 11063000,
+              "start": null
+            },
+            "Assets": {
+              "value": 11431000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 2425000,
+              "start": null
+            },
+            "Equity": {
+              "value": 9006000,
+              "start": null
+            },
+            "ProfitLoss": {
+              "value": -4041000,
+              "start": "2021-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": -1539000,
+              "start": "2021-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2026-03-31",
+          "end": "2025-12-31",
+          "accn": "0001213900-26-036970",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/ea0283072-20f_neurosense.htm",
+          "taxonomy": "us-gaap",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "value": 166000,
+              "start": null
+            },
+            "Assets": {
+              "value": 1028000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 2588000,
+              "start": null
+            },
+            "StockholdersEquity": {
+              "value": -1560000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 6227000,
+              "start": "2025-01-01"
+            },
+            "NetIncomeLoss": {
+              "value": -11125000,
+              "start": "2025-01-01"
+            },
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "value": -7671000,
+              "start": "2025-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2025-04-07",
+          "end": "2024-12-31",
+          "accn": "0001213900-25-029464",
+          "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390025029464/ea0237295-20f_neuro.htm",
+          "taxonomy": "us-gaap",
+          "currency": "USD",
+          "metrics": {
+            "CashAndCashEquivalentsAtCarryingValue": {
+              "value": 3378000,
+              "start": null
+            },
+            "Assets": {
+              "value": 4575000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 1992000,
+              "start": null
+            },
+            "StockholdersEquity": {
+              "value": 2583000,
+              "start": null
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 5698000,
+              "start": "2024-01-01"
+            },
+            "NetIncomeLoss": {
+              "value": -10210000,
+              "start": "2024-01-01"
+            },
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "value": -10135000,
+              "start": "2024-01-01"
+            }
+          }
+        }
+      ],
       "prior_snapshot": {}
     },
     {
       "id": "1936258",
       "company": "NewAmsterdam Pharma",
       "ticker": "NAMS",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -92206,6 +95373,64 @@
           "end": "2024-03-31",
           "accn": "0000950170-24-055767",
           "url": "https://www.sec.gov/Archives/edgar/data/1936258/000095017024055767/nams-20240331.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-04",
+          "accession": "0001193125-26-446219",
+          "items": "9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-20261104.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-29",
+          "accession": "0001193125-26-406063",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526406063/nams-20260929.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-21",
+          "accession": "0001193125-26-396716",
+          "items": "8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526396716/nams-20260921.htm"
+        },
+        {
+          "form": "8-K/A",
+          "date": "2026-08-14",
+          "accession": "0001193125-26-352233",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526352233/nams-20260716.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-14",
+          "accession": "0001193125-26-352186",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526352186/nams-20260810.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-05",
+          "accession": "0001193125-26-333827",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526333827/nams-20260805.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-24",
+          "accession": "0001193125-26-315163",
+          "items": "8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526315163/nams-20260724.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-22",
+          "accession": "0001193125-26-312390",
+          "items": "5.02",
+          "source": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526312390/nams-20260716.htm"
         }
       ],
       "source_status": "retrieved",
@@ -95971,7 +99196,7 @@
       "id": "353278",
       "company": "Novo Nordisk",
       "ticker": "NVO",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000353278.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0000353278.json",
@@ -96048,15 +99273,402 @@
           "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317000780/f20f_020917.htm"
         }
       ],
+      "current_reports": [
+        {
+          "form": "6-K",
+          "date": "2026-12-15",
+          "accession": "0001171843-26-008048",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/f6k_121426.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-12-07",
+          "accession": "0001171843-26-007931",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-12-03",
+          "accession": "0001171843-26-007864",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/f6k_120226.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-30",
+          "accession": "0001171843-26-007766",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007766/f6k_113026.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-23",
+          "accession": "0001171843-26-007637",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007637/f6k_112326.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-16",
+          "accession": "0001171843-26-007470",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007470/f6k_111626.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-09",
+          "accession": "0001171843-26-007260",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007260/f6k_110926.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-05",
+          "accession": "0001171843-26-007156",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007156/f6k_110526.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-04",
+          "accession": "0001628280-26-069805",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-11-03",
+          "accession": "0001171843-26-007060",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007060/f6k_110326.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-26",
+          "accession": "0001171843-26-006813",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006813/f6k_102626.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-19",
+          "accession": "0001171843-26-006685",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006685/f6k_101926.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-13",
+          "accession": "0001171843-26-006585",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006585/f6k_101226.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-06",
+          "accession": "0001171843-26-006440",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006440/f6k_100526.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-10-05",
+          "accession": "0001171843-26-006374",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006374/f6k_100226.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-28",
+          "accession": "0001171843-26-006248",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006248/f6k_092826.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-21",
+          "accession": "0001171843-26-006128",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006128/f6k_092126.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-17",
+          "accession": "0001171843-26-006088",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006088/f6k_091726.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-15",
+          "accession": "0001171843-26-006038",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326006038/f6k_091426.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-09-09",
+          "accession": "0001171843-26-005925",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005925/f6k_090726.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-31",
+          "accession": "0001171843-26-005795",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005795/f6k_083126.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-24",
+          "accession": "0001171843-26-005715",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005715/f6k_082426.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-18",
+          "accession": "0001171843-26-005599",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005599/f6k_081726.htm"
+        },
+        {
+          "form": "6-K",
+          "date": "2026-08-10",
+          "accession": "0001171843-26-005376",
+          "items": "",
+          "source": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005376/f6k_081026.htm"
+        }
+      ],
       "source_status": "retrieved",
-      "review_status": "Filing links only",
+      "review_status": "International annual figures, separate from current 10-Q/10-K",
+      "international": [
+        {
+          "form": "20-F",
+          "filed": "2026-02-04",
+          "end": "2025-12-31",
+          "accn": "0000353278-26-000012",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "DKK",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 26464000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 542902000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 348855000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 194047000000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 309064000000,
+              "start": "2025-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 52039000000,
+              "start": "2025-01-01"
+            },
+            "ProfitLoss": {
+              "value": 102434000000,
+              "start": "2025-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 119102000000,
+              "start": "2025-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2025-02-05",
+          "end": "2024-12-31",
+          "accn": "0001628280-25-003920",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828025003920/nvo-20241231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "DKK",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 15655000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 465795000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 322309000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 143486000000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 290403000000,
+              "start": "2024-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 48062000000,
+              "start": "2024-01-01"
+            },
+            "ProfitLoss": {
+              "value": 100988000000,
+              "start": "2024-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 120968000000,
+              "start": "2024-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2024-01-31",
+          "end": "2023-12-31",
+          "accn": "0001628280-24-002635",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828024002635/nvo-20231231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "DKK",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 14392000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 314486000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 207925000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 106561000000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 232261000000,
+              "start": "2023-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 32443000000,
+              "start": "2023-01-01"
+            },
+            "ProfitLoss": {
+              "value": 83683000000,
+              "start": "2023-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 108908000000,
+              "start": "2023-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2023-02-01",
+          "end": "2022-12-31",
+          "accn": "0001628280-23-001868",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828023001868/nvo-20221231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "DKK",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 12653000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 241257000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 157771000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 83486000000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 176954000000,
+              "start": "2022-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 24047000000,
+              "start": "2022-01-01"
+            },
+            "ProfitLoss": {
+              "value": 55525000000,
+              "start": "2022-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 78887000000,
+              "start": "2022-01-01"
+            }
+          }
+        },
+        {
+          "form": "20-F",
+          "filed": "2022-02-02",
+          "end": "2021-12-31",
+          "accn": "0001628280-22-001639",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828022001639/nvo-20211231.htm",
+          "taxonomy": "ifrs-full",
+          "currency": "DKK",
+          "metrics": {
+            "CashAndCashEquivalents": {
+              "value": 10719000000,
+              "start": null
+            },
+            "Assets": {
+              "value": 194508000000,
+              "start": null
+            },
+            "Liabilities": {
+              "value": 123762000000,
+              "start": null
+            },
+            "Equity": {
+              "value": 70746000000,
+              "start": null
+            },
+            "Revenue": {
+              "value": 140800000000,
+              "start": "2021-01-01"
+            },
+            "ResearchAndDevelopmentExpense": {
+              "value": 17772000000,
+              "start": "2021-01-01"
+            },
+            "ProfitLoss": {
+              "value": 47757000000,
+              "start": "2021-01-01"
+            },
+            "CashFlowsFromUsedInOperatingActivities": {
+              "value": 55000000000,
+              "start": "2021-01-01"
+            }
+          }
+        }
+      ],
       "prior_snapshot": {}
     },
     {
       "id": "1374339",
       "company": "ProMIS Neurosciences",
       "ticker": "PMN",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -96391,6 +100003,36 @@
           "end": "2023-12-31",
           "accn": "0001558370-24-004532",
           "url": "https://www.sec.gov/Archives/edgar/data/1374339/000155837024004532/pmn-20231231x10k.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-12",
+          "accession": "0001104659-26-126260",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1374339/000110465926126260/pmn-20261112x8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-12",
+          "accession": "0001104659-26-125896",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1374339/000110465926125896/pmn-20261111x8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-13",
+          "accession": "0001104659-26-095905",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1374339/000110465926095905/pmn-20260813x8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-28",
+          "accession": "0001104659-26-087269",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1374339/000110465926087269/pmn-20260728x8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -99412,7 +103054,7 @@
       "id": "1640266",
       "company": "Voyager Therapeutics",
       "ticker": "VYGR",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -99808,6 +103450,50 @@
           "end": "2023-12-31",
           "accn": "0001558370-24-001988",
           "url": "https://www.sec.gov/Archives/edgar/data/1640266/000155837024001988/vygr-20231231x10k.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-10",
+          "accession": "0001193125-26-492671",
+          "items": "5.02,8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526492671/d70198d8k.htm"
+        },
+        {
+          "form": "8-K/A",
+          "date": "2026-11-18",
+          "accession": "0001193125-26-467226",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526467226/d184454d8ka.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-05",
+          "accession": "0001193125-26-449728",
+          "items": "2.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449728/vygr-20261105.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-10-21",
+          "accession": "0001193125-26-427224",
+          "items": "5.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526427224/d157795d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-08-06",
+          "accession": "0001640266-26-000007",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1640266/000164026626000007/vygr-20260806.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-13",
+          "accession": "0001104659-26-082906",
+          "items": "8.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926082906/tm2620191d1_8k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -103528,7 +107214,7 @@
       "id": "1590560",
       "company": "uniQure",
       "ticker": "QURE",
-      "checked_at": "2026-12-18T15:08:01.194800+00:00",
+      "checked_at": "2026-12-18T16:20:37.997342+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -103893,6 +107579,57 @@
           "end": "2023-12-31",
           "accn": "0001558370-24-001915",
           "url": "https://www.sec.gov/Archives/edgar/data/1590560/000155837024001915/qure-20231231x10k.htm"
+        }
+      ],
+      "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-11-04",
+          "accession": "0001104659-26-122362",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-11-02",
+          "accession": "0001104659-26-120915",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926120915/tm2628699d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-29",
+          "accession": "0001104659-26-111654",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926111654/tm2626514d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-09-02",
+          "accession": "0001104659-26-104463",
+          "items": "7.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926104463/qure-20260902x8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-07-29",
+          "accession": "0001104659-26-087808",
+          "items": "2.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926087808/qure-20260729x8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-24",
+          "accession": "0001104659-26-077339",
+          "items": "1.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926077339/tm2618105d1_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "date": "2026-06-22",
+          "accession": "0001104659-26-076044",
+          "items": "7.01,8.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926076044/qure-20260619x8k.htm"
         }
       ],
       "source_status": "retrieved",

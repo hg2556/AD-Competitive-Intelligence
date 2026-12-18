@@ -1,6 +1,76 @@
 {
-  "last_updated": "2026-12-18T15:08:01.060108+00:00",
+  "last_updated": "2026-12-18T16:20:37.835584+00:00",
   "records": [
+    {
+      "id": "418d4c9ed9a9f961a4ad0b6b",
+      "category": "Company announcement",
+      "date": "2026-12-18T16:14:53.422772+00:00",
+      "title": "[Newly discovered historical source] Comment on Cognition Therapeutics Elucidates Genetic Mutation that Protects Against Alzheimer’s Disease by NIH small business funding boosts Alzheimer’s science... - Small Business",
+      "source": "https://cogrx.com/ct1812-mimics-protective-genetic-mutation",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "0564ab7d1e6894a12abc",
+        "company": "Cognition Therapeutics",
+        "title": "Comment on Cognition Therapeutics Elucidates Genetic Mutation that Protects Against Alzheimer’s Disease by NIH small business funding boosts Alzheimer’s science... - Small Business",
+        "published": "2021-08-11",
+        "published_raw": "Wed, 11 Aug 2021 05:00:49 +0000",
+        "first_detected": "2026-12-18T16:14:53.422772+00:00",
+        "matched_keywords": [
+          "Alzheimer",
+          "Alzheimer’s",
+          "CT1812"
+        ],
+        "source": "https://cogrx.com/ct1812-mimics-protective-genetic-mutation",
+        "review_status": "Pending review",
+        "collection_method": "RSS/Atom",
+        "date_status": "reported publication date",
+        "summary": "[…] has developed a small molecule that has shown potential in early clinical trials. The molecule, CT1812, normalizes brain cell pathways that are disrupted in Alzheimer’s and enables the protection and […]",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "CT1812"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2021-08-11T00:00:00+00:00",
+      "first_detected": "2026-12-18T16:14:53.422772+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "31c86420e6ce619a499626dd",
+      "category": "Company announcement",
+      "date": "2026-12-18T16:14:53.422772+00:00",
+      "title": "[Newly discovered historical source] New cardiac MRI analyses assessing regional effects of ATTR depleter cliramitug to be presented at ESC Congress 2026",
+      "source": "https://neurimmune.com/news/new-cardiac-mri-analyses-assessing-regional-effects-of-attr-depleter-cliramitug-esc-congress-2026",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "f7bf594c5d40f5ea78c1",
+        "company": "Neurimmune",
+        "title": "New cardiac MRI analyses assessing regional effects of ATTR depleter cliramitug to be presented at ESC Congress 2026",
+        "published": "2026-08-30",
+        "published_raw": "2026-08-30",
+        "first_detected": "2026-12-18T16:14:53.422772+00:00",
+        "matched_keywords": [
+          "Alzheimer",
+          "Alzheimer’s",
+          "amyloid"
+        ],
+        "source": "https://neurimmune.com/news/new-cardiac-mri-analyses-assessing-regional-effects-of-attr-depleter-cliramitug-esc-congress-2026",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "",
+        "relevance_basis": "article body only; review relevance",
+        "candidate_matches": []
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-08-30T00:00:00+00:00",
+      "first_detected": "2026-12-18T16:14:53.422772+00:00",
+      "source_type": ""
+    },
     {
       "id": "583c656ef1a88826759f7c45",
       "category": "Screened alert",
@@ -13232,6 +13302,40 @@
       "event_date": null,
       "publication_date": "2026-10-30T00:00:00+00:00",
       "first_detected": "2026-12-18T03:41:47.344735+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "b5b44cf17a72222abf4fcab4",
+      "category": "Company announcement",
+      "date": "2026-12-16T00:00:00+00:00",
+      "title": "[Recent publication] LifeArc and JCR Pharmaceuticals Partner to Create Novel Blood-Brain Barrier-Penetrating Monoclonal Antibody for the Treatment of Alzheimer’s Disease | JCR Pharmaceuticals Co., Ltd.",
+      "source": "https://www.jcrpharm.co.jp/en/news/002575.html",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "357160dbe2204d0f7adf",
+        "company": "JCR Pharma",
+        "title": "LifeArc and JCR Pharmaceuticals Partner to Create Novel Blood-Brain Barrier-Penetrating Monoclonal Antibody for the Treatment of Alzheimer’s Disease | JCR Pharmaceuticals Co., Ltd.",
+        "published": "2026-12-16",
+        "published_raw": "2026-12-16",
+        "first_detected": "2026-12-18T16:14:53.422772+00:00",
+        "matched_keywords": [
+          "Alzheimer",
+          "Alzheimer’s",
+          "amyloid"
+        ],
+        "source": "https://www.jcrpharm.co.jp/en/news/002575.html",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "",
+        "relevance_basis": "headline or description",
+        "candidate_matches": []
+      },
+      "classification": "Recent publication",
+      "date_basis": "Source publication date; underlying event not independently verified",
+      "event_date": null,
+      "publication_date": "2026-12-16T00:00:00+00:00",
+      "first_detected": "2026-12-18T16:14:53.422772+00:00",
       "source_type": ""
     },
     {
@@ -28661,37 +28765,37 @@
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
-      "count": 739,
-      "source_date": "2026-12-18T05:56:44.916205+00:00"
+      "count": 746,
+      "source_date": "2026-12-18T15:08:01.060108+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 450,
-      "source_date": "2026-12-18T15:02:31.912672+00:00"
+      "count": 453,
+      "source_date": "2026-12-18T16:14:53.422772+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "source_date": "2026-12-18T15:07:49.939359+00:00"
+      "source_date": "2026-12-18T16:20:24.502203+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-18T15:08:00.986889+00:00"
+      "source_date": "2026-12-18T16:20:37.745073+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 324,
-      "source_date": "2026-12-18T15:07:46.014491+00:00"
+      "source_date": "2026-12-18T16:20:20.170593+00:00"
     }
   },
-  "window_start": "2026-12-11T15:08:01.060136+00:00",
-  "window_end": "2026-12-18T15:08:01.060136+00:00",
+  "window_start": "2026-12-11T16:20:37.835619+00:00",
+  "window_end": "2026-12-18T16:20:37.835619+00:00",
   "classification_counts": {
-    "Newly discovered historical source": 727,
+    "Newly discovered historical source": 729,
     "Undated transaction lead": 6,
     "Undated source lead": 11,
-    "Recent publication": 2
+    "Recent publication": 3
   },
   "first_seen_ledger": {
     "aaf45c6eec2b220665cf925a": "2026-12-12T22:23:41.628687+00:00",
@@ -29473,7 +29577,10 @@
     "88ef52a6bb3d0e6aa6f3a3bd": "2026-12-18T15:02:31.912672+00:00",
     "aa2087806f24c666e90673c0": "2026-12-18T15:02:31.912672+00:00",
     "4d79ee73a5e82755689aa2dc": "2026-12-18T15:02:31.912672+00:00",
-    "583c656ef1a88826759f7c45": "2026-12-18T15:07:44.034799+00:00"
+    "583c656ef1a88826759f7c45": "2026-12-18T15:07:44.034799+00:00",
+    "418d4c9ed9a9f961a4ad0b6b": "2026-12-18T16:14:53.422772+00:00",
+    "b5b44cf17a72222abf4fcab4": "2026-12-18T16:14:53.422772+00:00",
+    "31c86420e6ce619a499626dd": "2026-12-18T16:14:53.422772+00:00"
   },
   "note": "Rolling seven days. Publication, explicit event and detection dates are distinct. Deal leads remain unverified; missing transaction dates never inferred from SEC filing dates. No notification delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T15:07:50.143552+00:00",
+  "last_updated": "2026-12-18T16:20:24.736756+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -7359,76 +7359,45 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "timestamp": "2026-12-18T15:01:09.985103+00:00"
+      "timestamp": "2026-12-18T16:12:00.895110+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 450,
-      "timestamp": "2026-12-18T15:02:31.912672+00:00"
+      "count": 453,
+      "timestamp": "2026-12-18T16:14:53.422772+00:00"
     },
     "pubmed.json": {
       "status": "available",
       "count": 981,
-      "timestamp": "2026-12-18T15:01:28.509960+00:00"
+      "timestamp": "2026-12-18T16:12:24.462791+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "timestamp": "2026-12-18T15:07:49.939359+00:00"
+      "timestamp": "2026-12-18T16:20:24.502203+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 324,
-      "timestamp": "2026-12-18T15:07:46.014491+00:00"
+      "timestamp": "2026-12-18T16:20:20.170593+00:00"
     },
     "latest_changes.json": {
       "status": "available",
-      "count": 3,
+      "count": 0,
       "timestamp": null
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 296,
-      "timestamp": "2026-12-18T15:07:50.033764+00:00"
+      "timestamp": "2026-12-18T16:20:24.613047+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "timestamp": "2026-12-18T15:01:10.084456+00:00"
+      "timestamp": "2026-12-18T16:12:01.008902+00:00"
     }
   },
-  "registry_changes": [
-    {
-      "nct_id": "NCT07832383",
-      "field": "status",
-      "old": "NOT_YET_RECRUITING",
-      "new": "RECRUITING"
-    },
-    {
-      "nct_id": "NCT07832383",
-      "field": "primary_completion",
-      "old": {
-        "date": "2028-05",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2028-05-31",
-        "type": "ESTIMATED"
-      }
-    },
-    {
-      "nct_id": "NCT06657768",
-      "field": "primary_completion",
-      "old": {
-        "date": "2027-07",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2028-11",
-        "type": "ESTIMATED"
-      }
-    }
-  ],
+  "registry_changes": [],
   "company_count": 501,
   "review_status": "Screened links only; no curated stage changes",
   "results_errors": []

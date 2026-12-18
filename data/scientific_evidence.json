@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T15:07:46.014491+00:00",
-  "total_records": 180,
+  "last_updated": "2026-12-18T16:20:20.170593+00:00",
+  "total_records": 182,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -2797,6 +2797,40 @@
       "match_scope": "title"
     },
     {
+      "id": "d503eca1860cbbf07b76",
+      "title": "Comment on Cognition Therapeutics Elucidates Genetic Mutation that Protects Against Alzheimer’s Disease by NIH small business funding boosts Alzheimer’s science... - Small Business",
+      "source": "https://cogrx.com/ct1812-mimics-protective-genetic-mutation",
+      "source_type": "Company announcement",
+      "company": "Cognition Therapeutics",
+      "date": "2021-08-11",
+      "first_detected": "2026-12-18T16:14:53.422772+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0057"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "c298d009abe97fffb23e",
+      "title": "LifeArc and JCR Pharmaceuticals Partner to Create Novel Blood-Brain Barrier-Penetrating Monoclonal Antibody for the Treatment of Alzheimer’s Disease | JCR Pharmaceuticals Co., Ltd.",
+      "source": "https://www.jcrpharm.co.jp/en/news/002575.html",
+      "source_type": "Company announcement",
+      "company": "JCR Pharma",
+      "date": "2026-12-16",
+      "first_detected": "2026-12-18T16:14:53.422772+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
       "id": "55772ebed9751c9ac4b8",
       "title": "Bidirectional interplay of the gut microbiota and herbal medicine in Alzheimer's disease: Mechanisms and therapeutic prospects.",
       "source": "https://pubmed.ncbi.nlm.nih.gov/43045019/",
@@ -3342,39 +3376,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-18T15:01:09.985103+00:00"
+      "timestamp": "2026-12-18T16:12:00.895110+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-18T15:02:31.912672+00:00"
+      "timestamp": "2026-12-18T16:14:53.422772+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-18T15:01:28.509960+00:00"
+      "timestamp": "2026-12-18T16:12:24.462791+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-18T15:07:44.034799+00:00"
+      "timestamp": "2026-12-18T16:20:17.884389+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-18T05:56:29.402399+00:00"
+      "timestamp": "2026-12-18T15:07:46.014491+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-18T05:56:29.402399+00:00"
+      "timestamp": "2026-12-18T15:07:46.014491+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-18T15:01:32.600323+00:00"
+      "timestamp": "2026-12-18T16:12:27.100401+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-18T15:01:37.673087+00:00"
+      "timestamp": "2026-12-18T16:12:33.169776+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-18T15:07:45.966734+00:00"
+      "timestamp": "2026-12-18T16:20:20.115322+00:00"
     }
   }
 }
