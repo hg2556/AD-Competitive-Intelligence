@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "company_source_overrides": {
+    "Voyager Therapeutics": {
+      "source_page": "https://ir.voyagertherapeutics.com/press-releases/",
+      "source_page_verification": "Official investor relations press release index; runtime retrieval must be checked",
+      "news_sources": [
+        "https://ir.voyagertherapeutics.com/"
+      ]
+    }
+  },
+  "secondary_feeds": [
+    {
+      "publisher": "STAT",
+      "url": "https://www.statnews.com/category/biotech/feed",
+      "enabled": true
+    },
+    {
+      "publisher": "Fierce Biotech",
+      "url": "https://www.fiercebiotech.com/rss/biotech/xml",
+      "enabled": true
+    }
+  ],
+  "backfill": [
+    {
+      "publisher": "Voyager Therapeutics",
+      "company": "Voyager Therapeutics",
+      "source_type": "Company announcement",
+      "source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/",
+      "title": "Voyager discontinues VY7523 after key secondary tau PET endpoint was not met",
+      "published": "2026-12-10",
+      "summary": "VY7523 met the primary safety objective in the 56-participant multiple ascending dose trial. VY7523 reduced CSF MTBR-tau by over 70% but did not slow pathological tau accumulation on PET. Voyager decided to discontinue VY7523 development.",
+      "provenance": "Manually source-checked company release; paraphrased title and summary; scientific review still required"
+    },
+    {
+      "publisher": "STAT",
+      "company": "Voyager Therapeutics",
+      "source_type": "Secondary news",
+      "source": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/",
+      "title": "Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+      "published": "2026-12-10",
+      "summary": "Public excerpt reports a missed key endpoint and planned discontinuation of the tau antibody program. Full article is subscription-only.",
+      "provenance": "Public headline and excerpt, not paywall bypass",
+      "related_primary_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/"
+    },
+    {
+      "publisher": "Reuters",
+      "company": "Voyager Therapeutics",
+      "source_type": "Secondary news",
+      "source": "https://www.reuters.com/business/healthcare-pharmaceuticals/voyager-discontinue-development-experimental-alzheimers-drug-2026-12-10/",
+      "title": "Reuters: Voyager to discontinue VY7523 development",
+      "published": "2026-12-10",
+      "summary": "Reuters reported that VY7523 failed to slow pathological tau accumulation on PET, while meeting the primary safety and tolerability objective.",
+      "provenance": "Manually source-checked public coverage; paraphrased title and synopsis; report based on company announcement",
+      "related_primary_source": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-topline-data-vy7523-multiple-ascending-dose/"
+    }
+  ]
+}
