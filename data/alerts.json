@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T05:12:39.753383+00:00",
-  "total_records": 307,
+  "last_updated": "2026-12-18T05:56:29.402399+00:00",
+  "total_records": 323,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -8853,7 +8853,7 @@
       "id": "59e7a712cb65ce1fd020",
       "title": "SciNeuro and Novartis Enter into a Licensing and Collaboration Agreement for Next Generation Therapeutics to Treat Alzheimer’s Disease",
       "source": "https://scineuro.com/scineuro-and-novartis-enter-into-a-licensing-and-collaboration-agreement-for-next-generation-therapeutics-to-treat-alzheimers-disease",
-      "source_type": "Company announcement",
+      "source_type": "Deal lead",
       "company": "SciNeuro Pharmaceuticals",
       "date": "2026-01-12",
       "first_detected": "2026-12-18T05:09:02.935752+00:00",
@@ -8864,6 +8864,7 @@
       "review_status": "Pending scientific review",
       "method": "Unified cross-source screening; not a verified outcome",
       "unified_event_ids": [
+        "98910381a872ea68e69b6643",
         "dc8bc930b1fee9b507edde02"
       ],
       "related_primary_source": null,
@@ -8932,6 +8933,343 @@
       "method": "Unified cross-source screening; not a verified outcome",
       "unified_event_ids": [
         "778a0a01626f0d36d3402301"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "4b962a349dca8468dfe6",
+      "title": "ACUMEN CLOSES SERIES A-1 FOR DEVELOPMENT OF ACU193",
+      "source": "https://acumenpharm.com/acumen-closes-series-a-1-for-development-of-acu193",
+      "source_type": "Deal lead",
+      "company": "Acumen Pharmaceuticals",
+      "date": "2021-04-26",
+      "first_detected": "2026-12-18T05:56:27.874965+00:00",
+      "categories": [
+        "Potential corporate event",
+        "Preclinical lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "8477fb3b36b645fa083db690"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "7c408ce99d4de91028c9",
+      "title": "Masitinib receives FDA and EMA authorization for confirmatory phase 3 trial in metastatic castrate-resistant prostate cancer, with biomarker-driven patient selection targeting population most likely to benefit",
+      "source": "https://www.ab-science.com/masitinib-receives-fda-and-ema-authorization-for-confirmatory-phase-3-trial-in-metastatic-castrate-resistant-prostate-cancer-with-biomarker-driven-patient-selection-targeting-population-most-likely-t",
+      "source_type": "Company announcement",
+      "company": "AB Science",
+      "date": "2025-07-04",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Mechanistic evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0001"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "404614fbf52598958b5a2006"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "e1a69442cf891af76b6c",
+      "title": "Cognition Therapeutics Completes Type C Meeting with FDA for Zervimesine (CT1812) in Dementia with Lewy Bodies | Cognition Therapeutics, Inc.",
+      "source": "https://ir.cogrx.com/press_releases/cognition-therapeutics-completes-type-c-meeting-with-fda-for-zervimesine-ct1812-in-dementia-with-lewy-bodies",
+      "source_type": "Company announcement",
+      "company": "Cognition Therapeutics",
+      "date": "2026-01-27",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0057"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "4f55cfb229c3748ebd7a",
+      "title": "Cognition Therapeutics Reaches Full Enrollment in Expanded Access Program for Zervimesine (CT1812) in Dementia with Lewy Bodies | Cognition Therapeutics, Inc.",
+      "source": "https://ir.cogrx.com/press_releases/cognition-therapeutics-reaches-full-enrollment-in-expanded-access-program-for-zervimesine-ct1812-in-dementia-with-lewy-bodies",
+      "source_type": "Company announcement",
+      "company": "Cognition Therapeutics",
+      "date": "2025-12-03",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0057"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "f39a04dcab30b95b8396",
+      "title": "Cognition Therapeutics Presents Phase 3 Plan for Zervimesine (CT1812) in Alzheimer’s Disease at Clinical Trials on Alzheimer’s Disease (CTAD) Conference | Cognition Therapeutics, Inc.",
+      "source": "https://ir.cogrx.com/press_releases/cognition-therapeutics-presents-phase-3-plan-for-zervimesine-ct1812-in-alzheimers-disease-at-clinical-trials-on-alzheimers-disease-ctad-conference",
+      "source_type": "Company announcement",
+      "company": "Cognition Therapeutics",
+      "date": "2025-12-01",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0057"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "afe24209073ea2fec481",
+      "title": "Xenon Reshapes Brain Immune Cells Through IFN-γ Signaling",
+      "source": "https://generalbiophysics.com/xenon-reshapes-brain-immune-cells-through-ifn-%ce%b3-signaling",
+      "source_type": "Company announcement",
+      "company": "General Biophysics",
+      "date": "2026-01-07",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Mechanistic evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0129"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "ae87f275b4e1465718c5",
+      "title": "Korsana Biosciences Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
+      "source": "https://investors.korsana.com/news-releases/news-release-details/korsana-biosciences-reports-third-quarter-2026-financial-results",
+      "source_type": "Company announcement",
+      "company": "Korsana Biosciences",
+      "date": "2026-11-05",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential corporate event"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "66db8bf2359c2ddddc7f6906"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "f6088dfab71f435b3d4f",
+      "title": "Korsana Biosciences Completes Closing of Merger with Cyclerion Therapeutics and Previously Announced Private Placement of $380 Million",
+      "source": "https://investors.korsana.com/news-releases/news-release-details/korsana-biosciences-completes-closing-merger-cyclerion",
+      "source_type": "Company announcement",
+      "company": "Korsana Biosciences",
+      "date": "2026-09-08",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential corporate event"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "7f865ef4b667660d725f4714"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "22d66e0c4911b264b9b7",
+      "title": "MapLight Therapeutics Reports Third Quarter 2026 Financial Results and Provides Business Update",
+      "source": "https://ir.maplightrx.com/news-releases/news-release-details/maplight-therapeutics-reports-third-quarter-2026-financial",
+      "source_type": "Company announcement",
+      "company": "MapLight Therapeutics",
+      "date": "2026-11-16",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0078"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "7d5366d156a67bb9de77",
+      "title": "NewAmsterdam Pharma and Menarini Group Receive European Commission Approval for Ubeslo® (Obicetrapib Monotherapy) and Evlarco® (Obicetrapib Plus Ezetimibe Fixed-Dose Combination)",
+      "source": "https://ir.newamsterdampharma.com/news-releases/news-release-details/newamsterdam-pharma-and-menarini-group-receive-european",
+      "source_type": "Company announcement",
+      "company": "NewAmsterdam Pharma",
+      "date": "2026-09-21",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0162"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "1879a41a99892a5835d0",
+      "title": "NewAmsterdam Pharma Highlights 2025 Achievements and Outlines 2026 Strategic Priorities",
+      "source": "https://ir.newamsterdampharma.com/news-releases/news-release-details/newamsterdam-pharma-highlights-2025-achievements-and-outlines",
+      "source_type": "Company announcement",
+      "company": "NewAmsterdam Pharma",
+      "date": "2026-01-09",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0162"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "00a3246142d82ff3944d6900"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "fcc8fa78b0a37ee0205c",
+      "title": "NewAmsterdam Announces Acceptance of Marketing Authorization Applications for Review by European Medicines Agency for Obicetrapib",
+      "source": "https://ir.newamsterdampharma.com/news-releases/news-release-details/newamsterdam-announces-acceptance-marketing-authorization",
+      "source_type": "Company announcement",
+      "company": "NewAmsterdam Pharma",
+      "date": "2025-08-18",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0162"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "1b0cd3a43a57eae99161",
+      "title": "T3D Therapeutics Receives a Research Award from the Alzheimer’s Association Part the Cloud-Gates Partnership Grant Program",
+      "source": "https://www.t3dtherapeutics.com/2020/08/27/t3d-therapeutics-receives-a-research-award-from-the-alzheimers-association-part-the-cloud-gates-partnership-grant-program",
+      "source_type": "Company announcement",
+      "company": "T3D Therapeutics",
+      "date": "2020-08-27",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Mechanistic evidence lead",
+        "Potential corporate event"
+      ],
+      "possible_program_ids": [
+        "AD-0034"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "09f1fc507adf93931fb84077",
+        "1f98e1080b32db1622ff1b30"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "44015aa3088ac7dd93cf",
+      "title": "T3D Therapeutics Receives FDA Approval for a 6-Month, Open-Label Extension to its Phase 2a Trial of T3D-959 for Treatment of Mild to Moderate Alzheimer’s Disease",
+      "source": "https://www.t3dtherapeutics.com/2016/06/23/t3d-therapeutics-receives-fda-approval-for-a-6-month-open-label-extension-to-its-phase-2a-trial-of-t3d-959-for-treatment-of-mild-to-moderate-alzheimers-disease",
+      "source_type": "Company announcement",
+      "company": "T3D Therapeutics",
+      "date": "2016-06-23",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0034"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "ea6b9fb212eb251642249d05"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "ff43be966e45ec7a49e0",
+      "title": "Cyclerion Therapeutics and Korsana Biosciences Announce Merger Agreement",
+      "source": "https://investors.korsana.com/news-releases/news-release-details/cyclerion-therapeutics-and-korsana-biosciences-announce-merger",
+      "source_type": "Company announcement",
+      "company": "Korsana Biosciences",
+      "date": "2026-07-21",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "categories": [
+        "Potential corporate event"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "a99d6e42b8750f4546a32e21"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "aa62c0e1d0e0bf51d792",
+      "title": "Noah Pharmaceuticals — pipeline-page signal",
+      "source": "https://noah-pharma.com/pipeline",
+      "source_type": "Company pipeline page",
+      "company": "Noah Pharmaceuticals",
+      "date": null,
+      "first_detected": "2026-12-18T05:56:27.874965+00:00",
+      "categories": [
+        "Mechanistic evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "b62c2b46dffa20937ba1f45e",
+        "cdd44ccd34dd032c78f06432"
       ],
       "related_primary_source": null,
       "priority": "Review promptly; not confirmed"

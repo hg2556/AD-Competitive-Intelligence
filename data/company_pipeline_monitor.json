@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T05:10:33.817761+00:00",
+  "last_updated": "2026-12-18T05:55:07.372880+00:00",
   "records": [
     {
       "id": "e3dec97c86f02548c1caae62",
@@ -12,7 +12,7 @@
       "company": "AC Immune",
       "source": "https://www.acimmune.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "1f48feef1660464dd5770f32",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -35,17 +35,33 @@
       ]
     },
     {
-      "id": "0776f59fa66b92dcbc6085fa",
+      "id": "a06d1bfa3f79ec06096d80c1",
       "company": "ADEL Pharma",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://adelpharm.com/en/pipeline-en/approach/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "d337b7bfa589f6b84f613104",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "ADEL is a clinical-stage company developing drugs for neurodegenerative diseases, including Alzheimer’s. We identify protein changes in patients’ brains and design drugs to target them.",
+        "We identify protein forms elevated in brain tissue and cerebrospinal fluid from people with Alzheimer’s. Before designing a drug, we test whether those forms worsen disease.",
+        "Tau, ApoE4, and β2-microglobulin (β2M): we target each of these distinct pathological axes of Alzheimer’s disease and apply the same principle to targets in other neurodegenerative diseases. The depth of our understanding of disease is our competitive edge.",
+        "From the lesson of amyloid to an antibody that can become a medicine",
+        "Over the past 20 years, most Alzheimer’s antibodies have targeted amyloid, with sharply mixed results. Which form of amyloid an antibody recognized was one of the design factors that shaped those results. This is where ADEL’s antibody design begins.",
+        "Same amyloid, different forms",
+        "Some antibodies that mainly bind aggregation intermediates or plaque-form amyloid became the first to significantly slow cognitive decline, opening the era of disease-modifying therapies (DMTs). Not every antibody against aggregated amyloid succeeded, however, so we see the target form as one of several factors, alongside dose, dosing regimen, and patient selection, that determined the outcome.",
+        "Efficacy is reduced in patients with a heavy tau burden, side effects are concentrated in ApoE4 carriers, and antibodies still have difficulty entering the brain. ADEL’s pipeline is designed to address these three problems.",
+        "We Found a Druggable Target in Tau",
+        "Early tau antibodies followed the same path as early amyloid antibodies. Because they targeted the outer ends of tau, they were either used up by normal tau or missed the critical region, and they stalled in Phase 2. Tau actually clumps and spreads from its center, the microtubule-binding region (MTBR).",
+        "After comparing multiple candidate modifications side by side, we selected acetylation at lysine 280 (acK280). acK280 is a mark that actually increases in patients’ brains, and it sits at a site antibodies can reach. An antibody targeting this mark improved cognitive measures in animal models. The mark is nearly absent in normal tau and concentrated in diseased tau."
+      ]
     },
     {
       "id": "4a09b074c0666b2b57ae7404",
       "company": "ADvantage Therapeutics",
       "source": "https://advantagetherapeutics.com/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "bba35d683cc85a9f3172d77d",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -96,14 +112,14 @@
       "content_hash": "88ea31d626c72984f8425aa7",
       "changed_since_previous": false,
       "keyword_excerpts": [],
-      "attempted_at": "2026-12-18T05:10:33.817761+00:00"
+      "attempted_at": "2026-12-18T05:55:07.372880+00:00"
     },
     {
       "id": "951746acecebcac0408b72ab",
       "company": "Acadia Pharmaceuticals",
       "source": "https://acadia.com/en-us/pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "becd5fcc1b43be5277988b78",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -121,7 +137,7 @@
       "company": "Actinogen Medical",
       "source": "https://actinogen.com.au/clinical-development-pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "9f4b3d2330fd976bdf783369",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -162,7 +178,7 @@
       "company": "Acumen Pharmaceuticals",
       "source": "https://acumenpharm.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "5ccd737c61b3bccf6d5f26a4",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -180,7 +196,7 @@
       "company": "AgeneBio",
       "source": "https://agenebio.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "37d8822253a6be039579ba1e",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -203,7 +219,7 @@
       "company": "Alector",
       "source": "https://alector.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "278526f3c10380830b570156",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -223,17 +239,29 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "308b9ade81a553c8ab6fc15c",
+      "id": "a0ad7fce0e55da51500a48a5",
       "company": "Allyx Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.allyxthera.com/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "40c848184a69e8ef3c4c39a2",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer's Disease",
+        "Alzheimer's Association",
+        "Alzheimer's Disease / Parkinson's Disease",
+        "A Multiple Ascending Dose Study in healthy Volunteers and Patients with Alzheimer's Disease.",
+        "Alzheimer's Disease",
+        "Alzheimer's Disease / Parkinson's Disease",
+        "Alzheimer's Disease / Parkinson's Disease"
+      ]
     },
     {
       "id": "2a58147e53d498a735235a8e",
       "company": "Alnylam Pharmaceuticals",
       "source": "https://www.alnylam.com/alnylam-rnai-pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "290f88ff8dbe0e8e6d1014de",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -247,7 +275,7 @@
       "company": "Alpha Cognition",
       "source": "https://www.alphacognition.com/our-focus/our-pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "d917b9cb2125522171dfb485",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -275,7 +303,7 @@
       "company": "Alzheon",
       "source": "https://alzheon.com/science/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "fe784376d8093272553ae89a",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -304,7 +332,7 @@
       "company": "Anavex Life Sciences",
       "source": "https://anavex.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "0ed37f1a4cec8b375e432ba4",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -320,7 +348,7 @@
       "company": "Annovis Bio",
       "source": "https://www.annovisbio.com/pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "a9f217dc8cd0e07361de6d62",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -356,7 +384,7 @@
       "company": "Arrowhead Pharmaceuticals",
       "source": "https://arrowheadpharma.com/en-us/pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "9c27eeda272c9fd5987af5f7",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -378,17 +406,23 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "9b46826c9d4b55f4c0a09af2",
+      "id": "268f373315283d192f5da435",
       "company": "Atalanta Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://arexeratx.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "701c1a94c3b3d32e77e2136e",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "A discovery-stage program targeting MAPT, a central driver of tau-associated neurodegenerative disease."
+      ]
     },
     {
       "id": "eae644e40b72ec4de5dbecd9",
       "company": "Axon Neuroscience",
       "source": "https://www.axon-neuroscience.eu/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "270c309142b8119345e77aac",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -429,7 +463,7 @@
       "company": "Axsome Therapeutics",
       "source": "https://www.axsome.com/innovation/pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "c4a2407d648c461a56ef3e71",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -460,7 +494,7 @@
       "company": "BioArctic",
       "source": "https://www.bioarctic.com/our-science-and-research/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "b91a8c107673c018fb3e4bbb",
       "changed_since_previous": false,
       "keyword_excerpts": []
@@ -476,7 +510,7 @@
       "company": "Biogen",
       "source": "https://www.biogen.com/science-and-innovation/pipeline.html",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "bef70a99306afba10e71b6e3",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -485,10 +519,16 @@
       ]
     },
     {
-      "id": "4bf338772bf251d640194fee",
+      "id": "7f4615c81d478e31cfd543e3",
       "company": "BnH Research",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.bnhresearch.net/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "1817e3d0e3c48d3eacccb016",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Evaluation of drug efficacy on synaptic function by measuring EPSCs at Schaffer collateral - CA1 circuit from acute hippocampal slices in Alzheimer’s disease animal model"
+      ]
     },
     {
       "id": "7c854f89497b44c90a3035c2",
@@ -509,17 +549,32 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "3991563bc0b8449720bb1ccd",
+      "id": "0d1af2c12805cd1a21a46a2d",
       "company": "Cerecin",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://cerecin.com/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "8c061b888f76998efca47d1d",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "ALTER AD is our Phase 3 study investigating tricaprilin in people with mild to moderate Alzheimer's disease.",
+        "ALZHEIMER'S DISEASE",
+        "Entering global Phase 3 pivotal trial to study CER0001 in treatment of mild to moderate Alzheimer’s disease in APOE4 negative patients",
+        "ALZHEIMER'S DISEASE",
+        "Alzheimer’s disease (AD) is an age-associated, neurodegenerative disease characterized by a progressive decline in memory and language, and, pathologically, by accumulation of senile plaques and neurofibrillary tangles in the brain.",
+        "Alzheimer’s disease (AD) is an age-associated, neurodegenerative disease characterized by a progressive decline in memory and language, and, pathologically, by accumulation of senile plaques and neurofibrillary tangles in the brain. Despite significant advances in AD research, there exists a tremendous need for new AD therapies. Most developed countries will experience a dramatic demographic shift",
+        ", are expected to grow to 132M by 2050. An estimated 6.7M Americans are living with Alzheimer’s dementia",
+        "The diagnosis of AD is based on clinical assessment. MRI is typically performed and specific cases need FDG, Amyloid, TAU – PET imaging and cerebrospinal fluid (CSF) testing. This adds significant cost burden to patients or healthcare system. AD is inexorably progressive, but the rate of progression can vary. The average life expectancy after diagnosis can be between 8 and 10 years",
+        "2. Alzheimer’s Disease facts and figures 2023, alz.org",
+        "5. Alzheimer’s Disease International. Dementia in the Asia-Pacific region. November 2014"
+      ]
     },
     {
       "id": "ed8e69b52f3849ef5654db0d",
       "company": "Cognition Therapeutics",
       "source": "https://cogrx.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "23a2381332ec7f9a9a3c03e1",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -539,7 +594,7 @@
       "company": "Denali Therapeutics",
       "source": "https://www.denalitherapeutics.com/product-and-pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "63dc7d18a8e8779a992dfe28",
       "changed_since_previous": false,
       "keyword_excerpts": []
@@ -555,7 +610,7 @@
       "company": "Eisai",
       "source": "https://us.eisai.com/our-science/global-pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "fa46667fd44707ff6a32551a",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -567,7 +622,7 @@
       "company": "Eli Lilly",
       "source": "https://www.lilly.com/science/research-development/pipeline",
       "status": "Fetch failed; prior data retained",
-      "attempted_at": "2026-12-18T05:10:33.817761+00:00"
+      "attempted_at": "2026-12-18T05:55:07.372880+00:00"
     },
     {
       "id": "9f4434b550b4ab1e8f7f436f",
@@ -588,22 +643,34 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "62adaf465750f1db837818ab",
+      "id": "666720d2c7c0d1e3827f5657",
       "company": "GABAeron",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://gabaeron.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "5e5bd7d75e944952c8c94f5b",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
-      "id": "d7aa96e556b7d6fae0ca5553",
+      "id": "cc42e6eeb514dc9ca79a81bc",
       "company": "GSK",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.gsk.com/en-gb/innovation/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "c3e4023711389e8c0b4acddc",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
-      "id": "eb83cd272e7b8caea15126d8",
+      "id": "56ad3faaacba976127083403",
       "company": "Genentech",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.gene.com/medical-professionals/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "ae53fd3ec52fa79a96c995ed",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "04dd99c144901574265281a7",
@@ -618,10 +685,21 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "117fe12ad41b6d914466a6b8",
+      "id": "9ade7bdf7ce040f6bfe281e3",
       "company": "Halia Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://haliatx.com/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "ba696ce2a8c1f0f429e8c26f",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer's",
+        "Some APOE4 carriers avoid Alzheimer's due to protective mutations. Halia identified and is targeting RAB10 based on these findings.",
+        "Alzheimer's",
+        "Some APOE4 carriers avoid Alzheimer's due to protective mutations. Halia identified and is targeting RAB10 based on these findings.",
+        "Works across Alzheimer's, oncology, and metabolic disease",
+        "Of Alzheimer's patients carry APOEA — Halia's HT-4253 targets protective variants that may delay or prevent onset"
+      ]
     },
     {
       "id": "d8833db77c7e5b5f91653c37",
@@ -640,7 +718,7 @@
       "company": "IGC Pharma",
       "source": "https://igcpharma.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "979e401a9893592bcd5f4290",
       "changed_since_previous": false,
       "keyword_excerpts": []
@@ -650,16 +728,20 @@
       "company": "INmune Bio",
       "source": "https://www.inmunebio.com/pipeline/pipeline-overview",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "fe59c6272d1b093294c281f1",
       "changed_since_previous": false,
       "keyword_excerpts": []
     },
     {
-      "id": "3a8fefca58f12d1f82fae369",
+      "id": "5f49c0a1bfa9ea71e597e814",
       "company": "Innovimmune",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.innovimmune.com/oral-cancer-immunoncology-autoimmune-pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "69af994d2ab9905a14b3a8ad",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "a21ec56d7e669fa3d26fda0d",
@@ -678,7 +760,7 @@
       "company": "Ionis Pharmaceuticals",
       "source": "https://neurology.ionis.com/our-pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "c06521c85c18786d4080af62",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -702,10 +784,14 @@
       ]
     },
     {
-      "id": "82f75fb2fb1eec72454a2e1c",
+      "id": "ada6b67c226998bef3203bbf",
       "company": "JCR Pharma",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.jcrpharm.co.jp/en/ir/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "e7d6b40b3d60a894a6807a4b",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "80c9f95f8334c92aaaf7b22c",
@@ -714,16 +800,29 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "1b49fba3ee2a6465f749ee36",
+      "id": "c67dd4e5fb9ff6feb6d880bf",
       "company": "KeifeRx",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.keiferx.com/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "8705de1c0f69b3641d83cdb3",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "KeifeRx is building a leading precision medicine pipeline for the treatment of neurodegenerative diseases including Alzheimer’s disease, Lewy body dementia, and Parkinson’s disease dementia, guided by deep biological understanding of disease progression.",
+        "Alzheimer's Disease"
+      ]
     },
     {
-      "id": "9a4246f634b54274f99bf8a7",
+      "id": "985e0070dac1cb41803a82fb",
       "company": "Keymed Biosciences",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://en.keymedbio.com/en/pipeline.html",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "f02694cfa1cd1fbc7bfa33b3",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s Disease"
+      ]
     },
     {
       "id": "ee17cbe13f03d695bb99adcf",
@@ -732,17 +831,21 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "ebc9372ca0e362836a343342",
+      "id": "67f25526e6b14a2058ca730f",
       "company": "Klotho Sciences",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.klothosciences.com/subPage/pipeline/pipeline/index.jsp",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "eae2744ea771de444ff82b29",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "1c1688be368da1afdeb93bb7",
       "company": "Korsana Biosciences",
       "source": "https://korsana.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "9854abf82ceaee5766436e5d",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -763,8 +866,8 @@
       "id": "4383c9c7fe4844ca88092d93",
       "company": "Lexeo Therapeutics",
       "source": "https://www.lexeotx.com/pipeline/",
-      "status": "Fetch failed; prior data retained",
-      "checked_at": "2026-12-18T04:31:18.428736+00:00",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "89addec8421daab6f76ee942",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -777,14 +880,20 @@
         "LX1021 is a gene therapy candidate we are developing to deliver a Christchurch mutation-modified APOE2 allele for the treatment of APOE4 homozygous patients with Alzheimer’s disease. The Christchurch mutation has been recognized to protect individuals against Alzheimer’s disease even in the presence of significant amyloid pathology. The mechanism of this protection may relate to the fact that APOE",
         "We believe this approach has the potential to enhance the protective effect of APOE2 in homozygous APOE4-associated Alzheimer’s disease.",
         "Alzheimer’s APOE2+/E4-"
-      ],
-      "attempted_at": "2026-12-18T05:10:33.817761+00:00"
+      ]
     },
     {
-      "id": "33f4ec9ee397f8d2119ce1ab",
+      "id": "ab0f83331828b0d14562531c",
       "company": "Lighthouse Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.lighthousepharma.com/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "ef26ef763908edc4d5b52c94",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Lighthouse is developing novel, potent and selective protease inhibitors based on precision medicine for major unmet medical needs. Our lead program, LHP588, is a next-generation gingipain inhibitor, which precisely blocks virulence factor toxicity in people with P. gingivalis infection while reducing bacterial load. This bacteria is shown to be associated with degenerative and inflammatory disord",
+        "with no serious adverse events, no dose related adverse effects, and no clinically relevant ECG or lab findings. Lighthouse has initiated a Phase 2 study of LHP588 in people with P. gingivalis infection, confirmed by salivary test, and mild to moderate Alzheimer's disease while continuing to progress other indications and molecules from our library of potent protease inhibitors. Find out more abou"
+      ]
     },
     {
       "id": "e7e9f04ee1183b7bb04960d6",
@@ -811,16 +920,31 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "b94fcd1cb61a5516dfefcc19",
+      "id": "924d05fba910a5115716c22c",
       "company": "Merck",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.merck.com/research/product-pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "6ff2bfe59e75c8d364785890",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s disease",
+        "high-affinity antibody specific for tau.",
+        "high-affinity antibody specific for tau.",
+        "Alzheimer’s disease"
+      ]
     },
     {
-      "id": "e0917b404ba92f55351878a4",
+      "id": "fcf126d79cc3aeb9b0664383",
       "company": "Moleac",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://moleac.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "e65b02cae921a1e75ed02237",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "A multicenter, randomized, double-blind, placebo-controlled, parallel-group study to assess the efficacy and safety of MLC901 (NeuroAiD™II) in subjects with mild to moderate Alzheimer’s Disease (AD)."
+      ]
     },
     {
       "id": "d0c862432e41ea9c80378f05",
@@ -829,16 +953,33 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "716fd338b6fad55195de385b",
+      "id": "41cfe5454644e0477768ecc0",
       "company": "Neurim Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://neurim.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "043fbf752d3cc031c2926677",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
-      "id": "dfb7459ad67e9c6c4976dc66",
+      "id": "fe57f5c5fe9576dd70d172ff",
       "company": "Neurimmune",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://neurimmune.com/pipeline/pipeline-overview",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "10d0c4a97cd22662348f4580",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Amyloid Depletion",
+        "TTR amyloid",
+        "Cliramitug (formerly ALXN2220, NI006), is a human antibody that exclusively targets with high affinity the disease-associated amyloid conformation but not physiological forms of transthyretin. Cliramitug targets both wild-type ATTR as well as ATTR mutants that are linked to hereditary forms of ATTR cardiomyopathy (ATTR-CM) and ATTR polyneuropathy. Cliramitug induces the clearance of pathological A",
+        "Alzheimer's Disease",
+        "Alzheimer's Disease",
+        "Brain amyloid",
+        "NI101B3 is a next generation amyloid beta targeting antibody with improved penetration of the blood brain barrier.",
+        "Amyloid Depletion"
+      ]
     },
     {
       "id": "d7d6b8f87c32a829254bff50",
@@ -877,10 +1018,23 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "d75b2997809f0a7982fa91d9",
+      "id": "732a3e5e099ebe86fbe2edc6",
       "company": "Noah Pharmaceuticals",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://noah-pharma.com/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "62cca1c97149992603a7a718",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Noah Pharmaceuticals, Inc. is founded and its first patent applications are filed. The combination hypothesis has taken shape in our founder's medical practice, in the care of patients with severe Alzheimer's disease.",
+        "A U.S. patent covering the fixed-dose composition and its method of use in Alzheimer's disease is granted, anchoring an estate that now spans 55 issued patents from 65 filings across more than 25 jurisdictions, with protection extending into the late 2030s in the U.S. and to ~2040 in Europe and major Asian markets.",
+        "A randomized, double-blind, placebo-controlled Phase 2 study of the lead candidate in Alzheimer's disease is completed at clinical sites across the United States.",
+        "Written feedback from FDA informs the design of a confirmatory Phase 3 study in severe Alzheimer's disease: a randomized, double-blind, placebo-controlled trial of approximately 350 participants, enrolling only severe-stage patients — confirmed at screening by an FDA-cleared blood-based biomarker — and measured with instruments validated for severe disease.",
+        "Severe Alzheimer's disease",
+        "Additional Alzheimer's stages; other patent-covered neurodegenerative indications",
+        "Phase status reflects the company's development plan and is subject to change. The lead candidate is an investigational combination of three medicines, each FDA-approved for other indications; the combination has not been approved for the treatment of Alzheimer's disease, and its safety and efficacy for that use have not been established.",
+        "The active ingredients in Noah Pharmaceuticals' lead product candidate are each approved by the U.S. Food and Drug Administration for other indications. The fixed-dose combination itself is investigational: it has not been approved by the FDA or any other regulatory authority for any use, including the treatment of Alzheimer's disease, and its safety and efficacy for that use have not been establi"
+      ]
     },
     {
       "id": "a2e8f4e2afacb726835714f9",
@@ -891,17 +1045,13 @@
       "content_hash": "dff85fa33df8eed592252f30",
       "changed_since_previous": false,
       "keyword_excerpts": [],
-      "attempted_at": "2026-12-18T05:10:33.817761+00:00"
+      "attempted_at": "2026-12-18T05:55:07.372880+00:00"
     },
     {
-      "id": "44d9b811425e6ffe0c851a4c",
+      "id": "41db3ac80493e2bb3c400a61",
       "company": "Novo Nordisk",
-      "source": "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html",
-      "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
-      "content_hash": "4d99c0e17a56bf6cdaf3d212",
-      "changed_since_previous": false,
-      "keyword_excerpts": []
+      "source": null,
+      "status": "Verified pipeline URL needed"
     },
     {
       "id": "96dbe32ae1d4b5a580009119",
@@ -914,7 +1064,7 @@
       "company": "Oligomerix",
       "source": "https://oligomerix.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "0a201e7a75312c5783456b27",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -924,16 +1074,27 @@
       ]
     },
     {
-      "id": "eae21d986608eaefad4d7d25",
+      "id": "25ddc95c2c833851639cb579",
       "company": "Ono Pharmaceutical",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.ono-pharma.com/en/ir/library/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "cc8e88cc4d07d6596637fa3a",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer's disease",
+        "Agitation associated with dementia due to Alzheimer's disease"
+      ]
     },
     {
-      "id": "c57c633f16c98623a001b2c3",
+      "id": "35973734c19f7ac81165063f",
       "company": "Origami Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://origamitherapeutics.com/huntingtons/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "26a29f5dd21524112a0cd132",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     },
     {
       "id": "d3eb16a91a62f701a7c92b16",
@@ -958,7 +1119,7 @@
       "company": "Priavoid",
       "source": "https://priavoid.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "2956322984cbf94be5537055",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -980,7 +1141,7 @@
       "company": "ProMIS Neurosciences",
       "source": "https://www.promisneurosciences.com/pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "51debd6d6a2856c9ab667fd6",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -1013,7 +1174,7 @@
       "company": "Prothena",
       "source": "https://www.prothena.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "ec3e78aab0e9873e68347823",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -1038,7 +1199,7 @@
       "company": "Roche",
       "source": "https://www.roche.com/solutions/pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "7c1c3ed1462d970aedecea11",
       "changed_since_previous": false,
       "keyword_excerpts": []
@@ -1060,7 +1221,7 @@
       "company": "Sanofi",
       "source": "https://www.sanofi.com/en/our-science/our-pipeline",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "201dcff0c12cc9c33187dffd",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -1073,7 +1234,7 @@
       "company": "SciNeuro Pharmaceuticals",
       "source": "https://scineuro.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "28eee66eaea886eed514b7df",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -1118,7 +1279,7 @@
       "company": "Spinogenix",
       "source": "https://spinogenix.com/pipeline/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "98c198673f0b96158b09d549",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -1129,35 +1290,61 @@
       ]
     },
     {
-      "id": "c9ee1d4ca37e0158b5e4b7d4",
+      "id": "9cc419534106d1770611f325",
       "company": "Suven Life Sciences",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.suven.com/pdf/Suven Clinical Pipeline.pptx",
+      "status": "Fetch failed; prior data retained",
+      "attempted_at": "2026-12-18T05:55:07.372880+00:00"
     },
     {
-      "id": "1c09531206f3257065ca6420",
+      "id": "11ae73dc239fd96073b8f159",
       "company": "T3D Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.t3dtherapeutics.com/product-portfolio/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "3760deb120a5e2a88f9491da",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer’s Disease & The Metabolic Approach to Therapy",
+        "Their mechanism of action may provide therapeutic benefit in neurodegenerative diseases such as Alzheimer’s Disease (AD) and Huntington’s Disease (HD).",
+        "Lead compound T3D-959 is in active development as a potentially disease-modifying, orally-delivered, once-a-day medicine for Alzheimer’s disease patients with mild to moderate disease severity and potentially for patients with mild cognitive impairment (MCI)."
+      ]
     },
     {
-      "id": "2fc05c743e22a31206afefe9",
+      "id": "ee272dabd1fae32ded1ed211",
       "company": "Teikoku Pharma",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://teikokuusa.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "4597a4a2aef08b18ef8dfc82",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Agitation Associated with Dementia of the Alzheimer’s Type"
+      ]
     },
     {
-      "id": "03973709ba8ff389e25bb6b9",
+      "id": "d23907dec3a2e60da2a190e9",
       "company": "Therini Bio",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.therinibio.com/science/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "6f16cc615d231b4a6b41182e",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Therini’s lead candidate, THN391, a selective, monoclonal antibody, targets the “inflammatory epitope” on fibrin deposits outside of blood vessels and prevents the activation of microglia and macrophages, which cause destructive neuroinflammation leading to severe diseases, such as Alzheimer’s disease and Diabetic Macular Edema, Therini’s initial clinical indications.",
+        "THN391 – A First-In-Class Anti-fibrin Antibody for Treatment of Inflammation in Alzheimer’s Disease: Update of an Ongoing Phase 1b Study for the Treatment of Early Alzheimer’s Disease",
+        "THN391 – An Anti-fibrin Antibody Targeting Fibrin-Driven Inflammation in Early Alzheimer’s Disease: Update from an Ongoing Phase 1b Study",
+        "Therapeutic Targeting of Fibrin–Microglia Interactions Ameliorates Alzheimer’s Disease-Related Hyperexcitability and Brain Network Dysfunction",
+        "THN391 – A Novel, First-In-Class Anti-fibrin Antibody for Treatment of Inflammation in Alzheimer’s Disease: An Ongoing Phase 1b Study for the Treatment of Early Alzheimer’s Disease",
+        "Fibrinogen Induces Microglia-Mediated Spine Elimination and Cognitive Impairment in an Alzheimer’s Disease Model"
+      ]
     },
     {
       "id": "c6000943d289a16d84f9c2fb",
       "company": "Voyager Therapeutics",
       "source": "https://www.voyagertherapeutics.com/pipeline-overview/",
       "status": "Page checked; manual interpretation required",
-      "checked_at": "2026-12-18T05:10:33.817761+00:00",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
       "content_hash": "9075c2e0f5d5be303e808b07",
       "changed_since_previous": false,
       "keyword_excerpts": [
@@ -1186,10 +1373,17 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "e0846888ec00ae40eb3707b6",
+      "id": "6087339cc30acbd743d306f7",
       "company": "Wavebreak Therapeutics",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://wavebreaktx.com/pipeline/",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "2e11a71babbac1ab39fddba0",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "We are harnessing the dynamic rules of amyloid assembly to design",
+        "Our repeatable technology enables a pipeline of products for diseases with significant unmet needs. Our initial focus is on Parkinson’s disease, Lewy body dementia, ALS, and Alzheimer’s disease."
+      ]
     },
     {
       "id": "fca8c7a0ca9a732aed7fb95e",
@@ -1198,16 +1392,30 @@
       "status": "Verified pipeline URL needed"
     },
     {
-      "id": "09d4a3613099a81fd25e5fff",
+      "id": "86c56383e8fd01bc0aa496e9",
       "company": "reMYND",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://www.remynd.com/pipeline2",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "66a1fa54df0becd32d094d5f",
+      "changed_since_previous": false,
+      "keyword_excerpts": [
+        "Alzheimer's program",
+        "remynd develops first-in-class oral treatments to restore and preserve neuronal function in patients suffering from age-related neurodegenerative diseases such as Alzheimer’s and Huntington’s disease.",
+        "Alzheimer’s program",
+        "Aims to provide symptomatic benefit and disease-modification by restoring synaptic function in diseased cells and reducing Aβ and tau pathology over time",
+        "Alzheimer's program"
+      ]
     },
     {
-      "id": "4d9732abc1c30530fffa7563",
+      "id": "4963cdd975c2af40d863c64d",
       "company": "uniQure",
-      "source": null,
-      "status": "Verified pipeline URL needed"
+      "source": "https://uniqure.com/programs-pipeline/pipeline",
+      "status": "Page checked; manual interpretation required",
+      "checked_at": "2026-12-18T05:55:07.372880+00:00",
+      "content_hash": "9a3cfca4bcfe61feccb06685",
+      "changed_since_previous": false,
+      "keyword_excerpts": []
     }
   ],
   "errors": [
@@ -1220,12 +1428,12 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "company": "Lexeo Therapeutics",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "company": "Novartis",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "company": "Suven Life Sciences",
+      "error": "URL can't contain control characters. '/pdf/Suven Clinical Pipeline.pptx' (found at least ' ')"
     }
   ],
   "note": "Only explicitly configured official pipeline_url fields are fetched; page changes may be unrelated to AD"
