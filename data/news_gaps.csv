@@ -13,7 +13,7 @@ Artery Therapeutics,No article/feed retrieval confirmed,,{'HTTP Error 404': 2},h
 Axon Neuroscience,No article/feed retrieval confirmed,,{'HTTP Error 404': 1},https://www.axon-neuroscience.eu/,False
 Beijing Joekai Biotechnology,Manual review required,,{},,False
 BeyondBio,No article/feed retrieval confirmed,,"{'robots.txt unavailable': 1, 'Origin paused after robots access failure': 1}",https://www.beyondbio.co.kr/,False
-Bigespas LTD,No article/feed retrieval confirmed,,{},https://bigespas.com/,False
+Bigespas LTD,No article/feed retrieval confirmed,,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 1}",https://bigespas.com/,False
 BioVie,No article/feed retrieval confirmed,,{'Article identity/date not established': 2},https://investors.bioviepharma.com/news/default.aspx,False
 Biogen,No article/feed retrieval confirmed,,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 3}",https://investors.biogen.com/news/news-releases,False
 CLAIRIgene,Manual review required,,{},,False
@@ -26,7 +26,7 @@ Eli Lilly,No article/feed retrieval confirmed,2026-12-18T05:56:27.808985+00:00,"
 Elixiron Immunotherapeutics,No article/feed retrieval confirmed,,{},https://elixiron.com/about.php,False
 Epoch Biotech,Empty feed,,{},https://epochbiotech.com/news/,False
 Excelsior,Manual review required,,{},,False
-GSK,No article/feed retrieval confirmed,,{'Article identity/date not established': 18},https://www.gsk.com/en-gb/media/press-releases/,False
+GSK,No article/feed retrieval confirmed,,"{'HTTP Error 500': 1, 'Article identity/date not established': 18}",https://www.gsk.com/en-gb/media/press-releases/,False
 Grifols,No article/feed retrieval confirmed,,"{'Article identity/date not established': 16, 'robots.txt disallows retrieval': 2}",https://www.grifols.com/en/press-releases,False
 Intra-Cellular Therapies,Manual review required,,{},,False
 Inventage Lab,No article/feed retrieval confirmed,,{},https://inventagelab.com/en/press-room,False
@@ -67,7 +67,6 @@ Shanghai Synergy Pharmaceutical,Manual review required,,{},,False
 Sichuan Jishengtang Pharma,Manual review required,,{},,False
 Spinogenix,Empty feed,,{'Article identity/date not established': 18},https://spinogenix.com/media/press-releases/,False
 Suven Life Sciences,No article/feed retrieval confirmed,,"{""URL can't contain control characters. '/pdf/Suven Clinical Pipeline.pptx' (found at least ' ')"": 1, 'HTTP Error 404': 1, 'Article identity/date not established': 4}",https://www.suven.com/newsandevents.aspx,False
-Teikoku Pharma,Empty feed,2026-12-19T02:41:52.375199+00:00,{'No article evidence': 6},https://teikokuusa.com/company/news-press/,True
 Wanbangde Pharmaceutical,No article/feed retrieval confirmed,,{'Article identity/date not established': 18},https://www.wanbang.com.cn/News.html,False
 Zaparackas and Knepper LTD,Manual review required,,{},,False
 reMYND,No article/feed retrieval confirmed,,{},https://www.remynd.com/news-2,False

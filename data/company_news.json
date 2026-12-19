@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-19T15:58:53.855968+00:00",
+  "last_checked": "2026-12-19T17:16:56.583613+00:00",
   "total_articles": 453,
   "new_articles": 0,
   "source_status": [
@@ -26,16 +26,10 @@
           "items_retrieved": 0
         },
         {
-          "url": "https://www.ab-science.com/feed/",
-          "method": "discovered feed",
-          "status": "Success",
-          "items_retrieved": 10
-        },
-        {
           "url": "https://www.ab-science.com/press-releases?univers=public",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 262
+          "status": "Collection failed",
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.ab-science.com/feed/",
@@ -102,125 +96,23 @@
           "method": "article",
           "status": "Collection failed",
           "error": "Article identity/date not established"
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-patent-for-masitinib-in-the-treatment-of-metastatic-castrate-resistant-prostate-cancer-formally-granted-in-the-united-states-with-a-protection-until-2042",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-is-invited-to-present-at-the-2026-encals-annual-meeting-the-survival-data-from-masitinib-clinical-program-in-als",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/new-publication-on-medrxiv-demonstrating-substantial-survival-benefits-and-preserved-quality-of-life-with-masitinib-in-als-patients",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-announces-the-identification-of-a-plasma-biomarker-that-indicates-the-activity-of-masitinib-in-treating-als",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-receives-notice-of-allowance-for-us-patent-covering-masitinib-in-the-treatment-of-metastatic-castrate-resistant-prostate-cancer",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-receives-japanese-patent-protection-for-the-use-of-masitinib-in-progressive-forms-of-multiple-sclerosis-ms-until-2041",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-patent-for-masitinib-in-the-treatment-of-sickle-cell-disease-formally-granted-in-the-us-with-a-protection-until-2040",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-announces-new-publication-on-medrxiv-highlighting-clinical-benefit-with-masitinib-in-amyotrophic-lateral-sclerosis-patients-prior-any-complete-loss-of-function",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-has-received-approval-from-several-european-countries-to-initiate-the-confirmatory-phase-3-study-of-masitinib-in-als",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/masitinib-receives-fda-and-ema-authorization-for-confirmatory-phase-3-trial-in-metastatic-castrate-resistant-prostate-cancer-with-biomarker-driven-patient-selection-targeting-population-most-likely-t",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/new-peer-reviewed-data-provide-strong-evidence-supporting-masitinib-potential-for-the-treatment-of-alzheimers-disease",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-receives-chinese-patent-protecting-masitinib-in-the-treatment-of-covid-19-until-2041",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-will-present-new-data-from-masitinib-clinical-program-in-als-in-two-presentations-at-the-2025-encals-annual-meeting",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-receives-notice-of-allowance-for-unites-states-patent-covering-masitinib-until-2040-in-the-treatment-of-sickle-cell-disease",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/article-from-the-leading-publication-life-sciences-magazine-featuring-ab-sciences-masitinib-and-its-phase-3-principal-investigator-the-neurologist-patrick-vermersch",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-receives-notice-of-allowance-for-european-patent-covering-masitinib-until-2040-in-the-treatment-of-sickle-cell-disease",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.ab-science.com/ab-science-provides-an-update-on-the-application-for-conditional-marketing-authorisation-of-masitinib-in-als-3",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 77,
-      "relevant_items": 17,
+      "items_retrieved": 50,
+      "relevant_items": 0,
       "candidate_links": 255,
-      "budget_remaining": 8,
+      "budget_remaining": 25,
       "status": "Success",
       "error_counts": {
+        "The read operation timed out": 1,
         "Article identity/date not established": 1
       },
       "successful_indexes": [
-        "https://www.ab-science.com/press-releases?univers=public",
         "https://www.ab-science.com/press-releases",
         "https://www.ab-science.com/investors",
         "https://www.ab-science.com/investors/why-invest-in-ab-science"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -293,7 +185,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "ADEL Pharma",
@@ -391,7 +283,7 @@
       "status": "Success",
       "error_counts": {},
       "successful_indexes": [],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -568,7 +460,7 @@
         "https://advantagetherapeutics.com/",
         "https://advantagetherapeutics.com/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -614,7 +506,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "AbbVie",
@@ -662,7 +554,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Acadia Pharmaceuticals",
@@ -831,7 +723,7 @@
         "https://acadia.com/en-us/media/news-releases",
         "https://acadia.com/en-us/media"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -900,7 +792,7 @@
         "https://actinogen.com.au/clinical-development-pipeline/"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Acumen Pharmaceuticals",
@@ -995,7 +887,7 @@
         "Origin paused after robots access failure": 4
       },
       "successful_indexes": [],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -1137,7 +1029,7 @@
         "https://agenebio.com/pipeline/",
         "https://agenebio.com/about-us/recent-news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -1167,7 +1059,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Alector",
@@ -1250,7 +1142,7 @@
         "Origin paused after robots access failure": 2
       },
       "successful_indexes": [],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -1265,7 +1157,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Allyx Therapeutics",
@@ -1304,7 +1196,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Alnylam Pharmaceuticals",
@@ -1413,7 +1305,7 @@
         "https://investors.alnylam.com/press-releases",
         "https://investors.alnylam.com/"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -1580,7 +1472,7 @@
         "https://www.alphacognition.com/investors/stock-info",
         "https://www.alphacognition.com/investors/financials-and-filings"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -1664,7 +1556,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "AlzeCure Pharma",
@@ -1849,7 +1741,7 @@
         "https://www.alzecurepharma.se/en/section/media/press-releases/",
         "https://www.alzecurepharma.se/en/investors-contact/"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -2098,7 +1990,7 @@
         "https://alzheon.com/media/in-the-news",
         "https://alzheon.com/media/press-releases/page/2"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -2289,7 +2181,7 @@
         "https://www.alzinova.com/investors/ir-contact/",
         "https://www.alzinova.com/"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -2325,7 +2217,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Anavex Life Sciences",
@@ -2573,7 +2465,7 @@
         "https://anavex.com/investors",
         "https://anavex.com/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -2731,7 +2623,7 @@
         "https://www.annovisbio.com/pipeline",
         "https://www.annovisbio.com/press-release"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -2759,7 +2651,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "AriBio",
@@ -2797,7 +2689,7 @@
       "status": "Success",
       "error_counts": {},
       "successful_indexes": [],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -2961,7 +2853,7 @@
       "successful_indexes": [
         "https://arrowheadpharma.com/en-us/newsroom"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -2991,7 +2883,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Atalanta Therapeutics",
@@ -3052,7 +2944,7 @@
         "https://arexeratx.com/news/",
         "https://arexeratx.com/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -3082,7 +2974,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Axsome Therapeutics",
@@ -3246,7 +3138,7 @@
         "https://www.axsome.com/investors",
         "https://www.axsome.com/investors/events-and-presentations"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -3261,7 +3153,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "BeyondBio",
@@ -3291,7 +3183,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Bigespas LTD",
@@ -3300,25 +3192,28 @@
         {
           "url": "https://bigespas.com/",
           "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
+          "status": "Collection failed",
+          "error": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://bigespas.com/sitemap.xml",
           "method": "sitemap",
-          "status": "Success",
-          "items_retrieved": 0
+          "status": "Collection failed",
+          "error": "Origin paused after robots access failure"
         }
       ],
       "items_retrieved": 0,
       "relevant_items": 0,
       "candidate_links": 0,
-      "budget_remaining": 34,
+      "budget_remaining": 36,
       "status": "No article/feed retrieval confirmed",
-      "error_counts": {},
+      "error_counts": {
+        "HTTP Error 403": 1,
+        "Origin paused after robots access failure": 1
+      },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "BioArctic",
@@ -3326,12 +3221,6 @@
       "attempts": [
         {
           "url": "https://www.bioarctic.com/media/press-releases/",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://www.bioarctic.com/investors/",
           "method": "HTML index",
           "status": "Success",
           "items_retrieved": 0
@@ -3347,6 +3236,12 @@
           "method": "HTML index",
           "status": "Success",
           "items_retrieved": 9
+        },
+        {
+          "url": "https://www.bioarctic.com/investors/",
+          "method": "HTML index",
+          "status": "Success",
+          "items_retrieved": 0
         },
         {
           "url": "https://www.bioarctic.com/investors/the-share",
@@ -3409,7 +3304,7 @@
         "https://www.bioarctic.com/investors/the-share/ownership-structure",
         "https://www.bioarctic.com/investors"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -3467,7 +3362,7 @@
         "https://investors.bioviepharma.com/overview/"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Biogen",
@@ -3515,7 +3410,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "BnH Research",
@@ -3546,19 +3441,19 @@
           "items_retrieved": 0
         },
         {
-          "url": "https://www.bnhresearch.net/member-profiles_p_first-chunk-sitemap.xml",
-          "method": "child sitemap",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
-          "url": "https://www.bnhresearch.net/member-profiles_p_author-profile-chunk-sitemap.xml",
-          "method": "child sitemap",
-          "status": "Success",
-          "items_retrieved": 0
-        },
-        {
           "url": "https://www.bnhresearch.net/blog-posts-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
+          "url": "https://www.bnhresearch.net/blog-categories-sitemap.xml",
+          "method": "child sitemap",
+          "status": "Success",
+          "items_retrieved": 0
+        },
+        {
+          "url": "https://www.bnhresearch.net/member-profiles_p_first-chunk-sitemap.xml",
           "method": "child sitemap",
           "status": "Success",
           "items_retrieved": 0
@@ -3601,7 +3496,7 @@
       "status": "Success",
       "error_counts": {},
       "successful_indexes": [],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -3654,7 +3549,7 @@
       "successful_indexes": [
         "https://investors.bms.com/iframes/press-releases/"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -3669,7 +3564,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Cenna Biosciences",
@@ -3696,7 +3591,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Cerecin",
@@ -3868,7 +3763,7 @@
         "https://cerecin.com/ko/news"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Cognition Therapeutics",
@@ -4046,7 +3941,7 @@
         "https://ir.cogrx.com/press-releases?sf_paged=3",
         "https://ir.cogrx.com/press-releases?sf_paged=4"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -4107,7 +4002,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Editas Medicine",
@@ -4143,7 +4038,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Eisai",
@@ -4231,7 +4126,7 @@
         "https://us.eisai.com/media-center"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Eli Lilly",
@@ -4291,7 +4186,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Elixiron Immunotherapeutics",
@@ -4318,7 +4213,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Epoch Biotech",
@@ -4417,7 +4312,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Excelsior",
@@ -4431,7 +4326,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "GABAeron",
@@ -4513,7 +4408,7 @@
       "successful_indexes": [
         "https://gabaeron.com/press-publications/"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -4553,8 +4448,8 @@
         {
           "url": "https://www.gsk.com/sitemap.xml",
           "method": "sitemap",
-          "status": "Success",
-          "items_retrieved": 0
+          "status": "Collection failed",
+          "error": "HTTP Error 500: Internal Server Error"
         },
         {
           "url": "https://www.gsk.com/en-gb/company/board-of-directors-and-leadership-team",
@@ -4671,6 +4566,7 @@
       "budget_remaining": 12,
       "status": "No article/feed retrieval confirmed",
       "error_counts": {
+        "HTTP Error 500": 1,
         "Article identity/date not established": 18
       },
       "successful_indexes": [
@@ -4681,7 +4577,7 @@
         "https://www.gsk.com/en-gb/investors/why-invest-in-gsk"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Genentech",
@@ -4848,7 +4744,7 @@
         "https://www.gene.com/media/statements",
         "https://www.gene.com/media/company-information"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -4929,7 +4825,7 @@
       "status": "Success",
       "error_counts": {},
       "successful_indexes": [],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -5098,7 +4994,7 @@
         "https://www.grifols.com/en/media"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Halia Therapeutics",
@@ -5261,7 +5157,7 @@
         "https://haliatx.com/news",
         "https://haliatx.com/ar/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -5294,7 +5190,7 @@
       "status": "Success",
       "error_counts": {},
       "successful_indexes": [],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -5456,7 +5352,7 @@
         "https://www.hengrui.com/",
         "https://www.hengrui.com/media/index.html"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -5619,7 +5515,7 @@
         "https://igcpharma.com/",
         "https://igcpharma.com/category/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -5750,7 +5646,7 @@
         "https://www.inmunebio.com/news/inmune-bio-launches-redesigned-website-and-updated-corporate2026-12-16-070502",
         "https://www.inmunebio.com/news/inmune-bio-inc-announces-third-quarter-2026-results-and-pro2026-12-15-173236"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -5940,7 +5836,7 @@
         "https://www.innovimmune.com/news/hrdtg65kkpnnbz3",
         "https://www.innovimmune.com/news/2022/3/22/innovimmunes-proprietary-first-in-class-oral-inv-88-macrophage-migration-inhibitory-factor-mif-inhibitors-to-be-presented-at-the-2022-american-association-for-cancer-reserach-annual-meeting"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -5955,7 +5851,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Inventage Lab",
@@ -5988,7 +5884,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Ionis Pharmaceuticals",
@@ -6030,7 +5926,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "JCR Pharma",
@@ -6133,7 +6029,7 @@
         "https://www.jcrpharm.co.jp/en/pressrelease/",
         "https://www.jcrpharm.co.jp/en/news/"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -6181,7 +6077,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "KeifeRx",
@@ -6214,7 +6110,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Keymed Biosciences",
@@ -6255,7 +6151,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Kisbee Therapeutics",
@@ -6269,7 +6165,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Klotho Sciences",
@@ -6310,7 +6206,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Korsana Biosciences",
@@ -6382,7 +6278,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Lexeo Therapeutics",
@@ -6448,7 +6344,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Lighthouse Pharmaceuticals",
@@ -6493,7 +6389,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Luye Pharma",
@@ -6522,7 +6418,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Lycia Therapeutics",
@@ -6564,7 +6460,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "MTI Biotech",
@@ -6624,7 +6520,7 @@
         "https://www.mtibiotech.com/",
         "https://www.mtibiotech.com/news/archive/2015"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -6655,7 +6551,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Merck",
@@ -6840,7 +6736,7 @@
         "https://www.merck.com/investor-relations",
         "https://www.merck.com/media"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -7038,7 +6934,7 @@
         "https://moleac.com/news/beyond-traditional-tbi-classification-exploring-the-potential-of-the-cbi-m-framework",
         "https://moleac.com/news/meet-moleac-at-apsc-2026-in-colombo-sri-lanka-visit-us-at-booth-d"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -7092,7 +6988,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Neurim Pharmaceuticals",
@@ -7187,7 +7083,7 @@
         "https://neurim.com/news/",
         "https://neurim.com/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -7272,7 +7168,7 @@
       "successful_indexes": [
         "https://neurimmune.com/company/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -7290,12 +7186,6 @@
           "method": "HTML index",
           "status": "Success",
           "items_retrieved": 1
-        },
-        {
-          "url": "https://neurobiogen.com/eng/business/pipeline.php",
-          "method": "HTML index",
-          "status": "Success",
-          "items_retrieved": 0
         },
         {
           "url": "https://neurobiogen.com/eng/ir/announcement.php",
@@ -7397,7 +7287,7 @@
       "items_retrieved": 0,
       "relevant_items": 0,
       "candidate_links": 13,
-      "budget_remaining": 17,
+      "budget_remaining": 18,
       "status": "No article/feed retrieval confirmed",
       "error_counts": {
         "HTTP Error 404": 1,
@@ -7409,7 +7299,7 @@
         "https://neurobiogen.com/eng/ir/announcement.php"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "NeuroPro Therapeutics",
@@ -7466,7 +7356,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "NeuroSense Therapeutics",
@@ -7496,7 +7386,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "NeuroTherapia",
@@ -7547,7 +7437,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "NewAmsterdam Pharma",
@@ -7711,7 +7601,7 @@
         "https://ir.newamsterdampharma.com/news-events/press-releases?page=1",
         "https://ir.newamsterdampharma.com/news-events/press-releases?page=2"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -7748,7 +7638,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Noah Pharmaceuticals",
@@ -7781,7 +7671,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Novartis",
@@ -7930,7 +7820,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Novo Nordisk",
@@ -8037,7 +7927,7 @@
         "https://www.novonordisk.com/investors/annual-report.html"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Nuravax",
@@ -8067,7 +7957,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Oligomerix",
@@ -8185,7 +8075,7 @@
         "https://oligomerix.com/news-category/news"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Ono Pharmaceutical",
@@ -8350,7 +8240,7 @@
         "https://www.ono-pharma.com/en/news?article_id=211&years_id=396&news_id=All",
         "https://www.ono-pharma.com/en/ir"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -8599,7 +8489,7 @@
         "https://origamitherapeutics.com/category/news/page/2",
         "https://origamitherapeutics.com/category/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -8614,7 +8504,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Perha Pharmaceuticals",
@@ -8643,7 +8533,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Pharmacobio",
@@ -8657,7 +8547,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Priavoid",
@@ -8777,7 +8667,7 @@
       "successful_indexes": [
         "https://priavoid.com/media"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -8899,7 +8789,7 @@
         "https://www.promisneurosciences.com/investors/news-events",
         "https://www.promisneurosciences.com/investors"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -9012,7 +8902,7 @@
         "https://www.protgen.com/"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Prothena",
@@ -9105,7 +8995,7 @@
         "https://ir.prothena.com/investors/stock-information/default.aspx",
         "https://ir.prothena.com/investors/stock-information/analyst-coverage/default.aspx"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -9120,7 +9010,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Roche",
@@ -9296,7 +9186,7 @@
         "https://www.roche.com/investors/reports"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Rznomics",
@@ -9325,7 +9215,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Samsung Pharmaceutical",
@@ -9393,7 +9283,7 @@
         "https://www.sspharm.co.kr/new/sub_customer/news.php"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Sanofi",
@@ -9575,7 +9465,7 @@
         "https://www.sanofi.com/en/investors/news-events/upcoming-events",
         "https://www.sanofi.com/en/investors/news-events/past-events"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -9719,7 +9609,7 @@
         "https://scineuro.com/news/",
         "https://scineuro.com/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -9767,7 +9657,7 @@
       },
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Shanghai Auzone Biological",
@@ -9905,7 +9795,7 @@
         "https://www.auzonebio.com/news?year=2023"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Shanghai Synergy Pharmaceutical",
@@ -9919,7 +9809,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Sichuan Jishengtang Pharma",
@@ -9933,7 +9823,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Spinogenix",
@@ -10184,7 +10074,7 @@
         "https://spinogenix.com/media/blog"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Suven Life Sciences",
@@ -10247,7 +10137,7 @@
         "https://www.suven.com/newsandevents.aspx"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "T3D Therapeutics",
@@ -10450,42 +10340,12 @@
           "method": "article",
           "status": "Success",
           "items_retrieved": 1
-        },
-        {
-          "url": "https://www.t3dtherapeutics.com/2016/12/01/a-novel-approach-to-alzheimers-drug-therapy-phase-2a-clinical-trial-results-of-t3d-959-to-be-presented-by-t3d-therapeutics-at-ctad",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.t3dtherapeutics.com/2016/08/03/t3d-therapeutics-announces-presentation-of-phase-2a-preliminary-results-of-t3d-959-in-alzheimers-subjects-at-the-2016-alzheimers-association-international-conference",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.t3dtherapeutics.com/2016/07/21/t3d-therapeutics-chosen-as-late-breaking-addition-to-alzheimers-association-international-conference-to-discuss-rapid-onset-of-cognitive-improvement-with-t3d-959",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.t3dtherapeutics.com/2016/06/23/t3d-therapeutics-receives-fda-approval-for-a-6-month-open-label-extension-to-its-phase-2a-trial-of-t3d-959-for-treatment-of-mild-to-moderate-alzheimers-disease",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
-        },
-        {
-          "url": "https://www.t3dtherapeutics.com/2016/06/08/t3d-therapeutics-achieves-key-milestone-announcing-final-patient-enrolled-in-a-phase-2a-trial-of-t3d-959-for-treatment-of-mild-to-moderate-alzheimers-disease",
-          "method": "article",
-          "status": "Success",
-          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 78,
-      "relevant_items": 18,
+      "items_retrieved": 73,
+      "relevant_items": 13,
       "candidate_links": 21,
-      "budget_remaining": 7,
+      "budget_remaining": 12,
       "status": "Success",
       "error_counts": {},
       "successful_indexes": [
@@ -10494,7 +10354,7 @@
         "https://www.t3dtherapeutics.com/news-events/page/2?et_blog=",
         "https://www.t3dtherapeutics.com/category/news/page/2"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -10620,22 +10480,34 @@
           "method": "article",
           "status": "Collection failed",
           "error": "No article evidence"
+        },
+        {
+          "url": "https://teikokuusa.com/company/news-press/execution-of-a-license-agreement-on-an-exclusive-marketing-right-in-japan-of-the-first-donepezil-transdermal-therapeutic-system-in-japan",
+          "method": "article",
+          "status": "Collection failed",
+          "error": "No article evidence"
+        },
+        {
+          "url": "https://teikokuusa.com/company/news-press/teikoku-seiyaku-was-selected-as-a-global-niche-top-company-by-meti-in-fy2020",
+          "method": "article",
+          "status": "Success",
+          "items_retrieved": 1
         }
       ],
-      "items_retrieved": 0,
+      "items_retrieved": 1,
       "relevant_items": 0,
       "candidate_links": 8,
-      "budget_remaining": 21,
-      "status": "Empty feed",
+      "budget_remaining": 19,
+      "status": "Success",
       "error_counts": {
-        "No article evidence": 6
+        "No article evidence": 7
       },
       "successful_indexes": [
         "https://teikokuusa.com/company/news-press/",
         "https://teikokuusa.com/company/news-press"
       ],
-      "last_success_at": "2026-12-19T02:36:14.149657+00:00",
-      "consecutive_misses": 1
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
+      "consecutive_misses": 0
     },
     {
       "company": "Therini Bio",
@@ -10835,7 +10707,7 @@
         "https://www.therinibio.com/about",
         "https://www.therinibio.com/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -10933,7 +10805,7 @@
       "successful_indexes": [
         "https://www.voyagertherapeutics.com/pipeline-overview/"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -11101,7 +10973,7 @@
         "https://www.wanbang.com.cn/news/dang-qun-dong-tai-3"
       ],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "Wavebreak Therapeutics",
@@ -11190,7 +11062,7 @@
         "https://wavebreaktx.com/news/",
         "https://wavebreaktx.com/news"
       ],
-      "last_success_at": "2026-12-19T15:58:53.855968+00:00",
+      "last_success_at": "2026-12-19T17:16:56.583613+00:00",
       "consecutive_misses": 0
     },
     {
@@ -11205,7 +11077,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "reMYND",
@@ -11250,7 +11122,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     },
     {
       "company": "uniQure",
@@ -11307,7 +11179,7 @@
       "error_counts": {},
       "successful_indexes": [],
       "last_success_at": null,
-      "consecutive_misses": 8
+      "consecutive_misses": 9
     }
   ],
   "articles": [
@@ -20930,16 +20802,16 @@
   ],
   "coverage": {
     "configured_entries": 122,
-    "successful_sources": 49,
+    "successful_sources": 50,
     "sources_without_configuration": 12,
-    "sources_without_confirmed_retrieval": 61
+    "sources_without_confirmed_retrieval": 60
   },
   "unified_added": 0,
   "unified_feed_health": [
     {
       "publisher": "STAT",
       "source": "https://www.statnews.com/category/biotech/feed",
-      "attempted_at": "2026-12-19T16:05:02.150460+00:00",
+      "attempted_at": "2026-12-19T17:22:53.419091+00:00",
       "status": "available",
       "items": 20,
       "relevant": 0
@@ -20947,7 +20819,7 @@
     {
       "publisher": "Fierce Biotech",
       "source": "https://www.fiercebiotech.com/rss/biotech/xml",
-      "attempted_at": "2026-12-19T16:05:02.150460+00:00",
+      "attempted_at": "2026-12-19T17:22:53.419091+00:00",
       "status": "unavailable",
       "error": "HTTP Error 403: Forbidden"
     }
