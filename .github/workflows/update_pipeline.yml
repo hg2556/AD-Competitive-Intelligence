@@ -181,12 +181,14 @@ jobs:
       
       - name: Build and verify intelligence views
         env:
+          CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
           AD_STEP_HEALTH: '{"discovery":"${{ steps.discovery.outcome }}","pubmed":"${{ steps.pubmed.outcome }}","fda":"${{ steps.fda.outcome }}","sec":"${{ steps.sec.outcome }}","events":"${{ steps.events.outcome }}","deals":"${{ steps.deals.outcome }}","finance":"${{ steps.finance.outcome }}"}'
         run: |
           python scripts/master_sources.py
           python scripts/build_platform.py
           python scripts/master_build.py
           python scripts/review_center.py build
+          python scripts/launch.py
           python scripts/master_check.py --built
           node --check scripts/platform.js
           node --check scripts/evidence_center.js
@@ -195,11 +197,17 @@ jobs:
       - name: Save database updates
         run: bash scripts/publish_checked.sh
 
-      - name: Prepare website
+      - name: Check public files and record recovery checksum
         run: |
-          mkdir -p site
-          cp index.html site/
-          cp -r data site/
+          python scripts/launch.py --verify
+          sha256sum site/manifest.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Save release backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-${{ github.run_id }}-${{ github.run_attempt }}
+          path: site/
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

@@ -25,5 +25,6 @@ jobs:
           python scripts/build_platform.py
           python scripts/master_build.py
           python scripts/review_center.py build
+          python scripts/launch.py
           python scripts/master_check.py --built
           python scripts/check_release.py
