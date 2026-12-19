@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T02:01:48.551604+00:00",
+  "last_updated": "2026-12-19T02:42:54.956294+00:00",
   "records": [],
   "errors": [],
   "warnings": [
@@ -16,99 +16,99 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "source_date": "2026-12-19T01:53:52.602567+00:00"
+      "source_date": "2026-12-19T02:32:22.325730+00:00"
     },
     "normalized_entities.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-19T02:01:04.733741+00:00"
+      "source_date": "2026-12-19T02:42:10.845631+00:00"
     },
     "pipeline_update_queue.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-19T02:01:04.806454+00:00"
+      "source_date": "2026-12-19T02:42:10.924726+00:00"
     },
     "target_network.json": {
       "status": "available",
       "count": 470,
-      "source_date": "2026-12-19T02:01:05.520434+00:00"
+      "source_date": "2026-12-19T02:42:11.628341+00:00"
     },
     "standardized_clinical_results.json": {
       "status": "available",
       "count": 41,
-      "source_date": "2026-12-19T02:01:05.353355+00:00"
+      "source_date": "2026-12-19T02:42:11.451342+00:00"
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 296,
-      "source_date": "2026-12-19T02:00:55.081011+00:00"
+      "source_date": "2026-12-19T02:41:59.342381+00:00"
     },
     "moa_analysis_queue.json": {
       "status": "available",
       "count": 311,
-      "source_date": "2026-12-19T02:01:05.438740+00:00"
+      "source_date": "2026-12-19T02:42:11.539540+00:00"
     },
     "source_directory.json": {
       "status": "available",
       "count": 122,
-      "source_date": "2026-12-19T01:55:14.201513+00:00"
+      "source_date": "2026-12-19T02:36:14.014062+00:00"
     },
     "source_coverage.json": {
       "status": "available",
       "count": 501,
-      "source_date": "2026-12-19T02:00:48.178681+00:00"
+      "source_date": "2026-12-19T02:41:52.375199+00:00"
     },
     "source_review_queue.json": {
       "status": "available",
       "count": 471,
-      "source_date": "2026-12-19T02:00:48.169398+00:00"
+      "source_date": "2026-12-19T02:41:52.365367+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "source_date": "2026-12-19T01:53:52.749613+00:00"
+      "source_date": "2026-12-19T02:32:22.496394+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 453,
-      "source_date": "2026-12-19T01:55:14.303396+00:00"
+      "source_date": "2026-12-19T02:36:14.149657+00:00"
     },
     "company_pipeline_monitor.json": {
       "status": "available",
       "count": 122,
-      "source_date": "2026-12-19T01:59:21.832745+00:00"
+      "source_date": "2026-12-19T02:40:30.776915+00:00"
     },
     "company_financials.json": {
       "status": "available",
       "count": 37,
-      "source_date": "2026-12-19T02:01:05.794620+00:00"
+      "source_date": "2026-12-19T02:42:11.928973+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-19T02:01:05.590991+00:00"
+      "source_date": "2026-12-19T02:42:11.704988+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
       "count": 404,
-      "source_date": "2026-12-19T02:00:48.262240+00:00"
+      "source_date": "2026-12-19T02:41:52.469706+00:00"
     },
     "weekly_digest.json": {
       "status": "available",
       "count": 750,
-      "source_date": "2026-12-19T02:01:05.663507+00:00"
+      "source_date": "2026-12-19T02:42:11.786901+00:00"
     },
     "integrated_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-19T02:00:55.198053+00:00"
+      "source_date": "2026-12-19T02:41:59.470785+00:00"
     },
     "clinical_results.json": {
       "status": "available",
-      "source_date": "2026-12-19T02:00:55.198053+00:00"
+      "source_date": "2026-12-19T02:41:59.470785+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-19T02:00:54.988608+00:00"
+      "source_date": "2026-12-19T02:41:59.242889+00:00"
     }
   },
   "issues": [
@@ -173,13 +173,12 @@
       "target_count": 110,
       "additional_successes_needed": 60,
       "lookup_history": {
-        "unavailable": 9,
-        "review": 1,
-        "no match": 11
+        "unavailable": 19,
+        "no match": 2
       },
       "fallback_history": {
-        "not run": 10,
-        "review": 5,
+        "not run": 9,
+        "review": 6,
         "no match": 6
       }
     },
