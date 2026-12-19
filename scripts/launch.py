@@ -26,19 +26,112 @@ def verify():
         check(s.count('rel="canonical"')==1 and 'og:image' in s,'SEO '+str(p))
         for name in re.findall(r'href="([\w-]+\.html)"',s):check(name in actual,name)
     print('Verified',len(actual),'public files')
+# Founder profile. All public links are set here.
+NAME='Himanshu Pawankumar Gupta, PhD'
+PROFILE='founder.html'
+LINKS={'LinkedIn':'https://www.linkedin.com/in/himanshu529/',
+       'Google Scholar':'https://scholar.google.com/citations?user=A-6Y-PUAAAAJ',
+       'ORCID':'https://orcid.org/0000-0002-1939-3022'}
+PAPERS='https://pubmed.ncbi.nlm.nih.gov/?term=40093165%5Bpmid%5D+OR+36640902%5Bpmid%5D'
+CITE='Gupta, H. P. (2026). NeuroDrug Atlas: Alzheimer’s Disease Drug Development and Competitive Intelligence Platform. https://neurodrugatlas.com/'
+CSS="""
+.ndaBrand .fpCredit{display:block;font:400 13px/1.5 system-ui;color:#cae3ed;margin-top:4px}
+.fpCredit a{font-weight:650}.ndaBrand .fpCredit a:hover,.ndaFoot a:hover{text-decoration:underline}
+.fpCard{margin:20px 0 24px;padding:clamp(18px,4vw,34px);background:linear-gradient(118deg,#102a43 30%,#075e68);color:#fff;border-radius:16px}
+.fpTop{display:flex;align-items:center;gap:24px}
+.fpCard small{font:700 11px system-ui;color:#9ff5ed;letter-spacing:1.6px}.fpCard h2{font:650 clamp(24px,3.4vw,32px)/1.15 system-ui;letter-spacing:-1px;color:white;margin:8px 0}
+.fpCard p{margin:0;color:#dbf2f4}.fpLinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:23px}.fpLinks a,.fpAction{display:inline-block;font:600 13px/1.45 system-ui;padding:10px 12px;border-radius:8px;text-decoration:none;cursor:pointer}
+.fpLinks a{color:#fff;border:1px solid #82b8bc}.fpLinks a:last-child,.fpLinks a:hover{background:#b5f6ed;color:#103444}
+.fpAction,.ndaDoc a.fpAction{background:#056c70;color:white;border:0}.fpAction:hover{background:#102a43}
+.fpNote,.fpCitation{background:#eff7f7;border-left:4px solid #087f8c;padding:15px 20px;margin:20px 0;border-radius:0 10px 10px 0}.fpCitation h3{margin:0}.fpCitation output{margin-left:10px}
+@media(max-width:610px){.fpTop{align-items:flex-start;flex-direction:column;gap:14px}.fpLinks a{font-size:12px}.ndaBrand .fpCredit{font-size:12px}.fpCard h2{overflow-wrap:normal}}
+"""
+from urllib.parse import urlencode, quote
+
+EMAIL = 'contact@neurodrugatlas.com'
+CONTACTS = {
+    'General inquiry': ('Ask a question about NeuroDrug Atlas or suggest a collaboration.',
+                        'Topic: \nQuestion or proposal: '),
+    'Database correction': ('Report a missing program, duplicate entry or incorrect company, stage or trial ID.',
+                            'Record ID or link: \nCurrent entry: \nProposed correction: \nSource link and date: '),
+    'Feedback': ('Share a suggestion or describe an issue using the site.',
+                 'Page or feature: \nWhat happened or what would help: '),
+    'Scientific correction': ('Flag a mechanism, endpoint, interpretation or FITE comparison for scientific review.',
+                              'Program or comparison: \nStatement to review: \nSuggested revision and reasoning: \nDOI, trial ID or source URL and date: ')
+}
+
+def mailto(topic, body=''):
+    fields = {'subject': 'NeuroDrug Atlas | ' + topic}
+    if body:
+        fields['body'] = body.replace('\n','\r\n')
+    return escape('mailto:' + EMAIL + '?' + urlencode(fields, quote_via=quote))
+
+def contact_page():
+    cards = ''.join(
+        f'<a href="{mailto(topic, body)}"><strong>{topic} ↗</strong><span>{note}</span></a>'
+        for topic, (note, body) in CONTACTS.items()
+    )
+    return f"""<div class="mailGrid">{cards}</div>
+    <p>Each option opens a draft in your email app. Review the message before sending.
+    If your email app does not open, copy <a href="mailto:{EMAIL}">{EMAIL}</a> and use the category as your subject.</p>
+    <aside class="fpNote">Include only public evidence. Please omit patient details, credentials and confidential information.
+    Corrections are reviewed before publication. Email alone cannot change the database.</aside>"""
+
+CSS += """
+.mailGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:14px}
+.mailGrid a{display:block;text-decoration:none;border:1px solid #bcd9d9;border-radius:14px;padding:20px;background:#f4faf9}
+.mailGrid a:hover,.mailGrid a:focus-visible{border-color:#087f8c;background:#e9f6f4}
+.mailGrid strong{font-size:17px}.mailGrid span{display:block;color:#365164;margin-top:7px;font-weight:400}
+"""
+
+def citation():
+    return '<section class="fpCitation"><h3>How to cite NeuroDrug Atlas</h3><p id="fpText">'+escape(CITE)+'</p>'+"""<button class="fpAction" id="fpCopy" type="button">Copy citation</button><output id="fpStatus" aria-live="polite"></output>
+    <p>For a changing record, add the access date and record ID. Cite the original study or filing separately.</p></section>
+    <script>document.getElementById("fpCopy").onclick=async function(){
+    const text=document.getElementById("fpText"),msg=document.getElementById("fpStatus");
+    try{await navigator.clipboard.writeText(text.textContent);msg.textContent="Copied"}
+    catch{window.getSelection().selectAllChildren(text);msg.textContent="Press Ctrl+C or ⌘C to copy"}
+    }</script>"""
+def founder():
+    buttons=''.join(f'<a href="{escape(url)}" rel="me noopener noreferrer" target="_blank">{label} ↗</a>' for label,url in LINKS.items())
+    return f"""<section class="fpCard"><div class="fpTop"><div><small>FOUNDER &amp; SCIENTIFIC LEAD</small><h2>{NAME}</h2><p>Neuroscience researcher · New York</p></div></div>
+    <div class="fpLinks">{buttons}<a href="{PAPERS}" target="_blank" rel="noopener noreferrer">Research publications ↗</a><a href="{mailto('Contact founder')}">Contact founder →</a></div></section>
+    <h3>Why Himanshu built NeuroDrug Atlas</h3>
+    <p>When a drug trial ends, what should the next research team do differently? Himanshu built NeuroDrug Atlas to help readers trace that question from a clinical result to the design of another Alzheimer’s disease therapy.</p>
+    <p>For example, two antibodies can target amyloid yet bind different forms of it. In <a href="fite.html">Failure-Informed Therapeutic Evolution (FITE)</a>, he compares those design choices alongside trial populations, outcomes and remaining uncertainties. A later trial’s success alone cannot tell us which change made the difference.</p>
+    <h3>Research background</h3>
+    <p>Himanshu Gupta is an Associate Research Scientist at Columbia University’s Mortimer B. Zuckerman Mind Brain Behavior Institute. He studies how neural circuits develop and how neurons select their connections. His work combines developmental neurobiology, single-cell transcriptomics and connectomics with computational analysis.</p>
+    <p>His broader interests include neurodegeneration, translational neuroscience and pharmaceutical competitive intelligence. The Atlas brings together clinical evidence, drug mechanisms and company information so readers can evaluate each program in context.</p>
+    <aside class="fpNote"><strong>Independent project</strong><br>Himanshu developed NeuroDrug Atlas in a personal capacity. Columbia University has no affiliation with the project and does not endorse it.</aside>
+    {citation()}<a href="about.html">About the Atlas</a> · <a href="methods.html">Data and methods</a>"""
+def structured(k,t,desc,url):
+    if not k:
+        return json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'NeuroDrug Atlas','url':url,'description':desc})
+    person={'@type':'Person','@id':base+PROFILE+'#person','name':'Himanshu Pawankumar Gupta','alternateName':'Himanshu Gupta','honorificSuffix':'PhD','jobTitle':'Founder & Scientific Lead','url':base+PROFILE,'sameAs':list(LINKS.values()),'knowsAbout':['Neuroscience','Connectomics','Alzheimer’s disease drug development']}
+    org={'@type':'Organization','@id':base+'#project','name':'NeuroDrug Atlas','url':base,'founder':{'@id':person['@id']}}
+    page={'@type':'ProfilePage' if k=='founder' else 'WebPage' if k else 'WebSite','@id':url+'#page','url':url,'name':t,'description':desc,'creator':{'@id':person['@id']},'publisher':{'@id':org['@id']}}
+    if k=='founder':page['mainEntity']={'@id':person['@id']}
+    return json.dumps({'@context':'https://schema.org','@graph':[page,person,org]}).replace('<',r'\u003c')
+
 def build():
     token=os.getenv('CLOUDFLARE_WEB_ANALYTICS_TOKEN','').strip()
     check(not token or re.fullmatch('[0-9a-fA-F]{32}',token),'Use only the 32 hex character public analytics beacon token')
     beacon=('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token":"'+token+'"}\'></script>') if token else ''
     pages=json.loads((a/'pages.json').read_text())
-    head='<header class="ndaBrand"><h1><a href="./"><img src="mark.svg" alt="" width="46" height="46">NeuroDrug Atlas</a></h1><span>Alzheimer’s disease · Drug development intelligence</span><a href="about.html">About the Atlas ↗</a></header>'
-    foot='<footer class="ndaFoot"><div>'+''.join('<a href="'+k+'.html">'+v[0]+'</a>' for k,v in pages.items())+'<a href="./#review">Scientific review</a></div><div>NeuroDrug Atlas · Independent research resource · No medical or investment advice</div></footer>'
+    pages['founder']=['Founder','Himanshu Pawankumar Gupta, PhD, founded NeuroDrug Atlas to study therapeutic design after clinical setbacks.',founder()]
+    pages['about'][2]=pages['about'][2].split('<h3>How to cite')[0]+'<a class="fpAction" href="founder.html">Meet Himanshu Gupta, PhD →</a>'+citation()
+    pages['contact']=['Contact', 'Email '+EMAIL+' for questions, feedback and corrections.',contact_page()]
+    pages['privacy'][2] += '<h3>Email correspondence</h3><p>Contact buttons open your email app. If you send a message, Cloudflare Email Routing forwards it to the project inbox, including your sender address. Correspondence is separate from the public approval workflow. Please use public sources and omit sensitive information.</p>'
+    head='<header class="ndaBrand"><div><h1><a href="./"><img src="mark.svg" alt="" width="46" height="46">NeuroDrug Atlas</a></h1><div class="fpCredit"><a href="founder.html">About the founder ↗</a></div></div><span>Alzheimer’s disease · Drug development intelligence</span><a href="about.html">About the Atlas ↗</a></header>'
+    foot='<footer class="ndaFoot"><div>'+''.join('<a href="'+k+'.html">'+v[0]+'</a>' for k,v in pages.items())+'<a href="./#review">Scientific review</a></div><div>© 2026 NeuroDrug Atlas · <a href="founder.html">Founded and developed by Himanshu Gupta, PhD</a> · Independent research resource · No medical or investment advice</div></footer>'
+    homefoot=foot.replace('<a href="founder.html">Founded and developed by Himanshu Gupta, PhD</a> · ','')
     def meta(k,t,desc):
         url=base+(k+'.html' if k else '')
         fields={'title':t,'description':desc,'url':url,'image':base+'share.png','type':'website','site_name':'NeuroDrug Atlas'}
         tags=''.join('<meta property="og:'+n+'" content="'+escape(v)+'">' for n,v in fields.items())
-        ld=json.dumps({'@context':'https://schema.org','@type':'WebPage' if k else 'WebSite','url':url,'name':t,'description':desc})
-        return f'<title>{escape(t)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{url}"><link rel="icon" href="mark.svg"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="twitter:card" content="summary_large_image">{tags}<script type="application/ld+json">{ld}</script><style>'+(a/'theme.css').read_text()+'</style>'+beacon
+        ld=structured(k,t,desc,url)
+        author='<meta name="author" content="Himanshu Pawankumar Gupta, PhD">' if k else ''
+        return f'<title>{escape(t)}</title>{author}<meta name="description" content="{escape(desc)}"><link rel="canonical" href="{url}"><link rel="icon" href="mark.svg"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="twitter:card" content="summary_large_image">{tags}<script type="application/ld+json">{ld}</script><style>'+(a/'theme.css').read_text()+CSS+'</style>'+beacon
     path=Path('index.html')
     s=path.read_text()
     for label in ['head','foot']:
@@ -48,7 +141,7 @@ def build():
     title='NeuroDrug Atlas | Alzheimer’s drug pipeline and clinical trials'
     desc='Explore Alzheimer’s drug candidates, mechanisms, clinical trials, company news and changes in therapeutic design after setbacks.'
     s=s.replace('</head>','<!--atlas-head-->'+meta('',title,desc)+'<!--/atlas-head--></head>',1)
-    s=s.replace('</body>','<!--atlas-foot-->'+foot+'<!--/atlas-foot--></body>',1)
+    s=s.replace('</body>','<!--atlas-foot-->'+homefoot+'<!--/atlas-foot--></body>',1)
     marker='/* AD-UPGRADE-END */'
     hook=' h.onclick=e=>{const t=e.target.closest(\'[data-master]\')'
     check(s.count(marker)==s.count(hook)==1 and head in s,'Homepage integration changed')
@@ -65,7 +158,21 @@ def build():
     shutil.copytree('data',site/'data')
     for k,(title,description,body) in pages.items():
         policy='Cloudflare Web Analytics is enabled for these Atlas pages.' if token else 'This build includes no Cloudflare analytics beacon.'
-        (site/(k+'.html')).write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+meta(k,title+' | NeuroDrug Atlas',description)+'</head><body>'+head+'<main class="ndaDoc"><a href="./">← Dashboard</a><h2>'+title+'</h2><p>'+description+'</p>'+body.replace('ANALYTICS_STATE',policy)+'</main>'+foot+'</body></html>')
+        (site/(k+'.html')).write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+meta(k,('Himanshu Gupta, PhD · Founder' if k=='founder' else title)+' | NeuroDrug Atlas',description)+'</head><body>'+head+'<main class="ndaDoc"><a href="./">← Dashboard</a>'+('' if k=='founder' else '<h2>'+title+'</h2><p>'+description+'</p>')+body.replace('ANALYTICS_STATE',policy)+'</main>'+foot+'</body></html>')
+    for page in site.glob('*.html'):
+        doc=page.read_text()
+        check(doc.count('class="fpCredit"')==1,'Missing credit')
+        check(doc.count('data-cf-beacon=')==int(bool(token)),'Analytics count')
+        if page.name=='index.html':
+            check(NAME not in doc and 'Founded and developed by Himanshu' not in doc,'Unexpected founder credit')
+            continue
+        check('Selected research' not in doc,'Research list still present')
+        graph=json.loads(doc.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+        check(graph[0]['creator']==graph[2]['founder'],'Creator mismatch')
+    contact=(site/'contact.html').read_text()
+    check('github.com/' not in contact and all(mailto(t,b) in contact for t,(_,b) in CONTACTS.items()),'Check public contact paths')
+    check(mailto('Contact founder') in (site/PROFILE).read_text(),'Missing founder email')
+    check(CITE in (site/PROFILE).read_text(),'Missing citation')
     (site/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
     (site/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+base+n+'</loc></url>' for n in ['']+[k+'.html' for k in pages])+'</urlset>')
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
