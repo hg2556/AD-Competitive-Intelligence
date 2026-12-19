@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T23:57:38.088923+00:00",
+  "last_updated": "2026-12-19T02:00:55.198053+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -1062,6 +1062,12 @@
           "source": "https://pubmed.ncbi.nlm.nih.gov/43123214/",
           "date": "2026 Dec 2",
           "review_status": "Name match; review required"
+        },
+        {
+          "title": "Treatment Understanding, Therapeutic Expectations, and Concerns During Lecanemab Initiation in Early Alzheimer's Disease.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43167116/",
+          "date": "2026 Nov 19",
+          "review_status": "Name match; review required"
         }
       ],
       "company_leads": [
@@ -1169,6 +1175,12 @@
           "title": "Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation.",
           "source": "https://pubmed.ncbi.nlm.nih.gov/43127839/",
           "date": "2026 Dec",
+          "review_status": "Name match; review required"
+        },
+        {
+          "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
+          "date": "2026",
           "review_status": "Name match; review required"
         }
       ],
@@ -1361,7 +1373,14 @@
           "source": "https://clinicaltrials.gov/study/NCT01760005"
         }
       ],
-      "publication_leads": [],
+      "publication_leads": [
+        {
+          "title": "Missing Outcomes and Treatment Effect Estimates in the A4 Study of Solanezumab.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43134315/",
+          "date": "2026 Nov 23",
+          "review_status": "Name match; review required"
+        }
+      ],
       "company_leads": [],
       "deal_leads": [],
       "review_status": "Drug-level verification required",
@@ -1446,7 +1465,20 @@
           "source": "https://clinicaltrials.gov/study/NCT04661280"
         }
       ],
-      "publication_leads": [],
+      "publication_leads": [
+        {
+          "title": "Donepezil Versus Rivastigmine or Galantamine and Dementia Progression in German General Practices: An Active-Comparator New-User Cohort Study.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43093436/",
+          "date": "2026 Nov 20",
+          "review_status": "Name match; review required"
+        },
+        {
+          "title": "Molecular Dynamics Reveals Persistent Alternative Binding Conformations of a Donepezil-Melatonin Hybrid in Human Butyrylcholinesterase: Implications for Alzheimer's Disease Drug Discovery.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43093451/",
+          "date": "2026 Nov 11",
+          "review_status": "Name match; review required"
+        }
+      ],
       "company_leads": [],
       "deal_leads": [],
       "review_status": "Drug-level verification required",
@@ -10278,27 +10310,27 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "timestamp": "2026-12-18T23:50:39.258332+00:00"
+      "timestamp": "2026-12-19T01:53:52.602567+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 453,
-      "timestamp": "2026-12-18T23:52:06.313802+00:00"
+      "timestamp": "2026-12-19T01:55:14.303396+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "count": 1009,
-      "timestamp": "2026-12-18T23:50:57.208133+00:00"
+      "count": 1307,
+      "timestamp": "2026-12-19T01:54:11.969585+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "timestamp": "2026-12-18T23:57:37.875295+00:00"
+      "timestamp": "2026-12-19T02:00:54.988608+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 324,
-      "timestamp": "2026-12-18T23:57:33.958267+00:00"
+      "count": 325,
+      "timestamp": "2026-12-19T02:00:50.380443+00:00"
     },
     "latest_changes.json": {
       "status": "available",
@@ -10308,12 +10340,12 @@
     "fite_intelligence.json": {
       "status": "available",
       "count": 296,
-      "timestamp": "2026-12-18T23:57:37.968635+00:00"
+      "timestamp": "2026-12-19T02:00:55.081011+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "timestamp": "2026-12-18T23:50:39.411758+00:00"
+      "timestamp": "2026-12-19T01:53:52.749613+00:00"
     }
   },
   "registry_changes": [],

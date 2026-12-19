@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T23:57:33.958267+00:00",
-  "total_records": 324,
+  "last_updated": "2026-12-19T02:00:50.380443+00:00",
+  "total_records": 325,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -9290,6 +9290,26 @@
       "method": "Unified cross-source screening; not a verified outcome",
       "unified_event_ids": [
         "4608fec7d38349ad79379c3e"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "65fe99205a598f500e78",
+      "title": "BioArctic — pipeline-page signal",
+      "source": "https://www.bioarctic.com/our-science-and-research/pipeline/",
+      "source_type": "Company pipeline page",
+      "company": "BioArctic",
+      "date": null,
+      "first_detected": "2026-12-19T02:00:48.262240+00:00",
+      "categories": [
+        "Potential corporate event"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "82d1aa3e018d2c4199dc420b"
       ],
       "related_primary_source": null,
       "priority": "Review promptly; not confirmed"
