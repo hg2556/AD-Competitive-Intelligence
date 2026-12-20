@@ -32,7 +32,6 @@ PROFILE='founder.html'
 LINKS={'LinkedIn':'https://www.linkedin.com/in/himanshu529/',
        'Google Scholar':'https://scholar.google.com/citations?user=A-6Y-PUAAAAJ',
        'ORCID':'https://orcid.org/0000-0002-1939-3022'}
-PAPERS='https://pubmed.ncbi.nlm.nih.gov/?term=40093165%5Bpmid%5D+OR+36640902%5Bpmid%5D'
 CITE='Gupta, H. P. (2026). NeuroDrug Atlas: Alzheimer’s Disease Drug Development and Competitive Intelligence Platform. https://neurodrugatlas.com/'
 CSS="""
 .ndaBrand .fpCredit{display:block;font:400 13px/1.5 system-ui;color:#cae3ed;margin-top:4px}
@@ -95,7 +94,7 @@ def citation():
 def founder():
     buttons=''.join(f'<a href="{escape(url)}" rel="me noopener noreferrer" target="_blank">{label} ↗</a>' for label,url in LINKS.items())
     return f"""<section class="fpCard"><div class="fpTop"><div><small>FOUNDER &amp; SCIENTIFIC LEAD</small><h2>{NAME}</h2><p>Neuroscience researcher · New York</p></div></div>
-    <div class="fpLinks">{buttons}<a href="{PAPERS}" target="_blank" rel="noopener noreferrer">Research publications ↗</a><a href="{mailto('Contact founder')}">Contact founder →</a></div></section>
+    <div class="fpLinks">{buttons}<a href="{mailto('Contact founder')}">Contact founder →</a></div></section>
     <h3>Why Himanshu built NeuroDrug Atlas</h3>
     <p>When a drug trial ends, what should the next research team do differently? Himanshu built NeuroDrug Atlas to help readers trace that question from a clinical result to the design of another Alzheimer’s disease therapy.</p>
     <p>For example, two antibodies can target amyloid yet bind different forms of it. In <a href="fite.html">Failure-Informed Therapeutic Evolution (FITE)</a>, he compares those design choices alongside trial populations, outcomes and remaining uncertainties. A later trial’s success alone cannot tell us which change made the difference.</p>
@@ -122,7 +121,9 @@ def build():
     pages['about'][2]=pages['about'][2].split('<h3>How to cite')[0]+'<a class="fpAction" href="founder.html">Meet Himanshu Gupta, PhD →</a>'+citation()
     pages['contact']=['Contact', 'Email '+EMAIL+' for questions, feedback and corrections.',contact_page()]
     pages['privacy'][2] += '<h3>Email correspondence</h3><p>Contact buttons open your email app. If you send a message, Cloudflare Email Routing forwards it to the project inbox, including your sender address. Correspondence is separate from the public approval workflow. Please use public sources and omit sensitive information.</p>'
-    head='<header class="ndaBrand"><div><h1><a href="./"><img src="mark.svg" alt="" width="46" height="46">NeuroDrug Atlas</a></h1><div class="fpCredit"><a href="founder.html">About the founder ↗</a></div></div><span>Alzheimer’s disease · Drug development intelligence</span><a href="about.html">About the Atlas ↗</a></header>'
+    pages['privacy'][2] += """<h3>Optional accounts and weekly emails</h3><p>Cloudflare Workers and D1 process sign-in, your email address, explicitly saved searches and email choices. Account searches are linked to your email, and administrators with database access can see these records. We do not automatically save every query to the account. Local workspace items and shared links remain separate. Avoid patient or confidential details.</p><p>Cloudflare Turnstile checks sign-ins. An essential session cookie lasts up to seven days. Resend processes login codes and requested digests and alerts. Topics can reveal interests. Subscribe only if comfortable receiving them by email. Unsubscribe from the message or your account. Account deletion removes active account records, preferences and synced searches. Short-lived abuse controls, service logs, provider backups and delivered messages may persist. Questions? Email contact@neurodrugatlas.com.</p>"""
+    pages['privacy'][2]+="""<h3>Workspace and delivery</h3><p>Saved views, followed entities, notes, bookmarks, comparisons, delivery choices and optional history can sync to your account. Browser-only data can remain on this device. Use account export or deletion to manage your records. We use short-lived recovery copies, service logs, delivery events and a suppression list to prevent unwanted mail. Aggregated counts help monitor service reliability. Administrator access is restricted. Do not enter confidential or patient information.</p>"""
+    head='<header class="ndaBrand"><div><h1><a href="./"><img src="mark.svg" alt="" width="46" height="46">NeuroDrug Atlas</a></h1><div class="fpCredit"><a href="founder.html">About the founder ↗</a></div></div><span>Alzheimer’s disease · Drug development intelligence</span><a href="library/">Research library</a><a href="about.html">About the Atlas ↗</a></header>'
     foot='<footer class="ndaFoot"><div>'+''.join('<a href="'+k+'.html">'+v[0]+'</a>' for k,v in pages.items())+'<a href="./#review">Scientific review</a></div><div>© 2026 NeuroDrug Atlas · <a href="founder.html">Founded and developed by Himanshu Gupta, PhD</a> · Independent research resource · No medical or investment advice</div></footer>'
     homefoot=foot.replace('<a href="founder.html">Founded and developed by Himanshu Gupta, PhD</a> · ','')
     def meta(k,t,desc):
@@ -131,7 +132,7 @@ def build():
         tags=''.join('<meta property="og:'+n+'" content="'+escape(v)+'">' for n,v in fields.items())
         ld=structured(k,t,desc,url)
         author='<meta name="author" content="Himanshu Pawankumar Gupta, PhD">' if k else ''
-        return f'<title>{escape(t)}</title>{author}<meta name="description" content="{escape(desc)}"><link rel="canonical" href="{url}"><link rel="icon" href="mark.svg"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="twitter:card" content="summary_large_image">{tags}<script type="application/ld+json">{ld}</script><style>'+(a/'theme.css').read_text()+CSS+'</style>'+beacon
+        return f'<title>{escape(t)}</title>{author}<meta name="description" content="{escape(desc)}"><link rel="canonical" href="{url}"><link rel="icon" href="mark.svg"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="twitter:card" content="summary_large_image">{tags}<script type="application/ld+json">{ld}</script><style>'+(a/'theme.css').read_text()+CSS+'</style><link rel="stylesheet" href="edition.css">'+beacon
     path=Path('index.html')
     s=path.read_text()
     for label in ['head','foot']:
@@ -140,8 +141,8 @@ def build():
     s=re.sub('<body><header.*?</header>','<body>'+head,s,count=1,flags=re.S)
     title='NeuroDrug Atlas | Alzheimer’s drug pipeline and clinical trials'
     desc='Explore Alzheimer’s drug candidates, mechanisms, clinical trials, company news and changes in therapeutic design after setbacks.'
-    s=s.replace('</head>','<!--atlas-head-->'+meta('',title,desc)+'<!--/atlas-head--></head>',1)
-    s=s.replace('</body>','<!--atlas-foot-->'+homefoot+'<!--/atlas-foot--></body>',1)
+    s=s.replace('</head>','<!--atlas-head-->'+meta('',title,desc)+'<script>window.atlasJump=location.hash</script><!--/atlas-head--></head>',1)
+    s=s.replace('</body>','<!--atlas-foot-->'+homefoot+'<script src="member.js" defer></script><!--/atlas-foot--></body>',1)
     marker='/* AD-UPGRADE-END */'
     hook=' h.onclick=e=>{const t=e.target.closest(\'[data-master]\')'
     check(s.count(marker)==s.count(hook)==1 and head in s,'Homepage integration changed')
@@ -152,10 +153,15 @@ def build():
     path.write_text(s)
     site.mkdir(exist_ok=False)
     for f in ['mark.svg','share.png']:shutil.copy(a/f,site/f)
-    shutil.copy(path,site/path)
+    for file in ('edition.js','edition.css'):
+        shutil.copy(Path('scripts')/file,site/file)
+    (site/path).write_text(s.replace('</body>','<script defer src="edition.js"></script></body>',1))
     for p in Path('data').rglob('*'):
         check(not p.is_symlink() and (p.is_dir() or p.suffix in ['.json','.csv','.html']) and not p.name.startswith('.'),'Unexpected public file '+str(p))
     shutil.copytree('data',site/'data')
+    shutil.copy('scripts/member.js',site/'member.js')
+    check(s.count('src="member.js"')==1,'Account integration error')
+    shutil.copy('scripts/reader.css',site/'reader.css')
     for k,(title,description,body) in pages.items():
         policy='Cloudflare Web Analytics is enabled for these Atlas pages.' if token else 'This build includes no Cloudflare analytics beacon.'
         (site/(k+'.html')).write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+meta(k,('Himanshu Gupta, PhD · Founder' if k=='founder' else title)+' | NeuroDrug Atlas',description)+'</head><body>'+head+'<main class="ndaDoc"><a href="./">← Dashboard</a>'+('' if k=='founder' else '<h2>'+title+'</h2><p>'+description+'</p>')+body.replace('ANALYTICS_STATE',policy)+'</main>'+foot+'</body></html>')
@@ -175,6 +181,9 @@ def build():
     check(CITE in (site/PROFILE).read_text(),'Missing citation')
     (site/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
     (site/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+base+n+'</loc></url>' for n in ['']+[k+'.html' for k in pages])+'</urlset>')
+    import atlas_release
+    atlas_release.build(site,s,beacon)
+    check('Research publications' not in (site/PROFILE).read_text(),'Unexpected publications link')
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
 if __name__=='__main__':
     if '--verify' not in sys.argv:build()
