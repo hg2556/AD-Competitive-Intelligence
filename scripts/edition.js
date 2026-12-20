@@ -58,7 +58,7 @@ function home(){
  '<div class="edStats">'+[['programs','Curated programs','page:1'],['preclinical','Preclinical watch','tool:Preclinical'],['trials','Registry studies','tool:Trial monitor'],['organizations','Organizations','page:2'],['reviewed','FITE comparisons','page:3']].map(([k,l,a])=>'<button data-ed="'+a+'"><b>'+num(m[k])+'</b>'+l+' →</button>').join('')+'</div>'+
  '<div class="edStories">'+[['01   /   FITE','After a trial stops, what can we actually conclude?',3],['02   /   COMPANIES','Which developers are working on the same targets?',2],['03   /   CALENDAR','Which studies are nearing primary completion?',4]].map(([l,h,i])=>'<a href="#atlas/'+sections[i]+(i===4?'?group=Milestones':'')+'"><small>'+l+'</small><h3>'+h+' <em>→</em></h3></a>').join('')+'</div>'+
  '<div class="edPair"><section>'+line('Mechanisms',pageLink(1,'Full pipeline →'))+bars(data.science,'family',true)+'</section><section>'+line('Recent developments',pageLink(4,'All updates →'))+feed().filter(x=>x.type!=='Milestones').slice(0,4).map(newsRow).join('')+'</section></div>'+
- line('Company research',tool('Financial health')+tool('Compare issuers')+tool('Deal economics'))+
+ line('Company research','<a href="research/">Equity research →</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics'))+
  '<section class="edBand"><div><small>THE ATLAS BRIEF</small><h2>Follow the questions you’re researching.</h2><p>Save searches, follow companies and choose an email schedule in your account.</p></div>'+action('account','Account & alerts →')+'</section>'
 }
 function bars(rows,k,jump=false){
@@ -97,7 +97,7 @@ function company(x){
  const chart=years.length>1?'<h3>Cash at period end</h3>'+years.map(y=>'<div class="edMoney"><span>'+E(y.date)+'</span><i style="width:'+100*y.cash/Math.max(1,...years.map(z=>z.cash))+'%"></i><span>'+money(y.cash)+'</span></div>').join('')+'<p>Cash only. Marketable securities may be separate.</p>':'';
  const stories=feed().filter(y=>clean(y.company)===k&&y.type!=='Milestones').slice(0,4);
  const deals=data.deals.filter(y=>[y.buyer,y.seller].some(v=>clean(v)===k));
- sheet(x.company,'<p>'+E([x.country,x.listing,latest?.ticker||x.ticker].filter(v=>v&&!/unknown|not verified/i.test(v)).join(' · ')||'Directory record')+'</p><div class="edLine">'+action('full:'+x.company,'Full profile & follow')+action('related:'+x.company,'Find related records')+'</div><h3>Programs · '+x.drugs.length+'</h3>'+x.drugs.map(r=>'<div class="edLine">'+action('drug:'+r.id,r.asset)+' '+E(r.stage)+' · '+E(r.family)+'</div>').join('')+
+ sheet(x.company,'<p>'+E([x.country,x.listing,latest?.ticker||x.ticker].filter(v=>v&&!/unknown|not verified/i.test(v)).join(' · ')||'Directory record')+'</p><div class="edLine">'+'<a href="research/?company='+encodeURIComponent(x.company)+'">Equity research →</a>'+action('full:'+x.company,'Full profile & follow')+action('related:'+x.company,'Find related records')+'</div><h3>Programs · '+x.drugs.length+'</h3>'+x.drugs.map(r=>'<div class="edLine">'+action('drug:'+r.id,r.asset)+' '+E(r.stage)+' · '+E(r.family)+'</div>').join('')+
  '<p>Links here use exact names. Aliases and subsidiaries may be missing.</p><h3>Reported financials</h3>'+(latest?'<p>'+E(latest.date)+' · Cash '+money(latest.cash)+' · R&D '+money(latest.rd)+' ('+E(latest.period)+')</p>'+ref(latest.source,'Filing data →'):'No matched financial record.')+
  chart+'<details><summary>Transactions ('+deals.length+')</summary>'+deals.map(y=>'<p>'+E([y.kind,y.date,y.asset,y.total].join(' · '))+' '+ref(y.source)+'</p>').join('')+'</details><h3>Latest coverage</h3>'+(stories.map(newsRow).join('')||'No exact matches.'))
 }
@@ -107,8 +107,8 @@ function catalogPage(){
  const i=mode,g=params.get('group')||'',ph=params.get('phase')||'';
  const configs={
  1:['Drug pipeline','Explore candidates across development stages, including historical programs.',[...new Set(data.science.map(x=>x.family))].sort(),'All mechanisms',tool('Trial monitor')+tool('Outcome plots')+tool('World map')+tool('Preclinical','Preclinical watch')+action('fulltable','Advanced table & saving')],
- 2:['Companies','Explore organizations and their linked programs. Select a name for financials, coverage and transactions.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries',tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')],
- 3:['Learning from failure','Failure-Informed Therapeutic Evolution (FITE) compares documented setbacks with alternative designs. A comparison alone cannot establish causality.',[...new Set(F.rows.map(r=>r[1]))],'All pathways',tool('FITE shortlist','Candidate comparisons')+tool('Failure screening')+tool('FITE','Detailed evidence')],
+ 2:['Companies','Explore organizations and their linked programs. Select a name for financials, coverage and transactions.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries','<a href="research/">Equity research →</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')],
+ 3:['Learning from failure','Failure-Informed Therapeutic Evolution (FITE) compares documented setbacks with alternative designs. A comparison alone cannot establish causality.',[...new Set(F.rows.concat(approvedPairs).map(r=>r[1]))],'All pathways','<a href="#review">Scientific review →</a>'+tool('FITE shortlist','Candidate comparisons')+tool('Failure screening')+tool('FITE','Detailed evidence')],
  4:['Intelligence','Dated announcements, disclosures and deals, newest first. Choose Milestones for estimated dates. Alerts are screening leads awaiting verification.',['Alerts',...new Set(feed().map(x=>x.type))],'All updates',tool('Weekly digest report','Weekly digest')+tool('Scientific literature')+tool('Regulatory intelligence')+tool('Catalyst planner')]
  };
  const [name,note,choices,label,links]=configs[i];
@@ -118,7 +118,7 @@ function catalogPage(){
 }
 function results(){
  const i=mode,g=params.get('group'),f=params.get('phase'),s=params.get('status'),q=clean(params.get('q')).split(/\s+/);
- const sources=[null,data.science,orgs,F.rows,feed()];
+ const sources=[null,data.science,orgs,F.rows.concat(approvedPairs),feed()];
  filtered=sources[i].filter(x=>{
  if(i===4&&!g&&x.type==='Milestones')return false;
  if(i===4&&g==='Alerts'){if(!x.alert)return false}else if(g&&g!==[null,x.family,x.country,x[1],x.type][i])return false;
@@ -192,7 +192,10 @@ document.addEventListener('click',e=>{
 site.onchange=e=>{const id=e.target.dataset.pick;if(!id)return;if(e.target.checked&&selected.size===4){e.target.checked=false;return pfToast('Choose up to four.')}if(e.target.checked)selected.add(id);else selected.delete(id);one('[data-ed="compare"]').textContent='Compare ('+selected.size+'/4)'};
 window.addEventListener('hashchange',route);
 top.hidden=site.hidden=back.hidden=true;
-Promise.all(['master','briefing','alerts'].map(x=>fetch('data/'+x+'.json').then(r=>r.json()).catch(()=>null))).then(([d,b,a])=>{
+let approvedPairs=[];
+Promise.all(['master','briefing','alerts','evidence_center'].map(x=>fetch('data/'+x+'.json').then(r=>r.json()).catch(()=>null))).then(([d,b,a,evidence])=>{
+ approvedPairs=(evidence?.fite||[]).filter(x=>x.decision==='approved').map(x=>[x.id,'Approved comparisons','Earlier program',x.from,'Reviewed','See linked evidence',x.difference,'Alternative program',x.to,x.trial,x.difference,'',x.uncertainty,x.evidence,x.comparison?.source,x.evidence,'','Authorized review']);
+ 
  data=d;extra=b?.records||[];alerts=a?.records||[];orgs=organizations();if(by('atlasLogin'))by('edActions').append(by('atlasLogin'));top.hidden=false;document.body.classList.add('edition');
  const mark=top.querySelector('svg').cloneNode(true);mark.setAttribute('stroke','#096859');mark.setAttribute('xmlns','http://www.w3.org/2000/svg');
  const favicon=one('link[rel=icon]');if(favicon)favicon.href='data:image/svg+xml,'+encodeURIComponent(mark.outerHTML);

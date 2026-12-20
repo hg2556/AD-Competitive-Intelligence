@@ -63,7 +63,9 @@ function mount(data){
  const groupsList=['FITE proposals','Programs','FITE shortlist','Trial links','Discovery'];
  const title=r=>r.title+' '+r.company;
  const active=r=>['pending','deferred'].includes(r.state)&&!r.archived;
- const options=['Open','Baseline','Evidence changed','All','Pending','Approved','Rejected','Deferred','Staged','Prepared','Conflicts'];
+ const linked=r=>new Set((r.links||[]).filter(x=>/^https:\/\//i.test(x))).size;
+ const priority=r=>r.changed?0:r.baseline?1:r.group==='FITE proposals'?2:3;
+ const options=['Open','One trial with sources','Multiple sources','Needs source','Confirm trial','Baseline','Evidence changed','All','Pending','Approved','Rejected','Deferred','Staged','Prepared','Conflicts'];
  const status=r=>stale(r.key)?'Conflict':batch[r.key]?'Draft · '+batch[r.key].action:draft[r.key]?'Draft · '+r.state:r.state;
  function match(r){
   if(filter==='Evidence changed')return r.changed;
@@ -71,13 +73,17 @@ function mount(data){
   if(filter==='Conflicts')return stale(r.key);
   if(filter==='Prepared')return !!draft[r.key]&&!batch[r.key];
   if(r.group!==group)return false;
+  if(filter==='One trial with sources')return active(r)&&!batch[r.key]&&r.group.startsWith('FITE')&&linked(r)>=2&&!!r.proposal.trial;
+  if(filter==='Multiple sources')return active(r)&&!batch[r.key]&&linked(r)>=2;
+  if(filter==='Needs source')return active(r)&&!batch[r.key]&&!linked(r);
+  if(filter==='Confirm trial')return active(r)&&!batch[r.key]&&r.group.startsWith('FITE')&&!r.proposal.trial;
   if(filter==='Baseline')return r.baseline&&!batch[r.key]&&active(r);
   if(filter==='Open')return active(r)&&!batch[r.key];
   return filter==='All'||r.state===filter.toLowerCase()
  }
- const visible=()=>rows.filter(r=>match(r)&&(!query||[title(r),r.key,r.grade,...r.notes].join(' ').toLowerCase().includes(query.toLowerCase())));
- const label=(r)=>'<div class="row '+(id===r.key?'here':'')+'"><input type=checkbox aria-label="Select '+E(r.title)+'" data-sel="'+E(r.key)+'" '+(picked.has(r.key)?'checked':'')+'><button data-row="'+E(r.key)+'">'+E(r.title)+'<small>'+E(r.company)+' · '+E(status(r))+'</small></button></div>';
- $('rc').innerHTML='<div class=rp><h2>Scientific Review &amp; Approval Center</h2><p>Public draft workspace · Only hg2556 and designated GitHub accounts can publish review decisions. All submitted evidence and comments are public.</p><div class=rb><label><input type=checkbox id=rauto '+(auto?'checked':'')+'> Auto-advance</label>'+button('rstage','Review batch')+button('rexport','Authorize on GitHub','yes')+button('rhistory','History')+'</div><div id=rtabs class=rb></div><div id=rmsg class=note role=status></div><div id=rdownload></div></div><div class=rb><input type=search id=rfind placeholder="Search records" aria-label="Search records" value="'+E(query)+'"><select id=rfilter aria-label="Review state">'+options.map(t=>'<option '+(filter===t?'selected':'')+'>'+t+'</option>').join('')+'</select><span id=rcount></span></div><div id=rwork class=rl><div class=rp><div class=rb>'+button('rselect','Select visible')+button('rclear','Clear')+'</div><div id=rmulti></div><div id=rlist></div></div><div class=rp id=rdetail></div></div><section id=rlog class=rp hidden></section>';
+ const visible=()=>rows.filter(r=>match(r)&&(!query||[title(r),r.key,r.grade,...r.notes].join(' ').toLowerCase().includes(query.toLowerCase()))).sort((a,b)=>priority(a)-priority(b)||linked(b)-linked(a));
+ const label=(r)=>'<div class="row '+(id===r.key?'here':'')+'"><input type=checkbox aria-label="Select '+E(r.title)+'" data-sel="'+E(r.key)+'" '+(picked.has(r.key)?'checked':'')+'><button data-row="'+E(r.key)+'">'+E(r.title)+'<small>'+E(r.company)+' · '+E(status(r))+' · '+linked(r)+' source links</small></button></div>';
+ $('rc').innerHTML='<div class=rp><h2>Scientific Review &amp; Approval Center</h2><p>Changed evidence and baseline records come first within each group, then records with more source links. Link counts do not establish evidence quality. Public draft workspace · Only hg2556 and designated GitHub accounts can publish review decisions. All submitted evidence and comments are public.</p><div class=rb><label><input type=checkbox id=rauto '+(auto?'checked':'')+'> Auto-advance</label>'+button('rstage','Review batch')+button('rexport','Authorize on GitHub','yes')+button('rhistory','History')+'</div><div id=rtabs class=rb></div><div id=rmsg class=note role=status></div><div id=rdownload></div></div><div class=rb><input type=search id=rfind placeholder="Search records" aria-label="Search records" value="'+E(query)+'"><select id=rfilter aria-label="Review state">'+options.map(t=>'<option '+(filter===t?'selected':'')+'>'+t+'</option>').join('')+'</select><span id=rcount></span></div><div id=rwork class=rl><div class=rp><div class=rb>'+button('rselect','Select visible')+button('rclear','Clear')+'</div><div id=rmulti></div><div id=rlist></div></div><div class=rp id=rdetail></div></div><section id=rlog class=rp hidden></section>';
 
  $('rauto').onchange=e=>auto=e.target.checked;
  function tabsBar(){
@@ -106,6 +112,7 @@ function mount(data){
   const el=$('rdetail');
   if(!r){el.innerHTML='<h3>No matching records</h3><p>Choose another queue or open your staged batch.</p>';return}
   const v=make(r),entry=past.get(id),locked=stale(id)||r.state==='approved'||r.archived;
+  const questions=r.group==='FITE shortlist'?'<div class=note><strong>Review checklist</strong><p>Was the earlier outcome a clinical failure, a safety issue or a sponsor decision? Verify the indication and timing of the trial. Compare target, modality and population. State what this design cannot establish.</p><p>'+E(r.current.Reason)+' · '+E(r.proposal.difference)+'</p></div>':'';
   const fields=Object.entries(v.values).map(([k,x])=>{
    const choices=k==='trial'?(r.allowed||[r.proposal.trial]):null;
    return '<label>'+E(k[0].toUpperCase()+k.slice(1))+(choices?'<select data-field="trial"><option value="">Choose trial</option>'+choices.map(a=>'<option '+(a===x?'selected':'')+'>'+E(a)+'</option>').join('')+'</select>':'<textarea data-field="'+E(k)+'" rows="'+(String(x).length>90?4:2)+'" maxlength="1800">'+E(x)+'</textarea>')+'</label>'
@@ -114,7 +121,7 @@ function mount(data){
   (r.changed?'<p class=note>Evidence changed since approval. Check the updated source links and notes.</p>':'')+
   (stale(id)?'<p class=note>Source data changed. Compare your old draft with the new evidence, then discard and review again.</p>':'')+
   (entry?'<p>Last review · '+E(entry.reviewer)+' · '+E(entry.at.slice(0,10))+' · '+E(entry.reason)+'</p>':'')+
-  '<div class=rgrid><div><h3>Current record</h3><dl>'+vals(r.current)+'</dl></div><div><h3>Proposed record</h3><fieldset style="border:0;margin:0;padding:0;min-width:0" '+(locked?'disabled':'')+'>'+fields+'</fieldset></div></div>'+
+  questions+'<div class=rgrid><div><h3>Current record</h3><dl>'+vals(r.current)+'</dl></div><div><h3>Proposed record</h3><fieldset style="border:0;margin:0;padding:0;min-width:0" '+(locked?'disabled':'')+'>'+fields+'</fieldset></div></div>'+
   '<div class=rb>'+r.links.map((u,i)=>link(u,'Source '+(i+1))).join(' ')+'</div><details open><summary>Supporting evidence and cautions</summary><ul>'+r.notes.filter(a=>a&&String(a).trim()).map(t=>'<li>'+E(t)+'</li>').join('')+'</ul></details>'+
   '<p class=note>'+E({'Programs':'Unchanged fields record review only. Edit stage or status to change the pipeline. A trial status alone cannot establish program status.','Trial links':'Approval adds the selected NCT identifier to this program. Confirm sponsor, intervention and indication.','Discovery':'Approval records a reviewed discovery lead. It does not create a new curated drug.','FITE proposals':'Approve only a defensible comparison. Clinical superiority is not implied.','FITE shortlist':'Approval promotes this pair into FITE review and the reviewed count. Confirm both sources and enter a specific limitation.'}[r.group])+'</p>'+
   '<div class=rb>'+r.links.slice(0,6).map((u,i)=>'<button data-cite="'+i+'">Cite '+(i+1)+'</button>').join('')+'</div>'+

@@ -1,0 +1,15 @@
+CREATE TABLE IF NOT EXISTS members (email TEXT PRIMARY KEY, prefs TEXT NOT NULL DEFAULT '{"topics":[],"keywords":[],"enabled":false}', unsub TEXT UNIQUE, consent INTEGER, sent TEXT, attempt INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS sessions (hash TEXT PRIMARY KEY,email TEXT,expires INTEGER);
+CREATE INDEX IF NOT EXISTS sessmail ON sessions(email);
+CREATE TABLE IF NOT EXISTS challenges (id TEXT PRIMARY KEY,email TEXT,hash TEXT,expires INTEGER,tries INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS limits (key TEXT PRIMARY KEY,n INTEGER,expires INTEGER);
+CREATE TABLE IF NOT EXISTS searches (email TEXT,id TEXT, title TEXT, payload TEXT, created INTEGER, PRIMARY KEY(email,id), UNIQUE(email,payload));
+CREATE TABLE IF NOT EXISTS spaces(email TEXT PRIMARY KEY, rev INTEGER, body TEXT, previous TEXT, updated INTEGER);
+CREATE TABLE IF NOT EXISTS consent_log(email TEXT,at INTEGER,action TEXT);
+CREATE TABLE IF NOT EXISTS delivery(email TEXT,cycle TEXT,attempt INTEGER,tries INTEGER,state TEXT,bundle TEXT,PRIMARY KEY(email,cycle));
+CREATE TABLE IF NOT EXISTS suppressed(addr TEXT PRIMARY KEY,at INTEGER);
+CREATE TABLE IF NOT EXISTS events(id TEXT PRIMARY KEY,at INTEGER,kind TEXT);
+CREATE TABLE IF NOT EXISTS alerts(id TEXT PRIMARY KEY,at INTEGER,item TEXT);
+CREATE TABLE IF NOT EXISTS audit(at INTEGER,action TEXT);
+CREATE INDEX IF NOT EXISTS delivery_state ON delivery(state,attempt);
+CREATE TABLE IF NOT EXISTS joined(email TEXT PRIMARY KEY,at INTEGER);

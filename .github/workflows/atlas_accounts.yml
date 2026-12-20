@@ -1,0 +1,49 @@
+name: Atlas account service
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        type: choice
+        options:
+          - check
+          - deploy-existing-worker
+        required: true
+        description: Check the public API or redeploy the existing atlas-accounts service
+permissions:
+  contents: read
+concurrency: atlas-accounts
+jobs:
+  accounts:
+    if: github.actor == 'hg2556' && github.ref == 'refs/heads/main' && github.repository == 'hg2556/AD-Competitive-Intelligence'
+    environment: atlas-accounts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Offline verification
+        run: node Checks/worker.mjs
+      - name: Install deployment tooling
+        if: inputs.task == 'deploy-existing-worker'
+        run: npm install --prefix "$RUNNER_TEMP/atlas" --ignore-scripts --no-audit --no-fund wrangler@4
+      - name: Verify existing resources and update service
+        if: inputs.task == 'deploy-existing-worker'
+        working-directory: accounts
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          ATLAS_DB_ID: ${{ vars.ATLAS_DB_ID }}
+        run: |
+          set -eu
+          python deploy.py
+          W="$RUNNER_TEMP/atlas/node_modules/.bin/wrangler"
+          "$W" d1 execute atlas-members --remote --file schema.sql --yes
+          "$W" deploy --keep-vars
+      - name: Check sign-in configuration
+        run: |
+          curl --retry 3 -fsS --max-time 15 -H 'Origin: https://neurodrugatlas.com' -H 'Content-Type: application/json' -d '{}' https://accounts.neurodrugatlas.com/config | python -c 'import json,sys; assert json.load(sys.stdin).get("key"),"No widget key"'
+          echo 'Public config responded. Test one-time sign-in, consent, and actual delivery separately.' >> "$GITHUB_STEP_SUMMARY"
