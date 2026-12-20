@@ -1,0 +1,114 @@
+@font-face{font-family:Geist;src:url(Geist.ttf) format("truetype");font-weight:100 900;font-display:swap}
+body.edition{--ui:Geist,Arial,sans-serif}
+body.hybrid{--book:Geist,Arial,sans-serif;--pine:#0b3532;background:#f6f8f5}
+.hybrid #folio{width:100%;padding:0 0 30px}
+.hWrap,.hybrid #mast .edWrap{width:min(88%,1390px);margin:auto}
+.hybrid #mast{background:#071f20dd;position:absolute;inset:0 0 auto;z-index:21;background:linear-gradient(#001515c9,transparent);border:0}
+.hybrid #mast .edWrap{display:flex;align-items:center;justify-content:space-between;min-height:96px;border-bottom:1px solid #ffffff3d;gap:16px}
+.hybrid #mast .edBar{display:contents}
+.hybrid #mast .edLogo{color:white;font:630 25px/1 Geist,Arial,sans-serif;letter-spacing:-1px;gap:5px;white-space:nowrap}
+.hybrid #mast .edLogo svg{display:block;background:#faf9f4;border-radius:50%;padding:3px;width:42px;height:42px;margin-right:4px}
+.hybrid #mast .edLogo em{color:inherit}
+.hybrid #edActions{order:3;gap:5px}
+.hybrid #mast nav{gap:clamp(15px,1.7vw,32px)}
+.hybrid #mast nav a{color:white;font-weight:490;padding:10px 0;font-size:15px;border-bottom-width:2px}
+.hybrid #mast nav [aria-current]{border-color:#f9a36e}
+.hybrid #mast #edActions button{color:white;font:500 14px var(--ui);border:0;background:none;padding:8px;border-radius:30px}
+.hybrid #mast #edActions button:hover{background:#ffffff28}
+.hybrid #mast #edActions #atlasLogin{border:1px solid #ffffffad;padding:10px 17px}
+.hybrid #mast #edActions [data-ed=search]{font-size:0;width:37px;height:38px;position:relative}
+.hybrid #mast #edActions [data-ed=search]:before{content:'';position:absolute;top:8px;left:7px;border-radius:100%;border:2px solid white;width:14px;height:14px}
+.hybrid #mast #edActions [data-ed=search]:after{content:'';position:absolute;top:25px;left:21px;transform:rotate(45deg);background:white;width:10px;height:2px}
+.hHero{background:linear-gradient(90deg,#001615aa,transparent 80%),linear-gradient(#00151799,transparent 28%),url(neuron.webp) center 47%/cover,#001615;color:white;padding:clamp(160px,13vw,240px) 0 clamp(108px,10vw,190px)}
+#folio .hHero h1{font:560 clamp(56px,5.35vw,93px)/1.04 var(--ui);letter-spacing:-.049em;color:white;margin:0 0 22px}
+#folio .hHero p{max-width:545px;font:400 21px/1.5 var(--ui);color:#deece8;margin:0 0 33px}
+.hCtas,.hLine,#noteKeys,.hFite{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+#folio .hCtas a{color:white;font-size:16px;font-weight:550}
+#folio .hCtas a:first-child{color:#062f29;background:#bdeedc;padding:16px 27px;border-radius:45px}
+#folio .hCtas a:first-child:hover{background:white}
+.hMetrics{background:white;border-bottom:1px solid #dbe5de}
+.hybrid #folio .edStats{grid-template-columns:repeat(4,1fr);padding:26px 0;border:0}
+.hybrid #folio .edStats b{font:540 42px/1.2 var(--ui);letter-spacing:-1.9px}
+.hybrid #folio .edStats button{font-size:15px;color:#385a53}
+.hGrid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;margin-top:36px}
+.hGrid>*{min-width:0}
+.hCard,.hFite{padding:30px 32px;border:1px solid #dfe7e2;border-radius:20px;background:white;overflow-wrap:anywhere}
+.hStage{background:#e0eee8;border-color:transparent}
+.hLine{justify-content:space-between;gap:8px;min-height:36px}
+.hybrid #folio h2{font:540 clamp(27px,2.45vw,39px)/1.12 var(--ui);letter-spacing:-.04em;margin:16px 0 18px}
+.hybrid #folio .hCard p{font:400 17px/1.55 var(--ui);color:#415b57;margin:12px 0 19px}
+.hybrid #folio .hCard a,.hybrid #folio .hLatest a{font-weight:560}
+#folio .hBar{display:grid;grid-template-columns:30% 1fr 38px;align-items:center;font-size:15px;min-height:32px;margin:1px 0;color:var(--pine);cursor:pointer}
+#folio .hBar span{font-weight:440}
+#folio .hBar b{text-align:right;font-weight:620}
+#folio .hBar u{display:block;height:11px;background:#19796b;border-radius:2px}
+#folio .hBar:hover u{background:var(--copper)}
+#folio .hOther{padding:0;border:0;background:none;margin:0}
+#folio .hOther a{display:block;padding:4px}
+#folio .hMinor{margin-top:14px;border-top:1px solid #c0d6cd;padding-top:9px}
+#folio .hMinor button{border:0;padding:4px 0}
+#noteKeys{gap:7px;flex-wrap:nowrap;font-size:13px}
+#folio #noteKeys button{border-radius:40px;padding:5px 10px;font-weight:450}
+#folio #noteKeys #notePlay{border:none;font-size:13px}
+.hSlides{display:grid;grid-template-columns:minmax(0,1fr)}
+.hStory{grid-area:1/1;align-self:start}
+.hStory[aria-hidden=true]{visibility:hidden;pointer-events:none}
+#folio .hStory a{color:var(--copper)}
+#folio .hStory button{font-size:14px;padding:6px 10px;border-radius:22px;font-weight:500}
+#edDrawer figure{margin:0}
+#edDrawer .edGraph a{display:grid;grid-template-columns:34% 1fr 25px;gap:9px;padding:10px 0;align-items:center;border-top:1px solid var(--rule);overflow-wrap:anywhere}
+#edDrawer .edGraph>div a{display:inline}
+#folio .hFite{margin:24px 0 0;background:#103d36;color:white;justify-content:space-between;flex-wrap:nowrap;border:none}
+#folio .hFite h2{color:white;font-size:clamp(22px,2vw,32px);margin:9px 0 0}
+#folio .hFite small{color:#a3dfcc}
+.hFite span{font-size:30px}
+.hStack{display:grid;gap:20px;align-content:start}
+.hybrid #folio .hStack h2{font-size:29px}
+.hLatest .hLine{margin-bottom:14px}
+.hybrid #folio .hLatest h2{margin:0}
+.hybrid #folio .hLatest h3{font:500 19px/1.35 var(--ui);letter-spacing:-.4px;overflow-wrap:anywhere}
+.hLatest .edNews{padding:15px 0}
+.hBrief{background:#f1e9df}
+#folio .hBrief small{color:#933e21}
+#folio .hStack button{border-radius:24px}
+#folio .hBrief button:first-child{background:var(--pine);color:white}
+.hTools{margin:32px auto 0;border-block:1px solid var(--rule)}
+.hybrid #folio .hTools h2{font-size:24px;margin:0}
+@media(max-width:1250px){
+.hybrid #mast .edWrap{flex-wrap:wrap;gap:0;min-height:109px}
+.hybrid #mast nav{width:100%;order:4;gap:30px}
+.hybrid #mast .edLogo{margin-top:9px}
+.hybrid #edActions{margin-top:9px}
+#folio .hHero p{max-width:50%}
+.hGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.hCard{padding:22px}
+}
+@media(max-width:900px){.hGrid{grid-template-columns:100%}.hybrid #folio .edStats button{padding-left:8%;font-size:13px}.hybrid #folio .edStats button:first-child{padding:0}.hHero{background-position:center,center,57% 50%}}
+@media(max-width:760px){
+.hybrid #mast .edWrap,.hWrap{width:89%}
+.hybrid #mast .edWrap{min-height:72px;flex-wrap:nowrap}
+.hybrid #mast .edLogo{font-size:clamp(17px,5vw,22px);margin:0;gap:3px}
+.hybrid #mast .edLogo svg{width:35px;height:35px}
+.hybrid #edActions{margin:0;gap:2px}
+.hybrid #mast #edActions .edMobile{font-size:0;padding:8px 3px}
+.hybrid #mast #edActions .edMobile:after{content:'☰';font-size:21px}
+.hHero{background:linear-gradient(180deg,#001615 0%,#001615 35%,#001615b0 53%,transparent 74%),url(neuron.webp) 86% bottom/auto 64% no-repeat,#001615;padding:115px 0 clamp(264px,79vw,375px)}
+#folio .hHero h1{font-size:clamp(32px,10.5vw,56px);line-height:1.07;margin-bottom:17px;letter-spacing:-.049em}
+#folio .hHero p{font-size:16px;max-width:360px;margin-bottom:24px}
+.hCtas{gap:13px}
+#folio .hCtas a{font-size:clamp(12px,3.45vw,15px)}
+#folio .hCtas a:first-child{padding:13px 16px}
+.hybrid #folio .edStats{grid-template-columns:1fr 1fr;gap:16px 0;padding:20px 0}
+.hybrid #folio .edStats b{font-size:31px}
+.hybrid #folio .edStats button:nth-child(odd){padding:0;border:none}
+.hybrid #folio .edStats button:nth-child(even){padding-left:14%;border-left:1px solid var(--rule)}
+.hGrid{margin-top:20px}
+.hCard,.hFite{padding:20px;border-radius:16px}
+#folio .hBar{font-size:13px;grid-template-columns:36% 1fr 29px}
+#folio .hFite{gap:8px;margin-top:16px}
+.hybrid #folio .hCard p{font-size:16px}
+#noteKeys{gap:3px}
+#folio #noteKeys button{padding:6px 9px}
+.hybrid #folio .edDate span:last-child{display:block}
+}
+@media print{.hStory[aria-hidden=true],#noteKeys{display:none}.hHero{background:white;padding:10px}#folio .hHero :is(h1,p){color:black}}

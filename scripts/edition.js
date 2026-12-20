@@ -11,13 +11,14 @@ const ref=(s,l='Source →')=>/^https?:\/\//i.test(s||'')?'<a href="'+E(s)+'" ta
 const site=document.createElement('main'),top=document.createElement('header'),drawer=document.createElement('dialog');
 site.id='folio';site.setAttribute('aria-label','Atlas research');top.id='mast';drawer.id='edDrawer';drawer.setAttribute('aria-label','Atlas tools and details');
 head.before(top);main.before(site);document.body.append(drawer);
-top.innerHTML='<div class="edWrap"><div class="edBar"><a class="edLogo" href="#atlas/home"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 34Q15 30 18 19T35 5M17 22Q25 23 34 17M12 29Q23 27 33 33M18 18Q10 14 10 6"/><g fill="#b95936" stroke="none"><circle cx="10" cy="6" r="3"/><circle cx="35" cy="5" r="3"/><circle cx="34" cy="17" r="3"/><circle cx="33" cy="33" r="3"/><circle cx="17" cy="22" r="4"/></g></svg>NeuroDrug <em>Atlas</em></a><div id="edActions">'+action('search','Search')+action('space','Workspace')+action('tools','All tools')+action('menu','Menu ☰','edMobile')+'</div></div><nav aria-label="Atlas sections" id="edTabs">'+pages.map((x,i)=>pageLink(i)).join('')+'</nav></div>';
+top.innerHTML='<div class="edWrap"><div class="edBar"><a class="edLogo" href="#atlas/home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true" style="display:block;max-height:40px" fill="none"><path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/><g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g><path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/><g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g><g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g></svg>NeuroDrug <em>Atlas</em></a><div id="edActions">'+action('search','Search')+action('space','Workspace')+action('tools','All tools')+action('menu','Menu ☰','edMobile')+'</div></div><nav aria-label="Atlas sections" id="edTabs">'+pages.map((x,i)=>pageLink(i)).join('')+'</nav></div>';
 
 const back=document.createElement('div');back.id='edBack';main.before(back);
 const tools=Object.values(groups).flat();
 const oldGo=go,oldRestore=pfRestore,oldSync=pfSyncURL;
 let data=null,extra=[],alerts=[],mode=-1,last='#atlas/home',returnY=0,pageSize=32,filtered=[],selected=new Set();
 function activate(i){
+ document.body.classList.toggle("hybrid",i===0);
  mode=i;main.hidden=i>=0;back.hidden=i>=0;site.hidden=i<0;
  Array.from(by('edTabs').children).forEach((a,j)=>j===i?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 }
@@ -41,25 +42,115 @@ function count(rows,fn){const m=new Map;for(const x of rows){const k=fn(x)||'Unk
 const dates=(a,b)=>String(b.date||'').localeCompare(String(a.date||''));
 const clean=s=>String(s||'').toLowerCase().trim(),num=x=>Number(x).toLocaleString('en-US');
 const money=x=>x==null?'Undisclosed':'$'+(x/1e6).toLocaleString('en-US',{maximumFractionDigits:1})+'m';
-const family='Tau / MAPT';
+
 const opt=(name,values,v)=>'<select aria-label="'+name+'" id="edGroup"><option value="">'+name+'</option>'+values.map(k=>'<option '+(k===v?'selected':'')+'>'+E(k)+'</option>').join('')+'</select>';
 const field=(label,v)=>'<input type="search" aria-label="'+label+'" id="edQuery" placeholder="'+label+'" value="'+E(v)+'">';
 const line=(title,body)=>'<div class="edSection"><h2>'+title+'</h2><div class="edLine">'+body+'</div></div>';
-function feature(rows){
- const phases=count(rows,x=>x.stage).sort((a,b)=>stageRank(a[0])-stageRank(b[0])||a[0].localeCompare(b[0]));
- const n=rows.filter(x=>['Phase 1','Phase 2'].includes(x.stage)).length;
- if(!rows.length)return '<article class="edIntro"><h1>Explore the Alzheimer’s pipeline</h1>'+pageLink(1,'Browse all programs →')+'</article>';
- const target='?group='+encodeURIComponent(family);
- return '<article class="edHero"><div><small>FIELD NOTES &nbsp; / &nbsp; ALZHEIMER’S DISEASE</small><h1>Where are the tau programs in the Alzheimer’s pipeline?</h1><p>Of the '+rows.length+' tau programs in the Atlas, '+n+' are listed at Phase 1 or Phase 2. Explore the studies behind those labels, including programs that have stopped.</p>'+pageLink(1,'Explore tau programs  →',target)+'</div><figure><div class="edLine"><strong>Tau / MAPT</strong><small>FIG. 01</small></div><div class="edGraph">'+phases.map(([k,v])=>'<a href="#atlas/programs'+target+'&amp;phase='+encodeURIComponent(k)+'"><span>'+E(k)+'</span><span class="edDots">'+Array.from({length:v},()=>'<i></i>').join('')+'</span><b>'+v+'</b></a>').join('')+'</div><figcaption>One dot per program, by recorded stage. Select a row to inspect the evidence.</figcaption></figure></article>'
+let noteIndex=-1,notePaused=matchMedia('(prefers-reduced-motion: reduce)').matches,noteTimer;
+function feature(){
+ const cards=[];
+ const add=(label,title,body,cta,diagram,caption)=>{
+  cards.push('<article class="hStory"><h2>'+E(title)+'</h2><p>'+E(body)+'</p><div class="edLine">'+cta+action('figure:'+cards.length,'View figure ↗')+'</div><template><figure><strong>'+E(label)+'</strong><div class="edGraph">'+diagram+'</div><figcaption>'+E(caption)+'</figcaption></figure></template></article>')
+ };
+ const chart=(rows,key,path)=>count(rows,x=>x[key]).sort((a,b)=>key==='stage'?stageRank(a[0])-stageRank(b[0]):b[1]-a[1]).slice(0,5).map(([k,v])=>'<a href="#atlas/programs'+path+'&amp;'+(key==='stage'?'phase':'group')+'='+encodeURIComponent(k)+'"><span>'+E(k)+'</span><span class="edDots">'+Array.from({length:v},()=>'<i></i>').join('')+'</span><b>'+v+'</b></a>').join('');
+ const topics=[
+ ['Tau / MAPT','Where are tau therapies in development?','Look at how antibodies and other approaches target tau.'],
+ ['Amyloid-beta','What comes after amyloid clearance?','Compare how programs target different forms of amyloid. Check endpoints before comparing outcomes.'],
+ ['Inflammation / immune','How far have immune therapies progressed?','Look for differences in immune targets and the patients enrolled.'],
+ ['APOE / lipids','What role does APOE play in drug design?','Explore which programs address lipid biology and which focus on a specific genotype.'],
+ ['Neurotransmission / synapses','Which programs focus on synaptic signaling?','Check whether a trial measures symptom relief or changes in disease progression.'],
+ ['Metabolism','Where does metabolism fit in Alzheimer’s research?','Compare metabolic targets and the rationale for testing them in Alzheimer’s disease.']];
+ for(const [label,title,angle] of topics){
+  const rows=data.science.filter(x=>x.family===label),path='?group='+encodeURIComponent(label);
+  if(!rows.length)continue;
+  const early=rows.filter(x=>['Phase 1','Phase 2'].includes(x.stage)).length;
+  add(label,title,early+' of '+rows.length+' records carry a Phase 1 or Phase 2 label. '+angle,pageLink(1,'Explore programs →',path),chart(rows,'stage',path),'One dot per program. Up to five stages shown. Recorded stages include historical programs.')
+ }
+ for(const [label,title] of [['Phase 3','Which mechanisms have reached Phase 3?'],['Preclinical','What is taking shape before human trials?'],['Phase 2','What is being tested in Phase 2?']]){
+  const rows=data.science.filter(x=>x.stage===label),path='?phase='+encodeURIComponent(label);
+  if(rows.length)add(label,title,'The Atlas lists '+rows.length+' programs under this exact stage across '+new Set(rows.map(x=>x.family)).size+' mechanism families. Select a family to inspect the underlying evidence.',pageLink(1,'Browse this stage →',path),chart(rows,'family',path),'Five largest families by program count. A recorded stage does not confirm current activity.')
+ }
+ for(const [kind,title,caption] of [['Deals','Who is buying Alzheimer’s assets?','Announcement dates. Open a source to check rights and financial terms.'],['Milestones','Which trial milestones are coming up?','Estimated primary completion dates may change. Results can arrive later.']]){
+  const rows=feed().filter(x=>x.type===kind&&x.date&&x.source);
+  if(!rows.length)continue;
+  const deal=kind==='Deals';
+  add(kind,title,deal?'The latest recorded deal involves '+(rows[0].buyer||'an undisclosed buyer')+' and '+(rows[0].asset||rows[0].seller||'an undisclosed asset')+'. Explore the stage at acquisition and the terms disclosed.':'The calendar lists '+rows.length+' dated entries from the snapshot month onward. Follow the registry links to check what each study is measuring.',pageLink(4,'Explore '+kind.toLowerCase()+' →','?group='+kind),rows.slice(0,3).map(x=>'<div style="border-top:1px solid #c7d6ca;padding:10px 0"><small>'+E(x.date)+'</small><br>'+ref(x.source,String(deal?x.buyer||x.title:x.company||x.title).slice(0,46)+' ↗')+'</div>').join(''),caption)
+ }
+ if(!cards.length)return '<h1>Explore Alzheimer’s research</h1>';
+ if(noteIndex<0){
+  noteIndex=Math.floor(Date.parse(data.updated)/86400000)%cards.length||0;
+  try{const last=localStorage.getItem('nda-note');if(last!==null&&/^\d+$/.test(last))noteIndex=(Number(last)+(notePaused||localStorage.getItem('nda-paused')==='yes'?0:1))%cards.length||0;notePaused=notePaused||localStorage.getItem('nda-paused')==='yes'}catch{}
+ }
+ return '<section class="hCard" id="ndaNotes" aria-label="Field notes" aria-roledescription="carousel"><div class="hLine"><small>Field notes</small><div id="noteKeys"><button id="notePlay">Pause</button><button id="notePrev" aria-label="Previous field note">←</button><span id="noteCount"></span><button id="noteNext" aria-label="Next field note">→</button></div></div><div class="hSlides">'+cards.join('')+'</div></section>' 
+}
+function wireNotes(){
+ clearInterval(noteTimer);
+ const el=by('ndaNotes');if(!el)return;
+ const cards=[...el.querySelectorAll('.hStory')];
+ function show(delta){
+  noteIndex=(noteIndex+delta+cards.length)%cards.length;
+  cards.forEach((c,i)=>{c.inert=i!==noteIndex;c.setAttribute('aria-hidden',String(c.inert))});
+  by('noteCount').textContent=(noteIndex+1)+' / '+cards.length;
+  by('notePlay').textContent=notePaused?'Play':'Pause';
+  try{localStorage.setItem('nda-note',String(noteIndex))}catch{}
+ }
+ function pause(v){notePaused=v;try{localStorage.setItem('nda-paused',v?'yes':'no')}catch{}show(0)}
+ by('noteNext').onclick=()=>{pause(true);show(1)};
+ by('notePrev').onclick=()=>{pause(true);show(-1)};
+ by('notePlay').onclick=()=>pause(!notePaused);
+ el.addEventListener('focusin',e=>{if(e.target.closest('article'))pause(true)});
+ show(0);
+ noteTimer=setInterval(()=>{
+  if(!el.isConnected){clearInterval(noteTimer);return}
+  if(!notePaused&&!document.hidden&&mode===0&&!el.matches(':hover')&&!one('dialog[open]')&&el.getBoundingClientRect().bottom>0&&el.getBoundingClientRect().top<innerHeight)show(1)
+ },15000)
 }
 function home(){
- const m=data.metrics,tau=data.science.filter(x=>x.family===family);
- site.innerHTML='<div class="edLine edDate"><span>Alzheimer’s disease research</span><span>Dataset updated '+E(data.updated.slice(0,10))+' UTC</span></div>'+feature(tau)+
- '<div class="edStats">'+[['programs','Curated programs','page:1'],['preclinical','Preclinical watch','tool:Preclinical'],['trials','Registry studies','tool:Trial monitor'],['organizations','Organizations','page:2'],['reviewed','FITE comparisons','page:3']].map(([k,l,a])=>'<button data-ed="'+a+'"><b>'+num(m[k])+'</b>'+l+' →</button>').join('')+'</div>'+
- '<div class="edStories">'+[['01   /   FITE','After a trial stops, what can we actually conclude?',3],['02   /   COMPANIES','Which developers are working on the same targets?',2],['03   /   CALENDAR','Which studies are nearing primary completion?',4]].map(([l,h,i])=>'<a href="#atlas/'+sections[i]+(i===4?'?group=Milestones':'')+'"><small>'+l+'</small><h3>'+h+' <em>→</em></h3></a>').join('')+'</div>'+
- '<div class="edPair"><section>'+line('Mechanisms',pageLink(1,'Full pipeline →'))+bars(data.science,'family',true)+'</section><section>'+line('Recent developments',pageLink(4,'All updates →'))+feed().filter(x=>x.type!=='Milestones').slice(0,4).map(newsRow).join('')+'</section></div>'+
- line('Company research','<a href="research/">Equity research →</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics'))+
- '<section class="edBand"><div><small>THE ATLAS BRIEF</small><h2>Follow the questions you’re researching.</h2><p>Save searches, follow companies and choose an email schedule in your account.</p></div>'+action('account','Account & alerts →')+'</section>'
+ const m=data.metrics;
+ const stamp=new Date(data.updated);
+ const valid=Number.isFinite(stamp.getTime())&&String(data.updated).includes('T');
+ const fmt=utc=>stamp.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',second:'2-digit',timeZoneName:'short',...(utc?{timeZone:'UTC'}:{})});
+ const clock=valid?'<time id="ndaTime" datetime="'+E(stamp.toISOString())+'">'+E(fmt(false))+'</time> <button style="background:transparent;border:none;color:#096859;text-decoration:underline;cursor:pointer;padding:6px" id="ndaZone">Show UTC</button>':E(data.updated||'Unavailable');
+ const dateLine='<div class="edLine edDate"><span>Alzheimer’s disease research</span><span>Dataset updated '+clock+(valid&&Date.now()-stamp>48*3600000?' <strong style="color:#99422b">Snapshot over 48 hours old</strong>':'')+'</span></div>';
+ const metrics=[['programs','Drug programs','page:1'],['trials','Clinical trials','tool:Trial monitor'],['organizations','Organizations','page:2'],['reviewed','FITE comparisons','page:3']];
+ const latest=feed().filter(x=>x.date&&x.type!=='Milestones'&&x.title&&/^https?:\/\//i.test(x.source)&&
+   (x.type==='Deals'||x.type==='Filings'||/alzheimer|dementia|amyloid|tau (?:pet|protein|pathology)|neurodegenerat/i.test(x.title))).slice(0,4);
+ const companies=orgs.filter(x=>x.drugs.length&&data.finance.some(y=>clean(y.company)===clean(x.company)));
+ const focus=companies[Math.floor(stamp.getTime()/86400000)%companies.length]||orgs.find(x=>x.drugs.length);
+ const focusBody=focus?'<h2>'+E(focus.company)+'</h2><p>'+focus.drugs.length+' linked program'+(focus.drugs.length===1?'':'s')+' · '+E([...new Set(focus.drugs.map(x=>x.family))].slice(0,3).join(' / '))+'</p><div class="edLine">'+action('spotlight','Company profile →')+'<a href="research/?company='+encodeURIComponent(focus.company)+'">Equity research ↗</a></div>':pageLink(2,'Browse companies →');
+ const mainStages=['Preclinical','Phase 1','Phase 2','Phase 3'];
+ const groups=mainStages.map(k=>[k,data.science.filter(x=>x.stage===k).length]);
+ const others=count(data.science.filter(x=>!mainStages.includes(x.stage)),x=>x.stage);
+ const totalOther=others.reduce((t,p)=>t+p[1],0);
+ const maxCount=Math.max(1,totalOther,...groups.map(x=>x[1]));
+ function bar(k,n){return '<span>'+E(k)+'</span><i><u style="width:'+100*n/maxCount+'%"></u></i><b>'+num(n)+'</b>'}
+ const chart=groups.map(([k,n])=>'<a class="hBar" href="#atlas/programs?phase='+encodeURIComponent(k)+'">'+bar(k,n)+'</a>').join('')+
+ (totalOther?'<details class="hOther"><summary class="hBar">'+bar('Other stages ▾',totalOther)+'</summary>'+others.map(([k,n])=>pageLink(1,k+' · '+n,'?phase='+encodeURIComponent(k))).join('')+'</details>':'');
+ site.innerHTML=`
+ <section class="hHero"><div class="hWrap"><h1>Track Alzheimer’s<br>drug development</h1>
+ <p>Explore clinical trials, compare drug developers and see how new therapies address earlier setbacks.</p>
+ <div class="hCtas">${pageLink(1,'Explore pipeline →')}${pageLink(2,'Compare companies ↗')}</div></div></section>
+ <div class="hMetrics"><div class="edStats hWrap">${metrics.map(([k,l,a])=>'<button data-ed="'+a+'"><b>'+num(m[k])+'</b>'+l+' ↗</button>').join('')}</div></div>
+ <div class="hWrap">
+ <div class="hGrid">
+ <section class="hCard hStage"><div class="hLine"><small>Pipeline overview</small>${pageLink(1,'View all ↗')}</div><h2>Drug programs by stage</h2>${chart}
+ <div class="hLine hMinor">${tool('Preclinical',num(m.preclinical)+' preclinical records')}${action('families','By mechanism →')}</div></section>
+ ${feature()}</div>
+ <a href="#atlas/evolution" class="hFite"><div><small>FITE　 /　 Failure-Informed Therapeutic Evolution</small><h2>When a trial falls short, what does the next team try?</h2></div><span>↗</span></a>
+ <div class="hGrid hLower"><section class="hLatest"><div class="hLine"><h2>Latest intelligence</h2>${pageLink(4,'All updates →')}</div>
+ ${latest.map(newsRow).join('')||'<p>No dated updates in this snapshot.</p>'}
+ <div class="edLine">${pageLink(4,'Trial milestones →','?group=Milestones')}${tool('Weekly digest report','Weekly report')}</div></section>
+ <div class="hStack"><section class="hCard"><small>Company spotlight</small>${focusBody}</section>
+ <section class="hCard hBrief"><small>Weekly newsletter</small><h2>Follow the research that matters to you.</h2><p>Choose topics or companies in your account’s email settings. Select weekly delivery and save your preferences.</p><div class="edLine">${action('account','Account & alerts →')}${tool('Weekly digest report','Read the report')}</div></section></div></div>
+ <div class="hTools">${line('Research tools','<a href="research/">Equity research ↗</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+action('tools','All tools'))}</div>
+ ${dateLine}</div>`;
+ const spot=site.querySelector('[data-ed=spotlight]');
+ if(spot)spot.onclick=()=>company(focus);
+ const mechanisms=site.querySelector('[data-ed=families]');
+ mechanisms.onclick=()=>sheet('Programs by mechanism',bars(data.science,'family',true));
+ let utc=false;
+ if(valid)by('ndaZone').onclick=()=>{utc=!utc;by('ndaTime').textContent=fmt(utc);by('ndaZone').textContent=utc?'Show local':'Show UTC'};
+ wireNotes()
 }
 function bars(rows,k,jump=false){
  const a=count(rows,x=>x[k]).sort((x,y)=>k==='stage'?stageRank(x[0])-stageRank(y[0]):y[1]-x[1]);
@@ -68,7 +159,7 @@ function bars(rows,k,jump=false){
 let stream;
 function feed(){
  if(stream)return stream;
- const seen=new Set, flagged=new Set(alerts.map(x=>x.source).filter(Boolean));
+ const recent=new Map, seen=new Set, flagged=new Set(alerts.map(x=>x.source).filter(Boolean));
  const literature=extra.filter(x=>x.kind==='Publication').map(x=>({...x,type:'Literature',channel:'Publication'}));
  const gains=alerts.filter(x=>x.date&&x.title).map(x=>({...x,type:'News',channel:x.review_status}));
  const news=data.news.map(x=>({...x,type:/SEC/.test(x.channel)?'Filings':/Publication/.test(x.channel)?'Literature':'News'}));
@@ -76,9 +167,21 @@ function feed(){
  const studies=data.events.filter(x=>x.date>=data.updated.slice(0,7)).map(x=>({...x,type:'Milestones',title:x.name,channel:'Estimated primary completion'})).sort((a,b)=>-dates(a,b));
  stream=[...deals,...news,...literature,...gains].sort(dates).filter(x=>{
  x.alert=flagged.has(x.source);
- if(x.date&&x.date>data.updated.slice(0,10))return false;
- const k=clean(x.title).split(' - ')[0].replace(/[^\p{L}\p{N}]/gu,'')+'|'+String(x.date).slice(0,10);
- const u=x.source&&!/data.sec.gov/.test(x.source)?x.source:k;if(seen.has(k)||seen.has(u))return false;seen.add(k);if(x.source)seen.add(u);return true}).concat(studies);
+ const day=String(x.date||'').slice(0,10),time=Date.parse(day);
+ if(!x.title || !/^\d{4}-\d\d-\d\d$/.test(day)||!Number.isFinite(time)||day>data.updated.slice(0,10))return false;
+ const title=clean(x.title).replace(/[^\p{L}\p{N}]/gu,'');
+ const key=title+'|'+clean(String(x.company||x.buyer||''));
+ let link='';
+ try{
+   const url=new URL(x.source);
+   for(const k of [...url.searchParams.keys()])if(/^(utm_|fbclid$|gclid$)/i.test(k))url.searchParams.delete(k);
+   url.searchParams.sort();url.hash='';
+   if(/^https?:$/.test(url.protocol)&&url.hostname!=='data.sec.gov'&&url.pathname.split('/').filter(Boolean).length&&x.type!=='Filings')link=url.href.replace(/\/$/,'');
+ }catch{}
+ if((link&&seen.has(link))||(title.length>=34&&x.type==='News'&&recent.has(key)&&recent.get(key)-time<=604800000))return false;
+ if(link)seen.add(link);
+ if(x.type==='News')recent.set(key,time);
+ return true}).concat(studies);
  return stream
 }
 function newsRow(x){return '<article class="edNews"><small>'+E(x.date||'Undated')+' · '+E(x.channel||x.type)+(x.alert?' · Screening alert':'')+'</small><h3>'+ (ref(x.source,x.title+' →')||E(x.title))+'</h3></article>'}
@@ -160,7 +263,13 @@ function route(){
 function jump(i,args=''){const h='#atlas/'+sections[i]+args;if(location.hash===h)renderPage(i);else location.hash=h}
 function command(k){
  const [a,...rest]=k.split(':'),v=rest.join(':');
+ if(a==='spotlight'||a==='families')return;
  if(a==='close')return drawer.close();
+ if(a==='figure'){
+  const story=site.querySelectorAll('.hStory')[Number(v)];
+  if(story)sheet(story.querySelector('h2').textContent,story.querySelector('template').innerHTML);
+  return
+ }
  if(a==='tools')return directory();
  if(a==='tool'&&tools.includes(v))return go(v);
  if(a==='page')return jump(+v);
@@ -174,7 +283,7 @@ function command(k){
  if(a==='space')return one('.pf-workspace-button').click();
  if(a==='search'||a==='related')return pfOpenSearch(v);
  if(a==='full'||a==='drug')return profile(a==='drug'?'Drug':'Company',v);
- if(a==='jump')return jump(1,'?group='+encodeURIComponent(v));
+ if(a==='jump'){drawer.close();return jump(1,'?group='+encodeURIComponent(v))}
  if(a==='fulltable'){
  const phase=params.get('phase')||'',family=params.get('group')||'',query=params.get('q')||'',state=params.get('status')||'';
  go('Drug pipeline','','',query);family&&(pfAdv.families=[family]);if(phase)pfAdv.stages=[stageGroup(phase)];if(state)pfAdv.statuses=[programGroup(state)];render();return
@@ -187,19 +296,19 @@ function command(k){
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest?.('[data-ed]');if(b)command(b.dataset.ed);
- const l=e.target.closest?.('a[href^="#atlas/"]');if(l&&location.hash===l.hash){e.preventDefault();route()}
+ const l=e.target.closest?.('a[href^="#atlas/"]');if(l&&drawer.open)drawer.close();if(l&&location.hash===l.hash){e.preventDefault();route()}
 });
 site.onchange=e=>{const id=e.target.dataset.pick;if(!id)return;if(e.target.checked&&selected.size===4){e.target.checked=false;return pfToast('Choose up to four.')}if(e.target.checked)selected.add(id);else selected.delete(id);one('[data-ed="compare"]').textContent='Compare ('+selected.size+'/4)'};
 window.addEventListener('hashchange',route);
 top.hidden=site.hidden=back.hidden=true;
 let approvedPairs=[];
-Promise.all(['master','briefing','alerts','evidence_center'].map(x=>fetch('data/'+x+'.json').then(r=>r.json()).catch(()=>null))).then(([d,b,a,evidence])=>{
+Promise.all(['master','briefing','alerts','evidence_center'].map(x=>fetch('data/'+x+'.json',{signal:AbortSignal.timeout(9500)}).then(r=>r.json()).catch(()=>null))).then(([d,b,a,evidence])=>{
  approvedPairs=(evidence?.fite||[]).filter(x=>x.decision==='approved').map(x=>[x.id,'Approved comparisons','Earlier program',x.from,'Reviewed','See linked evidence',x.difference,'Alternative program',x.to,x.trial,x.difference,'',x.uncertainty,x.evidence,x.comparison?.source,x.evidence,'','Authorized review']);
  
  data=d;extra=b?.records||[];alerts=a?.records||[];orgs=organizations();if(by('atlasLogin'))by('edActions').append(by('atlasLogin'));top.hidden=false;document.body.classList.add('edition');
- const mark=top.querySelector('svg').cloneNode(true);mark.setAttribute('stroke','#096859');mark.setAttribute('xmlns','http://www.w3.org/2000/svg');
+ const mark=top.querySelector('svg').cloneNode(true);mark.setAttribute('xmlns','http://www.w3.org/2000/svg');
  const favicon=one('link[rel=icon]');if(favicon)favicon.href='data:image/svg+xml,'+encodeURIComponent(mark.outerHTML);
  if(window.atlasJump?.startsWith('#atlas/')&&!location.hash)history.replaceState(null,'',window.atlasJump);
  route();
-}).catch(err=>{console.error(err);document.body.classList.remove('edition');top.hidden=site.hidden=back.hidden=true;main.hidden=false;if(by('atlasLogin'))head.append(by('atlasLogin'))});
+}).catch(err=>{console.error(err);document.body.classList.remove('edition','hybrid');top.hidden=site.hidden=back.hidden=true;main.hidden=false;if(by('atlasLogin'))head.append(by('atlasLogin'))}).finally(()=>document.documentElement.classList.remove('ndaStarting'));
 })();

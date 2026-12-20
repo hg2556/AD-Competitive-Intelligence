@@ -105,7 +105,7 @@ def citation():
     try{await navigator.clipboard.writeText(text.textContent);msg.textContent="Copied"}
     catch{window.getSelection().selectAllChildren(text);msg.textContent="Press Ctrl+C or ⌘C to copy"}
     }</script>"""
-DOC_HEAD='<header id="mast"><div class="edWrap"><div class="edBar"><a class="edLogo" href="./#atlas/home"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 34Q15 30 18 19T35 5M17 22Q25 23 34 17M12 29Q23 27 33 33M18 18Q10 14 10 6"/><g fill="#b95936" stroke="none"><circle cx="10" cy="6" r="3"/><circle cx="35" cy="5" r="3"/><circle cx="34" cy="17" r="3"/><circle cx="33" cy="33" r="3"/><circle cx="17" cy="22" r="4"/></g></svg>NeuroDrug <em>Atlas</em></a><div class="fpCredit"><a href="library/">Research library</a>\u3000 <a href="contact.html">Contact</a></div></div><nav aria-label="Atlas sections"><a href="./#atlas/home">Overview</a><a href="./#atlas/programs">Pipeline</a><a href="./#atlas/developers">Companies</a><a href="./#atlas/evolution">FITE</a><a href="./#atlas/brief">Intelligence</a><a href="./#atlas/guide">User Guide</a></nav></div></header>'
+DOC_HEAD='<header id="mast"><div class="edWrap"><div class="edBar"><a class="edLogo" href="./#atlas/home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true" style="display:block;max-height:40px" fill="none"><path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/><g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g><path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/><g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g><g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g></svg>NeuroDrug <em>Atlas</em></a><div class="fpCredit"><a href="library/">Research library</a>\u3000 <a href="contact.html">Contact</a></div></div><nav aria-label="Atlas sections"><a href="./#atlas/home">Overview</a><a href="./#atlas/programs">Pipeline</a><a href="./#atlas/developers">Companies</a><a href="./#atlas/evolution">FITE</a><a href="./#atlas/brief">Intelligence</a><a href="./#atlas/guide">User Guide</a></nav></div></header>'
 DOC_STYLE="<style>\nbody.paper{margin:0;background:#faf9f4;color:#123c36;font:16px/1.65 Arial,sans-serif}\n.paper .ndaDoc{margin:44px auto 62px;background:none;border:0;border-radius:0;padding:0;width:min(90%,860px);max-width:none}\n.paper .ndaDoc :is(h1,h2,h3){font-family:Georgia,'Noto Serif',serif;font-weight:400;line-height:1.15;letter-spacing:-.7px;color:#123c36;margin:32px 0 14px}\n.paper .ndaDoc h2{font-size:38px}.paper .ndaDoc h3{font-size:28px}\n.paper .ndaDoc p{font-size:17px;color:#344e46;margin:12px 0 20px}\n.paper .fpCard{border:0;border-top:2px solid #123c36;border-bottom:1px solid #c4d1c7;background:none;color:#123c36;padding:26px 0 30px;border-radius:0;margin:0}\n.paper .fpCard small{color:#a34b2e;font:700 12px Arial;letter-spacing:1.8px}\n.paper .fpCard h1{font-size:clamp(32px,4.1vw,52px);letter-spacing:-1.7px;margin:14px 0 10px;text-wrap:balance}\n.paper .fpCard p{margin:0;color:#3d5d52}.paper .fpLinks{gap:10px;margin-top:22px}\n.paper .fpLinks a,.paper .fpAction{background:transparent;border:1px solid #afc3bb;color:#0a6055;border-radius:5px;font:600 14px Arial;padding:12px 15px;text-decoration:none}\n.paper .fpLinks a:last-child,.paper .fpLinks a:hover,.paper .fpAction{background:#123c36;color:white}\n.paper .fpNote,.paper .fpCitation{border:0;border-radius:0;border-left:3px solid #197663;background:#e6eee7;color:#123c36;padding:20px 24px;margin:28px 0}\n.paper .fpCitation{border-top:1px solid #bacdc2;border-left:0;background:transparent;padding:24px 0 0}.paper .fpCitation h3{margin:0}.paper .fpCitation p{font-size:15px}\n.paper .fpLinks a:focus-visible,.paper a:focus-visible{outline:3px solid #a34b2e;outline-offset:3px}\n.paper #mast .fpCredit{font-size:14px}\n@media(max-width:760px){.paper #mast{position:static}.paper #mast nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;padding-bottom:10px}.paper #mast nav a{padding:7px 0;font-size:14px}.paper #mast .fpCredit{display:none}.paper .ndaDoc{margin:20px auto 36px}.paper .fpLinks{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paper .fpLinks a{font-size:13px;text-align:center;padding:12px 4px}.paper .fpCard h1{letter-spacing:-1px}.paper .ndaDoc h3{font-size:24px}}\n</style>"
 
 def founder():
@@ -169,10 +169,32 @@ def build():
     s=s.replace("home.after(strip)", "(home.parentNode.querySelector('.ndaMore')?.append(strip) ?? (strip.isConnected || home.after(strip)))")
     path.write_text(s)
     site.mkdir(exist_ok=False)
-    for f in ['mark.svg','share.png']:shutil.copy(a/f,site/f)
-    for file in ('edition.js','edition.css'):
+    shutil.copy(a/'share.png',site/'share.png')
+    (site/'mark.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none">\n<path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/>\n<g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g>\n<path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/>\n<g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g>\n<g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g>\n</svg>')
+    for file in ('edition.js','edition.css','hybrid.css','Geist.ttf','Geist-OFL.txt','neuron.webp'):
         shutil.copy(Path('scripts')/file,site/file)
-    (site/path).write_text(s.replace('</body>','<script defer src="edition.js"></script></body>',1))
+    # Start data downloads before parsing the embedded legacy interface.
+    boot = """<style>
+html.ndaStarting{background:#faf9f4}
+html.ndaStarting body:not(.edition){visibility:hidden!important}
+html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:fixed;inset:0;display:grid;place-items:center;background:#faf9f4;color:#123c36;font:clamp(24px,5vw,38px) Georgia,serif;visibility:visible;z-index:2147483647}
+</style><script>
+(function(){
+ const root=document.documentElement;
+ root.classList.add('ndaStarting');
+ const finished=()=>root.classList.remove('ndaStarting');
+ window.setTimeout(finished,10000);
+ window.addEventListener('error',function(event){
+   if(event.target?.getAttribute?.('src')?.startsWith('edition.js'))finished();
+ },true);
+})();
+</script>"""
+    boot += ''.join('<link rel="preload" as="fetch" crossorigin="anonymous" href="data/'+key+'.json">' for key in ['master','briefing','alerts','evidence_center'])
+    style_id=hashlib.sha256((site/'hybrid.css').read_bytes()).hexdigest()[:12]
+    boot += f'<link rel="stylesheet" href="hybrid.css?v={style_id}"><link rel="preload" as="image" href="neuron.webp" fetchpriority="high"><link rel="preload" as="font" href="Geist.ttf" crossorigin>'
+    public=s.replace('</head>',boot+'</head>',1)
+    rev=hashlib.sha256((site/'edition.js').read_bytes()).hexdigest()[:12]
+    (site/path).write_text(public.replace('</body>',f'<script defer src="edition.js?v={rev}"></script></body>',1))
     for p in Path('data').rglob('*'):
         check(not p.is_symlink() and (p.is_dir() or p.suffix in ['.json','.csv','.html']) and not p.name.startswith('.'),'Unexpected public file '+str(p))
     shutil.copytree('data',site/'data')
