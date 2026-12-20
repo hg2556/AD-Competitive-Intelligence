@@ -47,41 +47,116 @@ const opt=(name,values,v)=>'<select aria-label="'+name+'" id="edGroup"><option v
 const field=(label,v)=>'<input type="search" aria-label="'+label+'" id="edQuery" placeholder="'+label+'" value="'+E(v)+'">';
 const line=(title,body)=>'<div class="edSection"><h2>'+title+'</h2><div class="edLine">'+body+'</div></div>';
 let noteIndex=-1,notePaused=matchMedia('(prefers-reduced-motion: reduce)').matches,noteTimer;
-function feature(){
- const cards=[];
- const add=(label,title,body,cta,diagram,caption)=>{
-  cards.push('<article class="hStory"><h2>'+E(title)+'</h2><p>'+E(body)+'</p><div class="edLine">'+cta+action('figure:'+cards.length,'View figure ↗')+'</div><template><figure><strong>'+E(label)+'</strong><div class="edGraph">'+diagram+'</div><figcaption>'+E(caption)+'</figcaption></figure></template></article>')
+let library=[],editionNotes=[];
+function buildNotes(){
+ const list=[],day=data.updated.slice(0,10),epoch=Date.parse(day)/86400000;
+ const programs=data.science;
+ const link=x=>[x.source,...(Array.isArray(x.studyLinks)?x.studyLinks:[])].find(u=>typeof u==='string'&&/^https?:\/\//i.test(u));
+ function add(section,title,rows,field,unit,context,cta=pageLink(4,'Intelligence'),group=x=>x[field]){
+  if(!rows.length)return;
+  const bins=new Map;
+  for(const x of rows){
+   const label=String(group(x)||'Unspecified').trim()||'Unspecified';
+   if(!bins.has(label))bins.set(label,[]);
+   bins.get(label).push(x);
+  }
+  const parts=[...bins].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+  const [label,leaders]=parts[0],n=rows.filter(x=>x.baseline===true).length;
+  const body=(label.length>48?label.slice(0,45)+'…':label)+' · '+leaders.length+' of '+rows.length+' '+unit+'. '+(n?n+' flagged for recheck.':context);
+  list.push({section,title,rows,parts,body,unit,context,cta,n});
+ }
+ const dimension=[
+ ['stage','Development stage','Which stages account for the most programs?'],
+ ['modality','Treatment approach','Which treatment approaches appear most often?'],
+ ['target','Targets','Which targets recur across programs?'],
+ ['company','Developers','Which developer labels appear most often?'],
+ ['status','Program status','What status is recorded for these programs?'],
+ ['evidence','Evidence','How does the Atlas classify the evidence?'],
+ ['links','Trial coverage','How many trials are linked per program?',x=>String(x.studyLinks?.length||0)+' linked trials']
+ ];
+ const view=(topic,rows,url,fields)=>{
+  for(const [field,section,q,group] of fields)add(section,topic+' · '+q,rows,field,'programs','Atlas labels include historical records. Stage alone does not establish ongoing development.',pageLink(1,'Explore programs',url),group)
  };
- const chart=(rows,key,path)=>count(rows,x=>x[key]).sort((a,b)=>key==='stage'?stageRank(a[0])-stageRank(b[0]):b[1]-a[1]).slice(0,5).map(([k,v])=>'<a href="#atlas/programs'+path+'&amp;'+(key==='stage'?'phase':'group')+'='+encodeURIComponent(k)+'"><span>'+E(k)+'</span><span class="edDots">'+Array.from({length:v},()=>'<i></i>').join('')+'</span><b>'+v+'</b></a>').join('');
- const topics=[
- ['Tau / MAPT','Where are tau therapies in development?','Look at how antibodies and other approaches target tau.'],
- ['Amyloid-beta','What comes after amyloid clearance?','Compare how programs target different forms of amyloid. Check endpoints before comparing outcomes.'],
- ['Inflammation / immune','How far have immune therapies progressed?','Look for differences in immune targets and the patients enrolled.'],
- ['APOE / lipids','What role does APOE play in drug design?','Explore which programs address lipid biology and which focus on a specific genotype.'],
- ['Neurotransmission / synapses','Which programs focus on synaptic signaling?','Check whether a trial measures symptom relief or changes in disease progression.'],
- ['Metabolism','Where does metabolism fit in Alzheimer’s research?','Compare metabolic targets and the rationale for testing them in Alzheimer’s disease.']];
- for(const [label,title,angle] of topics){
-  const rows=data.science.filter(x=>x.family===label),path='?group='+encodeURIComponent(label);
-  if(!rows.length)continue;
-  const early=rows.filter(x=>['Phase 1','Phase 2'].includes(x.stage)).length;
-  add(label,title,early+' of '+rows.length+' records carry a Phase 1 or Phase 2 label. '+angle,pageLink(1,'Explore programs →',path),chart(rows,'stage',path),'One dot per program. Up to five stages shown. Recorded stages include historical programs.')
+ for(const family of [...new Set(programs.map(x=>x.family).filter(Boolean))].sort())
+  view(family,programs.filter(x=>x.family===family),'?group='+encodeURIComponent(family),dimension);
+ for(const stage of ['Preclinical','Phase 1','Phase 2','Phase 3','Approved for AD'])
+  view(stage,programs.filter(x=>x.stage===stage),'?phase='+encodeURIComponent(stage),[['family','Mechanisms','Which mechanisms are represented?'],...dimension.slice(1)]);
+ const deals=data.deals||[];
+ for(const [k,q] of [['buyer','Who is buying or licensing assets?'],['kind','Which transaction types appear most often?'],['stage','At what stage are deals announced?'],['year','When were deals announced?']])
+  add('Deals',q,deals,k,'deal records','Announcements can precede closing.',pageLink(4,'Intelligence'),x=>k==='year'?x.date?.slice(0,4):x[k]);
+ const events=(data.events||[]).filter(x=>x.date>=day.slice(0,7)).sort((a,b)=>a.date.localeCompare(b.date));
+ for(const [k,q] of [['date','When are primary completions expected?'],['phase','Which phases have upcoming milestones?'],['company','Which sponsors have upcoming milestones?'],['status','What is the status of upcoming studies?']])
+  add('Milestones',q,events,k,'milestones','Completion dates are estimates, not results.',tool('Trial monitor'),x=>Array.isArray(x[k])?x[k].join(' / '):x[k]);
+ const finance=(data.finance||[]).filter(x=>x.date&&x.date<=day).sort(dates);
+ const latest=[...new Map([...finance].reverse().map(x=>[x.company,x])).values()].sort(dates);
+ for(const [k,q] of [['cash','Cash'],['rd','R&D spending'],['operating','Operating cash flow'],['financing','Financing cash flow']])
+  add('Financial coverage',q+' · How complete is the latest record?',latest,k,'company records','Missing fields do not imply zero.', '<a href="research/">Equity research</a>',x=>x[k]==null?'Missing':'Value available');
+ for(const [k,q] of [['company','Which companies appear in recent news?'],['channel','Where did recent headlines come from?']])
+  add('News',q,feed().filter(x=>x.type==='News'&&epoch-Date.parse(x.date.slice(0,10))/86400000<30&&link(x)),k,'news items','Last 30 days. Verify syndicated reports.');
+ add('Registries','Which international registries are covered?',data.foreign||[],'registry','records','One trial may have several registrations.',tool('Trial monitor'));
+ add('Geography','Where are study sites recorded?',data.sites||[],'country','site records','One trial can have several sites.',tool('Trial monitor'));
+ return list
+}
+function openNote(n){
+ const item=library[n];if(!item)return;
+ const {rows,parts,n:baseline,context,unit}=item;
+ sheet(item.title,'<div id="nf"><small>'+E(item.section)+' · '+E(data.updated.slice(0,10))+' UTC</small><p>'+E(context)+' '+(baseline?baseline+' of '+rows.length+' records are baseline only. Check the linked evidence before drawing conclusions.':'')+'</p><div class="edLine">'+action('catalog','All notes')+'<button id="nfPct">Show percentages</button><a href="#review" id="nfReview">Scientific review ↗</a></div><p>Select a bar to filter the records below.</p><div id="nfGraph" style="max-height:32vh;overflow:auto"></div><p><button id="nfReset">All records</button> <strong id="nfLabel" aria-live="polite"></strong></p><div id="nfRows"></div><button id="nfMore">Show more</button><p><a href="data/master.json" target="_blank" rel="noopener">Atlas dataset ↗</a></p></div>');
+ let selected=-1,pct=false,limit=15;
+ const graph=by('nfGraph');
+ function draw(){
+  graph.innerHTML=parts.map(([k,a],i)=>'<button type="button" aria-pressed="'+(i===selected)+'" style="display:block;white-space:normal;overflow-wrap:anywhere;width:100%;text-align:left;padding:9px;margin:0 0 4px;border:1px solid '+(i===selected?'#007565':'#dae5e3')+';color:#103d36;background:linear-gradient(90deg,#d4f2e7 '+100*a.length/rows.length+'%,#f6faf9 0)" data-bin="'+i+'"><b style="float:right;margin-left:8px">'+(pct?(100*a.length/rows.length).toFixed(1)+'%':a.length)+'</b>'+E(k)+'</button>').join('');
  }
- for(const [label,title] of [['Phase 3','Which mechanisms have reached Phase 3?'],['Preclinical','What is taking shape before human trials?'],['Phase 2','What is being tested in Phase 2?']]){
-  const rows=data.science.filter(x=>x.stage===label),path='?phase='+encodeURIComponent(label);
-  if(rows.length)add(label,title,'The Atlas lists '+rows.length+' programs under this exact stage across '+new Set(rows.map(x=>x.family)).size+' mechanism families. Select a family to inspect the underlying evidence.',pageLink(1,'Browse this stage →',path),chart(rows,'family',path),'Five largest families by program count. A recorded stage does not confirm current activity.')
+ function records(){
+  const a=selected<0?rows:parts[selected][1];
+  by('nfLabel').textContent=a.length+' '+unit+(selected<0?'':' · '+parts[selected][0]);
+  by('nfRows').innerHTML=a.slice(0,limit).map(x=>{
+   const title=x.title||x.name||x.asset||x.ticker||x.id||x.company||x.buyer;
+   const desc=[x.id||x.trial,x.company||x.buyer,x.date,x.stage,x.status,x.baseline?'Baseline only · recheck':''].filter(v=>v&&v!==title).join(' · ');
+   const links=[...new Set([x.source,...(Array.isArray(x.studyLinks)?x.studyLinks:[])].filter(u=>typeof u==='string'&&/^https?:\/\//i.test(u)))];
+   return '<div style="overflow-wrap:anywhere;padding:12px 0;border-bottom:1px solid #dae5e3"><b>'+E(title)+'</b><br>'+E(desc)+'<br>'+(links.map((url,i)=>ref(url,'Source '+(i+1)+' ↗')).join(' · ')||'No external link supplied')+'</div>'
+  }).join('');
+  by('nfMore').hidden=limit>=a.length
  }
- for(const [kind,title,caption] of [['Deals','Who is buying Alzheimer’s assets?','Announcement dates. Open a source to check rights and financial terms.'],['Milestones','Which trial milestones are coming up?','Estimated primary completion dates may change. Results can arrive later.']]){
-  const rows=feed().filter(x=>x.type===kind&&x.date&&x.source);
-  if(!rows.length)continue;
-  const deal=kind==='Deals';
-  add(kind,title,deal?'The latest recorded deal involves '+(rows[0].buyer||'an undisclosed buyer')+' and '+(rows[0].asset||rows[0].seller||'an undisclosed asset')+'. Explore the stage at acquisition and the terms disclosed.':'The calendar lists '+rows.length+' dated entries from the snapshot month onward. Follow the registry links to check what each study is measuring.',pageLink(4,'Explore '+kind.toLowerCase()+' →','?group='+kind),rows.slice(0,3).map(x=>'<div style="border-top:1px solid #c7d6ca;padding:10px 0"><small>'+E(x.date)+'</small><br>'+ref(x.source,String(deal?x.buyer||x.title:x.company||x.title).slice(0,46)+' ↗')+'</div>').join(''),caption)
+ graph.onclick=e=>{const b=e.target.closest('[data-bin]');if(!b)return;selected=+b.dataset.bin;limit=15;draw();records();graph.children[selected].focus({preventScroll:true})};
+ by('nfMore').onclick=()=>{limit+=15;records()};
+ by('nfReset').onclick=()=>{selected=-1;limit=15;draw();records()};
+ by('nfPct').onclick=e=>{pct=!pct;e.target.textContent=pct?'Show counts':'Show percentages';draw()};
+ by('nfReview').onclick=()=>drawer.close();
+ draw();records()
+}
+function catalog(){
+ sheet('All field notes','<input id="nfSearch" type="search" aria-label="Search field notes" placeholder="Search by topic or question" style="width:100%;padding:12px"><p id="nfCount"></p><div id="nfList"></div>');
+ const search=by('nfSearch');
+ function update(){
+  const indexes=library.map((x,i)=>i).filter(i=>clean(library[i].section+' '+library[i].title).includes(clean(search.value)));
+  by('nfCount').textContent=indexes.length+' notes · '+data.updated.slice(0,10)+' UTC';
+  by('nfList').innerHTML=indexes.map(i=>'<p><small>'+E(library[i].section)+'</small><br>'+action('figure:'+i,library[i].title)+'</p>').join('')
  }
- if(!cards.length)return '<h1>Explore Alzheimer’s research</h1>';
+ search.oninput=update;update();search.focus()
+}
+function feature(){
+ library=buildNotes();
+ if(!library.length)return '<p>Field notes are awaiting data.</p>';
+ const day=Math.floor(Date.parse(data.updated)/86400000)||0;
+ const groups=new Map;
+ library.forEach((x,i)=>{if(!groups.has(x.section))groups.set(x.section,[]);groups.get(x.section).push(i)});
+ const pools=[...groups.values()];
+ editionNotes=[];
+ for(let round=0;round<library.length&&editionNotes.length<12;round++)
+ for(let i=0;i<pools.length&&editionNotes.length<12;i++){
+  const pool=pools[(i+day)%pools.length];
+  if(round<pool.length)editionNotes.push(pool[(day+round)%pool.length])
+ }
+ const cards=editionNotes.map(i=>{
+  const x=library[i];
+  return '<article class="hStory"><h2>'+E(x.title)+'</h2><p>'+E(x.body)+'</p><div class="edLine">'+x.cta+action('figure:'+i,'View figure & sources')+'</div></article>'
+ });
+ if(noteIndex>=cards.length)noteIndex=0;
  if(noteIndex<0){
   noteIndex=Math.floor(Date.parse(data.updated)/86400000)%cards.length||0;
   try{const last=localStorage.getItem('nda-note');if(last!==null&&/^\d+$/.test(last))noteIndex=(Number(last)+(notePaused||localStorage.getItem('nda-paused')==='yes'?0:1))%cards.length||0;notePaused=notePaused||localStorage.getItem('nda-paused')==='yes'}catch{}
  }
- return '<section class="hCard" id="ndaNotes" aria-label="Field notes" aria-roledescription="carousel"><div class="hLine"><small>Field notes</small><div id="noteKeys"><button id="notePlay">Pause</button><button id="notePrev" aria-label="Previous field note">←</button><span id="noteCount"></span><button id="noteNext" aria-label="Next field note">→</button></div></div><div class="hSlides">'+cards.join('')+'</div></section>' 
+ return '<section class="hCard" id="ndaNotes" aria-label="Field notes" aria-roledescription="carousel"><div class="hLine"><small>Field notes</small><div id="noteKeys"><button id="notePlay">Pause</button><button id="notePrev" aria-label="Previous field note">←</button><span id="noteCount"></span><button id="noteNext" aria-label="Next field note">→</button></div></div><button style="margin:6px 0;padding:4px 10px;font-size:13px" data-ed="catalog">Browse all '+library.length+' notes ↗</button><div class="hSlides">'+cards.join('')+'</div></section>' 
 }
 function wireNotes(){
  clearInterval(noteTimer);
@@ -265,11 +340,8 @@ function command(k){
  const [a,...rest]=k.split(':'),v=rest.join(':');
  if(a==='spotlight'||a==='families')return;
  if(a==='close')return drawer.close();
- if(a==='figure'){
-  const story=site.querySelectorAll('.hStory')[Number(v)];
-  if(story)sheet(story.querySelector('h2').textContent,story.querySelector('template').innerHTML);
-  return
- }
+ if(a==='figure')return openNote(Number(v));
+ if(a==='catalog')return catalog();
  if(a==='tools')return directory();
  if(a==='tool'&&tools.includes(v))return go(v);
  if(a==='page')return jump(+v);
