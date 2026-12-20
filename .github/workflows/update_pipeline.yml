@@ -182,6 +182,8 @@ jobs:
       - name: Build and verify intelligence views
         env:
           CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
+          ATLAS_PUBLISH_FMP: ${{ vars.ATLAS_PUBLISH_FMP }}
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
           AD_STEP_HEALTH: '{"discovery":"${{ steps.discovery.outcome }}","pubmed":"${{ steps.pubmed.outcome }}","fda":"${{ steps.fda.outcome }}","sec":"${{ steps.sec.outcome }}","events":"${{ steps.events.outcome }}","deals":"${{ steps.deals.outcome }}","finance":"${{ steps.finance.outcome }}"}'
         run: |
           python scripts/master_sources.py
