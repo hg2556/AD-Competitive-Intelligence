@@ -66,13 +66,27 @@ def mailto(topic, body=''):
     return escape('mailto:' + EMAIL + '?' + urlencode(fields, quote_via=quote))
 
 def contact_page():
-    cards = ''.join(
-        f'<a href="{mailto(topic, body)}"><strong>{topic} ↗</strong><span>{note}</span></a>'
-        for topic, (note, body) in CONTACTS.items()
-    )
-    return f"""<div class="mailGrid">{cards}</div>
-    <p>Each option opens a draft in your email app. Review the message before sending.
-    If your email app does not open, copy <a href="mailto:{EMAIL}">{EMAIL}</a> and use the category as your subject.</p>
+    options = ''.join(
+        f'<option value="{mailto(topic,body)}" data-note="{escape(note)}">{topic}</option>'
+        for topic,(note,body) in CONTACTS.items())
+    return f"""<p>All topics reach <strong style="overflow-wrap:anywhere">{EMAIL}</strong>. Choose a topic to prepare the subject and message in your email app.</p>
+    <label for="mailTopic"><strong>What can we help with?</strong></label>
+    <select id="mailTopic" style="display:block;width:100%;font:inherit;color:#143e38;background:white;padding:12px;border:1px solid #688680;border-radius:6px;margin-top:8px">{options}</select>
+    <p id="mailHint" aria-live="polite">{CONTACTS['General inquiry'][0]}</p>
+    <div class="fpLinks"><a id="mailDraft" href="{mailto('General inquiry', CONTACTS['General inquiry'][1])}">Open email draft ↗</a></div>
+    <script>
+    (()=>{{
+      const topic=document.getElementById('mailTopic');
+      function sync(){{
+        document.getElementById('mailDraft').href=topic.value;
+        document.getElementById('mailHint').textContent=topic.selectedOptions[0].dataset.note;
+      }}
+      topic.addEventListener('change',sync);
+      window.addEventListener('pageshow',sync);
+      sync();
+    }})();
+    </script>
+    <p>If the draft does not open, copy the address above and use the topic as your subject.</p>
     <aside class="fpNote">Include only public evidence. Please omit patient details, credentials and confidential information.
     Corrections are reviewed before publication. Email alone cannot change the database.</aside>"""
 
@@ -91,17 +105,20 @@ def citation():
     try{await navigator.clipboard.writeText(text.textContent);msg.textContent="Copied"}
     catch{window.getSelection().selectAllChildren(text);msg.textContent="Press Ctrl+C or ⌘C to copy"}
     }</script>"""
+DOC_HEAD='<header id="mast"><div class="edWrap"><div class="edBar"><a class="edLogo" href="./#atlas/home"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 34Q15 30 18 19T35 5M17 22Q25 23 34 17M12 29Q23 27 33 33M18 18Q10 14 10 6"/><g fill="#b95936" stroke="none"><circle cx="10" cy="6" r="3"/><circle cx="35" cy="5" r="3"/><circle cx="34" cy="17" r="3"/><circle cx="33" cy="33" r="3"/><circle cx="17" cy="22" r="4"/></g></svg>NeuroDrug <em>Atlas</em></a><div class="fpCredit"><a href="library/">Research library</a>\u3000 <a href="contact.html">Contact</a></div></div><nav aria-label="Atlas sections"><a href="./#atlas/home">Overview</a><a href="./#atlas/programs">Pipeline</a><a href="./#atlas/developers">Companies</a><a href="./#atlas/evolution">FITE</a><a href="./#atlas/brief">Intelligence</a><a href="./#atlas/guide">User Guide</a></nav></div></header>'
+DOC_STYLE="<style>\nbody.paper{margin:0;background:#faf9f4;color:#123c36;font:16px/1.65 Arial,sans-serif}\n.paper .ndaDoc{margin:44px auto 62px;background:none;border:0;border-radius:0;padding:0;width:min(90%,860px);max-width:none}\n.paper .ndaDoc :is(h1,h2,h3){font-family:Georgia,'Noto Serif',serif;font-weight:400;line-height:1.15;letter-spacing:-.7px;color:#123c36;margin:32px 0 14px}\n.paper .ndaDoc h2{font-size:38px}.paper .ndaDoc h3{font-size:28px}\n.paper .ndaDoc p{font-size:17px;color:#344e46;margin:12px 0 20px}\n.paper .fpCard{border:0;border-top:2px solid #123c36;border-bottom:1px solid #c4d1c7;background:none;color:#123c36;padding:26px 0 30px;border-radius:0;margin:0}\n.paper .fpCard small{color:#a34b2e;font:700 12px Arial;letter-spacing:1.8px}\n.paper .fpCard h1{font-size:clamp(32px,4.1vw,52px);letter-spacing:-1.7px;margin:14px 0 10px;text-wrap:balance}\n.paper .fpCard p{margin:0;color:#3d5d52}.paper .fpLinks{gap:10px;margin-top:22px}\n.paper .fpLinks a,.paper .fpAction{background:transparent;border:1px solid #afc3bb;color:#0a6055;border-radius:5px;font:600 14px Arial;padding:12px 15px;text-decoration:none}\n.paper .fpLinks a:last-child,.paper .fpLinks a:hover,.paper .fpAction{background:#123c36;color:white}\n.paper .fpNote,.paper .fpCitation{border:0;border-radius:0;border-left:3px solid #197663;background:#e6eee7;color:#123c36;padding:20px 24px;margin:28px 0}\n.paper .fpCitation{border-top:1px solid #bacdc2;border-left:0;background:transparent;padding:24px 0 0}.paper .fpCitation h3{margin:0}.paper .fpCitation p{font-size:15px}\n.paper .fpLinks a:focus-visible,.paper a:focus-visible{outline:3px solid #a34b2e;outline-offset:3px}\n.paper #mast .fpCredit{font-size:14px}\n@media(max-width:760px){.paper #mast{position:static}.paper #mast nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;padding-bottom:10px}.paper #mast nav a{padding:7px 0;font-size:14px}.paper #mast .fpCredit{display:none}.paper .ndaDoc{margin:20px auto 36px}.paper .fpLinks{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paper .fpLinks a{font-size:13px;text-align:center;padding:12px 4px}.paper .fpCard h1{letter-spacing:-1px}.paper .ndaDoc h3{font-size:24px}}\n</style>"
+
 def founder():
-    buttons=''.join(f'<a href="{escape(url)}" rel="me noopener noreferrer" target="_blank">{label} ↗</a>' for label,url in LINKS.items())
-    return f"""<section class="fpCard"><div class="fpTop"><div><small>FOUNDER &amp; SCIENTIFIC LEAD</small><h2>{NAME}</h2><p>Neuroscience researcher · New York</p></div></div>
+    buttons=''.join(f'<a href="{escape(url)}" rel="me noopener noreferrer" target="_blank">{label} →</a>' for label,url in LINKS.items())
+    return f"""<section class="fpCard"><div class="fpTop"><div><small>FOUNDER &amp; SCIENTIFIC LEAD</small><h1>{NAME}</h1><p>Neuroscience researcher · New York</p></div></div>
     <div class="fpLinks">{buttons}<a href="{mailto('Contact founder')}">Contact founder →</a></div></section>
-    <h3>Why Himanshu built NeuroDrug Atlas</h3>
-    <p>When a drug trial ends, what should the next research team do differently? Himanshu built NeuroDrug Atlas to help readers trace that question from a clinical result to the design of another Alzheimer’s disease therapy.</p>
-    <p>For example, two antibodies can target amyloid yet bind different forms of it. In <a href="fite.html">Failure-Informed Therapeutic Evolution (FITE)</a>, he compares those design choices alongside trial populations, outcomes and remaining uncertainties. A later trial’s success alone cannot tell us which change made the difference.</p>
+    <h3>Why I built NeuroDrug Atlas</h3>
+    <p>When a drug trial ends, what should the next research team do differently? I built NeuroDrug Atlas to help readers trace that question from a clinical result to the design of another Alzheimer’s disease therapy.</p>
+    <p>For example, two antibodies can target amyloid yet bind different forms of it. In <a href="fite.html">Failure-Informed Therapeutic Evolution (FITE)</a>, I compare those design choices alongside trial populations, outcomes and remaining uncertainties. A later trial’s success alone cannot tell us which change made the difference.</p>
     <h3>Research background</h3>
-    <p>Himanshu Gupta is an Associate Research Scientist at Columbia University’s Mortimer B. Zuckerman Mind Brain Behavior Institute. He studies how neural circuits develop and how neurons select their connections. His work combines developmental neurobiology, single-cell transcriptomics and connectomics with computational analysis.</p>
-    <p>His broader interests include neurodegeneration, translational neuroscience and pharmaceutical competitive intelligence. The Atlas brings together clinical evidence, drug mechanisms and company information so readers can evaluate each program in context.</p>
-    <aside class="fpNote"><strong>Independent project</strong><br>Himanshu developed NeuroDrug Atlas in a personal capacity. Columbia University has no affiliation with the project and does not endorse it.</aside>
+    <p>I am an Associate Research Scientist at Columbia University’s Mortimer B. Zuckerman Mind Brain Behavior Institute. I study how neural circuits develop and how neurons select their connections. My work combines developmental neurobiology, single-cell transcriptomics and connectomics with computational analysis.</p>
+    <p>My broader interests include neurodegeneration, translational neuroscience and pharmaceutical competitive intelligence. The Atlas brings together clinical evidence, drug mechanisms and company information so readers can evaluate each program in context.</p>
+    <aside class="fpNote"><strong>Independent project</strong><br>I developed NeuroDrug Atlas in a personal capacity. Columbia University has no affiliation with the project and does not endorse it.</aside>
     {citation()}<a href="about.html">About the Atlas</a> · <a href="methods.html">Data and methods</a>"""
 def structured(k,t,desc,url):
     if not k:
@@ -164,7 +181,7 @@ def build():
     shutil.copy('scripts/reader.css',site/'reader.css')
     for k,(title,description,body) in pages.items():
         policy='Cloudflare Web Analytics is enabled for these Atlas pages.' if token else 'This build includes no Cloudflare analytics beacon.'
-        (site/(k+'.html')).write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+meta(k,('Himanshu Gupta, PhD · Founder' if k=='founder' else title)+' | NeuroDrug Atlas',description)+'</head><body>'+head+'<main class="ndaDoc"><a href="./">← Dashboard</a>'+('' if k=='founder' else '<h2>'+title+'</h2><p>'+description+'</p>')+body.replace('ANALYTICS_STATE',policy)+'</main>'+foot+'</body></html>')
+        (site/(k+'.html')).write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+meta(k,('Himanshu Gupta, PhD · Founder' if k=='founder' else title)+' | NeuroDrug Atlas',description)+DOC_STYLE+'</head><body class="paper">'+DOC_HEAD+'<main class="ndaDoc">'+('' if k=='founder' else '<h2>'+title+'</h2><p>'+description+'</p>')+body.replace('ANALYTICS_STATE',policy)+'</main>'+foot+'</body></html>')
     for page in site.glob('*.html'):
         doc=page.read_text()
         check(doc.count('class="fpCredit"')==1,'Missing credit')
@@ -178,11 +195,17 @@ def build():
     contact=(site/'contact.html').read_text()
     check('github.com/' not in contact and all(mailto(t,b) in contact for t,(_,b) in CONTACTS.items()),'Check public contact paths')
     check(mailto('Contact founder') in (site/PROFILE).read_text(),'Missing founder email')
+    check('class="paper"' in (site/PROFILE).read_text() and '<h1>'+NAME+'</h1>' in (site/PROFILE).read_text(),'Founder theme missing')
     check(CITE in (site/PROFILE).read_text(),'Missing citation')
     (site/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
     (site/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+base+n+'</loc></url>' for n in ['']+[k+'.html' for k in pages])+'</urlset>')
     import atlas_release
     atlas_release.build(site,s,beacon)
+    import research_build
+    research_build.build(site)
+    research=site/'research/index.html'
+    bar=DOC_HEAD.replace('href="./','href="../').replace('href="library/','href="../library/').replace('href="contact.html','href="../contact.html')
+    research.write_text(re.sub(r'<header>.*?</header>',lambda m:bar,research.read_text(),count=1).replace('<title>', '<link rel="stylesheet" href="../edition.css"><title>',1).replace('</style>', '</style><style>body #mast{width:100%;display:block}#mast nav a{font:600 15px Arial}#mast .edLogo{font-family:Georgia,serif}#mast .fpCredit a{font:600 14px Arial} @media(max-width:760px){#mast .fpCredit{display:none}#mast nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0}#mast nav a{font-size:14px;padding:7px 0}#mast{position:static}}</style>',1))
     check('Research publications' not in (site/PROFILE).read_text(),'Unexpected publications link')
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
 if __name__=='__main__':
