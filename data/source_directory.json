@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-20T17:13:36.595449+00:00",
-  "last_updated": "2026-12-20T17:17:00.152871+00:00",
+  "started_at": "2026-12-20T22:51:27.699825+00:00",
+  "last_updated": "2026-12-20T22:54:52.316064+00:00",
   "records": [
     {
       "company": "AB Science",
@@ -403,7 +403,7 @@
     },
     {
       "company": "AltPep Corporation",
-      "rss": null,
+      "rss": "https://altpep.com/feed/",
       "source_page": "https://altpep.com/press/",
       "keywords": [
         "Alzheimer",
@@ -412,7 +412,7 @@
         "tau"
       ],
       "canonical_company": "AltPep Corporation",
-      "pipeline_url": null,
+      "pipeline_url": "https://altpep.com/pipeline/",
       "directory_origin": "new discovery",
       "ad_development_status": "requires independent program-level verification",
       "pipeline_verification": "not verified",
@@ -484,7 +484,7 @@
     {
       "company": "Alzinova",
       "rss": null,
-      "source_page": "https://www.alzinova.com/investors/press-releases/",
+      "source_page": "https://www.alzinova.com/news/",
       "keywords": [
         "Alzheimer",
         "Alzheimer’s",
@@ -504,6 +504,9 @@
       ],
       "candidate_keywords": [],
       "news_sources": [
+        "https://www.alzinova.com/investors/press-releases/",
+        "https://www.alzinova.com/investors/",
+        "https://www.alzinova.com/investors/ir-contact/",
         "https://www.alzinova.com/"
       ]
     },
@@ -2599,7 +2602,7 @@
     },
     {
       "company": "Selonterra",
-      "rss": null,
+      "rss": "https://selonterra.com/index.php/feed/",
       "source_page": "https://selonterra.com/",
       "keywords": [
         "Alzheimer",
@@ -3459,120 +3462,120 @@
     "Zinfandel Pharmaceuticals Inc.": "Zinfandel Pharmaceuticals Inc."
   },
   "sites": {
-    "Moleac": "https://moleac.com/news/",
-    "Rznomics": "https://www.rznomics.com/",
-    "Halia Therapeutics": "https://haliatx.com/",
-    "AB Science": "https://www.ab-science.com/",
-    "BnH Research": "https://www.bnhresearch.net/",
-    "Priavoid": "https://priavoid.com/",
-    "Eli Lilly": "https://www.lilly.com/",
-    "AltPep Corporation": "https://altpep.com/press/",
-    "ADvantage Therapeutics": "https://advantagetherapeutics.com/",
-    "Alector": "https://alector.com/",
-    "Arrowhead Pharmaceuticals": "https://arrowheadpharma.com/",
-    "GABAeron": "https://gabaeron.com/press-publications/",
-    "Oligomerix": "https://oligomerix.com/",
-    "Keymed Biosciences": "https://en.keymedbio.com/en/news.html",
-    "Alzinova": "https://www.alzinova.com/",
-    "Origami Therapeutics": "https://origamitherapeutics.com/media/",
-    "Ionis Pharmaceuticals": "https://neurology.ionis.com/",
-    "ProMIS Neurosciences": "https://www.promisneurosciences.com/",
-    "Neurim Pharmaceuticals": "https://neurim.com/news/",
-    "T3D Therapeutics": "https://www.t3dtherapeutics.com/",
-    "Cognition Therapeutics": "https://cogrx.com/",
-    "Axon Neuroscience": "https://www.axon-neuroscience.eu/",
-    "Amyloid Solution": "https://amyloidsolution.com/",
-    "Alnylam Pharmaceuticals": "https://www.alnylam.com/",
-    "Biogen": "https://investors.biogen.com/news",
-    "Hengrui Pharmaceuticals": "https://www.hengrui.com/",
-    "Novo Nordisk": "https://www.novonordisk.com/news-and-media/latest-news.html",
     "Wanbangde Pharmaceutical": "https://www.wanbang.com.cn/",
-    "Allyx Therapeutics": "https://www.allyxthera.com/",
-    "NewAmsterdam Pharma": "https://ir.newamsterdampharma.com/news-events/press-releases",
-    "NeuroSense Therapeutics": "https://neurosense.investorroom.com/",
-    "Genentech": "https://www.gene.com/media/press-releases",
-    "Therini Bio": "https://www.therinibio.com/",
-    "JCR Pharma": "https://www.jcrpharm.co.jp/en/pressrelease/",
-    "Lexeo Therapeutics": "https://ir.lexeotx.com/news-events/news-releases",
-    "reMYND": "https://www.remynd.com/news-2",
-    "Nuravax": "https://nuravax.com/",
-    "Prothena": "https://www.prothena.com/",
-    "Sanofi": "https://www.sanofi.com/",
-    "NeuroPro Therapeutics": "https://neuropro.io/",
-    "Samsung Pharmaceutical": "https://www.sspharm.co.kr/",
-    "AbbVie": "https://www.abbvie.com/",
+    "AB Science": "https://www.ab-science.com/",
+    "Hengrui Pharmaceuticals": "https://www.hengrui.com/",
+    "ProMIS Neurosciences": "https://www.promisneurosciences.com/",
     "Lycia Therapeutics": "https://ir.lyciatx.com/news-events/press-releases",
-    "Epoch Biotech": "https://epochbiotech.com/",
-    "MapLight Therapeutics": "https://ir.maplightrx.com/news-events/news-releases",
-    "AriBio": "https://aribio.aribiogroup.com/irpr/pressRelease",
-    "Bristol Myers Squibb": "https://news.bms.com/news/default.aspx",
-    "Ono Pharmaceutical": "https://www.ono-pharma.com/en/news",
-    "Alzheon": "https://alzheon.com/",
-    "NSC Therapeutics": "https://www.nsctherapeutics.com/",
-    "Perha Pharmaceuticals": "https://www.perha-pharma.com/",
-    "Grifols": "https://www.grifols.com/en/newsroom",
-    "Klotho Sciences": "https://www.klothosciences.com/",
-    "Wavebreak Therapeutics": "https://wavebreaktx.com/",
-    "Atalanta Therapeutics": "https://arexeratx.com/",
-    "AC Immune": "https://www.acimmune.com/",
-    "Voyager Therapeutics": "https://www.voyagertherapeutics.com/",
-    "NeuroBiogen": "https://neurobiogen.com/eng/main/",
-    "BeyondBio": "https://www.beyondbio.co.kr/",
-    "Editas Medicine": "https://ir.editasmedicine.com/press-releases",
-    "BioVie": "https://investors.bioviepharma.com/overview/",
-    "Helse Stavanger HF": "https://www.helse-stavanger.no/",
-    "NextCure": "https://ir.nextcure.com/news-releases/",
-    "ADEL Pharma": "https://adelpharm.com/en/company-en/about/",
-    "IGC Pharma": "https://igcpharma.com/",
-    "Eisai": "https://us.eisai.com/",
-    "SciNeuro Pharmaceuticals": "https://scineuro.com/",
-    "Suven Life Sciences": "https://www.suven.com/newsandevents.aspx",
-    "Neurimmune": "https://neurimmune.com/company/news",
-    "AgeneBio": "https://agenebio.com/",
-    "Annovis Bio": "https://www.annovisbio.com/",
-    "Artery Therapeutics": "https://www.arterytx.com/news",
-    "Luye Pharma": "https://www.luye.cn/lvye_en/news.php",
-    "Korsana Biosciences": "https://investors.korsana.com/",
-    "APRINOIA Therapeutics": "https://aprinoia.com/news/",
-    "Alpha Cognition": "https://www.alphacognition.com/",
-    "MTI Biotech": "https://www.mtibiotech.com/",
-    "KeifeRx": "https://www.keiferx.com/media",
-    "Acadia Pharmaceuticals": "https://acadia.com/",
-    "Noah Pharmaceuticals": "https://noah-pharma.com/",
-    "Bigespas LTD": "https://bigespas.com/",
-    "Innovimmune": "https://www.innovimmune.com/",
-    "Lighthouse Pharmaceuticals": "https://www.lighthousepharma.com/",
-    "Shanghai Auzone Biological": "https://www.auzonebio.com/",
-    "Merck": "https://www.merck.com/media/news/",
-    "Akeso": "https://akesobio.com/en/media/akeso-news",
-    "Spinogenix": "https://spinogenix.com/media/press-releases/",
-    "Actinogen Medical": "https://investors.actinogen.com.au/activity-updates",
-    "Acumen Pharmaceuticals": "https://acumenpharm.com/",
-    "NeuroTherapia": "https://www.neurotherapia.com/press-releases",
-    "Teikoku Pharma": "https://teikokuusa.com/",
+    "Neurim Pharmaceuticals": "https://neurim.com/news/",
     "Roche": "https://www.roche.com/media/releases",
-    "Johnson & Johnson": "https://www.jnj.com/media-center/press-releases",
-    "General Biophysics": "https://generalbiophysics.com/",
-    "uniQure": "https://www.uniqure.com/investors-media",
-    "Cerecin": "https://cerecin.com/",
-    "Denali Therapeutics": "https://www.denalitherapeutics.com/",
-    "BioArctic": "https://www.bioarctic.com/",
-    "AlzeCure Pharma": "https://www.alzecurepharma.se/en/",
-    "Anavex Life Sciences": "https://anavex.com/",
-    "Novartis": "https://www.novartis.com/news",
+    "Suven Life Sciences": "https://www.suven.com/newsandevents.aspx",
+    "T3D Therapeutics": "https://www.t3dtherapeutics.com/",
+    "Helse Stavanger HF": "https://www.helse-stavanger.no/",
+    "Lighthouse Pharmaceuticals": "https://www.lighthousepharma.com/",
+    "Teikoku Pharma": "https://teikokuusa.com/",
+    "ADvantage Therapeutics": "https://advantagetherapeutics.com/",
     "Elixiron Immunotherapeutics": "https://elixiron.com/about.php",
-    "Selonterra": "https://selonterra.com/",
-    "Araclon Biotech": "https://www.araclon.com/en/home",
-    "GSK": "https://www.gsk.com/en-gb/media/",
+    "Luye Pharma": "https://www.luye.cn/lvye_en/news.php",
+    "Samsung Pharmaceutical": "https://www.sspharm.co.kr/",
+    "Annovis Bio": "https://www.annovisbio.com/",
+    "Priavoid": "https://priavoid.com/",
+    "Ionis Pharmaceuticals": "https://neurology.ionis.com/",
+    "Ono Pharmaceutical": "https://www.ono-pharma.com/en/news",
+    "Spinogenix": "https://spinogenix.com/media/press-releases/",
+    "Lexeo Therapeutics": "https://ir.lexeotx.com/news-events/news-releases",
+    "Epoch Biotech": "https://epochbiotech.com/",
+    "Actinogen Medical": "https://investors.actinogen.com.au/activity-updates",
+    "AlzeCure Pharma": "https://www.alzecurepharma.se/en/",
+    "Merck": "https://www.merck.com/media/news/",
+    "AbbVie": "https://www.abbvie.com/",
+    "Cognition Therapeutics": "https://cogrx.com/",
+    "Klotho Sciences": "https://www.klothosciences.com/",
     "Axsome Therapeutics": "https://www.axsome.com/investors",
-    "Cenna Biosciences": "https://cennabiosciences.com/",
-    "Inventage Lab": "https://inventagelab.com/en",
+    "Biogen": "https://investors.biogen.com/news",
+    "Bristol Myers Squibb": "https://news.bms.com/news/default.aspx",
+    "Atalanta Therapeutics": "https://arexeratx.com/",
+    "Nuravax": "https://nuravax.com/",
+    "Selonterra": "https://selonterra.com/",
+    "Allyx Therapeutics": "https://www.allyxthera.com/",
+    "BnH Research": "https://www.bnhresearch.net/",
+    "Therini Bio": "https://www.therinibio.com/",
+    "Amyloid Solution": "https://amyloidsolution.com/",
+    "Bigespas LTD": "https://bigespas.com/",
+    "BioVie": "https://investors.bioviepharma.com/overview/",
+    "Genentech": "https://www.gene.com/media/press-releases",
+    "IGC Pharma": "https://igcpharma.com/",
+    "Prothena": "https://www.prothena.com/",
+    "BioArctic": "https://www.bioarctic.com/",
+    "Voyager Therapeutics": "https://www.voyagertherapeutics.com/",
+    "NeuroSense Therapeutics": "https://neurosense.investorroom.com/",
+    "NSC Therapeutics": "https://www.nsctherapeutics.com/",
+    "Axon Neuroscience": "https://www.axon-neuroscience.eu/",
+    "MapLight Therapeutics": "https://ir.maplightrx.com/news-events/news-releases",
+    "Eli Lilly": "https://www.lilly.com/",
+    "Artery Therapeutics": "https://www.arterytx.com/news",
+    "Oligomerix": "https://oligomerix.com/",
+    "Arrowhead Pharmaceuticals": "https://arrowheadpharma.com/",
+    "Alzinova": "https://www.alzinova.com/",
+    "AC Immune": "https://www.acimmune.com/",
+    "GABAeron": "https://gabaeron.com/press-publications/",
+    "Eisai": "https://us.eisai.com/",
+    "Keymed Biosciences": "https://en.keymedbio.com/en/news.html",
+    "JCR Pharma": "https://www.jcrpharm.co.jp/en/pressrelease/",
+    "uniQure": "https://www.uniqure.com/investors-media",
+    "Halia Therapeutics": "https://haliatx.com/",
+    "Acadia Pharmaceuticals": "https://acadia.com/",
+    "NeuroBiogen": "https://neurobiogen.com/eng/main/",
+    "ADEL Pharma": "https://adelpharm.com/en/company-en/about/",
+    "reMYND": "https://www.remynd.com/news-2",
+    "Protgen": "https://www.protgen.com/",
+    "Editas Medicine": "https://ir.editasmedicine.com/press-releases",
+    "Novartis": "https://www.novartis.com/news",
+    "Denali Therapeutics": "https://www.denalitherapeutics.com/",
+    "AltPep Corporation": "https://altpep.com/press/",
+    "Neurimmune": "https://neurimmune.com/company/news",
     "INmune Bio": "https://www.inmunebio.com/",
-    "Protgen": "https://www.protgen.com/"
+    "Wavebreak Therapeutics": "https://wavebreaktx.com/",
+    "Cerecin": "https://cerecin.com/",
+    "Inventage Lab": "https://inventagelab.com/en",
+    "Akeso": "https://akesobio.com/en/media/akeso-news",
+    "APRINOIA Therapeutics": "https://aprinoia.com/news/",
+    "Acumen Pharmaceuticals": "https://acumenpharm.com/",
+    "Perha Pharmaceuticals": "https://www.perha-pharma.com/",
+    "BeyondBio": "https://www.beyondbio.co.kr/",
+    "Cenna Biosciences": "https://cennabiosciences.com/",
+    "SciNeuro Pharmaceuticals": "https://scineuro.com/",
+    "MTI Biotech": "https://www.mtibiotech.com/",
+    "Grifols": "https://www.grifols.com/en/newsroom",
+    "Korsana Biosciences": "https://investors.korsana.com/",
+    "KeifeRx": "https://www.keiferx.com/media",
+    "AriBio": "https://aribio.aribiogroup.com/irpr/pressRelease",
+    "Novo Nordisk": "https://www.novonordisk.com/news-and-media/latest-news.html",
+    "Origami Therapeutics": "https://origamitherapeutics.com/media/",
+    "Alzheon": "https://alzheon.com/",
+    "Alpha Cognition": "https://www.alphacognition.com/",
+    "Shanghai Auzone Biological": "https://www.auzonebio.com/",
+    "Alnylam Pharmaceuticals": "https://www.alnylam.com/",
+    "Araclon Biotech": "https://www.araclon.com/en/home",
+    "Alector": "https://alector.com/",
+    "NewAmsterdam Pharma": "https://ir.newamsterdampharma.com/news-events/press-releases",
+    "AgeneBio": "https://agenebio.com/",
+    "General Biophysics": "https://generalbiophysics.com/",
+    "NeuroTherapia": "https://www.neurotherapia.com/press-releases",
+    "Anavex Life Sciences": "https://anavex.com/",
+    "GSK": "https://www.gsk.com/en-gb/media/",
+    "Innovimmune": "https://www.innovimmune.com/",
+    "Sanofi": "https://www.sanofi.com/",
+    "Rznomics": "https://www.rznomics.com/",
+    "Johnson & Johnson": "https://www.jnj.com/media-center/press-releases",
+    "NeuroPro Therapeutics": "https://neuropro.io/",
+    "NextCure": "https://ir.nextcure.com/news-releases/",
+    "Moleac": "https://moleac.com/news/",
+    "Noah Pharmaceuticals": "https://noah-pharma.com/"
   },
   "discovery": {
     "https://acadia.com/": {
-      "checked_at": "2026-12-20T17:13:36.938549+00:00",
+      "checked_at": "2026-12-20T22:51:28.180718+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -3604,7 +3607,7 @@
       "status": "checked"
     },
     "https://acumenpharm.com/": {
-      "checked_at": "2026-12-20T17:13:37.147709+00:00",
+      "checked_at": "2026-12-20T22:51:28.014477+00:00",
       "links": [
         {
           "field": "rss",
@@ -3625,7 +3628,7 @@
       "status": "checked"
     },
     "https://advantagetherapeutics.com/": {
-      "checked_at": "2026-12-20T17:13:38.149286+00:00",
+      "checked_at": "2026-12-20T22:51:29.465417+00:00",
       "links": [
         {
           "field": "rss",
@@ -3646,7 +3649,7 @@
       "status": "checked"
     },
     "https://agenebio.com/": {
-      "checked_at": "2026-12-20T17:13:37.016740+00:00",
+      "checked_at": "2026-12-20T22:51:28.151515+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -3667,7 +3670,7 @@
       "status": "checked"
     },
     "https://alector.com/": {
-      "checked_at": "2026-12-20T17:13:37.113660+00:00",
+      "checked_at": "2026-12-20T22:51:28.404433+00:00",
       "links": [
         {
           "field": "rss",
@@ -3688,7 +3691,7 @@
       "status": "checked"
     },
     "https://alzheon.com/": {
-      "checked_at": "2026-12-20T17:13:37.864739+00:00",
+      "checked_at": "2026-12-20T22:51:29.323921+00:00",
       "links": [
         {
           "field": "rss",
@@ -3709,7 +3712,9 @@
       "status": "checked"
     },
     "https://anavex.com/": {
-      "checked_at": "2026-12-20T17:13:39.058314+00:00",
+      "status": "unavailable",
+      "error": "<urlopen error timed out>",
+      "checked_at": "2026-12-20T22:51:37.226171+00:00",
       "links": [
         {
           "field": "rss",
@@ -3731,11 +3736,10 @@
           "url": "https://anavex.com/news/",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://arrowheadpharma.com/": {
-      "checked_at": "2026-12-20T17:13:39.096304+00:00",
+      "checked_at": "2026-12-20T22:51:30.387493+00:00",
       "links": [
         {
           "field": "investor",
@@ -3756,7 +3760,7 @@
       "status": "checked"
     },
     "https://cogrx.com/": {
-      "checked_at": "2026-12-20T17:13:39.667733+00:00",
+      "checked_at": "2026-12-20T22:51:31.132540+00:00",
       "links": [
         {
           "field": "rss",
@@ -3782,7 +3786,7 @@
       "status": "checked"
     },
     "https://igcpharma.com/": {
-      "checked_at": "2026-12-20T17:13:42.486398+00:00",
+      "checked_at": "2026-12-20T22:51:33.430321+00:00",
       "links": [
         {
           "field": "rss",
@@ -3808,7 +3812,7 @@
       "status": "checked"
     },
     "https://investors.bioviepharma.com/overview/": {
-      "checked_at": "2026-12-20T17:13:42.967555+00:00",
+      "checked_at": "2026-12-20T22:51:33.825874+00:00",
       "links": [
         {
           "field": "source_page",
@@ -3840,7 +3844,7 @@
       "status": "checked"
     },
     "https://neurology.ionis.com/": {
-      "checked_at": "2026-12-20T17:13:45.346941+00:00",
+      "checked_at": "2026-12-20T22:51:34.688405+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -3851,7 +3855,7 @@
       "status": "checked"
     },
     "https://oligomerix.com/": {
-      "checked_at": "2026-12-20T17:13:46.806295+00:00",
+      "checked_at": "2026-12-20T22:51:36.761400+00:00",
       "links": [
         {
           "field": "rss",
@@ -3872,7 +3876,7 @@
       "status": "checked"
     },
     "https://priavoid.com/": {
-      "checked_at": "2026-12-20T17:13:48.709186+00:00",
+      "checked_at": "2026-12-20T22:51:39.059724+00:00",
       "links": [
         {
           "field": "rss",
@@ -3888,7 +3892,7 @@
       "status": "checked"
     },
     "https://scineuro.com/": {
-      "checked_at": "2026-12-20T17:13:46.676765+00:00",
+      "checked_at": "2026-12-20T22:51:37.079423+00:00",
       "links": [
         {
           "field": "rss",
@@ -3930,7 +3934,7 @@
       "status": "checked"
     },
     "https://us.eisai.com/": {
-      "checked_at": "2026-12-20T17:13:49.728986+00:00",
+      "checked_at": "2026-12-20T22:51:39.149441+00:00",
       "links": [
         {
           "field": "source_page",
@@ -3941,7 +3945,7 @@
       "status": "checked"
     },
     "https://www.ab-science.com/": {
-      "checked_at": "2026-12-20T17:13:51.909397+00:00",
+      "checked_at": "2026-12-20T22:51:42.900080+00:00",
       "links": [
         {
           "field": "rss",
@@ -3954,11 +3958,11 @@
     "https://www.abbvie.com/": {
       "status": "unavailable",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T17:13:47.839804+00:00",
+      "checked_at": "2026-12-20T22:51:39.300296+00:00",
       "links": []
     },
     "https://www.acimmune.com/": {
-      "checked_at": "2026-12-20T17:13:50.527881+00:00",
+      "checked_at": "2026-12-20T22:51:41.761970+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -3989,7 +3993,7 @@
       "status": "checked"
     },
     "https://www.alnylam.com/": {
-      "checked_at": "2026-12-20T17:13:49.773118+00:00",
+      "checked_at": "2026-12-20T22:51:40.069857+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4020,7 +4024,7 @@
       "status": "checked"
     },
     "https://www.alphacognition.com/": {
-      "checked_at": "2026-12-20T17:13:50.634220+00:00",
+      "checked_at": "2026-12-20T22:51:40.551881+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4041,7 +4045,7 @@
       "status": "checked"
     },
     "https://www.alzecurepharma.se/en/": {
-      "checked_at": "2026-12-20T17:13:50.079699+00:00",
+      "checked_at": "2026-12-20T22:51:40.303530+00:00",
       "links": [
         {
           "field": "source_page",
@@ -4067,12 +4071,33 @@
       "status": "checked"
     },
     "https://www.alzinova.com/": {
-      "checked_at": "2026-12-20T17:13:51.369662+00:00",
-      "links": [],
+      "checked_at": "2026-12-20T22:51:42.286496+00:00",
+      "links": [
+        {
+          "field": "source_page",
+          "url": "https://www.alzinova.com/news/",
+          "same_host": true
+        },
+        {
+          "field": "investor",
+          "url": "https://www.alzinova.com/investors/",
+          "same_host": true
+        },
+        {
+          "field": "source_page",
+          "url": "https://www.alzinova.com/investors/press-releases/",
+          "same_host": true
+        },
+        {
+          "field": "investor",
+          "url": "https://www.alzinova.com/investors/ir-contact/",
+          "same_host": true
+        }
+      ],
       "status": "checked"
     },
     "https://www.annovisbio.com/": {
-      "checked_at": "2026-12-20T17:13:50.711039+00:00",
+      "checked_at": "2026-12-20T22:51:40.794631+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4088,7 +4113,7 @@
       "status": "checked"
     },
     "https://www.axon-neuroscience.eu/": {
-      "checked_at": "2026-12-20T17:13:53.299491+00:00",
+      "checked_at": "2026-12-20T22:51:44.749803+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4099,7 +4124,7 @@
       "status": "checked"
     },
     "https://www.axsome.com/investors": {
-      "checked_at": "2026-12-20T17:13:52.038929+00:00",
+      "checked_at": "2026-12-20T22:51:43.089712+00:00",
       "links": [
         {
           "field": "investor",
@@ -4120,7 +4145,7 @@
       "status": "checked"
     },
     "https://www.bioarctic.com/": {
-      "checked_at": "2026-12-20T17:13:53.424293+00:00",
+      "checked_at": "2026-12-20T22:51:44.302508+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4167,7 +4192,7 @@
       "status": "checked"
     },
     "https://www.denalitherapeutics.com/": {
-      "checked_at": "2026-12-20T17:13:53.020037+00:00",
+      "checked_at": "2026-12-20T22:51:44.035931+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4178,7 +4203,7 @@
       "status": "checked"
     },
     "https://www.inmunebio.com/": {
-      "checked_at": "2026-12-20T17:13:54.729746+00:00",
+      "checked_at": "2026-12-20T22:51:45.258697+00:00",
       "links": [
         {
           "field": "rss",
@@ -4217,7 +4242,7 @@
     "https://www.lilly.com/": {
       "status": "unavailable",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T17:13:55.662937+00:00",
+      "checked_at": "2026-12-20T22:51:46.636790+00:00",
       "links": []
     },
     "https://www.novartis.com/": {
@@ -4238,7 +4263,7 @@
       "status": "checked"
     },
     "https://www.promisneurosciences.com/": {
-      "checked_at": "2026-12-20T17:13:57.670968+00:00",
+      "checked_at": "2026-12-20T22:51:49.004114+00:00",
       "links": [
         {
           "field": "rss",
@@ -4264,7 +4289,7 @@
       "status": "checked"
     },
     "https://www.prothena.com/": {
-      "checked_at": "2026-12-20T17:13:58.499742+00:00",
+      "checked_at": "2026-12-20T22:51:49.983695+00:00",
       "links": [
         {
           "field": "rss",
@@ -4306,7 +4331,7 @@
       "status": "checked"
     },
     "https://www.sanofi.com/": {
-      "checked_at": "2026-12-20T17:13:59.736178+00:00",
+      "checked_at": "2026-12-20T22:51:50.818000+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4332,7 +4357,7 @@
       "status": "checked"
     },
     "https://www.therinibio.com/": {
-      "checked_at": "2026-12-20T17:14:01.449334+00:00",
+      "checked_at": "2026-12-20T22:51:52.213013+00:00",
       "links": [
         {
           "field": "rss",
@@ -4358,7 +4383,7 @@
       "status": "checked"
     },
     "https://www.voyagertherapeutics.com/": {
-      "checked_at": "2026-12-20T17:14:00.900729+00:00",
+      "checked_at": "2026-12-20T22:51:52.536546+00:00",
       "links": [
         {
           "field": "rss",
@@ -4384,7 +4409,7 @@
       "status": "checked"
     },
     "https://adelpharm.com/en/company-en/about/": {
-      "checked_at": "2026-12-20T17:13:39.618777+00:00",
+      "checked_at": "2026-12-20T22:51:30.536318+00:00",
       "links": [
         {
           "field": "rss",
@@ -4412,27 +4437,38 @@
     "https://akesobio.com/en/media/akeso-news": {
       "status": "unavailable",
       "error": "Robots restriction",
-      "checked_at": "2026-12-20T17:13:37.595706+00:00",
+      "checked_at": "2026-12-20T22:51:28.748936+00:00",
       "links": []
     },
     "https://altpep.com/press/": {
-      "checked_at": "2026-12-20T17:13:37.505126+00:00",
-      "links": [],
+      "checked_at": "2026-12-20T22:51:29.161472+00:00",
+      "links": [
+        {
+          "field": "rss",
+          "url": "https://altpep.com/feed/",
+          "same_host": true
+        },
+        {
+          "field": "pipeline_url",
+          "url": "https://altpep.com/pipeline/",
+          "same_host": true
+        }
+      ],
       "status": "checked"
     },
     "https://amyloidsolution.com/": {
       "status": "unavailable",
       "error": "Redirect requires source review",
-      "checked_at": "2026-12-20T17:13:38.341400+00:00",
+      "checked_at": "2026-12-20T22:51:29.495037+00:00",
       "links": []
     },
     "https://aprinoia.com/news/": {
-      "checked_at": "2026-12-20T17:13:39.233634+00:00",
+      "checked_at": "2026-12-20T22:51:31.774636+00:00",
       "links": [],
       "status": "checked"
     },
     "https://arexeratx.com/": {
-      "checked_at": "2026-12-20T17:13:38.366190+00:00",
+      "checked_at": "2026-12-20T22:51:29.954330+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4448,7 +4484,7 @@
       "status": "checked"
     },
     "https://aribio.aribiogroup.com/irpr/pressRelease": {
-      "checked_at": "2026-12-20T17:13:38.747398+00:00",
+      "checked_at": "2026-12-20T22:51:30.000625+00:00",
       "links": [
         {
           "field": "rss",
@@ -4459,14 +4495,12 @@
       "status": "checked"
     },
     "https://bigespas.com/": {
-      "checked_at": "2026-12-20T17:13:41.161430+00:00",
+      "checked_at": "2026-12-20T22:51:31.975560+00:00",
       "links": [],
       "status": "checked"
     },
     "https://cennabiosciences.com/": {
-      "status": "unavailable",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "checked_at": "2026-12-20T17:13:55.161984+00:00",
+      "checked_at": "2026-12-20T22:51:30.686457+00:00",
       "links": [
         {
           "field": "investor",
@@ -4478,10 +4512,11 @@
           "url": "https://cennabiosciences.com/",
           "same_host": true
         }
-      ]
+      ],
+      "status": "checked"
     },
     "https://cerecin.com/": {
-      "checked_at": "2026-12-20T17:13:39.694963+00:00",
+      "checked_at": "2026-12-20T22:51:31.193151+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4497,12 +4532,12 @@
       "status": "checked"
     },
     "https://elixiron.com/about.php": {
-      "checked_at": "2026-12-20T17:13:41.112817+00:00",
+      "checked_at": "2026-12-20T22:51:32.420215+00:00",
       "links": [],
       "status": "checked"
     },
     "https://en.keymedbio.com/en/news.html": {
-      "checked_at": "2026-12-20T17:13:43.015315+00:00",
+      "checked_at": "2026-12-20T22:51:33.053081+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4523,7 +4558,7 @@
       "status": "checked"
     },
     "https://epochbiotech.com/": {
-      "checked_at": "2026-12-20T17:13:40.376055+00:00",
+      "checked_at": "2026-12-20T22:51:32.417862+00:00",
       "links": [
         {
           "field": "rss",
@@ -4539,7 +4574,7 @@
       "status": "checked"
     },
     "https://gabaeron.com/press-publications/": {
-      "checked_at": "2026-12-20T17:13:41.608184+00:00",
+      "checked_at": "2026-12-20T22:51:32.439242+00:00",
       "links": [
         {
           "field": "rss",
@@ -4555,7 +4590,7 @@
       "status": "checked"
     },
     "https://generalbiophysics.com/": {
-      "checked_at": "2026-12-20T17:13:44.274961+00:00",
+      "checked_at": "2026-12-20T22:51:33.298646+00:00",
       "links": [
         {
           "field": "rss",
@@ -4566,7 +4601,7 @@
       "status": "checked"
     },
     "https://haliatx.com/": {
-      "checked_at": "2026-12-20T17:13:41.350009+00:00",
+      "checked_at": "2026-12-20T22:51:32.661864+00:00",
       "links": [
         {
           "field": "source_page",
@@ -4582,7 +4617,7 @@
       "status": "checked"
     },
     "https://inventagelab.com/en": {
-      "checked_at": "2026-12-20T17:13:42.326897+00:00",
+      "checked_at": "2026-12-20T22:51:34.158149+00:00",
       "links": [
         {
           "field": "investor",
@@ -4595,11 +4630,13 @@
     "https://investors.actinogen.com.au/activity-updates": {
       "status": "unavailable",
       "error": "HTTP Error 429: Too Many Requests",
-      "checked_at": "2026-12-20T17:13:42.461299+00:00",
+      "checked_at": "2026-12-20T22:51:33.349411+00:00",
       "links": []
     },
     "https://investors.biogen.com/news": {
-      "checked_at": "2026-12-20T17:13:43.022113+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-20T22:51:33.516975+00:00",
       "links": [
         {
           "field": "source_page",
@@ -4621,22 +4658,24 @@
           "url": "https://www.biogen.com/science-and-innovation/pipeline.html",
           "same_host": false
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://investors.korsana.com/": {
-      "checked_at": "2026-12-20T17:13:43.654814+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-20T22:51:33.652157+00:00",
       "links": [
         {
           "field": "source_page",
           "url": "https://investors.korsana.com/news-events/news-releases",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://ir.editasmedicine.com/press-releases": {
-      "checked_at": "2026-12-20T17:13:43.756395+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-20T22:51:33.660874+00:00",
       "links": [
         {
           "field": "source_page",
@@ -4653,11 +4692,12 @@
           "url": "https://ir.editasmedicine.com/press-releases",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://ir.lexeotx.com/news-events/news-releases": {
-      "checked_at": "2026-12-20T17:13:44.070763+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-20T22:51:33.799187+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4674,11 +4714,12 @@
           "url": "https://ir.lexeotx.com/news-events/news-releases",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://ir.lyciatx.com/news-events/press-releases": {
-      "checked_at": "2026-12-20T17:13:44.281121+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-20T22:51:33.842715+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4705,22 +4746,22 @@
           "url": "https://ir.lyciatx.com/",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://ir.maplightrx.com/news-events/news-releases": {
-      "checked_at": "2026-12-20T17:13:44.292939+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-20T22:51:34.057700+00:00",
       "links": [
         {
           "field": "source_page",
           "url": "https://ir.maplightrx.com/news-events/news-releases",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://ir.newamsterdampharma.com/news-events/press-releases": {
-      "checked_at": "2026-12-20T17:13:44.566293+00:00",
+      "checked_at": "2026-12-20T22:51:34.154488+00:00",
       "links": [
         {
           "field": "source_page",
@@ -4731,18 +4772,19 @@
       "status": "checked"
     },
     "https://ir.nextcure.com/news-releases/": {
-      "checked_at": "2026-12-20T17:13:44.831546+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-20T22:51:33.988223+00:00",
       "links": [
         {
           "field": "source_page",
           "url": "https://ir.nextcure.com/news-releases",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://moleac.com/news/": {
-      "checked_at": "2026-12-20T17:13:45.706750+00:00",
+      "checked_at": "2026-12-20T22:51:35.378611+00:00",
       "links": [
         {
           "field": "rss",
@@ -4763,7 +4805,7 @@
       "status": "checked"
     },
     "https://neurim.com/news/": {
-      "checked_at": "2026-12-20T17:13:44.449142+00:00",
+      "checked_at": "2026-12-20T22:51:34.217155+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4779,7 +4821,7 @@
       "status": "checked"
     },
     "https://neurimmune.com/company/news": {
-      "checked_at": "2026-12-20T17:13:45.316573+00:00",
+      "checked_at": "2026-12-20T22:51:35.919200+00:00",
       "links": [
         {
           "field": "source_page",
@@ -4795,7 +4837,9 @@
       "status": "checked"
     },
     "https://neurobiogen.com/eng/main/": {
-      "checked_at": "2026-12-20T17:13:45.939665+00:00",
+      "status": "unavailable",
+      "error": "<urlopen error timed out>",
+      "checked_at": "2026-12-20T22:51:43.570315+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4807,40 +4851,43 @@
           "url": "https://neurobiogen.com/eng/communication/news.php",
           "same_host": true
         }
-      ],
-      "status": "checked"
+      ]
     },
     "https://neuropro.io/": {
-      "checked_at": "2026-12-20T17:13:45.888208+00:00",
-      "links": [],
+      "checked_at": "2026-12-20T22:51:35.254002+00:00",
+      "links": [
+        {
+          "field": "source_page",
+          "url": "https://neuropro.io/news/",
+          "same_host": true
+        }
+      ],
       "status": "checked"
     },
     "https://neurosense.investorroom.com/": {
       "status": "unavailable",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T17:13:45.656369+00:00",
+      "checked_at": "2026-12-20T22:51:35.557732+00:00",
       "links": []
     },
     "https://news.bms.com/news/default.aspx": {
-      "checked_at": "2026-12-20T17:13:46.056612+00:00",
+      "checked_at": "2026-12-20T22:51:36.046159+00:00",
       "links": [],
       "status": "checked"
     },
     "https://noah-pharma.com/": {
-      "checked_at": "2026-12-20T17:13:46.451551+00:00",
+      "checked_at": "2026-12-20T22:51:35.916398+00:00",
       "links": [],
       "status": "checked"
     },
     "https://nuravax.com/": {
       "status": "unavailable",
       "error": "Size limit",
-      "checked_at": "2026-12-20T17:13:46.421970+00:00",
+      "checked_at": "2026-12-20T22:51:36.734735+00:00",
       "links": []
     },
     "https://origamitherapeutics.com/media/": {
-      "status": "unavailable",
-      "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T17:13:47.681817+00:00",
+      "checked_at": "2026-12-20T22:51:37.599551+00:00",
       "links": [
         {
           "field": "rss",
@@ -4857,15 +4904,22 @@
           "url": "https://origamitherapeutics.com/category/news/",
           "same_host": true
         }
-      ]
+      ],
+      "status": "checked"
     },
     "https://selonterra.com/": {
-      "checked_at": "2026-12-20T17:13:47.290783+00:00",
-      "links": [],
+      "checked_at": "2026-12-20T22:51:37.854256+00:00",
+      "links": [
+        {
+          "field": "rss",
+          "url": "https://selonterra.com/index.php/feed/",
+          "same_host": true
+        }
+      ],
       "status": "checked"
     },
     "https://spinogenix.com/media/press-releases/": {
-      "checked_at": "2026-12-20T17:13:47.003922+00:00",
+      "checked_at": "2026-12-20T22:51:37.656332+00:00",
       "links": [
         {
           "field": "rss",
@@ -4886,7 +4940,7 @@
       "status": "checked"
     },
     "https://teikokuusa.com/": {
-      "checked_at": "2026-12-20T17:13:47.216993+00:00",
+      "checked_at": "2026-12-20T22:51:37.904905+00:00",
       "links": [
         {
           "field": "rss",
@@ -4912,9 +4966,7 @@
       "status": "checked"
     },
     "https://wavebreaktx.com/": {
-      "status": "unavailable",
-      "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T17:13:47.658939+00:00",
+      "checked_at": "2026-12-20T22:51:39.218036+00:00",
       "links": [
         {
           "field": "rss",
@@ -4931,10 +4983,11 @@
           "url": "https://wavebreaktx.com/news/",
           "same_host": true
         }
-      ]
+      ],
+      "status": "checked"
     },
     "https://www.allyxthera.com/": {
-      "checked_at": "2026-12-20T17:13:48.942381+00:00",
+      "checked_at": "2026-12-20T22:51:39.499692+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -4945,30 +4998,29 @@
       "status": "checked"
     },
     "https://www.araclon.com/en/home": {
-      "checked_at": "2026-12-20T17:13:52.863737+00:00",
+      "checked_at": "2026-12-20T22:51:42.930936+00:00",
       "links": [],
       "status": "checked"
     },
     "https://www.arterytx.com/news": {
       "status": "unavailable",
       "error": "HTTP Error 404: Not Found",
-      "checked_at": "2026-12-20T17:13:50.914491+00:00",
+      "checked_at": "2026-12-20T22:51:42.015949+00:00",
       "links": []
     },
     "https://www.auzonebio.com/": {
-      "status": "unavailable",
-      "error": "Remote end closed connection without response",
-      "checked_at": "2026-12-20T17:13:51.865550+00:00",
-      "links": []
+      "checked_at": "2026-12-20T22:51:44.547988+00:00",
+      "links": [],
+      "status": "checked"
     },
     "https://www.beyondbio.co.kr/": {
       "status": "unavailable",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
-      "checked_at": "2026-12-20T17:13:52.734499+00:00",
+      "checked_at": "2026-12-20T22:51:44.225879+00:00",
       "links": []
     },
     "https://www.bnhresearch.net/": {
-      "checked_at": "2026-12-20T17:13:52.923353+00:00",
+      "checked_at": "2026-12-20T22:51:43.800464+00:00",
       "links": [
         {
           "field": "rss",
@@ -4989,7 +5041,7 @@
       "status": "checked"
     },
     "https://www.gene.com/media/press-releases": {
-      "checked_at": "2026-12-20T17:13:53.750703+00:00",
+      "checked_at": "2026-12-20T22:51:44.774712+00:00",
       "links": [
         {
           "field": "rss",
@@ -5015,7 +5067,7 @@
       "status": "checked"
     },
     "https://www.grifols.com/en/newsroom": {
-      "checked_at": "2026-12-20T17:13:57.917826+00:00",
+      "checked_at": "2026-12-20T22:51:48.622323+00:00",
       "links": [
         {
           "field": "source_page",
@@ -5041,7 +5093,7 @@
       "status": "checked"
     },
     "https://www.gsk.com/en-gb/media/": {
-      "checked_at": "2026-12-20T17:13:54.567675+00:00",
+      "checked_at": "2026-12-20T22:51:45.338983+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5062,17 +5114,17 @@
       "status": "checked"
     },
     "https://www.helse-stavanger.no/": {
-      "checked_at": "2026-12-20T17:13:54.283571+00:00",
+      "checked_at": "2026-12-20T22:51:45.623354+00:00",
       "links": [],
       "status": "checked"
     },
     "https://www.hengrui.com/": {
-      "checked_at": "2026-12-20T17:13:55.312584+00:00",
+      "checked_at": "2026-12-20T22:51:46.606108+00:00",
       "links": [],
       "status": "checked"
     },
     "https://www.innovimmune.com/": {
-      "checked_at": "2026-12-20T17:13:55.302295+00:00",
+      "checked_at": "2026-12-20T22:51:45.851390+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5088,7 +5140,7 @@
       "status": "checked"
     },
     "https://www.jcrpharm.co.jp/en/pressrelease/": {
-      "checked_at": "2026-12-20T17:13:55.424634+00:00",
+      "checked_at": "2026-12-20T22:51:46.463660+00:00",
       "links": [
         {
           "field": "investor",
@@ -5114,7 +5166,7 @@
       "status": "checked"
     },
     "https://www.jnj.com/media-center/press-releases": {
-      "checked_at": "2026-12-20T17:13:55.619022+00:00",
+      "checked_at": "2026-12-20T22:51:45.970909+00:00",
       "links": [
         {
           "field": "rss",
@@ -5145,7 +5197,7 @@
       "status": "checked"
     },
     "https://www.keiferx.com/media": {
-      "checked_at": "2026-12-20T17:13:55.548441+00:00",
+      "checked_at": "2026-12-20T22:51:46.275076+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5156,7 +5208,7 @@
       "status": "checked"
     },
     "https://www.klothosciences.com/": {
-      "checked_at": "2026-12-20T17:13:56.659067+00:00",
+      "checked_at": "2026-12-20T22:51:47.375926+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5172,7 +5224,7 @@
       "status": "checked"
     },
     "https://www.lighthousepharma.com/": {
-      "checked_at": "2026-12-20T17:13:55.611705+00:00",
+      "checked_at": "2026-12-20T22:51:46.563000+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5188,12 +5240,12 @@
       "status": "checked"
     },
     "https://www.luye.cn/lvye_en/news.php": {
-      "checked_at": "2026-12-20T17:13:57.641337+00:00",
+      "checked_at": "2026-12-20T22:51:49.381716+00:00",
       "links": [],
       "status": "checked"
     },
     "https://www.merck.com/media/news/": {
-      "checked_at": "2026-12-20T17:13:55.760179+00:00",
+      "checked_at": "2026-12-20T22:51:46.732475+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5214,7 +5266,7 @@
       "status": "checked"
     },
     "https://www.mtibiotech.com/": {
-      "checked_at": "2026-12-20T17:13:56.475453+00:00",
+      "checked_at": "2026-12-20T22:51:47.876050+00:00",
       "links": [
         {
           "field": "source_page",
@@ -5225,7 +5277,7 @@
       "status": "checked"
     },
     "https://www.neurotherapia.com/press-releases": {
-      "checked_at": "2026-12-20T17:13:55.994986+00:00",
+      "checked_at": "2026-12-20T22:51:48.084753+00:00",
       "links": [
         {
           "field": "investor",
@@ -5243,11 +5295,11 @@
     "https://www.novartis.com/news": {
       "status": "unavailable",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T17:13:56.122997+00:00",
+      "checked_at": "2026-12-20T22:51:47.732218+00:00",
       "links": []
     },
     "https://www.novonordisk.com/news-and-media/latest-news.html": {
-      "checked_at": "2026-12-20T17:13:57.380859+00:00",
+      "checked_at": "2026-12-20T22:51:48.310075+00:00",
       "links": [
         {
           "field": "source_page",
@@ -5258,7 +5310,7 @@
       "status": "checked"
     },
     "https://www.nsctherapeutics.com/": {
-      "checked_at": "2026-12-20T17:13:58.562922+00:00",
+      "checked_at": "2026-12-20T22:51:49.565953+00:00",
       "links": [
         {
           "field": "rss",
@@ -5269,7 +5321,7 @@
       "status": "checked"
     },
     "https://www.ono-pharma.com/en/news": {
-      "checked_at": "2026-12-20T17:13:57.398045+00:00",
+      "checked_at": "2026-12-20T22:51:49.300246+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5297,11 +5349,11 @@
     "https://www.perha-pharma.com/": {
       "status": "unavailable",
       "error": "Robots restriction",
-      "checked_at": "2026-12-20T17:13:58.065928+00:00",
+      "checked_at": "2026-12-20T22:51:48.976316+00:00",
       "links": []
     },
     "https://www.protgen.com/": {
-      "checked_at": "2026-12-20T17:13:59.038416+00:00",
+      "checked_at": "2026-12-20T22:51:50.649609+00:00",
       "links": [
         {
           "field": "source_page",
@@ -5312,7 +5364,7 @@
       "status": "checked"
     },
     "https://www.remynd.com/news-2": {
-      "checked_at": "2026-12-20T17:13:58.275200+00:00",
+      "checked_at": "2026-12-20T22:51:49.670437+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5328,7 +5380,7 @@
       "status": "checked"
     },
     "https://www.roche.com/media/releases": {
-      "checked_at": "2026-12-20T17:13:59.185246+00:00",
+      "checked_at": "2026-12-20T22:51:50.463895+00:00",
       "links": [
         {
           "field": "investor",
@@ -5339,12 +5391,12 @@
       "status": "checked"
     },
     "https://www.rznomics.com/": {
-      "checked_at": "2026-12-20T17:13:59.596246+00:00",
+      "checked_at": "2026-12-20T22:51:51.021855+00:00",
       "links": [],
       "status": "checked"
     },
     "https://www.sspharm.co.kr/": {
-      "checked_at": "2026-12-20T17:14:01.183643+00:00",
+      "checked_at": "2026-12-20T22:51:54.181030+00:00",
       "links": [
         {
           "field": "source_page",
@@ -5355,7 +5407,7 @@
       "status": "checked"
     },
     "https://www.suven.com/newsandevents.aspx": {
-      "checked_at": "2026-12-20T17:14:00.784993+00:00",
+      "checked_at": "2026-12-20T22:51:52.146617+00:00",
       "links": [
         {
           "field": "source_page",
@@ -5381,7 +5433,7 @@
       "status": "checked"
     },
     "https://www.t3dtherapeutics.com/": {
-      "checked_at": "2026-12-20T17:14:01.866402+00:00",
+      "checked_at": "2026-12-20T22:51:53.558046+00:00",
       "links": [
         {
           "field": "rss",
@@ -5397,7 +5449,7 @@
       "status": "checked"
     },
     "https://www.uniqure.com/investors-media": {
-      "checked_at": "2026-12-20T17:14:00.281258+00:00",
+      "checked_at": "2026-12-20T22:51:51.747607+00:00",
       "links": [
         {
           "field": "pipeline_url",
@@ -5413,7 +5465,7 @@
       "status": "checked"
     },
     "https://www.wanbang.com.cn/": {
-      "checked_at": "2026-12-20T17:14:02.059742+00:00",
+      "checked_at": "2026-12-20T22:51:53.827709+00:00",
       "links": [
         {
           "field": "source_page",
@@ -5462,7 +5514,7 @@
       "error": "maxlag"
     },
     "Excelsior": {
-      "attempted_at": "2026-12-20T17:14:19.834298+00:00",
+      "attempted_at": "2026-12-20T22:52:47.649956+00:00",
       "suggestions": [
         {
           "label": "Excelsior",
@@ -5512,7 +5564,7 @@
       "error": "maxlag"
     },
     "Aliada Therapeutics": {
-      "attempted_at": "2026-12-20T17:14:37.652918+00:00",
+      "attempted_at": "2026-12-20T22:53:05.431543+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5525,7 +5577,7 @@
       "fallback_status": "review"
     },
     "Beijing Joekai Biotechnology": {
-      "attempted_at": "2026-12-20T17:14:55.453703+00:00",
+      "attempted_at": "2026-12-20T22:53:23.394943+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5533,7 +5585,7 @@
       "fallback_status": "no match"
     },
     "CLAIRIgene": {
-      "attempted_at": "2026-12-20T17:15:13.294732+00:00",
+      "attempted_at": "2026-12-20T22:53:41.135881+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5541,7 +5593,7 @@
       "fallback_status": "no match"
     },
     "Intra-Cellular Therapies": {
-      "attempted_at": "2026-12-20T17:15:31.113292+00:00",
+      "attempted_at": "2026-12-20T22:53:58.846023+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5562,7 +5614,7 @@
       "fallback_status": "review"
     },
     "Kisbee Therapeutics": {
-      "attempted_at": "2026-12-20T17:15:48.941113+00:00",
+      "attempted_at": "2026-12-20T22:54:16.769899+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5570,7 +5622,7 @@
       "fallback_status": "no match"
     },
     "PRInnovation": {
-      "attempted_at": "2026-12-20T17:16:06.739697+00:00",
+      "attempted_at": "2026-12-20T22:54:34.552814+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5620,7 +5672,7 @@
       "fallback_status": "review"
     },
     "Shanghai Synergy Pharmaceutical": {
-      "attempted_at": "2026-12-20T16:35:44.768232+00:00",
+      "attempted_at": "2026-12-20T22:51:54.190557+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5641,7 +5693,7 @@
       "fallback_status": "review"
     },
     "Sichuan Jishengtang Pharma": {
-      "attempted_at": "2026-12-20T16:36:02.388085+00:00",
+      "attempted_at": "2026-12-20T22:52:12.066936+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",
@@ -5649,7 +5701,7 @@
       "fallback_status": "no match"
     },
     "Zaparackas and Knepper LTD": {
-      "attempted_at": "2026-12-20T17:14:02.068304+00:00",
+      "attempted_at": "2026-12-20T22:52:29.859400+00:00",
       "suggestions": [],
       "status": "unavailable",
       "error": "maxlag",

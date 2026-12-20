@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T17:22:47.039102+00:00",
+  "last_updated": "2026-12-20T23:01:52.851503+00:00",
   "records": [
     {
       "company": "Actinogen Medical",
@@ -19,7 +19,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.actinogen.com.au/activity-updates",
@@ -50,10 +50,11 @@
       "relevant_news": 0,
       "issues": [
         "News failed",
+        "Homepage unavailable",
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.biogen.com/news/news-releases",
@@ -73,9 +74,9 @@
       ],
       "website_lookup": null,
       "errors": [
-        "HTTP Error 404: Not Found",
-        "No article evidence",
-        "No article evidence"
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
       ]
     },
     {
@@ -97,7 +98,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.novartis.com/investors",
@@ -134,7 +135,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://akesobio.com/en/media/akeso-news",
@@ -171,7 +172,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.allyxthera.com/",
@@ -206,7 +207,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://bigespas.com/",
@@ -240,7 +241,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://cerecin.com/news",
@@ -280,7 +281,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.gsk.com/en-gb/media/press-releases/",
@@ -322,7 +323,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.nsctherapeutics.com/",
@@ -344,37 +345,6 @@
       ]
     },
     {
-      "company": "AB Science",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 1,
-      "aliases": [],
-      "homepage": "https://www.ab-science.com/",
-      "news_status": "retrieved",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 6,
-      "issues": [
-        "Pipeline unconfigured"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://www.ab-science.com/",
-        "rss": "https://www.ab-science.com/feed/",
-        "news_sources": [],
-        "pipeline_url": null
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "Article identity/date not established"
-      ]
-    },
-    {
       "company": "AbbVie",
       "collector_entry": true,
       "classification": "Curated developer / partner — status unverified",
@@ -384,15 +354,16 @@
       "ongoing_trials": 1,
       "aliases": [],
       "homepage": "https://www.abbvie.com/",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "failed",
-      "relevant_news": 1,
+      "relevant_news": 0,
       "issues": [
+        "News failed",
         "Pipeline failed",
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-20T17:17:00.243794+00:00",
       "source_links": {
         "source_page": "https://investors.abbvie.com/",
@@ -404,7 +375,157 @@
       "website_lookup": null,
       "errors": [
         "HTTP Error 403: Forbidden",
-        "HTTP Error 403: Forbidden"
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Eli Lilly",
+      "collector_entry": true,
+      "classification": "Commercial-stage AD developer",
+      "listing": "Public listed — verify",
+      "ticker": "LLY",
+      "parent": null,
+      "ongoing_trials": 19,
+      "aliases": [],
+      "homepage": "https://www.lilly.com/",
+      "news_status": "failed",
+      "pipeline_status": "failed",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Pipeline failed",
+        "Homepage unavailable"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://investor.lilly.com/rss-news-feeds",
+        "rss": "https://investor.lilly.com/rss/news-releases.xml?items=10",
+        "news_sources": [],
+        "pipeline_url": "https://www.lilly.com/science/research-development/pipeline"
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Lexeo Therapeutics",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 1,
+      "aliases": [],
+      "homepage": "https://ir.lexeotx.com/news-events/news-releases",
+      "news_status": "failed",
+      "pipeline_status": "checked",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Homepage unavailable",
+        "Review linked domains"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://ir.lexeotx.com/news-events/news-releases",
+        "rss": null,
+        "news_sources": [
+          "https://ir.lexeotx.com/"
+        ],
+        "pipeline_url": "https://www.lexeotx.com/pipeline/"
+      },
+      "external_links": [
+        {
+          "field": "pipeline_url",
+          "url": "https://www.lexeotx.com/pipeline/",
+          "same_host": false
+        }
+      ],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "MapLight Therapeutics",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 2,
+      "aliases": [],
+      "homepage": "https://ir.maplightrx.com/news-events/news-releases",
+      "news_status": "failed",
+      "pipeline_status": "unconfigured",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Pipeline unconfigured",
+        "Homepage unavailable"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://ir.maplightrx.com/news-events/news-releases",
+        "rss": null,
+        "news_sources": [],
+        "pipeline_url": null
+      },
+      "external_links": [],
+      "website_lookup": {
+        "attempted_at": "2026-12-18T05:09:00.503236+00:00",
+        "suggestions": [],
+        "status": "unavailable",
+        "error": "maxlag"
+      },
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "AB Science",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 1,
+      "aliases": [],
+      "homepage": "https://www.ab-science.com/",
+      "news_status": "retrieved",
+      "pipeline_status": "unconfigured",
+      "relevant_news": 5,
+      "issues": [
+        "Pipeline unconfigured"
+      ],
+      "review": null,
+      "news_failures": 0,
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
+      "source_links": {
+        "source_page": "https://www.ab-science.com/",
+        "rss": "https://www.ab-science.com/feed/",
+        "news_sources": [],
+        "pipeline_url": null
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "Article identity/date not established"
       ]
     },
     {
@@ -419,13 +540,13 @@
       "homepage": "https://acumenpharm.com/",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 14,
+      "relevant_news": 4,
       "issues": [
         "Review linked domains"
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://investors.acumenpharm.com/news-events/news-releases/",
         "rss": "https://acumenpharm.com/feed/",
@@ -441,9 +562,9 @@
       ],
       "website_lookup": null,
       "errors": [
-        "HTTP Error 404: Not Found",
-        "Article identity/date not established",
-        "No article evidence"
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
       ]
     },
     {
@@ -458,13 +579,13 @@
       "homepage": "https://alector.com/",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 11,
+      "relevant_news": 0,
       "issues": [
         "Review linked domains"
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://investors.alector.com/news-events/news-releases",
         "rss": "https://alector.com/feed/",
@@ -480,9 +601,9 @@
       ],
       "website_lookup": null,
       "errors": [
-        "HTTP Error 404: Not Found",
-        "HTTP Error 404: Not Found",
-        "Response exceeds size limit"
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
       ]
     },
     {
@@ -503,7 +624,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://investors.alnylam.com/press-releases",
         "rss": null,
@@ -555,7 +676,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://arrowheadpharma.com/en-us/newsroom",
         "rss": null,
@@ -597,7 +718,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://news.bms.com/news/default.aspx",
         "rss": null,
@@ -631,7 +752,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://ir.cogrx.com/press-releases/",
         "rss": "https://cogrx.com/feed/",
@@ -654,40 +775,6 @@
       "errors": [
         "HTTP Error 404: Not Found",
         "HTTP Error 404: Not Found"
-      ]
-    },
-    {
-      "company": "Eli Lilly",
-      "collector_entry": true,
-      "classification": "Commercial-stage AD developer",
-      "listing": "Public listed — verify",
-      "ticker": "LLY",
-      "parent": null,
-      "ongoing_trials": 19,
-      "aliases": [],
-      "homepage": "https://www.lilly.com/",
-      "news_status": "retrieved",
-      "pipeline_status": "failed",
-      "relevant_news": 0,
-      "issues": [
-        "Pipeline failed",
-        "Homepage unavailable"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://investor.lilly.com/rss-news-feeds",
-        "rss": "https://investor.lilly.com/rss/news-releases.xml?items=10",
-        "news_sources": [],
-        "pipeline_url": "https://www.lilly.com/science/research-development/pipeline"
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "HTTP Error 404: Not Found",
-        "HTTP Error 403: Forbidden",
-        "HTTP Error 403: Forbidden"
       ]
     },
     {
@@ -718,7 +805,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:14:19.834298+00:00",
+        "attempted_at": "2026-12-20T22:52:47.649956+00:00",
         "suggestions": [
           {
             "label": "Excelsior",
@@ -752,85 +839,6 @@
       "errors": []
     },
     {
-      "company": "Lexeo Therapeutics",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 1,
-      "aliases": [],
-      "homepage": "https://ir.lexeotx.com/news-events/news-releases",
-      "news_status": "retrieved",
-      "pipeline_status": "checked",
-      "relevant_news": 0,
-      "issues": [
-        "Review linked domains"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://ir.lexeotx.com/news-events/news-releases",
-        "rss": null,
-        "news_sources": [
-          "https://ir.lexeotx.com/"
-        ],
-        "pipeline_url": "https://www.lexeotx.com/pipeline/"
-      },
-      "external_links": [
-        {
-          "field": "pipeline_url",
-          "url": "https://www.lexeotx.com/pipeline/",
-          "same_host": false
-        }
-      ],
-      "website_lookup": null,
-      "errors": [
-        "HTTP Error 404: Not Found",
-        "Response exceeds size limit",
-        "Article identity/date not established"
-      ]
-    },
-    {
-      "company": "MapLight Therapeutics",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 2,
-      "aliases": [],
-      "homepage": "https://ir.maplightrx.com/news-events/news-releases",
-      "news_status": "retrieved",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 7,
-      "issues": [
-        "Pipeline unconfigured"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://ir.maplightrx.com/news-events/news-releases",
-        "rss": null,
-        "news_sources": [],
-        "pipeline_url": null
-      },
-      "external_links": [],
-      "website_lookup": {
-        "attempted_at": "2026-12-18T05:09:00.503236+00:00",
-        "suggestions": [],
-        "status": "unavailable",
-        "error": "maxlag"
-      },
-      "errors": [
-        "HTTP Error 404: Not Found",
-        "Article identity/date not established",
-        "Response exceeds size limit"
-      ]
-    },
-    {
       "company": "NewAmsterdam Pharma",
       "collector_entry": true,
       "classification": "Active clinical-stage AD developer",
@@ -848,7 +856,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://ir.newamsterdampharma.com/news-events/press-releases",
         "rss": null,
@@ -904,13 +912,13 @@
       "homepage": "https://www.voyagertherapeutics.com/",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 17,
+      "relevant_news": 2,
       "issues": [
         "Review linked domains"
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://ir.voyagertherapeutics.com/press-releases/",
         "rss": "https://www.voyagertherapeutics.com/feed/",
@@ -933,7 +941,9 @@
       ],
       "website_lookup": null,
       "errors": [
-        "HTTP Error 404: Not Found"
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
       ]
     },
     {
@@ -953,7 +963,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.axon-neuroscience.eu/",
@@ -985,7 +995,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.bioviepharma.com/news/default.aspx",
@@ -1021,7 +1031,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.novonordisk.com/investors.html",
@@ -1057,7 +1067,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://oligomerix.com/news-category/news/",
@@ -1093,7 +1103,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 15,
+      "news_failures": 16,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.roche.com/investors",
@@ -1129,7 +1139,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://aprinoia.com/news/",
@@ -1160,7 +1170,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://amyloidsolution.com/",
@@ -1192,7 +1202,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.araclon.com/en/home",
@@ -1223,7 +1233,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.arterytx.com/news",
@@ -1257,7 +1267,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.beyondbio.co.kr/",
@@ -1287,11 +1297,10 @@
       "relevant_news": 0,
       "issues": [
         "News failed",
-        "Pipeline unconfigured",
-        "Homepage unavailable"
+        "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://cennabiosciences.com/",
@@ -1301,10 +1310,7 @@
       },
       "external_links": [],
       "website_lookup": null,
-      "errors": [
-        "robots.txt unavailable",
-        "Origin paused after robots access failure"
-      ]
+      "errors": []
     },
     {
       "company": "Elixiron Immunotherapeutics",
@@ -1324,7 +1330,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://elixiron.com/about.php",
@@ -1354,7 +1360,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.grifols.com/en/press-releases",
@@ -1369,7 +1375,7 @@
       "external_links": [],
       "website_lookup": null,
       "errors": [
-        "The read operation timed out",
+        "Article identity/date not established",
         "Article identity/date not established",
         "Article identity/date not established"
       ]
@@ -1393,7 +1399,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://inventagelab.com/en/press-room",
@@ -1435,7 +1441,7 @@
         "Check aliases"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.jnj.com/latest-news",
@@ -1476,7 +1482,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.keiferx.com/media",
@@ -1505,7 +1511,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://en.keymedbio.com/en/news.html",
@@ -1538,7 +1544,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.klothosciences.com/subPage/reference/index.jsp",
@@ -1571,7 +1577,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.lighthousepharma.com",
@@ -1603,7 +1609,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.luye.cn/lvye_en/news.php",
@@ -1631,10 +1637,11 @@
       "pipeline_status": "checked",
       "relevant_news": 0,
       "issues": [
-        "News failed"
+        "News failed",
+        "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://neurobiogen.com/eng/communication/news.php",
@@ -1647,9 +1654,9 @@
       "external_links": [],
       "website_lookup": null,
       "errors": [
-        "<urlopen error timed out>",
         "HTTP Error 404: Not Found",
-        "<urlopen error timed out>"
+        "Article identity/date not established",
+        "Article identity/date not established"
       ]
     },
     {
@@ -1670,7 +1677,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://neuropro.io/news/",
@@ -1682,9 +1689,7 @@
       },
       "external_links": [],
       "website_lookup": null,
-      "errors": [
-        "not well-formed (invalid token): line 1, column 123"
-      ]
+      "errors": []
     },
     {
       "company": "NeuroSense Therapeutics",
@@ -1705,7 +1710,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://neurosense.investorroom.com/",
@@ -1738,7 +1743,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.neurotherapia.com/press-releases",
@@ -1769,7 +1774,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://noah-pharma.com/",
@@ -1800,7 +1805,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://nuravax.com/",
@@ -1834,7 +1839,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.perha-pharma.com/",
@@ -1867,7 +1872,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.protgen.com/news_list.html",
@@ -1904,7 +1909,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.rznomics.com/",
@@ -1936,7 +1941,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.sspharm.co.kr/new/sub_customer/news.php",
@@ -1969,11 +1974,10 @@
       "relevant_news": 0,
       "issues": [
         "News failed",
-        "Pipeline unconfigured",
-        "Homepage unavailable"
+        "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.auzonebio.com/news",
@@ -1986,9 +1990,9 @@
       "external_links": [],
       "website_lookup": null,
       "errors": [
-        "robots.txt unavailable",
-        "Origin paused after robots access failure",
-        "Origin paused after robots access failure"
+        "HTTP Error 404: Not Found",
+        "Article identity/date not established",
+        "Article identity/date not established"
       ]
     },
     {
@@ -2009,7 +2013,7 @@
         "Pipeline failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.suven.com/newsandevents.aspx",
@@ -2043,7 +2047,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.wanbang.com.cn/News.html",
@@ -2079,7 +2083,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.remynd.com/news-2",
@@ -2108,7 +2112,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.uniqure.com/investors-media/press-releases",
@@ -2123,178 +2127,6 @@
       "errors": []
     },
     {
-      "company": "AltPep Corporation",
-      "collector_entry": true,
-      "classification": "Unverified discovery lead",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://altpep.com/press/",
-      "news_status": "failed",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 0,
-      "issues": [
-        "News failed",
-        "Pipeline unconfigured"
-      ],
-      "review": null,
-      "news_failures": 1,
-      "last_news_success": null,
-      "source_links": {
-        "source_page": "https://altpep.com/press/",
-        "rss": null,
-        "news_sources": [],
-        "pipeline_url": null
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "not well-formed (invalid token): line 1, column 123"
-      ]
-    },
-    {
-      "company": "Alzinova",
-      "collector_entry": true,
-      "classification": "Active preclinical AD developer",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://www.alzinova.com/",
-      "news_status": "failed",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 0,
-      "issues": [
-        "News failed",
-        "Pipeline unconfigured"
-      ],
-      "review": null,
-      "news_failures": 1,
-      "last_news_success": "2026-12-20T16:36:20.020967+00:00",
-      "source_links": {
-        "source_page": "https://www.alzinova.com/investors/press-releases/",
-        "rss": null,
-        "news_sources": [
-          "https://www.alzinova.com/"
-        ],
-        "pipeline_url": null
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "mismatched tag: line 93, column 2"
-      ]
-    },
-    {
-      "company": "Origami Therapeutics",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://origamitherapeutics.com/media/",
-      "news_status": "failed",
-      "pipeline_status": "failed",
-      "relevant_news": 0,
-      "issues": [
-        "News failed",
-        "Pipeline failed",
-        "Homepage unavailable"
-      ],
-      "review": null,
-      "news_failures": 1,
-      "last_news_success": "2026-12-20T16:36:20.020967+00:00",
-      "source_links": {
-        "source_page": "https://origamitherapeutics.com/category/news/",
-        "rss": "https://origamitherapeutics.com/feed/",
-        "news_sources": [
-          "https://origamitherapeutics.com/media/"
-        ],
-        "pipeline_url": "https://origamitherapeutics.com/huntingtons/"
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "HTTP Error 403: Forbidden",
-        "HTTP Error 403: Forbidden",
-        "HTTP Error 403: Forbidden"
-      ]
-    },
-    {
-      "company": "Selonterra",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://selonterra.com/",
-      "news_status": "failed",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 0,
-      "issues": [
-        "News failed",
-        "Pipeline unconfigured"
-      ],
-      "review": null,
-      "news_failures": 1,
-      "last_news_success": null,
-      "source_links": {
-        "source_page": "https://selonterra.com/",
-        "rss": null,
-        "news_sources": [],
-        "pipeline_url": null
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "mismatched tag: line 93, column 2"
-      ]
-    },
-    {
-      "company": "Wavebreak Therapeutics",
-      "collector_entry": true,
-      "classification": "Unverified discovery lead",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://wavebreaktx.com/",
-      "news_status": "failed",
-      "pipeline_status": "failed",
-      "relevant_news": 0,
-      "issues": [
-        "News failed",
-        "Pipeline failed",
-        "Homepage unavailable"
-      ],
-      "review": null,
-      "news_failures": 1,
-      "last_news_success": "2026-12-20T16:36:20.020967+00:00",
-      "source_links": {
-        "source_page": "https://wavebreaktx.com/news/",
-        "rss": "https://wavebreaktx.com/home/feed/",
-        "news_sources": [
-          "https://wavebreaktx.com/"
-        ],
-        "pipeline_url": "https://wavebreaktx.com/pipeline/"
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "HTTP Error 403: Forbidden",
-        "Origin paused after robots access failure",
-        "Origin paused after robots access failure"
-      ]
-    },
-    {
       "company": "AC Immune",
       "collector_entry": true,
       "classification": "Curated developer / partner — status unverified",
@@ -2304,14 +2136,15 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://www.acimmune.com/",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "checked",
-      "relevant_news": 18,
+      "relevant_news": 0,
       "issues": [
+        "News failed",
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-20T17:17:00.243794+00:00",
       "source_links": {
         "source_page": "https://ir.acimmune.com/",
@@ -2334,7 +2167,320 @@
         }
       ],
       "website_lookup": null,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Anavex Life Sciences",
+      "collector_entry": true,
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://anavex.com/",
+      "news_status": "failed",
+      "pipeline_status": "failed",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Pipeline failed",
+        "Homepage unavailable"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://anavex.com/category/news/",
+        "rss": "https://anavex.com/feed/",
+        "news_sources": [
+          "https://anavex.com/investors/",
+          "https://anavex.com/news/"
+        ],
+        "pipeline_url": "https://anavex.com/pipeline/"
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "robots.txt unavailable",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Denali Therapeutics",
+      "collector_entry": true,
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://www.denalitherapeutics.com/",
+      "news_status": "failed",
+      "pipeline_status": "checked",
+      "relevant_news": 0,
+      "issues": [
+        "News failed"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://investors.denalitherapeutics.com/",
+        "rss": null,
+        "news_sources": [],
+        "pipeline_url": "https://www.denalitherapeutics.com/product-and-pipeline/"
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Editas Medicine",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://ir.editasmedicine.com/press-releases",
+      "news_status": "failed",
+      "pipeline_status": "unconfigured",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Pipeline unconfigured",
+        "Homepage unavailable",
+        "Review linked domains"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://ir.editasmedicine.com/press-releases",
+        "rss": null,
+        "news_sources": [
+          "https://ir.editasmedicine.com/"
+        ],
+        "pipeline_url": null
+      },
+      "external_links": [
+        {
+          "field": "source_page",
+          "url": "https://www.editasmedicine.com/newsroom/",
+          "same_host": false
+        }
+      ],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Eisai",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Public listed — verify",
+      "ticker": "4523 (Tokyo)",
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://us.eisai.com/",
+      "news_status": "failed",
+      "pipeline_status": "checked",
+      "relevant_news": 0,
+      "issues": [
+        "News failed"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://www.eisai.com/ir/",
+        "rss": null,
+        "news_sources": [
+          "https://us.eisai.com/media-center"
+        ],
+        "pipeline_url": "https://us.eisai.com/our-science/global-pipeline"
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 404: Not Found",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Ionis Pharmaceuticals",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Public listed — verify",
+      "ticker": "IONS",
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [
+        "Ionis"
+      ],
+      "homepage": "https://neurology.ionis.com/",
+      "news_status": "failed",
+      "pipeline_status": "checked",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Check aliases"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://ir.ionis.com/",
+        "rss": null,
+        "news_sources": [],
+        "pipeline_url": "https://neurology.ionis.com/our-pipeline"
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Korsana Biosciences",
+      "collector_entry": true,
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://investors.korsana.com/",
+      "news_status": "failed",
+      "pipeline_status": "checked",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Homepage unavailable"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://investors.korsana.com/news-events/news-releases",
+        "rss": null,
+        "news_sources": [
+          "https://investors.korsana.com/"
+        ],
+        "pipeline_url": "https://korsana.com/pipeline/"
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "Lycia Therapeutics",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://ir.lyciatx.com/news-events/press-releases",
+      "news_status": "failed",
+      "pipeline_status": "unconfigured",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Pipeline unconfigured",
+        "Homepage unavailable",
+        "Review linked domains"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://ir.lyciatx.com/news-events/press-releases",
+        "rss": null,
+        "news_sources": [
+          "https://ir.lyciatx.com/investor-relations",
+          "https://ir.lyciatx.com/"
+        ],
+        "pipeline_url": null
+      },
+      "external_links": [
+        {
+          "field": "pipeline_url",
+          "url": "https://lyciatx.com/pipeline/programs/",
+          "same_host": false
+        },
+        {
+          "field": "source_page",
+          "url": "https://lyciatx.com/news/",
+          "same_host": false
+        }
+      ],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
+    },
+    {
+      "company": "NextCure",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://ir.nextcure.com/news-releases/",
+      "news_status": "failed",
+      "pipeline_status": "unconfigured",
+      "relevant_news": 0,
+      "issues": [
+        "News failed",
+        "Pipeline unconfigured",
+        "Homepage unavailable"
+      ],
+      "review": null,
+      "news_failures": 1,
+      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "source_links": {
+        "source_page": "https://ir.nextcure.com/news-releases",
+        "rss": null,
+        "news_sources": [
+          "https://ir.nextcure.com/news-releases/"
+        ],
+        "pipeline_url": null
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "Origin paused after robots access failure",
+        "Origin paused after robots access failure"
+      ]
     },
     {
       "company": "Acadia Pharmaceuticals",
@@ -2354,7 +2500,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://ir.acadia.com/",
         "rss": null,
@@ -2400,7 +2546,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:14:37.652918+00:00",
+        "attempted_at": "2026-12-20T22:53:05.431543+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -2413,6 +2559,39 @@
         "fallback_status": "review"
       },
       "errors": []
+    },
+    {
+      "company": "AltPep Corporation",
+      "collector_entry": true,
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://altpep.com/press/",
+      "news_status": "no items",
+      "pipeline_status": "checked",
+      "relevant_news": 0,
+      "issues": [
+        "News no items"
+      ],
+      "review": null,
+      "news_failures": 0,
+      "last_news_success": null,
+      "source_links": {
+        "source_page": "https://altpep.com/press/",
+        "rss": "https://altpep.com/feed/",
+        "news_sources": [],
+        "pipeline_url": "https://altpep.com/pipeline/"
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "not well-formed (invalid token): line 266, column 29",
+        "not well-formed (invalid token): line 266, column 29",
+        "not well-formed (invalid token): line 266, column 29"
+      ]
     },
     {
       "company": "AlzeCure Pharma",
@@ -2432,7 +2611,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://www.alzecurepharma.se/en/media-news/",
         "rss": null,
@@ -2449,6 +2628,44 @@
       "errors": [
         "HTTP Error 404: Not Found",
         "HTTP Error 404: Not Found",
+        "Article identity/date not established"
+      ]
+    },
+    {
+      "company": "Alzinova",
+      "collector_entry": true,
+      "classification": "Active preclinical AD developer",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://www.alzinova.com/",
+      "news_status": "retrieved",
+      "pipeline_status": "unconfigured",
+      "relevant_news": 4,
+      "issues": [
+        "Pipeline unconfigured"
+      ],
+      "review": null,
+      "news_failures": 0,
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
+      "source_links": {
+        "source_page": "https://www.alzinova.com/news/",
+        "rss": null,
+        "news_sources": [
+          "https://www.alzinova.com/investors/press-releases/",
+          "https://www.alzinova.com/investors/",
+          "https://www.alzinova.com/investors/ir-contact/",
+          "https://www.alzinova.com/"
+        ],
+        "pipeline_url": null
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "Article identity/date not established",
+        "Article identity/date not established",
         "Article identity/date not established"
       ]
     },
@@ -2470,7 +2687,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://aribio.aribiogroup.com/irpr/pressRelease",
         "rss": "https://aribio.aribiogroup.com/rss.xml",
@@ -2509,7 +2726,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:14:55.453703+00:00",
+        "attempted_at": "2026-12-20T22:53:23.394943+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -2546,7 +2763,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:15:13.294732+00:00",
+        "attempted_at": "2026-12-20T22:53:41.135881+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -2554,46 +2771,6 @@
         "fallback_status": "no match"
       },
       "errors": []
-    },
-    {
-      "company": "Editas Medicine",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://ir.editasmedicine.com/press-releases",
-      "news_status": "retrieved",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 0,
-      "issues": [
-        "Pipeline unconfigured",
-        "Review linked domains"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://ir.editasmedicine.com/press-releases",
-        "rss": null,
-        "news_sources": [
-          "https://ir.editasmedicine.com/"
-        ],
-        "pipeline_url": null
-      },
-      "external_links": [
-        {
-          "field": "source_page",
-          "url": "https://www.editasmedicine.com/newsroom/",
-          "same_host": false
-        }
-      ],
-      "website_lookup": null,
-      "errors": [
-        "HTTP Error 404: Not Found"
-      ]
     },
     {
       "company": "Epoch Biotech",
@@ -2645,7 +2822,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://www.gene.com/media/press-releases",
         "rss": null,
@@ -2684,7 +2861,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://generalbiophysics.com/blog/",
         "rss": "https://generalbiophysics.com/feed/",
@@ -2715,7 +2892,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://www.helse-stavanger.no/",
         "rss": null,
@@ -2744,7 +2921,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://www.hengrui.com/",
         "rss": null,
@@ -2773,7 +2950,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://igcpharma.com/category/news/",
         "rss": "https://igcpharma.com/feed/",
@@ -2820,7 +2997,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:15:31.113292+00:00",
+        "attempted_at": "2026-12-20T22:53:58.846023+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -2841,39 +3018,6 @@
         "fallback_status": "review"
       },
       "errors": []
-    },
-    {
-      "company": "Ionis Pharmaceuticals",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Public listed — verify",
-      "ticker": "IONS",
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [
-        "Ionis"
-      ],
-      "homepage": "https://neurology.ionis.com/",
-      "news_status": "retrieved",
-      "pipeline_status": "checked",
-      "relevant_news": 8,
-      "issues": [
-        "Check aliases"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://ir.ionis.com/",
-        "rss": null,
-        "news_sources": [],
-        "pipeline_url": "https://neurology.ionis.com/our-pipeline"
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "HTTP Error 404: Not Found"
-      ]
     },
     {
       "company": "Kisbee Therapeutics",
@@ -2903,7 +3047,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:15:48.941113+00:00",
+        "attempted_at": "2026-12-20T22:54:16.769899+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -2911,52 +3055,6 @@
         "fallback_status": "no match"
       },
       "errors": []
-    },
-    {
-      "company": "Lycia Therapeutics",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://ir.lyciatx.com/news-events/press-releases",
-      "news_status": "retrieved",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 0,
-      "issues": [
-        "Pipeline unconfigured",
-        "Review linked domains"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://ir.lyciatx.com/news-events/press-releases",
-        "rss": null,
-        "news_sources": [
-          "https://ir.lyciatx.com/investor-relations",
-          "https://ir.lyciatx.com/"
-        ],
-        "pipeline_url": null
-      },
-      "external_links": [
-        {
-          "field": "pipeline_url",
-          "url": "https://lyciatx.com/pipeline/programs/",
-          "same_host": false
-        },
-        {
-          "field": "source_page",
-          "url": "https://lyciatx.com/news/",
-          "same_host": false
-        }
-      ],
-      "website_lookup": null,
-      "errors": [
-        "HTTP Error 404: Not Found"
-      ]
     },
     {
       "company": "MTI Biotech",
@@ -2976,7 +3074,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://www.mtibiotech.com/news",
         "rss": null,
@@ -2988,40 +3086,6 @@
       "external_links": [],
       "website_lookup": null,
       "errors": []
-    },
-    {
-      "company": "NextCure",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://ir.nextcure.com/news-releases/",
-      "news_status": "retrieved",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 0,
-      "issues": [
-        "Pipeline unconfigured"
-      ],
-      "review": null,
-      "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
-      "source_links": {
-        "source_page": "https://ir.nextcure.com/news-releases",
-        "rss": null,
-        "news_sources": [
-          "https://ir.nextcure.com/news-releases/"
-        ],
-        "pipeline_url": null
-      },
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "Redirect outside configured hosts",
-        "HTTP Error 404: Not Found"
-      ]
     },
     {
       "company": "PRInnovation",
@@ -3051,7 +3115,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:16:06.739697+00:00",
+        "attempted_at": "2026-12-20T22:54:34.552814+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -3128,7 +3192,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-20T17:17:00.243794+00:00",
+      "last_news_success": "2026-12-20T22:54:52.413049+00:00",
       "source_links": {
         "source_page": "https://ir.prothena.com/investors/press-releases/default.aspx",
         "rss": "https://www.prothena.com/feed/",
@@ -3208,6 +3272,38 @@
       "errors": []
     },
     {
+      "company": "Selonterra",
+      "collector_entry": true,
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "ticker": null,
+      "parent": null,
+      "ongoing_trials": 0,
+      "aliases": [],
+      "homepage": "https://selonterra.com/",
+      "news_status": "no items",
+      "pipeline_status": "unconfigured",
+      "relevant_news": 0,
+      "issues": [
+        "News no items",
+        "Pipeline unconfigured"
+      ],
+      "review": null,
+      "news_failures": 0,
+      "last_news_success": null,
+      "source_links": {
+        "source_page": "https://selonterra.com/",
+        "rss": "https://selonterra.com/index.php/feed/",
+        "news_sources": [],
+        "pipeline_url": null
+      },
+      "external_links": [],
+      "website_lookup": null,
+      "errors": [
+        "Outside configured source hosts"
+      ]
+    },
+    {
       "company": "Shanghai Synergy Pharmaceutical",
       "collector_entry": true,
       "classification": "Curated developer / partner — status unverified",
@@ -3235,7 +3331,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T16:35:44.768232+00:00",
+        "attempted_at": "2026-12-20T22:51:54.190557+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -3285,7 +3381,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T16:36:02.388085+00:00",
+        "attempted_at": "2026-12-20T22:52:12.066936+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -3322,7 +3418,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-20T17:14:02.068304+00:00",
+        "attempted_at": "2026-12-20T22:52:29.859400+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
