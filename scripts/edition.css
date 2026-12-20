@@ -1,0 +1,118 @@
+:root{--pine:#123c36;--copper:#a34b2e;--sea:#096859;--ivory:#faf9f4;--mist:#e6eee7;--rule:#cad5cb;--book:Georgia,'Noto Serif',serif;--ui:Arial,sans-serif}
+body{background:var(--ivory);color:var(--pine)}
+body>.ndaFoot,body>header.ndaBrand{background:var(--pine)}
+.ndaDoc{font-family:var(--ui);line-height:1.65}.ndaDoc :is(h2,h3){font-family:var(--book);color:var(--pine)}
+.edition>header.ndaBrand,.edition>#pf-navigation,.edition>#legacy-source-footer,.edition>[hidden]{display:none!important}
+#mast,#edBack,#folio,#edDrawer{font:16px/1.5 var(--ui);color:var(--pine);letter-spacing:0;text-align:left}
+#mast,#edBack{margin:0;padding:0;background:var(--ivory);border:none}
+#mast{border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:25}
+#folio,.edWrap{width:min(1180px,90%);max-width:none;margin:0 auto;padding:0}
+:is(#mast,#folio,#edBack,#edDrawer) *{box-sizing:border-box}
+:is(#mast,#folio,#edBack,#edDrawer) a{color:var(--sea);text-decoration:none;font-weight:600}
+:is(#mast,#folio,#edBack,#edDrawer) a:hover{text-decoration:underline;text-underline-offset:4px}
+:is(#mast,#folio,#edBack,#edDrawer) button,#mast #atlasLogin{background:none;color:var(--sea);cursor:pointer;padding:8px 13px;border:1px solid #b5c8be;border-radius:5px;font:600 14px/1.45 var(--ui);min-height:39px}
+:is(#mast,#folio,#edBack,#edDrawer) button:hover{color:#034f44;background:var(--mist);border-color:#619287}
+:is(#mast,#folio,#edBack,#edDrawer) :focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.edBar,.edLine,#edActions,#mast nav,.edFilters{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.edBar{justify-content:space-between;padding:16px 0 9px}
+#mast .edLogo{display:flex;gap:6px;align-items:center;font:700 28px/1 var(--book);letter-spacing:-1.5px;color:var(--pine);text-decoration:none}
+#mast .edLogo em,#folio em{color:var(--copper);font-style:normal}
+#mast #atlasLogin,#folio .edHero>div>a,#folio .edBand button{display:inline-block;background:var(--pine);color:white;padding:11px 17px;font:600 14px var(--ui);border:0;border-radius:4px}
+#folio .edHero>div>a{padding:15px 21px;font-size:16px}
+#mast #atlasLogin:hover,#folio .edHero>div>a:hover,#folio .edBand button:hover{background:var(--sea);text-decoration:none}
+#mast nav{background:transparent;position:static;border:0;padding:0;justify-content:flex-start;gap:38px;overflow:visible}
+#mast nav a{font:600 15px var(--ui);padding:12px 0 14px;color:#425d56;border-bottom:3px solid transparent}
+#mast nav a[aria-current]{color:var(--sea);border-color:var(--sea)}
+#mast .edMobile{display:none}
+#edBack .edLine{padding:18px 0}#edBack b{margin-right:auto}
+#folio{min-height:60vh;padding-bottom:30px}
+:is(#folio,#edDrawer) :is(h1,h2,h3,strong){margin:0;color:var(--pine);font:normal 30px/1.18 var(--book);letter-spacing:-.65px}
+#folio h1{font-size:clamp(41px,4.3vw,61px);line-height:1.09;letter-spacing:-2px;text-wrap:balance}
+:is(#folio,#edDrawer) h3{font-size:23px;line-height:1.25;margin:10px 0}
+:is(#folio,#edDrawer) small{color:var(--sea);letter-spacing:1.45px;font:700 12px/1.45 var(--ui);text-transform:uppercase}
+:is(#folio,#edDrawer) p{font:17px/1.6 var(--ui);color:#425a54;margin:12px 0 20px}
+#folio .edDate{justify-content:space-between;color:#536b62;font-size:13px;padding:18px 0 0}
+.edHero,.edPair,.edStories,.edHelp{display:grid;gap:6%;grid-template-columns:1fr 1fr}
+.edHero{padding:38px 0 46px;align-items:center}
+#folio .edHero h1{margin:16px 0 20px}
+#folio .edHero p{font:18px/1.6 var(--book);margin-bottom:24px}
+.edHero figure{background:var(--mist);margin:0;padding:30px 34px;border-radius:5px;position:relative;overflow:hidden}
+.edHero figure .edLine{justify-content:space-between}
+#folio .edHero strong{font-size:26px}
+.edGraph{margin:24px 0 18px}
+#folio .edGraph a{display:grid;grid-template-columns:33% 1fr 24px;gap:8px;align-items:center;color:var(--pine);font-size:15px;font-weight:400;padding:13px 0;border-top:1px solid #c7d6ca}
+#folio .edGraph a:hover{color:var(--copper)}
+.edDots{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;max-width:245px}
+.edDots i{width:min(100%,19px);aspect-ratio:1;border-radius:50%;background:#197866}
+a:hover .edDots i{background:var(--copper)}
+.edGraph b{text-align:right}
+.edHero figcaption{font:14px/1.5 var(--ui);color:#465f55}
+.edStats{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid var(--pine);border-bottom:1px solid var(--rule);padding:21px 0}
+#folio .edStats button{border:0;border-radius:0;text-align:left;border-left:1px solid var(--rule);padding:0 0 0 12%;font-weight:400;color:#416358}
+#folio .edStats button:first-child{border:none;padding-left:0}
+.edStats b{display:block;font:normal 37px/1.2 var(--book);letter-spacing:-1px;color:var(--pine)}
+.edStories{grid-template-columns:repeat(3,1fr);padding:32px 0 36px;border-bottom:1px solid var(--rule)}
+#folio .edStories a:hover h3{color:var(--sea)}
+#folio .edStories small,.edFite section:first-child small{color:var(--copper)}
+.edPair{padding:26px 0;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.edSection,.edBand{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:22px 0}
+#folio .edBarRow{display:grid;grid-template-columns:40% 1fr 34px;gap:10px;align-items:center;width:100%;padding:15px 0;text-align:left;border:0;border-top:1px solid var(--rule);border-radius:0;color:var(--pine)}
+.edBarRow i{background:#e4e9e0;height:12px}.edBarRow u{display:block;background:#22816e;height:100%}.edBarRow b{text-align:right}
+.edNews,.edHelp,.edFite,.edRecord{border-top:1px solid var(--rule);padding:18px 0;overflow-wrap:anywhere}
+:is(#folio,#edDrawer) .edNews h3{font:normal 20px/1.35 var(--book);margin:5px 0}
+:is(#folio,#edDrawer) .edNews a{color:var(--pine);font-weight:400}
+.edBand{background:var(--mist);margin:25px 0;padding:32px}
+#folio .edBand h2{margin-top:10px}
+#folio .edBand p{margin:8px 0 0}
+.edIntro{padding:42px 0 26px}#folio .edIntro h1{margin-top:10px}.edIntro p{max-width:790px}
+.edFilters{padding:14px;background:var(--mist);border-radius:4px}
+:is(#folio,#edDrawer) :is(input[type=search],select){min-width:0;border:1px solid #acbfb4;color:var(--pine);background:white;font:16px var(--ui);padding:11px;border-radius:4px;width:auto;max-width:100%;flex:1 1 160px}
+#folio .edFilters input{flex:2 1 240px}.edCount{padding:20px 0}.edCount b{margin-right:auto}
+.edRecord{display:grid;grid-template-columns:2fr 1.4fr 1.4fr 1fr;gap:14px;align-items:center;font-size:15px}
+#folio button.edTitle{font:normal 20px/1.35 var(--book);border:none;padding:0;text-align:left;overflow-wrap:anywhere}
+#folio .edRecord small{letter-spacing:0;text-transform:none;color:#775336;font-size:13px}
+.edRecord input{accent-color:var(--sea);width:17px;height:17px;vertical-align:middle}
+#folio .edFite{padding:30px 0}.edFite .edPair{padding:15px 0}.edFite section{padding:24px;background:#f4ebe0}.edFite section+section{background:var(--mist)}
+.edFite summary,#edDrawer summary{cursor:pointer;font-weight:600;padding:12px 0;color:var(--sea)}
+.edHelp{grid-template-columns:31% 1fr}
+#edDrawer,#pf-dialog.edProfile{position:fixed;margin:0 0 0 auto;inset:0;width:min(660px,100%);max-width:100%;height:100dvh;max-height:100dvh;border:0;border-radius:0;padding:28px;overflow:auto;background:var(--ivory)}
+#edDrawer::backdrop,#pf-dialog.edProfile::backdrop{background:#102e2a77}
+#edDrawer h2{margin:25px 0}#edDrawer h3{margin-top:24px}#edDrawer input[type=search]{width:100%;margin-bottom:20px}
+#edDrawer>.edLine:first-child{justify-content:space-between}
+.edition #view{max-width:100%;overflow-x:auto}
+.edition #view :is(.panel,.dh-card,.apx){box-shadow:none;border-radius:4px}
+.edition #view h2{font-family:var(--book)}
+@media(max-width:900px){
+.edHero{gap:4%}.edHero figure{padding:20px}.edBar{gap:10px}#mast nav{gap:21px}
+#mast .edLogo{font-size:24px}#mast button,#mast #atlasLogin{font-size:13px;padding:8px}
+.edRecord{grid-template-columns:1.4fr 1fr 1fr}.edStats b{font-size:29px}
+}
+@media(max-width:760px){
+#mast nav,#edActions [data-ed=space],#edActions [data-ed=tools],#edActions #atlasLogin{display:none}
+#mast .edMobile{display:block}.edBar{padding:11px 0}.edBar,#edActions{gap:6px}
+#mast .edLogo{font-size:22px;gap:4px}#mast svg{width:25px}
+#mast [data-ed=search]{font-size:0}#mast [data-ed=search]:after{content:'Search';font-size:13px}
+#folio .edDate{font-size:12px}#folio .edDate span:first-child{display:none}
+.edHero,.edPair,.edStories,.edHelp{grid-template-columns:minmax(0,1fr);gap:20px;padding:22px 0}
+#folio h1{font-size:clamp(32px,9vw,40px);letter-spacing:-1.25px}
+#folio .edHero p{font-size:16px}
+.edHero figure{padding:18px}#folio .edHero strong{font-size:22px}
+#folio .edGraph a{font-size:13px;padding:10px 0}.edGraph{margin:16px 0}.edDots{gap:3px}
+.edStats{grid-template-columns:repeat(2,1fr);gap:18px}
+#folio .edStats button{border:none;padding:0}
+.edStories a+a{border-top:1px solid var(--rule);padding-top:18px}
+.edRecord{grid-template-columns:1fr 1fr;gap:8px}.edRecord>div,.edRecord .edTitle{grid-column:1/-1}
+#folio .edFilters>*{flex:1 1 43%;max-width:100%}#folio .edFilters input{flex-basis:100%}
+.edIntro{padding:24px 0}.edFite section,.edBand,#edDrawer{padding:17px}
+#edBack b{order:-1;width:100%}.edLine{gap:7px}
+#folio .edNews h3{font-size:18px}
+}
+.edMoney{display:grid;grid-template-columns:90px 1fr 95px;align-items:center;font:14px/2.1 var(--ui);gap:8px}.edMoney i{height:12px;background:var(--sea)}.edMoney span:last-child{text-align:right}
+@media(max-width:760px){#mast [data-ed=search]{font-size:13px}#mast [data-ed=search]:after{content:none}}
+@media(max-width:380px){#mast .edLogo{font-size:19px}#mast .edLogo svg{display:none}#mast button{font-size:12px;padding:5px}}
+#pf-dialog.edProfile .pf-dialog-head strong{font:600 12px var(--ui);color:var(--sea);letter-spacing:1px;text-transform:uppercase}
+#pf-dialog.edProfile .pf-profile-top h2{font:normal 27px/1.2 var(--book);color:var(--pine)}
+#pf-dialog.edProfile .pf-card{border-radius:4px;box-shadow:none}
+#pf-dialog.edProfile .pf-profile-top p{font-size:14px}
+#edDrawer .edLine{overflow-wrap:anywhere}
+@media print{#mast,#edBack,.ndaFoot,#folio button:not(.edTitle){display:none!important}#folio{width:100%}.edRecord,.edFite{break-inside:avoid}}
