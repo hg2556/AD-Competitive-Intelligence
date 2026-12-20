@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T17:24:02.970652+00:00",
+  "last_updated": "2026-12-20T16:17:16.826638+00:00",
   "records": [
     {
       "program": "AD-0120",
@@ -1297,6 +1297,28 @@
       "source": "",
       "potential_links": "NCT07758595",
       "curated_evidence": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm",
+      "leads": 0
+    },
+    {
+      "program": "AD-0058",
+      "asset": "Daridorexant",
+      "company": "Douglas Mental Health Institute",
+      "baseline": true,
+      "stage": "Phase 2",
+      "original_status": "Baseline only - recheck",
+      "priority": "2 · investigate",
+      "assessment": "Registry follow-up",
+      "flags": "Check currency",
+      "trials": "NCT07213349",
+      "trial_status": "NCT07213349 RECRUITING",
+      "updated": "2025-12-19",
+      "stopped_reason": "",
+      "identity": "Intervention text",
+      "study_sources": "https://clinicaltrials.gov/study/NCT07213349",
+      "supplement": "",
+      "source": "",
+      "potential_links": "",
+      "curated_evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
       "leads": 0
     },
     {
@@ -3412,28 +3434,6 @@
       "leads": 0
     },
     {
-      "program": "AD-0058",
-      "asset": "Daridorexant",
-      "company": "Douglas Mental Health Institute",
-      "baseline": true,
-      "stage": "Phase 2",
-      "original_status": "Baseline only - recheck",
-      "priority": "3 · routine",
-      "assessment": "Registry follow-up",
-      "flags": "",
-      "trials": "NCT07213349",
-      "trial_status": "NCT07213349 RECRUITING",
-      "updated": "2025-12-19",
-      "stopped_reason": "",
-      "identity": "Intervention text",
-      "study_sources": "https://clinicaltrials.gov/study/NCT07213349",
-      "supplement": "",
-      "source": "",
-      "potential_links": "",
-      "curated_evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
-      "leads": 0
-    },
-    {
       "program": "AD-0114",
       "asset": "Dasatinib + quercetin",
       "company": "Washington University / Mayo Clinic",
@@ -4882,8 +4882,8 @@
     "baseline": 142,
     "registry_errors": 0,
     "priority": {
-      "2 · investigate": 77,
-      "3 · routine": 55,
+      "2 · investigate": 78,
+      "3 · routine": 54,
       "1 · decision review": 10
     }
   }

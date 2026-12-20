@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T17:22:55.440283+00:00",
-  "total_records": 220,
+  "last_updated": "2026-12-20T16:16:20.323737+00:00",
+  "total_records": 222,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -3826,6 +3826,41 @@
       "match_scope": "summary or unresolved"
     },
     {
+      "id": "9d439dfe006eb555fc19",
+      "title": "Targeting TREM2 in Alzheimer's disease: from pathogenic mechanisms to natural product-derived therapeutic interventions.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43216927/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 19",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "44b8e581e2b36c3d407f",
+      "title": "TREM2 agonism in Alzheimer's disease: beyond target engagement.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43216860/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": null,
+      "first_detected": "2026-12-20T16:16:18.000861+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "fd90d944f40981f17e28db92"
+      ],
+      "related_primary_source": null
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4010,39 +4045,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-19T17:12:58.538775+00:00"
+      "timestamp": "2026-12-20T16:10:06.582423+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-19T17:16:56.583613+00:00"
+      "timestamp": "2026-12-20T16:11:36.933975+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-19T17:13:22.000379+00:00"
+      "timestamp": "2026-12-20T16:10:28.252285+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-19T17:22:53.419091+00:00"
+      "timestamp": "2026-12-20T16:16:18.000861+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-19T16:05:04.150052+00:00"
+      "timestamp": "2026-12-19T17:22:55.440283+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-19T16:05:04.150052+00:00"
+      "timestamp": "2026-12-19T17:22:55.440283+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-19T17:13:23.580548+00:00"
+      "timestamp": "2026-12-20T16:10:34.988106+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-19T17:13:29.005734+00:00"
+      "timestamp": "2026-12-20T16:10:39.130918+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-19T17:22:55.392324+00:00"
+      "timestamp": "2026-12-20T16:16:20.268515+00:00"
     }
   }
 }
