@@ -1,0 +1,27 @@
+.evPage{margin:0;background:#f5f7f3;color:#103831;font:17px/1.6 Geist,system-ui,sans-serif}
+@font-face{font-family:Geist;src:url(/Geist.ttf);font-display:swap}
+.evPage main{max-width:1080px;margin:auto;padding:0 5vw 55px;overflow-wrap:anywhere}
+.evPage :is(nav,footer){display:flex;gap:10px 24px;flex-wrap:wrap;align-items:center;padding:21px 0;font-size:15px}
+.evPage nav a:first-child{margin-right:auto;font-weight:700}
+.evPage header{background:linear-gradient(105deg,#002d29 15%,#062e2adb 70%,#062e2a66),url(/neuron.webp) right 40%/cover;color:white;padding:clamp(22px,5vw,55px);border-radius:20px;margin-bottom:25px}
+.evPage h1{font-size:clamp(32px,5vw,63px);line-height:1.07;letter-spacing:-.045em;max-width:21ch;margin:22px 0}
+.evPage header p{max-width:62ch;color:#e0f8e9}
+.evPage small,.evBranch small{font-size:13px;font-weight:650;letter-spacing:.055em}
+.evPage header small{color:#a4e9d6}
+.evPage a,.evBox a{color:#00665d;text-decoration-thickness:1px;text-underline-offset:3px}
+.evPage :is(button,input,select),.evBox,.evPage details,.evPage section{background:white;border:1px solid #d6e2dc;border-radius:14px;padding:17px;margin:10px 0;box-sizing:border-box;max-width:100%;font:inherit}
+.evPage input{width:min(420px,100%)}
+.evBox{background:#edf6f2;color:#113a35;font:16px/1.55 system-ui;overflow-wrap:anywhere}
+.evBox summary,.evPage summary,.evPage button{cursor:pointer;font-weight:600}
+.evBox details{padding:11px 0;border-top:1px solid #c7ded4}
+.evPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.evPair section:last-child{background:#e3f3eb}
+.evPage h2,.evBox h2{line-height:1.2;letter-spacing:-.03em}
+.evBranch{display:grid;grid-template-columns:1fr auto 1fr;gap:7px 15px;text-decoration:none;border-left:2px solid #679885;margin:13px 0 13px 12px;padding:8px 16px;align-items:center;overflow-wrap:anywhere}
+.evBranch span{background:#f8ece4;color:#733b26;padding:14px;border-radius:12px}
+.evBranch span:nth-child(3){color:#065448;background:#def2e9}
+.evBranch small{grid-column:1/-1}
+.evBranch:hover,.evBranch:focus{outline:2px solid #227466;border-radius:8px}
+.evPage [hidden]{display:none}
+.evPage [data-status]{border-bottom:1px solid #cbded6;padding-bottom:15px}
+@media(max-width:610px){.evPair{grid-template-columns:1fr}.evBranch{gap:5px;margin-left:0;padding:6px;font-size:14px;grid-template-columns:minmax(0,1fr) 15px minmax(0,1fr)}.evBranch span{padding:7px}.evPage small{font-size:11px}.evPage main{padding-inline:4vw}}

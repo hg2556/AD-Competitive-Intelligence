@@ -2,7 +2,8 @@
 ;(()=>{
 const E=x=>esc(String(x??'')), by=id=>document.getElementById(id), one=s=>document.querySelector(s);
 const main=by('view').parentNode, head=one('.ndaBrand'), legacyNav=by('pf-navigation');
-const pages=['Overview','Pipeline','Companies','FITE','Intelligence','User Guide'];
+const pages=['Home','Pipeline','Companies','Evolution','Intelligence','User Guide'];
+const navigation=()=>[0,3,1,2,4].map(i=>pageLink(i)).join('')+'<a href="library/">Library</a>';
 const sections=['home','programs','developers','evolution','brief','guide'];
 const pageLink=(i,label=pages[i],args='')=>'<a href="#atlas/'+sections[i]+args+'">'+E(label)+'</a>';
 const action=(key,label,style='')=>'<button type="button" class="'+style+'" data-ed="'+E(key)+'">'+E(label)+'</button>';
@@ -11,7 +12,7 @@ const ref=(s,l='Source →')=>/^https?:\/\//i.test(s||'')?'<a href="'+E(s)+'" ta
 const site=document.createElement('main'),top=document.createElement('header'),drawer=document.createElement('dialog');
 site.id='folio';site.setAttribute('aria-label','Atlas research');top.id='mast';drawer.id='edDrawer';drawer.setAttribute('aria-label','Atlas tools and details');
 head.before(top);main.before(site);document.body.append(drawer);
-top.innerHTML='<div class="edWrap"><div class="edBar"><a class="edLogo" href="#atlas/home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true" style="display:block;max-height:40px" fill="none"><path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/><g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g><path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/><g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g><g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g></svg>NeuroDrug <em>Atlas</em></a><div id="edActions">'+action('search','Search')+action('space','Workspace')+action('tools','All tools')+action('menu','Menu ☰','edMobile')+'</div></div><nav aria-label="Atlas sections" id="edTabs">'+pages.map((x,i)=>pageLink(i)).join('')+'</nav></div>';
+top.innerHTML='<div class="edWrap"><div class="edBar"><a class="edLogo" href="#atlas/home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true" style="display:block;max-height:40px" fill="none"><path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/><g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g><path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/><g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g><g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g></svg>NeuroDrug <em>Atlas</em></a><div id="edActions">'+action('search','Search')+action('space','Workspace')+action('tools','All tools')+action('menu','Menu ☰','edMobile')+'</div></div><nav aria-label="Atlas sections" id="edTabs">'+navigation()+'</nav></div>';
 
 const back=document.createElement('div');back.id='edBack';main.before(back);
 const tools=Object.values(groups).flat();
@@ -20,7 +21,7 @@ let data=null,extra=[],alerts=[],mode=-1,last='#atlas/home',returnY=0,pageSize=3
 function activate(i){
  document.body.classList.toggle("hybrid",i===0);
  mode=i;main.hidden=i>=0;back.hidden=i>=0;site.hidden=i<0;
- Array.from(by('edTabs').children).forEach((a,j)=>j===i?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ Array.from(by('edTabs').children).forEach((a,j)=>[0,3,1,2,4,-2][j]===i?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 }
 function close(){drawer.close();pfClose();by('atlasMember')?.close()}
 function classic(name){
@@ -35,7 +36,7 @@ const sheet=(label,body)=>{drawer.innerHTML='<div class="edLine">'+action('close
 function directory(){
  sheet('All tools','<input id="edFind" type="search" placeholder="Find a report, calendar or dataset" aria-label="Filter tools"><div id="edList"></div>');
  const draw=()=>{const q=by('edFind').value.toLowerCase();by('edList').innerHTML='<div class="edLine">'+action('library','Explore profiles')+'<a href="library/">Research library</a>'+action('share','Copy view link')+'</div>'+Object.entries(groups).map(([g,arr])=>{
- const list=arr.filter(t=>(g+' '+t).toLowerCase().includes(q));return list.length?'<h3>'+E(g)+'</h3><div class="edLine">'+list.map(t=>tool(t,t==='Overview'?'Detailed overview':t)).join('')+'</div>':''}).join('')};
+ const list=arr.filter(t=>!/source health|validation|coverage audit|scientific review|failure screening|fite shortlist|data quality|evidence review/i.test(t)&&(g+' '+t).toLowerCase().includes(q));return list.length?'<h3>'+E(g)+'</h3><div class="edLine">'+list.map(t=>tool(t,t==='Overview'?'Detailed overview':t)).join('')+'</div>':''}).join('')};
  by('edFind').oninput=draw;draw();by('edFind').focus()
 }
 function count(rows,fn){const m=new Map;for(const x of rows){const k=fn(x)||'Unknown';m.set(k,(m.get(k)||0)+1)}return [...m]}
@@ -100,7 +101,7 @@ function buildNotes(){
 function openNote(n){
  const item=library[n];if(!item)return;
  const {rows,parts,n:baseline,context,unit}=item;
- sheet(item.title,'<div id="nf"><small>'+E(item.section)+' · '+E(data.updated.slice(0,10))+' UTC</small><p>'+E(context)+' '+(baseline?baseline+' of '+rows.length+' records are baseline only. Check the linked evidence before drawing conclusions.':'')+'</p><div class="edLine">'+action('catalog','All notes')+'<button id="nfPct">Show percentages</button><a href="#review" id="nfReview">Scientific review ↗</a></div><p>Select a bar to filter the records below.</p><div id="nfGraph" style="max-height:32vh;overflow:auto"></div><p><button id="nfReset">All records</button> <strong id="nfLabel" aria-live="polite"></strong></p><div id="nfRows"></div><button id="nfMore">Show more</button><p><a href="data/master.json" target="_blank" rel="noopener">Atlas dataset ↗</a></p></div>');
+ sheet(item.title,'<div id="nf"><small>'+E(item.section)+' · '+E(data.updated.slice(0,10))+' UTC</small><p>'+E(context)+' '+(baseline?baseline+' of '+rows.length+' records are baseline only. Check the linked evidence before drawing conclusions.':'')+'</p><div class="edLine">'+action('catalog','All notes')+'<button id="nfPct">Show percentages</button><a href="evidence/" id="nfReview">Evidence directory ↗</a></div><p>Select a bar to filter the records below.</p><div id="nfGraph" style="max-height:32vh;overflow:auto"></div><p><button id="nfReset">All records</button> <strong id="nfLabel" aria-live="polite"></strong></p><div id="nfRows"></div><button id="nfMore">Show more</button><p><a href="data/master.json" target="_blank" rel="noopener">Atlas dataset ↗</a></p></div>');
  let selected=-1,pct=false,limit=15;
  const graph=by('nfGraph');
  function draw(){
@@ -182,12 +183,14 @@ function wireNotes(){
 }
 function home(){
  const m=data.metrics;
+ const marks=data.evidenceMarks||{};
+ const lead=m.verified?'<strong>'+m.verified+' verified programs · '+m.v2+' Phase 2 · '+m.v3+' Phase 3 · '+m.vpre+' preclinical</strong>':'<strong>Stage verification in progress</strong>';
  const stamp=new Date(data.updated);
  const valid=Number.isFinite(stamp.getTime())&&String(data.updated).includes('T');
  const fmt=utc=>stamp.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',second:'2-digit',timeZoneName:'short',...(utc?{timeZone:'UTC'}:{})});
  const clock=valid?'<time id="ndaTime" datetime="'+E(stamp.toISOString())+'">'+E(fmt(false))+'</time> <button style="background:transparent;border:none;color:#096859;text-decoration:underline;cursor:pointer;padding:6px" id="ndaZone">Show UTC</button>':E(data.updated||'Unavailable');
  const dateLine='<div class="edLine edDate"><span>Alzheimer’s disease research</span><span>Dataset updated '+clock+(valid&&Date.now()-stamp>48*3600000?' <strong style="color:#99422b">Snapshot over 48 hours old</strong>':'')+'</span></div>';
- const metrics=[['programs','Drug programs','page:1'],['trials','Clinical trials','tool:Trial monitor'],['organizations','Organizations','page:2'],['reviewed','FITE comparisons','page:3']];
+
  const latest=feed().filter(x=>x.date&&x.type!=='Milestones'&&x.title&&/^https?:\/\//i.test(x.source)&&
    (x.type==='Deals'||x.type==='Filings'||/alzheimer|dementia|amyloid|tau (?:pet|protein|pathology)|neurodegenerat/i.test(x.title))).slice(0,4);
  const companies=orgs.filter(x=>x.drugs.length&&data.finance.some(y=>clean(y.company)===clean(x.company)));
@@ -202,16 +205,20 @@ function home(){
  const chart=groups.map(([k,n])=>'<a class="hBar" href="#atlas/programs?phase='+encodeURIComponent(k)+'">'+bar(k,n)+'</a>').join('')+
  (totalOther?'<details class="hOther"><summary class="hBar">'+bar('Other stages ▾',totalOther)+'</summary>'+others.map(([k,n])=>pageLink(1,k+' · '+n,'?phase='+encodeURIComponent(k))).join('')+'</details>':'');
  site.innerHTML=`
- <section class="hHero"><div class="hWrap"><h1>Track Alzheimer’s<br>drug development</h1>
- <p>Explore clinical trials, compare drug developers and see how new therapies address earlier setbacks.</p>
- <div class="hCtas">${pageLink(1,'Explore pipeline →')}${pageLink(2,'Compare companies ↗')}</div></div></section>
- <div class="hMetrics"><div class="edStats hWrap">${metrics.map(([k,l,a])=>'<button data-ed="'+a+'"><b>'+num(m[k])+'</b>'+l+' ↗</button>').join('')}</div></div>
+ <section class="hHero"><div class="hWrap"><h1>Why did Alzheimer’s<br>trials fall short?</h1>
+ <p>Compare the evidence behind earlier setbacks with the design of today’s Alzheimer’s therapies.</p>
+ <div class="hCtas"><a href="evolution/">Explore therapeutic evolution →</a>${pageLink(1,'Browse pipeline ↗')}</div></div></section>
+ <div class="hMetrics"><div class="hWrap edLine" style="padding-block:19px">${lead} <a href="evidence/">Evidence directory ↗</a> <a href="evolution/methods/">Verification criteria ↗</a></div></div>
  <div class="hWrap">
+ <div class="hGrid" style="margin-bottom:20px">
+ <section class="hCard hStage"><small>FITE　 /　 Amyloid</small><h2>From soluble amyloid to protofibrils</h2><p>Compare solanezumab and lecanemab. Which changes in binding and patient selection matter for interpreting the results?</p><div class="edLine"><a href="failures/M01/">Read the comparison →</a>${pageLink(3,'All comparisons ↗')}</div></section>
+ <section class="hCard"><small>Trial design</small><h2>Which risks remain?</h2><p>Explore twelve questions about exposure, patient selection, safety and other risks for each program.</p><div class="edLine"><a href="scorecards/">Design assessments →</a><a href="readouts/">Readout ledger ↗</a></div></section>
+ </div>
  <div class="hGrid">
- <section class="hCard hStage"><div class="hLine"><small>Pipeline overview</small>${pageLink(1,'View all ↗')}</div><h2>Drug programs by stage</h2>${chart}
+ <section class="hCard hStage"><div class="hLine"><small>Pipeline overview</small>${pageLink(1,'View all ↗')}</div><h2>Recorded stages</h2><p>Includes ${data.science.filter(x=>x.baseline).length} baseline records awaiting recheck and historical stages.</p>${chart}
  <div class="hLine hMinor">${tool('Preclinical',num(m.preclinical)+' preclinical records')}${action('families','By mechanism →')}</div></section>
  ${feature()}</div>
- <a href="#atlas/evolution" class="hFite"><div><small>FITE　 /　 Failure-Informed Therapeutic Evolution</small><h2>When a trial falls short, what does the next team try?</h2></div><span>↗</span></a>
+ <a href="releases/" class="hFite"><div><small>Data library　 /　 Quarterly editions</small><h2>Download the evidence report and datasets</h2></div><span>↗</span></a>
  <div class="hGrid hLower"><section class="hLatest"><div class="hLine"><h2>Latest intelligence</h2>${pageLink(4,'All updates →')}</div>
  ${latest.map(newsRow).join('')||'<p>No dated updates in this snapshot.</p>'}
  <div class="edLine">${pageLink(4,'Trial milestones →','?group=Milestones')}${tool('Weekly digest report','Weekly report')}</div></section>
@@ -275,7 +282,7 @@ function company(x){
  const chart=years.length>1?'<h3>Cash at period end</h3>'+years.map(y=>'<div class="edMoney"><span>'+E(y.date)+'</span><i style="width:'+100*y.cash/Math.max(1,...years.map(z=>z.cash))+'%"></i><span>'+money(y.cash)+'</span></div>').join('')+'<p>Cash only. Marketable securities may be separate.</p>':'';
  const stories=feed().filter(y=>clean(y.company)===k&&y.type!=='Milestones').slice(0,4);
  const deals=data.deals.filter(y=>[y.buyer,y.seller].some(v=>clean(v)===k));
- sheet(x.company,'<p>'+E([x.country,x.listing,latest?.ticker||x.ticker].filter(v=>v&&!/unknown|not verified/i.test(v)).join(' · ')||'Directory record')+'</p><div class="edLine">'+'<a href="research/?company='+encodeURIComponent(x.company)+'">Equity research →</a>'+action('full:'+x.company,'Full profile & follow')+action('related:'+x.company,'Find related records')+'</div><h3>Programs · '+x.drugs.length+'</h3>'+x.drugs.map(r=>'<div class="edLine">'+action('drug:'+r.id,r.asset)+' '+E(r.stage)+' · '+E(r.family)+'</div>').join('')+
+ sheet(x.company,'<p>'+E([x.country,x.listing,latest?.ticker||x.ticker].filter(v=>v&&!/unknown|not verified/i.test(v)).join(' · ')||'Directory record')+'</p><div class="edLine">'+'<a href="research/?company='+encodeURIComponent(x.company)+'">Equity research →</a>'+action('full:'+x.company,'Full profile & follow')+action('related:'+x.company,'Find related records')+'</div><h3>Programs · '+x.drugs.length+'</h3>'+x.drugs.map(r=>'<div class="edLine">'+action('drug:'+r.id,r.asset)+' <a href="drugs/'+encodeURIComponent(r.id)+'/">Evidence ↗</a>'+' '+E(r.stage)+' · '+E(r.family)+'</div>').join('')+
  '<p>Links here use exact names. Aliases and subsidiaries may be missing.</p><h3>Reported financials</h3>'+(latest?'<p>'+E(latest.date)+' · Cash '+money(latest.cash)+' · R&D '+money(latest.rd)+' ('+E(latest.period)+')</p>'+ref(latest.source,'Filing data →'):'No matched financial record.')+
  chart+'<details><summary>Transactions ('+deals.length+')</summary>'+deals.map(y=>'<p>'+E([y.kind,y.date,y.asset,y.total].join(' · '))+' '+ref(y.source)+'</p>').join('')+'</details><h3>Latest coverage</h3>'+(stories.map(newsRow).join('')||'No exact matches.'))
 }
@@ -286,12 +293,13 @@ function catalogPage(){
  const configs={
  1:['Drug pipeline','Explore candidates across development stages, including historical programs.',[...new Set(data.science.map(x=>x.family))].sort(),'All mechanisms',tool('Trial monitor')+tool('Outcome plots')+tool('World map')+tool('Preclinical','Preclinical watch')+action('fulltable','Advanced table & saving')],
  2:['Companies','Explore organizations and their linked programs. Select a name for financials, coverage and transactions.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries','<a href="research/">Equity research →</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')],
- 3:['Learning from failure','Failure-Informed Therapeutic Evolution (FITE) compares documented setbacks with alternative designs. A comparison alone cannot establish causality.',[...new Set(F.rows.concat(approvedPairs).map(r=>r[1]))],'All pathways','<a href="#review">Scientific review →</a>'+tool('FITE shortlist','Candidate comparisons')+tool('Failure screening')+tool('FITE','Detailed evidence')],
+ 3:['Learning from failure','Failure-Informed Therapeutic Evolution (FITE) compares documented setbacks with alternative designs. A comparison alone cannot establish causality.',[...new Set(F.rows.concat(approvedPairs).map(r=>r[1]))],'All pathways','<a href="evolution/">Interactive trees →</a><a href="evolution/methods/">Evidence grades</a><a href="scorecards/">Risk assessments</a>'+tool('FITE','Detailed evidence')],
  4:['Intelligence','Dated announcements, disclosures and deals, newest first. Choose Milestones for estimated dates. Alerts are screening leads awaiting verification.',['Alerts',...new Set(feed().map(x=>x.type))],'All updates',tool('Weekly digest report','Weekly digest')+tool('Scientific literature')+tool('Regulatory intelligence')+tool('Catalyst planner')]
  };
  const [name,note,choices,label,links]=configs[i];
- site.innerHTML='<div class="edIntro"><small>NEURODRUG ATLAS &nbsp; / &nbsp; 0'+i+'</small><h1>'+name+'</h1><p>'+note+'</p><div class="edLine">'+links+'</div></div><div class="edFilters">'+field(['','Drug, developer or target','Name, ticker or drug','Candidate or developer','Headline or company'][i],params.get('q')||'')+opt(label,choices,g)+(i===1?opt('All stages',[...new Set(data.science.map(x=>x.stage))].sort((a,b)=>stageRank(a)-stageRank(b)),ph).replace('edGroup','edPhase')+opt('All statuses',[...new Set(data.science.map(x=>x.status))].sort(),params.get('status')).replace('edGroup','edStatus'):'')+action('reset','Clear')+'</div><div id="edResult"></div>';
- for(const [id,k] of [['edQuery','q'],['edGroup','group'],['edPhase','phase'],['edStatus','status']])if(by(id))by(id).oninput=e=>{put(k,e.target.value);results()};
+ const grades=i===1?'<select id="evGrade" aria-label="Evidence status"><option value="">All evidence states</option>'+['Verified','Baseline · recheck','Recorded · unverified','Recheck due'].map(t=>'<option '+(params.get('grade')===t?'selected':'')+'>'+t+'</option>').join('')+'</select>':'';
+ site.innerHTML='<div class="edIntro"><small>NEURODRUG ATLAS &nbsp; / &nbsp; 0'+i+'</small><h1>'+name+'</h1><p>'+note+'</p><div class="edLine">'+links+'</div></div><div class="edFilters">'+field(['','Drug, developer or target','Name, ticker or drug','Candidate or developer','Headline or company'][i],params.get('q')||'')+opt(label,choices,g)+(i===1?opt('All stages',[...new Set(data.science.map(x=>x.stage))].sort((a,b)=>stageRank(a)-stageRank(b)),ph).replace('edGroup','edPhase')+opt('All statuses',[...new Set(data.science.map(x=>x.status))].sort(),params.get('status')).replace('edGroup','edStatus'):'')+grades+action('reset','Clear')+'</div><div id="edResult"></div>';
+ for(const [id,k] of [['evGrade','grade'],['edQuery','q'],['edGroup','group'],['edPhase','phase'],['edStatus','status']])if(by(id))by(id).oninput=e=>{put(k,e.target.value);results()};
  results()
 }
 function results(){
@@ -300,6 +308,7 @@ function results(){
  filtered=sources[i].filter(x=>{
  if(i===4&&!g&&x.type==='Milestones')return false;
  if(i===4&&g==='Alerts'){if(!x.alert)return false}else if(g&&g!==[null,x.family,x.country,x[1],x.type][i])return false;
+ if(i===1&&params.get("grade")&&data.evidenceMarks?.[x.id]?.label!==params.get("grade"))return false;
  if(i===1&&(f&&x.stage!==f||s&&s!==x.status))return false;
  const text=clean(i===1?[x.asset,x.company,x.target,x.moa,x.family,x.id].join(' '):i===2?[x.company,x.ticker,x.country,...x.drugs.map(y=>y.asset)].join(' '):i===3?x.join(' '):[x.title,x.company,x.channel,x.id].join(' '));
  return q.every(w=>text.includes(w))
@@ -309,9 +318,9 @@ function results(){
  (g==='Milestones'?'<p>Earliest first. Estimated primary completion is a data collection milestone. Public results may follow later.</p>':'')+
  (!n?'<p>No records match these filters. Try clearing one.</p>':chart&&i===1?bars(filtered,'stage'):filtered.slice(0,pageSize).map((x,j)=>{
  if(i===4)return newsRow(x);
- if(i===3)return '<article class="edFite"><small>'+E(x[0])+' &nbsp; / &nbsp; '+E(x[1])+'</small><div class="edPair"><section><small>HISTORICAL SETBACK</small><h3>'+E(x[3])+'</h3><b>'+E(x[2])+' · '+E(x[4])+'</b><p>'+E(x[5])+'</p>'+ref(x[13])+'</section><section><small>DIFFERENT APPROACH</small><h3>'+E(x[8])+'</h3><b>'+E(x[7])+' · '+E(x[9])+'</b><p>'+E(x[10])+'</p>'+ref(x[14])+'</section></div><details><summary>Hypothesis, evidence and remaining risks</summary><p>'+E(x[6])+'</p><p>'+E(x[12])+'</p>'+E(x[17])+' '+ref(x[15])+'</details></article>';
+ if(i===3)return '<article class="edFite">'+(/^M[0-9]+$/.test(x[0])?'<a href="failures/'+x[0]+'/">View design questions ↗</a> · ':'')+'<small>'+E(x[0])+' &nbsp; / &nbsp; '+E(x[1])+'</small><div class="edPair"><section><small>HISTORICAL SETBACK</small><h3>'+E(x[3])+'</h3><b>'+E(x[2])+' · '+E(x[4])+'</b><p>'+E(x[5])+'</p>'+ref(x[13])+'</section><section><small>DIFFERENT APPROACH</small><h3>'+E(x[8])+'</h3><b>'+E(x[7])+' · '+E(x[9])+'</b><p>'+E(x[10])+'</p>'+ref(x[14])+'</section></div><details><summary>Hypothesis, evidence and remaining risks</summary><p>'+E(x[6])+'</p><p>'+E(x[12])+'</p>'+E(x[17])+' '+ref(x[15])+'</details></article>';
  if(i===2)return '<div class="edRecord">'+action('org:'+j,x.company,'edTitle')+'<span>'+E(x.country||'Country unreported')+'</span><span>'+E(x.listing||'Listing unverified')+'</span><span>'+x.drugs.length+' exact links</span></div>';
- return '<div class="edRecord"><div>'+action('drug:'+x.id,x.asset,'edTitle')+'<br>'+E(x.company)+'</div><span>'+E(x.family)+'</span><span>'+E(x.stage)+'<br><small>'+E(x.status)+'</small></span><label><input type="checkbox" data-pick="'+E(x.id)+'" '+(selected.has(x.id)?'checked':'')+'> Compare</label></div>'
+ return '<div class="edRecord"><div>'+action('drug:'+x.id,x.asset,'edTitle')+'<br>'+E(x.company)+'<br><a href="drugs/'+encodeURIComponent(x.id)+'/">Assessment ↗</a> · '+E(data.evidenceMarks?.[x.id]?.label||'Unverified')+' '+E(data.evidenceMarks?.[x.id]?.date)+'</div><span>'+E(x.family)+'</span><span>'+E(x.stage)+'<br><small>'+E(x.status)+'</small></span><label><input type="checkbox" data-pick="'+E(x.id)+'" '+(selected.has(x.id)?'checked':'')+'> Compare</label></div>'
  }).join('')+(pageSize<n?action('more','Show more ↓'):''))
 }
 function guide(){
@@ -321,7 +330,7 @@ function guide(){
  ['Interpret a setback','Compare the historical observation with a later design. Expand each pair for the hypothesis and remaining uncertainty.',pageLink(3,'Read comparisons →')],
  ['Track an event','Filter the feed by source type. Milestones are registry estimates. Alerts and study results are separate evidence.',pageLink(4,'See updates →')+tool('Alerts')],
  ['Save and revisit','Workspace stores items on this browser. For device sync, use your account and import your own local entries. Use Search to save a query.',action('space','Workspace')+action('account','Account & alerts')],
- ['Inspect the data','Use the detailed guide for definitions, shortcuts and methodology. Scientific approvals still require authorized review.',tool('User Guide','Full guide')+tool('Sources')+tool('Scientific Review & Approval Center','Review center')]].map(([h,p,b])=>'<section class="edHelp"><h3>'+h+'</h3><div><p>'+p+'</p><div class="edLine">'+b+'</div></div></section>').join('')
+ ['Inspect the data','Use the detailed guide for definitions, shortcuts and methodology. Scientific approvals still require authorized review.',tool('User Guide','Full guide')+tool('Sources')]].map(([h,p,b])=>'<section class="edHelp"><h3>'+h+'</h3><div><p>'+p+'</p><div class="edLine">'+b+'</div></div></section>').join('')
 }
 function renderPage(i){
  close();activate(i);pageSize=32;params=new URLSearchParams(location.hash.split('?')[1]);last=location.hash||'#atlas/home';
@@ -345,7 +354,7 @@ function command(k){
  if(a==='tools')return directory();
  if(a==='tool'&&tools.includes(v))return go(v);
  if(a==='page')return jump(+v);
- if(a==='menu')return sheet('Navigate',pages.map((l,i)=>'<h3>'+pageLink(i)+'</h3>').join('')+'<div class="edLine">'+action('tools','All tools')+action('space','Workspace')+action('library','Explore profiles')+action('account',by('atlasLogin')?.textContent||'Account')+'</div>');
+ if(a==='menu')return sheet('Navigate','<div class="edLine">'+navigation()+pageLink(5)+'</div>'+'<div class="edLine">'+action('tools','All tools')+action('space','Workspace')+action('library','Explore profiles')+action('account',by('atlasLogin')?.textContent||'Account')+'</div>');
  if(a==='return'){const y=returnY;location.hash=last;setTimeout(()=>scrollTo(0,y),80);return}
  if(a==='share'){drawer.close();pfCopy(location.href);return}
  if(a==='org')return company(filtered[+v]);
