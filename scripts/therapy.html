@@ -3,17 +3,17 @@
 *{box-sizing:border-box}body{margin:0;background:#faf9f4;color:#133a3c;font:16px/1.5 system-ui,sans-serif}a{color:#00685d;text-underline-offset:4px}header{background:#11393a;color:white}header div,main{max-width:1260px;margin:auto;padding:17px 32px}header div,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header a{color:white;text-decoration:none}header strong{font: bold 23px Georgia}main{padding-top:28px}h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(30px,3.5vw,52px)/1.1 Georgia,serif;letter-spacing:-.03em}h2{font-size:33px}h3{font-size:18px}small,.sub{color:#51696a;font-size:14px}.tag{font-size:12px;color:#006e60;font-weight:750;letter-spacing:.11em;text-transform:uppercase}button,select,input{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #bdccca;border-radius:7px;padding:9px 12px}input{cursor:text;max-width:100%}button:hover,select:hover{border-color:#167a70;background:#edf7f2}button[aria-pressed=true]{background:#006659;color:white;border-color:#006659}button:focus-visible,a:focus-visible{outline:3px solid #cc722c;outline-offset:3px}#switch{width:100%;margin:22px 0 25px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}#switch button{font-size:14px;font-weight:600;min-height:47px}#question{margin-top:6px;font-size:18px}.panel{border:1px solid #d2ded8;background:white;border-radius:14px;overflow:hidden;margin:18px 0}.pad{padding:20px}.nodegrid,.event{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:5px}.nodegrid{padding:14px;background:#e6f1ed}.nodegrid button{border:1px solid transparent;background:transparent;padding:8px 4px;position:relative;font-weight:650;font-size:15px}.nodegrid button:hover,.nodegrid button[aria-pressed=true]{background:white;border-color:#68aaa0;color:#133a3c}.nodegrid button:not(:last-child):after{content:'→';position:absolute;top:32%;right:-13px;color:#648f85;font-size:21px}svg{display:block;width:100%;height:78px}#controls{padding:15px 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px}#controls strong{margin-right:auto}#events{padding:0 14px}.event{border:0;border-top:1px solid #e2e7e5;width:100%;padding:10px 0;background:transparent;border-radius:0;text-align:left;position:relative;align-items:center}.event:hover{background:#f3f8f6}.event span{grid-row:1;grid-column:var(--col);color:var(--tone);background:var(--light);border-left:4px solid currentColor;border-radius:7px;display:block;padding:9px 10px;overflow-wrap:anywhere;font-size:14px}.event b,.event em{display:block}.event em{font-size:12px;font-style:normal}.event time{font-size:16px;font-weight:700;grid-column:var(--year);grid-row:1;padding-left:12px}.event .note{grid-column:var(--note);grid-row:1;text-align:right;justify-self:end;padding:0 12px;font-size:14px}.event .note:after{content:' ↗';color:#007064}.event .mobile{display:none}.hint{background:#f3f7f5;padding:14px 20px;font-size:14px}.section{margin:40px 0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}.card{border:1px solid #d1dfd8;background:white;border-radius:12px;padding:18px}.card p,dialog p{margin:9px 0}.card summary{cursor:pointer;color:#00685d;font-weight:650}.record{display:grid;grid-template-columns:1.25fr 1fr 1fr .9fr;gap:15px;border-bottom:1px solid #dbe5df;padding:14px 18px;text-align:left;width:100%;border-radius:0;border-width:0 0 1px;align-items:center;overflow-wrap:anywhere}.record:last-child{border:0}.record span{font-size:14px}.record small{display:block}dialog{max-width:min(590px,94vw);color:inherit;border:none;border-radius:15px;padding:25px;max-height:88vh}dialog::backdrop{background:#0e2d32aa}dialog button{float:right}dialog h2{margin:15px 0;font-size:29px}dialog a{display:inline-block;margin:6px 12px 6px 0}footer{padding:18px 0 50px}.empty{padding:22px}.muted{color:#527275}#stamp{font-size:13px}.bar+nav{justify-content:start;margin-top:12px}#info{margin:14px 0}#info summary{cursor:pointer}#info p{padding-top:8px}
 @media(max-width:800px){#switch{grid-template-columns:repeat(2,1fr);margin:15px 0}#switch button{padding:6px;font-size:13px}main,header div{padding:15px}header div{font-size:13px}.nodegrid{display:flex;flex-direction:column;padding:8px}.nodegrid button{display:flex;align-items:center;gap:13px;padding:0 7px;text-align:left}.nodegrid button svg{width:76px;height:45px}.nodegrid button:not(:last-child):after{content:'↓';top:78%;left:40px;right:auto;font-size:14px}.event{grid-template-columns:46px 1fr}.event span{grid-column:2;grid-row:1}.event time{grid-column:1;grid-row:1;padding:0;font-size:14px}.event .note{grid-column:2;grid-row:2;justify-self:start;text-align:left;padding:2px 0}.event .mobile{display:block;font-weight:500}.cards{grid-template-columns:1fr}.record{grid-template-columns:1fr 1fr;gap:7px}.record span:last-child{grid-column:1/-1}#controls{padding:12px}#controls strong{width:100%}#controls select{max-width:100%}#controls button{padding:8px}h2{font-size:27px}#question{font-size:16px}header strong{font-size:20px}#stamp{display:block}.bar{gap:8px}nav{gap:10px}input{width:100%}}
 @media print{header,#switch,#controls,nav,dialog,#more{display:none}.event,.card,.record{break-inside:avoid}body{background:white}*{print-color-adjust:exact}}
-@media(min-width:801px){.nodegrid{padding-inline:84px 190px}.nodegrid button{overflow-wrap:anywhere}.event{padding-inline:70px 176px;min-height:80px}.event time,.event .note{position:absolute;top:50%;transform:translateY(-50%);grid-column:auto;grid-row:auto}.event time{left:0}.event .note{right:0;width:174px}}</style></head><body>
+@media(min-width:801px){.nodegrid{padding-inline:84px 190px}.nodegrid button{overflow-wrap:anywhere}.event{padding-inline:70px 176px;min-height:80px}.event time,.event .note{position:absolute;top:50%;transform:translateY(-50%);grid-column:auto;grid-row:auto}.event time{left:0}.event .note{right:0;width:174px}}#branches{display:flex;gap:8px;flex-wrap:wrap;padding:12px}#branches button{background:#ecf5f2;border-left:3px solid teal}#branches button[aria-pressed=true]{background:#103e39;color:white}#branches b{width:100%}#controls{flex-wrap:wrap}#controls>*{max-width:100%}.subnav{padding:10px 0;display:flex;gap:16px;flex-wrap:wrap}#quality{margin:14px 0;padding:12px;background:#edf3f1;overflow-wrap:anywhere}#quality summary{cursor:pointer}#quality p{max-width:78ch}.event span{min-width:0} .note{overflow-wrap:anywhere} @media(max-width:800px){#controls{display:flex}#controls select{flex:1 1 125px}} </style></head><body>
 <header><div><strong><a href="https://neurodrugatlas.com/">NeuroDrug Atlas</a></strong><nav><a href="https://neurodrugatlas.com/evolution/">FITE trees ↗</a><a href="https://neurodrugatlas.com/evidence/">Program library ↗</a></nav></div></header>
-<main><div class="bar"><h1>Therapeutic Evolution Atlas</h1><span id="stamp"></span></div>
+<main><div class="subnav"><a href="/#atlas/home">Home</a><a href="/#atlas/programs">Pipeline</a><a href="/evolution/">FITE trees</a><a href="/evidence/">Evidence directory</a></div><div class="bar"><h1>Therapeutic Evolution Atlas</h1><span id="stamp"></span></div>
 <p class="sub">Select a mechanism to trace drug designs across time, compare setbacks and explore related programs.</p>
 <div id="switch" role="group" aria-label="Mechanisms"></div>
 <div class="bar"><h2 id="title"></h2><nav><a href="#cases" id="fc"></a><a href="#programs" id="pc"></a></nav></div>
 <p id="question"></p>
 <section class="panel"><div class="nodegrid" id="nodes"></div>
-<div id="controls"><strong>Selected milestones · choose a pathway step to filter</strong><select aria-label="Therapeutic approach" id="mode"></select><button id="sort">Latest first</button><button id="reset">Reset</button></div>
+<div id="branches"></div><div id="controls"><select aria-label="Decade" id="decade"></select><select aria-label="Evidence model" id="model"></select><select aria-label="Evidence set" id="scope"><option value="">Milestones</option><option value="more">Include related research</option><option value="auto">Automatic only</option></select><strong>Selected milestones · choose a pathway step to filter</strong><select aria-label="Therapeutic approach" id="mode"></select><button id="sort">Latest first</button><button id="reset">Reset</button></div>
 <div id="events"></div><div class="hint" id="hint"></div></section>
-<p class="hint" id="feed"></p><details id="info"><summary>How to interpret these figures</summary><p>Automatic publication entries use title matches. Registry entries require linked trial IDs and intervention names. Dots group reports by approach at each step. Counts reflect records, not independent trials or effect sizes. These schematics organize intervention points. They simplify parallel pathways and feedback loops. Arrows show a conceptual sequence, not inevitable progression. Dates identify reports or US regulatory decisions, not invention dates. Effects from different trials cannot be compared directly.</p><p>APP means amyloid precursor protein. ASOs are antisense oligonucleotides. Small interfering RNA (siRNA) uses RNA interference. BACE1 and γ-secretase act at distinct cleavage steps. Aβ42 vaccination is placed across several Aβ forms. Phase and company entries below are separate from historical milestones.</p><p>Program membership is a text-based association using the target, mechanism or family. A program can appear under several topics. No automated association establishes clinical benefit, causal succession or expert approval.</p></details>
+<p class="hint" id="feed"></p><details id="quality"><summary>Source health and screening criteria</summary><p id="health"></p><p>Priority reflects how closely the title, abstract and study type match the search. Scores of 70 or more enter the timeline. Explicit endpoint signals also appear. Lower scores are available under Include related research. Scores do not estimate efficacy or scientific validity. Model labels and topic branches are automated suggestions for retrieved papers. The five biological steps are curated.</p><a href="/data/evolution-audit.json" target="_blank">View build audit ↗</a></details><details id="info"><summary>How to interpret these figures</summary><p>Automatic publication entries use title matches. Registry entries require linked trial IDs and intervention names. Dots group reports by approach at each step. Counts reflect records, not independent trials or effect sizes. These schematics organize intervention points. They simplify parallel pathways and feedback loops. Arrows show a conceptual sequence, not inevitable progression. Dates identify reports or US regulatory decisions, not invention dates. Effects from different trials cannot be compared directly.</p><p>APP means amyloid precursor protein. ASOs are antisense oligonucleotides. Small interfering RNA (siRNA) uses RNA interference. BACE1 and γ-secretase act at distinct cleavage steps. Aβ42 vaccination is placed across several Aβ forms. Phase and company entries below are separate from historical milestones.</p><p>Program membership is a text-based association using the target, mechanism or family. A program can appear under several topics. No automated association establishes clinical benefit, causal succession or expert approval.</p></details>
 <section class="section" id="cases"><div class="tag">Failure-Informed Therapeutic Evolution</div><div class="bar"><h2>How did the strategy change?</h2><button id="allCases"></button></div><p class="sub">Design cards compare two sourced milestones. They do not count as reviewed failure cases. A different design does not establish why an earlier trial failed.</p><div id="comparisons" class="cards"></div></section>
 <section class="section" id="programs"><div class="tag">Database snapshot</div><div class="bar"><h2>Related programs</h2><button id="allPrograms"></button></div><p class="sub" id="numbers"></p><nav><input type="search" id="query" placeholder="Drug, company or target" aria-label="Search programs"><select id="stage" aria-label="Program stage"></select><button id="secondary">Additional topics</button><button id="csv">Export filtered CSV</button></nav><div class="panel" id="records"></div><button id="more">Show more</button></section>
 <footer class="sub">Research resource only. Curated milestones are updated editorially. Related programs and approved comparisons refresh on site rebuilds. <a href="https://neurodrugatlas.com/contact.html">Report a correction</a></footer>
@@ -34,8 +34,27 @@ const options=(s,label,items)=>$(s).innerHTML='<option value="">'+label+'</optio
 const dialog=markup=>{$('body').innerHTML=markup;$('detail').showModal()};
 $('close').onclick=()=>$('detail').close();
 const tones={Antibody:['#204e93','#eaf1fc'],ASO:['#006454','#e2f4ee'],siRNA:['#006454','#e2f4ee'],'Small molecule':['#9a4225','#fcf0e7']};
+let topic='';
+const info=r=>D.meta[p.key+r[6]],period=r=>String(Math.floor(r[0]/10)*10)+'s';
+const inventory=()=>p.history.concat(p.related);
+function active(){
+ return inventory().filter(r=>($('scope').value==='more'||($('scope').value==='auto'?info(r).score!==null:p.history.includes(r)))&&(!$('model').value||info(r).level===$('model').value)&&(!$('decade').value||period(r)===$('decade').value)&&(!topic||info(r).branch===topic))
+}
+function branches(){
+ const names=Object.keys(p.branches);
+ $('branches').innerHTML=names.length?'<b>Research branches · topic matches</b>'+names.map(n=>'<button aria-pressed="'+(topic===n)+'">↳ '+E(n)+' · '+p.branches[n].length+'</button>').join(''):'';
+ Array.from($('branches').querySelectorAll('button')).forEach((b,i)=>b.onclick=()=>{topic=topic===names[i]?'':names[i];step=0;$('scope').value=topic?'more':'';timeline()});
+}
+function configure(){
+ topic='';$('scope').value='';
+ options('decade','All decades',inventory().map(period));
+ options('model','All models',inventory().map(r=>info(r).level));
+ options('mode','All approaches',inventory().map(r=>r[2]));
+}
+for(const id of ['scope','model','decade'])$(id).onchange=()=>{if(id==='scope')topic='';timeline()};
+$('health').textContent=D.health.issues+' retrieval issues · '+D.health.retained+' archived source records not refreshed. '+Object.entries(D.health.feeds).map(([k,v])=>k+' '+v).join(' · ');
 function draw(i){
- const rows=p.history.filter(r=>(r[3]===i+1||(r[3]===0&&i>=2))&&(!$('mode').value||$('mode').value===r[2]));
+ const rows=active().filter(r=>(r[3]===i+1||(r[3]===0&&i>=2))&&(!$('mode').value||$('mode').value===r[2]));
  const modes=[...new Set(rows.map(r=>r[2]))];
  const marks=modes.map((m,n)=>{
  const x=50+(n-(modes.length-1)/2)*Math.min(16,82/modes.length),c=(tones[m]||['#684189'])[0];
@@ -44,26 +63,26 @@ function draw(i){
  return icon(p.art[i]).replace('100 66','100 88').replace('</svg>',marks+'</svg>')+E(p.nodes[i])+'<small style="display:block;font-weight:400">'+rows.length+' reports</small>'
 }
 $('feed').textContent=D.sync+' • Select an approach to redraw the evidence overlay. Unplaced registry events span the row.';
-function timeline(){
+function timeline(){branches();
  $('nodes').innerHTML=p.nodes.map((n,i)=>'<button aria-pressed="'+(step===i+1)+'">'+draw(i)+'</button>').join('');
  Array.from($('nodes').children).forEach((b,i)=>b.onclick=()=>{step=step===i+1?0:i+1;timeline();$('nodes').children[i].focus({preventScroll:true})});
- const history=p.history.filter(r=>(!step||step===r[3]||(r[3]===0&&step>=3))&&(!$('mode').value||$('mode').value===r[2])).sort((a,b)=>desc?b[0]-a[0]:a[0]-b[0]);
- $('events').innerHTML=history.map(([year,n,m,j,label])=>{
+ const history=active().filter(r=>(!step||step===r[3]||(r[3]===0&&step>=3))&&(!$('mode').value||$('mode').value===r[2])).sort((a,b)=>desc?b[0]-a[0]:a[0]-b[0]);
+ $('events').innerHTML=history.map(([year,n,m,j,label],idx)=>{const detail=info(history[idx]);
  const colors=tones[m]||['#684189','#f4ecfa'],col=j===null?'1 / 6':j||'3 / 6',yr=j===1?2:1,note=j>=4?'2 / 4':j===3?'4 / 6':j===0?'2 / 3':'3 / 6';
- return '<button class="event" style="--col:'+col+';--year:'+yr+';--note:'+note+';--tone:'+colors[0]+';--light:'+colors[1]+'"><time>'+year+'</time><span><b>'+E(n)+'</b><em>'+E(m)+(j===null?' · Step unresolved':'')+'</em><em class="mobile">'+E(j===null?'Step unresolved':p.nodes[j-1]||'Multiple Aβ forms')+'</em></span><div class="note">'+E(label)+'</div></button>'
+ return '<button class="event" style="--col:'+col+';--year:'+yr+';--note:'+note+';--tone:'+colors[0]+';--light:'+colors[1]+'"><time>'+year+'</time><span><b>'+E(n)+'</b><em>'+E(m)+(j===null?' · Step unresolved':'')+'</em><em class="mobile">'+E(j===null?'Step unresolved':p.nodes[j-1]||'Multiple Aβ forms')+'</em></span><div class="note">'+E(label)+' · '+E(detail.level)+(detail.retained?' · archived':'')+'</div></button>'
  }).join('')||'<p class="empty">No selected milestones for this combination. Reset to see the whole pathway.</p>';
  Array.from($('events').children).forEach((b,i)=>b.onclick=()=>{
  if(!history[i])return;
  const [year,n,mode,j,label,note,u]=history[i];
- dialog('<div class="tag">'+year+' · '+E(label)+'</div><h2>'+E(n)+'</h2><b>'+E(mode)+' · '+E(j===null?'Step unresolved':p.nodes[j-1]||'Multiple Aβ forms')+'</b><p>'+E(note)+'</p>'+url(u,'Read primary source')+D.cases.filter(x=>!x.design&&[x.earlier,x.alternative].some(v=>v.toLowerCase().includes(n.toLowerCase()))).map(x=>url('https://neurodrugatlas.com/failures/'+x.id+'/','FITE '+x.id)).join(''))
+ dialog('<div class="tag">'+year+' · '+E(label)+'</div><h2>'+E(n)+'</h2><b>'+E(mode)+' · '+E(j===null?'Step unresolved':p.nodes[j-1]||'Multiple Aβ forms')+'</b><p>'+E(note)+'</p>'+ '<p>'+E(info(history[i]).level)+' · '+(info(history[i]).score===null?'Editorial':('Priority '+info(history[i]).score+'/100'))+'</p><p>'+E(info(history[i]).reason)+'</p>'+(info(history[i]).retained?'<p>Archive · not refreshed this run</p>':'')+url(u,'Open source')+D.cases.filter(x=>!x.design&&[x.earlier,x.alternative].some(v=>v.toLowerCase().includes(n.toLowerCase()))).map(x=>url('https://neurodrugatlas.com/failures/'+x.id+'/','FITE '+x.id)).join(''))
  });
- $('hint').textContent=history.length+' of '+p.history.length+' milestones · '+(step?p.nodes[step-1]:'All steps')+'. Select a row for study details and sources. Dates mark selected reports or approvals.';
+ $('hint').textContent=history.length+' of '+inventory().length+' records · '+(step?p.nodes[step-1]:'All steps')+'. Select a row for study details and sources. Dates mark selected reports or approvals.';
  $('sort').textContent=desc?'Earliest first':'Latest first';
 }
 function cases(){
  const list=D.cases.filter(x=>allF||x.groups.includes(p.key));
  $('allCases').textContent=allF?'Show related only':'All comparisons ('+D.cases.length+')';
- $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+E(x.id)+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+' → '+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+(x.design?'Design comparison · not a verified failure':url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'))+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All comparisons to explore other pathways.</p>';
+ $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+(x.signal?'Proposed · check source':x.design?'Design comparison':E(x.id))+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+(x.signal?' vs ':' → ')+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+(x.signal?'Automated signal · pending review':x.design?'Design comparison · not a verified failure':url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'))+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All comparisons to explore other pathways.</p>';
 }
 let extra=false;
 $('secondary').onclick=()=>{extra=!extra;allP=false;resetP()};
@@ -90,9 +109,9 @@ function select(key){
  $('switch').innerHTML=D.paths.map(x=>'<button aria-pressed="'+(x===p)+'">'+E(x.name)+'</button>').join('');
  Array.from($('switch').children).forEach((b,i)=>b.onclick=()=>{history.pushState(null,'','#'+D.paths[i].key);select(D.paths[i].key);$('switch').children[i].focus({preventScroll:true});if(innerWidth<801)$('title').scrollIntoView()});
  $('pc').textContent=pool().length+' programs ↓';$('fc').textContent=D.cases.filter(x=>x.groups.includes(p.key)).length+' comparisons ↓';
- options('mode','All approaches',p.history.map(x=>x[2]));timeline();cases();resetP();
+ configure();timeline();cases();resetP();
 }
-$('mode').onchange=timeline;$('sort').onclick=()=>{desc=!desc;timeline()};$('reset').onclick=()=>{desc=false;step=0;$('mode').value='';timeline()};
+$('mode').onchange=timeline;$('sort').onclick=()=>{desc=!desc;timeline()};$('reset').onclick=()=>{desc=false;step=0;configure();timeline()};
 $('allCases').onclick=()=>{allF=!allF;cases()};$('allPrograms').onclick=()=>{extra=false;allP=!allP;resetP()};
 $('query').oninput=$('stage').onchange=()=>programs();$('more').onclick=()=>{limit+=12;programs(false)};
 $('csv').onclick=()=>{
@@ -104,3 +123,147 @@ $('stamp').textContent=(D.preview?'Preview · ':'Database · ')+new Date(D.updat
 for(const [id,section] of [['fc','cases'],['pc','programs']])$(id).onclick=e=>{e.preventDefault();$(section).scrollIntoView()};
 window.onpopstate=()=>select(location.hash.slice(1));select(location.hash.slice(1));
 </script></body></html>
+
+<!-- HOME MODULE START -->
+<script type="text/plain" id="homeModule">
+// Home discovery. Included in the generated edition closure, with no external dependencies.
+const discovery=/*DISCOVERY_DATA*/null;
+const discoveryKey='nda.discovery.1';
+const localVisits=()=>{
+ try{return JSON.parse(localStorage.getItem(discoveryKey)||'{}')}catch{return {}}
+};
+let preferences=localVisits()||{};
+function persistHome(){
+ try{localStorage.setItem(discoveryKey,JSON.stringify(preferences));return true}catch{return false}
+}
+function visited(id){
+ if(!preferences.remember||!discovery.programs.some(x=>x.id===id))return;
+ preferences.recent=[id,...(preferences.recent||[]).filter(v=>v!==id)].slice(0,6);
+ persistHome()
+}
+document.addEventListener('click',e=>{
+ const b=e.composedPath().find(x=>x?.dataset?.ed?.startsWith('drug:')||x?.href&&typeof x.href==='string'&&/\/drugs\/AD-\d+\//.test(x.href));
+ if(b)visited(b.dataset?.ed?.split(':')[1]||b.href.match(/\/drugs\/(AD-\d+)\//)[1])
+},true);
+function startDiscovery(){
+ const host=by('ndaDiscover');if(!host)return;
+ const root=host.attachShadow({mode:'open'});
+ const {paths,programs,cases}=discovery, today=data.updated.slice(0,10),day=Math.floor(Date.parse(today)/86400000),week=Math.floor((day+3)/7);
+ const pick=(xs,n)=>xs[n%xs.length], link=p=>'#atlas/therapies?path='+p.key;
+ const $=id=>root.getElementById(id);
+ const esc=E;
+ const seq=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+ /*ATLAS_ICON*/
+ const source=(u,n)=>/^https:\/\//i.test(u)?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>':esc(n);
+ const drugLink=x=>'<a href="drugs/'+esc(x.id)+'/">'+esc(x.asset)+' ↗</a>';
+ const list=paths.map(p=>({...p,items:programs.filter(x=>x.groups[p.key])}));
+ const topic=pick(list,day),drug=pick(programs,day),failure=pick(cases,week);
+ const rx=list.map(p=>{
+ const names=[...p.terms,...p.items.map(x=>x.asset.split(' (')[0]).filter(n=>n.length>=5)];
+ return new RegExp('(?:^|[^a-z0-9])(?:'+names.map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?:$|[^a-z0-9])','i')
+ });
+ const relevant=/alzheimer|amyloid[ -]?(?:beta|β)|lecanemab|donanemab|aducanumab|tau (?:PET|pathology|tangles)|dementia due to AD/i;
+ const unique=new Set();
+ const stories=feed().filter(x=>x.type!=='Milestones'&&/^https:\/\//i.test(x.source)&&x.title&&relevant.test(x.title)&&!/market (?:report|outlook|forecast)|market\s*-\s*openpr|corrigendum|erratum/i.test(x.title)).map(x=>({...x,age:day-Math.floor(Date.parse(x.date.slice(0,10))/86400000),tags:list.filter((p,i)=>rx[i].test(x.title)).map(p=>p.key)})).filter(x=>{
+ const k=x.title.toLowerCase().replace(/[^a-z0-9]/g,'');
+ if(x.age<0||x.age>=60||unique.has(k)||unique.has(x.source))return false;
+ unique.add(k);unique.add(x.source);return true
+ });
+ const month=today.slice(0,7);
+ const events=[...new Map(data.events.filter(x=>/alzheimer/i.test(x.name)&&x.date&&x.date.slice(0,7)>month&&/^NCT\d{8}$/.test(x.id)&&!/TERMINATED|WITHDRAWN|COMPLETED/.test(x.status)).map(x=>[x.id,x])).values()].sort((a,b)=>a.date.localeCompare(b.date));
+ const stageOrder=['Approved for AD','Phase 3','Phase 2b','Phase 2','Phase 1','Preclinical'];
+ function card(p,i){
+ const lead=stageOrder.map(s=>p.items.find(x=>x.stage===s&&!/stopped|fail|withdraw|discontinu|terminated/i.test(x.status))).find(Boolean);
+ const c=cases.filter(c=>c.groups.includes(p.key)).length;
+ const recent=stories.some(x=>x.age<7&&x.tags.includes(p.key));
+ return '<a class="mechanism" href="'+link(p)+'"><div class="art">'+icon(p.art[[4,2,1,3,0,2,2,1,1,4][i]])+(recent?'<span>New coverage</span>':'')+'</div><strong>'+esc(p.name)+' ↗</strong><div>'+p.items.length+' programs · '+c+' FITE</div><small>Highest listed stage</small><b>'+esc(lead?lead.stage+' · '+(lead.modality||lead.asset):'No stage available')+'</b><small>Latest selected milestone</small><b>'+esc(p.latest)+'</b></a>'
+ }
+ const story=x=>'<div class="story"><small>'+esc(x.date.slice(0,10))+' · '+esc(x.type)+(x.alert?' · Screening lead':'')+'</small>'+source(x.source,x.title)+'</div>';
+ const tile=(title,body)=>'<section><small>'+title+'</small>'+body+'</section>';
+ const options=programs.map(x=>'<option value="'+esc(x.id)+'">'+esc(x.asset)+'</option>').join('');
+ root.innerHTML=`<style>
+ :host{display:block;background:#f6f8f5;color:#123c36;font:16px/1.48 var(--ui,system-ui)}*{box-sizing:border-box}
+ .wrap{width:min(91%,1280px);margin:auto;padding:34px 0 26px}
+ a{color:#06685c;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+ h2,h3,p{margin:0 0 10px}h2{font-size:clamp(25px,3vw,38px);letter-spacing:-.04em;line-height:1.12}h3{font-size:22px;line-height:1.18;letter-spacing:-.025em;margin-top:8px}
+ p{color:#455e5b}small{display:block;font-size:12px;letter-spacing:.03em;color:#566f69;margin:6px 0 3px}
+ section>small:first-child,.eyebrow{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#876044}
+ .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+ .rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/5);gap:12px;overflow:auto;scroll-snap-type:x mandatory;padding:7px 0 14px}
+ section,.mechanism,details{border-radius:16px;background:white;border:1px solid #d7e3de;padding:21px;min-width:0;overflow-wrap:anywhere}
+ .mechanism{font-size:14px;font-weight:400;scroll-snap-align:start;padding:15px;color:#163f39}
+ .mechanism:hover{border-color:#248477;text-decoration:none}.mechanism strong{display:block;font-size:17px;line-height:1.25;min-height:44px}
+ .mechanism b{font-weight:500;font-size:13px}.mechanism small{margin-top:12px}
+ .art{display:flex;align-items:center;justify-content:space-between;height:68px;margin-bottom:9px}
+ svg{width:72px;max-height:65px}.art span{font-size:11px;color:#00685d;background:#dcf3e9;border-radius:12px;padding:3px 7px}
+ button,select{font:inherit;font-size:14px;cursor:pointer;border:1px solid #a8c7bf;border-radius:20px;background:white;color:#124f47;padding:8px 13px;max-width:100%}
+ button:hover,button[aria-pressed=true]{background:#11483f;color:white}
+ .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+ .dark{background:#103e39;color:white}.dark a,.dark p,.dark small{color:#d4eee7}
+ .story{padding:8px 0;border-top:1px solid #e0e9e5;font-size:14px}.story a{display:block}
+ details{margin-top:10px}summary{cursor:pointer;font-weight:650}
+ .picks{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.picks button{font-size:13px}
+ table{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:15px;font-size:14px}td,th{text-align:left;vertical-align:top;padding:9px;border-top:1px solid #d8e7df}th{width:22%}select{width:48%}
+ .trend{display:grid;grid-template-columns:1.7fr 1fr auto;gap:12px;align-items:center;font-size:14px;padding:8px 0}.trend i{display:block;height:6px;border-radius:4px;background:#16766a}
+ .smallnote{font-size:13px;margin:8px 0}
+ @media(max-width:1080px){.rail{grid-auto-columns:32%}.grid{grid-template-columns:1fr 1fr}}
+ @media(max-width:720px){.rail{grid-auto-columns:68%}.grid{grid-template-columns:1fr}.wrap{padding-top:22px}section,details{padding:16px}th,td{padding:5px;font-size:13px}.trend{grid-template-columns:1.5fr .6fr auto}}
+ @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+ </style><div class="wrap">
+ <div class="row"><div><small class="eyebrow">01　 /　 What has been tried?</small><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">FITE trees ↗</a></div></div>
+ <p>Follow a target from early experiments to clinical trials. Switch mechanisms to compare approaches.</p>
+ <div class="rail" id="rail">${list.map(card).join('')}</div>
+ <p class="smallnote">Stages include unverified records. Programs can appear under several mechanisms. FITE counts exclude proposed and design-only cards. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
+ <div id="recent"></div>
+ <div class="grid">
+ ${tile('Drug of the day','<h3>'+drugLink(drug)+'</h3><p>'+esc(drug.moa)+'</p><small>'+esc(drug.company)+' · '+esc(drug.stage)+' · '+esc(drug.marks)+'</small>')}
+ <section class="dark"><small>02　 /　 Failure of the week</small><h3>${esc(failure.earlier.split(';')[0])}</h3><p>${esc(failure.observation)}</p><a href="failures/${esc(failure.id)}/">Why did it fall short? →</a></section>
+ ${tile('03　 /　 Mechanism spotlight','<h3>'+esc(topic.name)+'</h3><p>'+esc(topic.q)+'</p><a href="'+link(topic)+'">What changed in the next approach? →</a>')}
+ </div>
+ <div class="row"><h2>This week in Alzheimer’s research</h2><a href="#atlas/brief">All intelligence →</a></div>
+ <div class="grid">
+ ${tile('What changed this week?',stories.filter(x=>x.age<7&&(x.tags.length||/alzheimer|dementia/i.test(x.title))).slice(0,3).map(story).join('')||'<p>No matching dated headlines in this snapshot.</p>')}
+ ${tile('Upcoming trial catalysts','<p class="smallnote">Estimated primary completions after '+esc(month)+'. Public results can come later.</p>'+(events.slice(0,3).map(x=>'<div class="story"><small>'+esc(x.date)+' · '+esc(x.id)+'</small>'+source('https://clinicaltrials.gov/study/'+x.id,x.name)+'</div>').join('')||'No future estimates available.')+'<a href="#atlas/brief?group=Milestones">Trial calendar →</a>')}
+ ${tile('Trending mechanisms','<p class="smallnote">Matched headlines in the latest 30 days versus the previous 30 days. One story may cover multiple topics.</p><div id="trends"></div>')}
+ </div>
+ <section><div class="row"><h3>My research feed</h3><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics for this browser. These choices do not change your email subscriptions.</p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></section>
+ <details id="compare"><summary>Compare two drugs</summary><p class="smallnote">Explore differences in reported mechanisms and development stages. These records do not establish relative effectiveness.</p><div class="row"><select id="first" aria-label="First drug">${options}</select><select id="second" aria-label="Second drug">${options}</select></div><div id="pair" aria-live="polite"></div></details>
+ <details id="quiz"><summary>Test your knowledge · scientific quiz</summary><div id="questionBox"></div></details>
+ <p class="smallnote">Daily and weekly selections rotate with dataset updates. Coverage reflects dated records available through ${esc(today)}.</p>
+ </div>`;
+ $('account').onclick=()=>command('account');
+ const slide=n=>$('rail').scrollBy({left:n*($('rail').firstElementChild.offsetWidth+12)*(innerWidth>1080?5:1),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ $('prev').onclick=()=>slide(-1);$('next').onclick=()=>slide(1);
+ const counts=list.map(p=>{const records=stories.filter(x=>x.tags.includes(p.key)),n=records.filter(x=>x.age<30).length;return {...p,n,old:records.length-n}}).filter(p=>p.n||p.old).sort((a,b)=>(b.n-b.old)-(a.n-a.old)||b.n-a.n);
+ $('trends').innerHTML=counts.slice(0,6).map(p=>'<a class="trend" href="'+link(p)+'"><span>'+esc(p.name)+'</span><i style="width:'+Math.round(100*p.n/Math.max(1,...counts.map(c=>c.n)))+'%"></i><span>'+p.n+' vs '+p.old+'</span></a>').join('')||'Too few matching headlines.';
+ let followed=new Set(Array.isArray(preferences.follow)?preferences.follow:[]);
+ function mine(){
+  $('choices').innerHTML=list.map(p=>'<button aria-pressed="'+followed.has(p.key)+'">'+esc(p.name)+'</button>').join('')+'<button id="clear">Clear topics</button>';
+  const rows=stories.filter(x=>x.tags.some(k=>followed.has(k))).slice(0,5);
+  $('mine').innerHTML=followed.size?rows.map(story).join('')||'No matching headlines in the latest 60 days.':'Select a topic to show matching headlines from the latest 60 days.';
+  Array.from($('choices').children).forEach((b,i)=>b.onclick=()=>{const k=list[i]?.key;if(!k)followed.clear();else if(followed.has(k))followed.delete(k);else followed.add(k);preferences.follow=[...followed];const saved=persistHome();mine();if(!saved)$('mine').append(' Storage unavailable. Choices last for this view.');$('choices').children[i].focus({preventScroll:true})})
+ }
+ function recent(){
+  preferences=localVisits()||preferences;
+  const ids=Array.isArray(preferences.recent)?preferences.recent:[];
+  $('recent').innerHTML='<details><summary>Recently viewed programs'+(ids.length?' · '+ids.length:'')+'</summary><p class="smallnote">Optional. Save up to six program IDs in this browser. Turning this off clears them.</p><button id="historyToggle">'+(preferences.remember?'Turn off and clear':'Enable recent history')+'</button> '+ids.map(id=>programs.find(x=>x.id===id)).filter(Boolean).map(drugLink).join(' · ')+'</details>';
+  $('historyToggle').onclick=()=>{preferences.remember=!preferences.remember;preferences.recent=[];let ok=persistHome();recent();$('recent').firstChild.open=true;if(!ok)$('recent').firstChild.append(' Browser storage unavailable.')}
+ }
+ function compare(){
+  const a=programs.find(x=>x.id===$('first').value),b=programs.find(x=>x.id===$('second').value);
+  $('pair').innerHTML=a===b?'Select two different drugs.':'<table><tbody>'+Object.entries({asset:'Program',company:'Sponsor',target:'Target',modality:'Modality',moa:'Mechanism',stage:'Stage',status:'Status',marks:'Evidence'}).map(([k,v])=>'<tr><th>'+v+'</th>'+[a,b].map(x=>'<td>'+(k==='asset'?drugLink(x):esc(x[k]||'Unreported'))+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+ }
+ $('first').value=(programs.find(x=>/^lecanemab/i.test(x.asset))||programs[0]).id;$('second').value=(programs.find(x=>/^donanemab/i.test(x.asset))||programs[1]).id;
+ $('first').onchange=$('second').onchange=compare;
+ let index=day;
+ function quiz(){
+  const p=pick(list,index),r=pick(p.quiz,Math.floor(index/list.length)),choices=[p,pick(list,index+3),pick(list,index+7)];
+  for(let j=0;j<index%3;j++)choices.push(choices.shift());
+  $('questionBox').innerHTML='<p>Which Atlas mechanism includes the '+r[0]+' milestone for '+esc(r[1])+'?</p><div class="picks">'+choices.map(x=>'<button>'+esc(x.name)+'</button>').join('')+'</div><div role="status" id="answer"></div>';
+  Array.from($('questionBox').querySelectorAll('button')).forEach((b,j)=>b.onclick=()=>{$('answer').innerHTML='<b>'+(choices[j]===p?'Correct. ':'The Atlas places this under ' +esc(p.name)+'. ')+'</b>'+esc(r[5])+' '+source(r[6],'Read study')+' <button id="another">Next question →</button>';$('another').onclick=()=>{index++;quiz()}})
+ }
+ mine();recent();compare();quiz();
+ window.addEventListener('pageshow',()=>{if(host.isConnected)recent()},{once:true})
+}
+
+</script>

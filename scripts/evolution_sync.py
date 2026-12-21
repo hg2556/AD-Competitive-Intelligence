@@ -54,8 +54,8 @@ QUESTIONS={
 'bbb':'Does temporarily increasing permeability improve local antibody exposure enough to change clinical outcomes?',
 'neurons':'Do delivery location and tissue distribution explain the gap between early observations and controlled testing?'}
 def get(base,params):
-    req=Request(base+'?'+urlencode(params),headers={'User-Agent':'NeuroDrugAtlas/2 contact@neurodrugatlas.com'})
-    with urlopen(req,timeout=12) as f:return json.load(f)
+    req=Request(base+('?'+urlencode(params) if params else ''),headers={'User-Agent':'NeuroDrugAtlas/2 contact@neurodrugatlas.com'})
+    with urlopen(req,timeout=25) as f:return json.load(f)
 def norm(s):return re.sub('[^a-z0-9]','',s.lower())
 def enrich(d,site=None):
     paths={p['key']:p for p in d['paths']}
@@ -75,58 +75,181 @@ def enrich(d,site=None):
         d['cases'].append(dict(id='Design-'+key,design=True,pathway=p['name'],groups=[key],earlier=a[1],alternative=b[1],
             observation=str(a[0])+' · '+a[4]+' — '+a[5],difference=str(b[0])+' · '+b[4]+' — '+b[5],
             hypothesis=QUESTIONS[key],risk='Selected reports may differ in model, population and endpoint. No direct ranking or causal link is implied.',old=a[6],new=b[6],open=False))
-    # Only attach literature to an explicitly mapped intervention, never infer a target from a search hit.
-    lookup={}
-    for p in paths.values():
-        for r in p['history']:
-            if len(r[1].split())==1 and len(r[1])>=4:lookup[r[1].lower()]=(p,r)
-    found={k:[] for k in paths}
-    status=[]
-    def add(k,year,name,kind,note,url,node=None,mode=None):
-        if not str(year).isdigit() or not 1900<=int(year)<=datetime.date.today().year:return
-        if any(t[6].rstrip('/')==url.rstrip('/') for t in paths[k]['history']+found[k]):return
-        found[k].append([int(year),name,mode or 'Registry',node,kind,note,url])
-    online=site is not None and os.getenv('ATLAS_OFFLINE')!='1'
-    if online:
-        try:
-            query='SRC:MED AND TITLE_ABS:alzheimer* AND ('+' OR '.join('TITLE:"'+s+'"' for s in lookup)+') NOT PUB_TYPE:"Review"'
-            js=get('https://www.ebi.ac.uk/europepmc/webservices/rest/search',dict(query=query,format='json',pageSize=500))
-            for item in js['resultList']['result']:
-                title=item.get('title','')
-                if not str(item.get('pmid','')).isdigit() or re.search('retract|erratum|correction|review|meta-analysis',title,re.I):continue
-                hits=[s for s in lookup if re.search(r'(?<!\w)'+re.escape(s)+r'(?!\w)',title,re.I)]
-                if len(hits)!=1 or not re.search('alzheimer',title,re.I):continue
-                p,r=lookup[hits[0]]
-                if sum(t[1]==r[1] for t in found[p['key']])>=4:continue
-                add(p['key'],item.get('pubYear'),r[1],'Auto · publication',title+' • Title match only. Step inherited from the indexed intervention. Study findings have not been assessed.','https://pubmed.ncbi.nlm.nih.gov/'+item['pmid']+'/',r[3],r[2])
-            status.append('Europe PMC checked')
-        except Exception as e:status.append('Europe PMC unavailable')
-        byid={}
-        for x in index.values():
-            for u in x['studyLinks'] or []:
-                m=re.search(r'NCT\d{8}',str(u))
-                if m:byid.setdefault(m[0],[]).append(x)
-        ids=sorted(byid)
-        errors=0
-        for start in range(0,len(ids),50):
+    refresh(d,site)
+
+# Scientific evidence screening and archive
+"""Source-backed research signals. Never writes approval or program status."""
+import os,json,re,datetime,collections,concurrent.futures,hashlib
+from pathlib import Path
+
+TERMS={
+'amyloid':('amyloid beta','BACE1','protofibril'),
+'tau':('tau aggregation','MAPT','tau seeding'),
+'immune':('microglia','TREM2','neuroinflammation'),
+'apoe':('APOE4','apolipoprotein E','lipid transport'),
+'synapse':('synaptic plasticity','synaptic dysfunction','NMDA receptor'),
+'mitochondria':('mitochondrial dysfunction','mitophagy','mitochondrial biogenesis','mitochondrial respiration','NAD supplementation'),
+'proteostasis':('autophagy','lysosomal clearance','proteostasis'),
+'insulin':('insulin resistance','intranasal insulin','insulin signaling'),
+'bbb':('blood brain barrier','focused ultrasound','transferrin receptor','receptor mediated transcytosis','brain shuttle'),
+'neurons':('neurotrophic','nerve growth factor','BDNF','neuronal survival','axon regeneration')}
+BAD=r'corrigend|errat|correct(?:ion|ed article)|retract|withdrawn article|commentary|letter to|editorial|meta.analysis|review|protocol for|cost.effect|economic|budget impact|pricing|simulation|in silico|docking|molecular dynamics|analogues?|analogs?|expression of concern|reply to|donepezil.based'
+NEG=r'\b(?:did not (?:meet|achieve|reach) (?:its |the |their )?(?:prespecified |pre.specified )?primary (?:efficacy )?end ?point|failed to meet (?:its |the )?primary (?:efficacy )?end ?point)\b'
+def has(pattern,text):return bool(re.search(pattern,text,re.I))
+def category(s):
+    animals=has(r'\b(mouse|mice|rats?|murine|transgenic|zebrafish|monkeys?|primates?|drosophila)\b',s)
+    cells=has(r'in vitro|organoid|cell culture|cell line|ipsc|cultured neurons',s)
+    human=has(r'\b(participants|patients|volunteers|clinical trial|phase [123i]+[ab]?|randomi[sz]ed|people with|human subjects)\b',s)
+    if animals or cells:return 'Mixed' if human else ('Animal' if animals else 'Cell')
+    return 'Human' if human else 'Unclear'
+def clean(s):return re.sub(r'\s+',' ',re.sub('<[^>]*>',' ',str(s))).strip()[:6000]
+def make(k,y,name,title,url,kind,level,score,reason,branch,step=None,mode='Discovery',failure='',doi=''):
+    return dict(key=k,row=[int(y),name,mode,step,kind,title,url],level=level,score=score,reason=reason,branch=branch,failure=failure,doi=doi.lower(),seen=datetime.date.today().isoformat())
+def paper(p,it):
+    title=clean(it.get('title',''));abstract=clean(it.get('abstractText',''))
+    types=str(it.get('pubTypeList',''));pmid=str(it.get('pmid',''));year=str(it.get('pubYear',''))
+    if not pmid.isdigit() or not year.isdigit() or not has('alzheimer',title) or has(BAD,title+' '+types) or str(it.get('isRetracted','')).lower() in ('y','true'):return
+    hits=[r for r in p['history'] if has(r'(?<!\w)'+re.escape(r[1])+r'(?!\w)',title)]
+    terms=[s for s in TERMS[p['key']] if norm(s) in norm(title)]
+    if not hits and not terms:return
+    r=hits[0] if len({h[1] for h in hits})==1 else None
+    level=category(title+' '+abstract[:800])
+    trial=has('clinical trial|randomi[sz]ed|phase [123i]+',title+' '+types)
+    intervention=has('treatment|delivery|improves?|protects?|restores?|inhibit|modulat|therap|targeting|reduces?|stimulat|agonist|reverses?|antibody',title)
+    if not (trial or intervention or r):return
+    reason=['Alzheimer title +20','named intervention +25' if r else 'pathway phrase +15']
+    score=20+(25 if r else 15)
+    for flag,value,tag in [(trial,20,'trial language'),(intervention,15,'intervention language'),(bool(abstract),10,'abstract'),(level in ('Cell','Animal','Human'),10,'model identified')]:
+        if flag:score+=value;reason.append(tag+' +'+str(value))
+    failure=''
+    if trial and level=='Human' and r:
+        failure=next((s[:500] for s in re.split(r'(?<=[.!?])\s+',abstract) if has(NEG,s) and not has('previous|prior|earlier|although|would|if |other trial',s)),'')
+    branch=next((t for t in terms if t.lower() not in [v.lower() for v in p['nodes']]),'')
+    return make(p['key'],year,r[1] if r else (terms or ['Multiple agents'])[0],title,'https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/','Publication',level,score,', '.join(reason),branch,r[3] if r else None,r[2] if r else 'Discovery',failure,str(it.get('doi') or ''))
+def search(p,assets):
+    names=[r[1] for r in p['history']]+assets[:18]
+    tokens=sorted(set(list(TERMS[p['key']])+[n for n in names if re.fullmatch(r'[A-Za-z0-9 -]{4,35}',n)]))
+    q='SRC:MED AND TITLE:alzheimer* AND ('+' OR '.join('TITLE:"'+t+'"' for t in tokens)+') NOT PUB_TYPE:"Review"'
+    base='https://www.ebi.ac.uk/europepmc/webservices/rest/search'
+    try:js=get(base,dict(query=q,format='json',resultType='core',pageSize=24))
+    except Exception:
+        q='SRC:MED AND TITLE:alzheimer* AND ('+' OR '.join('TITLE:"'+t+'"' for t in TERMS[p['key']])+')'
+        js=get(base,dict(query=q,format='json',resultType='core',pageSize=12))
+    rows=[]
+    for it in js['resultList']['result']:
+        x=paper(p,it)
+        if not x:
+            name=next((a for a in assets if len(a)>=5 and has(r'(?<!\w)'+re.escape(a)+r'(?!\w)',it.get('title',''))),None)
+            if name:x=paper(dict(p,history=p['history']+[[0,name,'Program match',None]]),it)
+        if x:rows.append(x)
+    return rows
+def registry(ids,links):
+    js=get('https://clinicaltrials.gov/api/v2/studies',{'filter.ids':','.join(ids),'pageSize':50})
+    rows=[]
+    for s in js['studies']:
+        a=s['protocolSection'];i=a['identificationModule'];n=i['nctId'];status=a['statusModule']
+        date=status.get('resultsFirstPostDateStruct',{}).get('date','')
+        stop=clean(status.get('whyStopped',''))
+        failed=status.get('overallStatus')=='TERMINATED' and has('futility|lack of efficacy|lack of benefit|inefficacy',stop) and not has('unrelated|not due|no evidence of futility',stop)
+        if 'alzheimer' not in str(a.get('conditionsModule')).lower():continue
+        names={norm(v['name']) for v in a.get('armsInterventionsModule',{}).get('interventions',[])}
+        for x in links.get(n,[]):
+            if norm(x['asset'].split(' (')[0]) not in names:continue
+            for k in x['groups']:
+                for dt,label,f in [(date,'Results posted',''),(status.get('statusVerifiedDate','') if failed else '','Stop reason recorded',stop)]:
+                    if not dt or not dt[:4].isdigit():continue
+                    rows.append(make(k,dt[:4],x['asset'],dt+' • '+i['briefTitle']+' • '+('Status verification date. '+f if f else 'Posting alone does not establish benefit.'),'https://clinicaltrials.gov/study/'+n,label,'Human',90,'Registry ID, condition and intervention match. Contextual pathway association only.','',None,'Registry',f))
+    return rows
+def identity(x):
+    r=x['row'];return (x['key'],r[6],r[4])
+def valid(x):
+    try:
+        r=x['row']
+        return (x['key'] in TERMS and len(r)==7 and type(r[0])==int and 1900<=r[0]<=datetime.date.today().year and
+          (r[3] is None or type(r[3])==int and 0<=r[3]<=5) and re.fullmatch(r'https://(?:pubmed\.ncbi\.nlm\.nih\.gov/\d+/|clinicaltrials\.gov/study/NCT\d{8})',r[6]) and
+          all(isinstance(v,str) for v in [r[1],r[2],r[4],r[5],*[x[k] for k in ['reason','level','branch','failure','doi','seen']]]) and type(x['score'])==int and 0<=x['score']<=100 and not has(BAD,r[5]))
+    except Exception:return False
+def refresh(d,site,prior=None,fixture=None):
+    paths={p['key']:p for p in d['paths']}
+    assert set(paths)==set(TERMS)
+    references={
+        'mitochondria':[2022,'Mitophagy inducers','Small molecule',3,'Animal models','Cross-species research examined compounds that promote removal of damaged mitochondria. Human efficacy remains unresolved.','https://pubmed.ncbi.nlm.nih.gov/34992270/'],
+        'bbb':[2023,'Trontinemab','Antibody',3,'Animal models','A shuttle antibody was evaluated for brain delivery in nonhuman primates. Projected human dosing is modeling evidence.','https://pubmed.ncbi.nlm.nih.gov/37823690/'],
+        'neurons':[2015,'Encapsulated NGF delivery','Cell therapy',1,'Exploratory human study','Investigators examined brain changes after implantation of cells releasing nerve growth factor. This comparison does not establish efficacy.','https://pubmed.ncbi.nlm.nih.gov/25147108/']}
+    for k,row in references.items():
+        if not any(r[6]==row[6] for r in paths[k]['history']):paths[k]['history'].append(row)
+    online=site and os.getenv('GITHUB_EVENT_NAME')!='pull_request' and os.environ.get('ATLAS_OFFLINE')!='1' and fixture is None
+    stats={};db={};live=set()
+    if prior is None and online:
+        try:prior=get('https://neurodrugatlas.com/data/evolution-audit.json',{})
+        except Exception:stats['archive']='unavailable'
+    if online and (not isinstance(prior,dict) or not ('events' in prior or 'archive' in prior)):
+        raise RuntimeError('Cannot retrieve previous evolution-audit.json. Preserving the deployed archive. Retry this build.')
+    prior=prior or {}
+    for x in prior.get('archive',[]):
+        if valid(x):db[identity(x)]=x
+    for k,l in prior.get('events',{}).items():
+        if prior.get('schema')==3:break
+        for r in l:
+            if k not in paths:continue
             try:
-                js=get('https://clinicaltrials.gov/api/v2/studies',{'filter.ids':','.join(ids[start:start+50]),'pageSize':50})
-                for s in js['studies']:
-                    a=s['protocolSection'];i=a['identificationModule'];n=i['nctId']
-                    dt=a['statusModule'].get('resultsFirstPostDateStruct',{}).get('date','')
-                    if not dt or 'alzheimer' not in str(a.get('conditionsModule')).lower():continue
-                    names={norm(v['name']) for v in a.get('armsInterventionsModule',{}).get('interventions',[])}
-                    for x in byid.get(n,[]):
-                        if norm(x['asset'].split(' (')[0]) not in names:continue
-                        for k in x['groups']:
-                            add(k,dt[:4],x['asset'],'Auto · results posted',dt+' • '+i['briefTitle']+' • Posting does not establish efficacy.','https://clinicaltrials.gov/study/'+n)
-                time.sleep(.35)
-            except Exception:errors+=1
-        status.append('Registry batches failed '+str(errors) if errors else ('Registry checked' if ids else 'No registry links'))
-    else:status.append('Offline preview • live retrieval disabled')
+                title=r[5].split(' • Title match')[0]
+                x=paper(paths[k],dict(title=title,pmid=r[6].rstrip('/').split('/')[-1],pubYear=r[0])) if 'pubmed' in r[6] else make(k,r[0],r[1],title,r[6],'Results posted','Human',90,'Prior registry posting','',None,'Registry')
+                if x and valid(x):db[identity(x)]=x
+            except Exception:continue
+    links=collections.defaultdict(list)
+    for x in d['programs']:
+        for u in x['studyLinks'] or []:
+            m=re.search(r'NCT\d{8}',str(u))
+            if m:links[m[0]].append(x)
+    tasks={k:(search,p,sorted({x['asset'].split(' (')[0] for x in d['programs'] if k in x['groups']})) for k,p in paths.items()}
+    ids=sorted(links)
+    for i in range(0,len(ids),50):tasks['registry'+str(i//50)]=(registry,ids[i:i+50],links)
+    def ingest(rows):
+        for x in rows:
+            if valid(x):
+                db[identity(x)]=x
+                live.add(identity(x))
+    if online:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            futures={pool.submit(*v):k for k,v in tasks.items()}
+            for future,k in futures.items():
+                try:
+                    rows=future.result();ingest(rows);stats[k]=len(rows)
+                except Exception as exc:stats[k]='unavailable '+type(exc).__name__
+    else:ingest(fixture or []);stats['mode']='offline'
+    events={k:[] for k in paths};meta={};counts={}
     for k,p in paths.items():
-        p['history']+=found[k]
-    d['sync']=' · '.join(status)+' · '+str(sum(map(len,found.values())))+' automatic entries'
+        seed=list(p['history']);seen=set();p['related']=[];p['branches']={}
+        for r in seed:
+            seen.add(r[6].rstrip('/'))
+            level='Regulatory' if has('approval|FDA',r[4]) else 'Cell' if 'cell model' in r[4] else 'Animal' if has('mouse|animal',r[4]) else 'Human'
+            if level=='Unclear' and has('phase|pilot trial|human|clinical study',r[4]):level='Human'
+            meta[k+r[6]]=dict(level=level,reason='Editorial selection • '+r[4],score=None)
+        for x in sorted([v for v in db.values() if v['key']==k],key=lambda v:(-bool(v['failure']),-v['score'],-v['row'][0],v['row'][6],v['row'][4])):
+            r=x['row'];url=r[6];tags={url.rstrip('/'),norm(r[5])}
+            if x['doi']:tags.add(x['doi'])
+            if tags&seen or any(x['doi'] and x['doi'] in a[6].lower() for a in seed):continue
+            seen.update(tags)
+            info=dict(x,retained=identity(x) not in live);meta[k+url]=info
+            if x['branch']:p['branches'].setdefault(x['branch'],[]).append(url)
+            if x['score']>=70 or x['failure']:p['history'].append(r);events[k].append(r)
+            else:p['related'].append(r)
+            if x['failure']:
+                alt=next((v for v in reversed(seed) if norm(v[1])!=norm(r[1]) and v[6]!=url),None)
+                if alt:
+                    d['cases'].append(dict(id='Signal-'+hashlib.sha256((k+url).encode()).hexdigest()[:9],design=True,signal=True,pathway=p['name'],groups=[k],earlier=r[1],alternative=alt[1],observation=x['failure'],difference=str(alt[0])+' • '+alt[5],hypothesis='Does the comparison address a different intervention point or clinical population?',risk='Automated pairing by pathway. Verify the full endpoint, population and chronology. No causal succession assumed.',old=url,new=alt[6],open=False))
+        counts[k]=dict(selected=len(events[k]),related=len(p['related']),comparisons=sum(k in c['groups'] for c in d['cases']))
+        if not counts[k]['comparisons']:raise ValueError('Missing comparison '+k)
+    errors=sum(isinstance(v,str) and 'unavailable' in v for v in stats.values())
+    gaps=[k for k,v in counts.items() if not v['selected']]
+    health=dict(noSelectedRetrieval=gaps,feeds=stats,coverage=counts,issues=errors,retained=sum(i not in live for i in db),records=len(db))
+    d.update(meta=meta,health=health,sync=('Offline snapshot' if not online else 'Partial refresh' if errors else 'Refresh complete')+' · '+str(sum(map(len,events.values())))+' selected automatic records')
     if site:
-        print('Atlas sources',d['sync'])
-        (site/'data'/'evolution-audit.json').write_text(json.dumps(dict(updated=d['updated'],sync=d['sync'],events=found,classification=[{k:x[k] for k in ['id','asset','classification','groups']} for x in index.values()]),ensure_ascii=False))
+        audit=dict(schema=3,updated=d['updated'],sync=d['sync'],health=health,events=events,archive=list(db.values()),classification=[{k:x[k] for k in ['id','asset','classification','groups']} for x in d['programs']])
+        (site/'data'/'evolution-audit.json').write_text(json.dumps(audit,ensure_ascii=False))
+        message=d['sync']+' • '+str(errors)+' source issues • '+str(len(d['cases']))+' comparisons including proposals'
+        if gaps:print('::warning::No selected automatic records for '+', '.join(gaps))
+        print(('::warning::' if errors else '')+message)
+        if os.getenv('GITHUB_STEP_SUMMARY'):
+            with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write('\n### Evolution Atlas\n'+message+'\n\n'+json.dumps(health)+'\n')
