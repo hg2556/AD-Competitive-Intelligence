@@ -231,6 +231,8 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     check('Research publications' not in (site/PROFILE).read_text(),'Unexpected publications link')
     import credibility
     credibility.build(site,beacon)
+    import runpy
+    runpy.run_path('lab/build.py',run_name='__main__')
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
 if __name__=='__main__':
     if '--verify' not in sys.argv:build()
