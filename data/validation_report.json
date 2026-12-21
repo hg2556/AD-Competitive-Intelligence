@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-21T20:13:32.868749+00:00",
+  "last_updated": "2026-12-21T20:25:36.310475+00:00",
   "records": [],
   "errors": [],
   "warnings": [
-    "company_sources.json: 55/122 entries lack pipeline URLs",
+    "company_sources.json: 54/122 entries lack pipeline URLs",
     "company_sources.json: 12/122 entries lack any configured collection source",
-    "company_news.json: 65/122 entries without confirmed successful retrieval",
+    "company_news.json: 72/122 entries without confirmed successful retrieval",
     "company_news.json: 4 announcements lack parseable publication dates",
-    "company_pipeline_monitor.json: 60 pages checked; 7 failures",
+    "company_pipeline_monitor.json: 63 pages checked; 5 failures",
     "unified_intelligence.json: Fierce Biotech",
     "weekly_digest.json: 0 historical and 3 undated deal leads; detection date is not transaction date"
   ],
@@ -16,99 +16,99 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1744,
-      "source_date": "2026-12-21T19:58:16.808646+00:00"
+      "source_date": "2026-12-21T20:15:49.992844+00:00"
     },
     "normalized_entities.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-21T20:12:22.063799+00:00"
+      "source_date": "2026-12-21T20:24:46.103776+00:00"
     },
     "pipeline_update_queue.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-21T20:12:22.122273+00:00"
+      "source_date": "2026-12-21T20:24:46.173859+00:00"
     },
     "target_network.json": {
       "status": "available",
       "count": 470,
-      "source_date": "2026-12-21T20:12:22.680566+00:00"
+      "source_date": "2026-12-21T20:24:46.822561+00:00"
     },
     "standardized_clinical_results.json": {
       "status": "available",
       "count": 41,
-      "source_date": "2026-12-21T20:12:22.537517+00:00"
+      "source_date": "2026-12-21T20:24:46.652413+00:00"
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 296,
-      "source_date": "2026-12-21T20:12:09.579597+00:00"
+      "source_date": "2026-12-21T20:24:36.723714+00:00"
     },
     "moa_analysis_queue.json": {
       "status": "available",
       "count": 311,
-      "source_date": "2026-12-21T20:12:22.608091+00:00"
+      "source_date": "2026-12-21T20:24:46.738513+00:00"
     },
     "source_directory.json": {
       "status": "available",
       "count": 122,
-      "source_date": "2026-12-21T20:02:24.702023+00:00"
+      "source_date": "2026-12-21T20:17:11.786216+00:00"
     },
     "source_coverage.json": {
       "status": "available",
       "count": 501,
-      "source_date": "2026-12-21T20:12:03.647026+00:00"
+      "source_date": "2026-12-21T20:24:29.893712+00:00"
     },
     "source_review_queue.json": {
       "status": "available",
-      "count": 473,
-      "source_date": "2026-12-21T20:12:03.639730+00:00"
+      "count": 471,
+      "source_date": "2026-12-21T20:24:29.885208+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "source_date": "2026-12-21T19:58:16.932219+00:00"
+      "source_date": "2026-12-21T20:15:50.149602+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 453,
-      "source_date": "2026-12-21T20:02:24.786671+00:00"
+      "source_date": "2026-12-21T20:17:11.880041+00:00"
     },
     "company_pipeline_monitor.json": {
       "status": "available",
       "count": 122,
-      "source_date": "2026-12-21T20:07:39.473780+00:00"
+      "source_date": "2026-12-21T20:21:26.469870+00:00"
     },
     "company_financials.json": {
       "status": "available",
       "count": 37,
-      "source_date": "2026-12-21T20:12:22.887525+00:00"
+      "source_date": "2026-12-21T20:24:47.064657+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-21T20:12:22.741905+00:00"
+      "source_date": "2026-12-21T20:24:46.892613+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
       "count": 407,
-      "source_date": "2026-12-21T20:12:03.717106+00:00"
+      "source_date": "2026-12-21T20:24:29.975409+00:00"
     },
     "weekly_digest.json": {
       "status": "available",
       "count": 375,
-      "source_date": "2026-12-21T20:12:22.799302+00:00"
+      "source_date": "2026-12-21T20:24:46.961832+00:00"
     },
     "integrated_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-21T20:12:09.674862+00:00"
+      "source_date": "2026-12-21T20:24:36.834733+00:00"
     },
     "clinical_results.json": {
       "status": "available",
-      "source_date": "2026-12-21T20:12:09.674862+00:00"
+      "source_date": "2026-12-21T20:24:36.834733+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
-      "source_date": "2026-12-21T20:12:09.505833+00:00"
+      "source_date": "2026-12-21T20:24:36.627326+00:00"
     }
   },
   "issues": [
@@ -116,7 +116,7 @@
       "severity": "warning",
       "code": "pipeline_coverage",
       "source": "company_sources.json",
-      "message": "55/122 entries lack pipeline URLs"
+      "message": "54/122 entries lack pipeline URLs"
     },
     {
       "severity": "warning",
@@ -128,7 +128,7 @@
       "severity": "warning",
       "code": "news_partial",
       "source": "company_news.json",
-      "message": "65/122 entries without confirmed successful retrieval"
+      "message": "72/122 entries without confirmed successful retrieval"
     },
     {
       "severity": "warning",
@@ -140,7 +140,7 @@
       "severity": "warning",
       "code": "pipeline_retrieval",
       "source": "company_pipeline_monitor.json",
-      "message": "60 pages checked; 7 failures"
+      "message": "63 pages checked; 5 failures"
     },
     {
       "severity": "warning",
@@ -163,34 +163,34 @@
     "coverage_summary": {
       "organizations": 501,
       "collector_entries": 122,
-      "news_retrieved": 57,
-      "pipeline_checked": 60,
-      "review_rows": 473,
+      "news_retrieved": 50,
+      "pipeline_checked": 63,
+      "review_rows": 471,
       "configured_news": 110,
       "target_percent": 90,
       "configured_percent": 90.2,
-      "news_percent": 46.7,
+      "news_percent": 41.0,
       "target_count": 110,
-      "additional_successes_needed": 53,
+      "additional_successes_needed": 60,
       "lookup_history": {
-        "unavailable": 20,
-        "no match": 1
+        "unavailable": 11,
+        "review": 1,
+        "no match": 9
       },
       "fallback_history": {
-        "not run": 9,
+        "not run": 10,
         "review": 5,
-        "no match": 6,
-        "unavailable": 1
+        "no match": 6
       }
     },
     "company_entries": 122,
     "canonical_names": 122,
-    "missing_pipeline_urls": 55,
+    "missing_pipeline_urls": 54,
     "unconfigured_news_sources": 12,
     "organizations": 501,
-    "successful_news_sources": 57,
-    "pipeline_sources_checked": 60,
-    "pipeline_fetch_failures": 7,
+    "successful_news_sources": 50,
+    "pipeline_sources_checked": 63,
+    "pipeline_fetch_failures": 5,
     "financial_issuers": 37,
     "stale_financial_facts": 0,
     "mismatched_financial_facts": 0,
