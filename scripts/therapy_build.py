@@ -39,10 +39,13 @@ def render(data,preview=False):
     return (HERE/'therapy.html').read_text().replace('/*PAYLOAD*/',content)
 def build(site,master,cases):
     data=prepare(master,cases)
+    import evolution_sync
+    evolution_sync.enrich(data,site)
     dest=site/'therapies';dest.mkdir(exist_ok=True)
     (dest/'index.html').write_text(render(data))
     for folder,records in [('failures',data['cases']),('drugs',data['programs']),('evolution',[{'id':'','groups':[]}])]:
         for row in records:
+            if row.get('design'):continue
             path=site/folder/row['id']/'index.html'
             if not path.exists():continue
             links=' '.join('<a href="/therapies/#'+x['key']+'">'+html.escape(x['name'])+' →</a>' for x in data['paths'] if x['key'] in row['groups'])
