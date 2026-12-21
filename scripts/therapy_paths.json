@@ -1,0 +1,510 @@
+[
+  {
+    "key": "amyloid",
+    "name": "Amyloid-β",
+    "q": "Can we reduce Aβ production, or remove specific forms after they assemble?",
+    "nodes": [
+      "APP messenger RNA",
+      "APP cleavage",
+      "Aβ monomers",
+      "Soluble aggregates",
+      "Fibrils & plaques"
+    ],
+    "art": [
+      "rna",
+      "membrane",
+      "dots",
+      "cluster",
+      "plaque"
+    ],
+    "pattern": "amyloid|aβ|\\bapp\\b|bace1|gamma.secretase|γ.secretase",
+    "history": [
+      [
+        2003,
+        "AN1792",
+        "Vaccine",
+        0,
+        "Human safety report",
+        "Aβ42 vaccination aimed to elicit antibodies against Aβ. Some participants developed meningoencephalitis. The response was not specific to one aggregate state.",
+        "https://pubmed.ncbi.nlm.nih.gov/12847155/"
+      ],
+      [
+        2013,
+        "Semagacestat",
+        "Small molecule",
+        2,
+        "Phase 3 report",
+        "Inhibiting γ-secretase was intended to reduce Aβ generation. Cognition did not improve and function worsened at the higher dose.",
+        "https://pubmed.ncbi.nlm.nih.gov/23883379/"
+      ],
+      [
+        2014,
+        "OL-1",
+        "ASO",
+        1,
+        "Mouse study",
+        "This antisense oligonucleotide targeted APP expression in mice. The experiment did not establish benefit in people.",
+        "https://pubmed.ncbi.nlm.nih.gov/24577464/"
+      ],
+      [
+        2018,
+        "Verubecestat",
+        "Small molecule",
+        2,
+        "Phase 3 report",
+        "Blocking BACE1 targeted an earlier cleavage step. Aβ lowering did not slow decline in mild-to-moderate disease.",
+        "https://pubmed.ncbi.nlm.nih.gov/29719179/"
+      ],
+      [
+        2018,
+        "Solanezumab",
+        "Antibody",
+        3,
+        "Phase 3 report",
+        "An antibody favoring soluble monomeric Aβ did not significantly slow cognitive decline in mild dementia. FITE also covers a separate prevention trial.",
+        "https://pubmed.ncbi.nlm.nih.gov/29365294/"
+      ],
+      [
+        2023,
+        "ALN-APP",
+        "siRNA",
+        1,
+        "Sponsor interim report",
+        "Small interfering RNA directs RNA interference against APP messenger RNA. Early changes in APP biomarkers do not establish clinical benefit.",
+        "https://investors.alnylam.com/press-release?id=d756afbd-21b0-40ce-a19d-e94b99f28795"
+      ],
+      [
+        2023,
+        "Lecanemab",
+        "Antibody",
+        4,
+        "US traditional approval",
+        "Preferential binding to protofibrils does not exclude fibril binding. Clinical decline slowed on average in early disease. Brain swelling and bleeding are safety concerns.",
+        "https://www.fda.gov/news-events/press-announcements/fda-converts-novel-alzheimers-disease-treatment-traditional-approval"
+      ],
+      [
+        2024,
+        "Donanemab",
+        "Antibody",
+        5,
+        "US approval",
+        "Targets a modified form of Aβ in plaques. Decline slowed on average in early symptomatic disease. Brain swelling and bleeding are safety concerns.",
+        "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-adults-alzheimers-disease"
+      ]
+    ]
+  },
+  {
+    "key": "tau",
+    "name": "Tau",
+    "q": "Can we lower tau production, limit assembly or intercept tau outside the neuron?",
+    "nodes": [
+      "MAPT transcript",
+      "Tau protein",
+      "Abnormal tau",
+      "Aggregates",
+      "Extracellular seeds"
+    ],
+    "art": [
+      "rna",
+      "strand",
+      "modified",
+      "plaque",
+      "dots"
+    ],
+    "pattern": "\\btau\\b|mapt|p-tau",
+    "history": [
+      [
+        2016,
+        "LMTM",
+        "Small molecule",
+        4,
+        "Phase 3 report",
+        "The proposed intervention was inhibition of tau aggregation. The prespecified primary analysis did not establish benefit as add-on treatment.",
+        "https://pubmed.ncbi.nlm.nih.gov/27863809/"
+      ],
+      [
+        2022,
+        "Semorinemab",
+        "Antibody",
+        5,
+        "Phase 2 report",
+        "This antibody was designed to recognize extracellular tau. The TAURIEL trial did not show slowing of clinical progression.",
+        "https://pubmed.ncbi.nlm.nih.gov/35696185/"
+      ],
+      [
+        2023,
+        "BIIB080",
+        "ASO",
+        1,
+        "Exploratory human study",
+        "An antisense oligonucleotide targets MAPT RNA. Changes in CSF tau and exploratory PET measures are biomarker findings.",
+        "https://pubmed.ncbi.nlm.nih.gov/37902726/"
+      ]
+    ]
+  },
+  {
+    "key": "immune",
+    "name": "Neuroinflammation",
+    "q": "How does broad suppression of inflammation differ from targeting a microglial receptor?",
+    "nodes": [
+      "Damage signals",
+      "Microglia",
+      "TREM2 signaling",
+      "Immune response",
+      "Tissue effects"
+    ],
+    "art": [
+      "dots",
+      "cell",
+      "membrane",
+      "cluster",
+      "neuron"
+    ],
+    "pattern": "inflamm|immune|microgli|trem2|\\bcd3\\b|complement|\\brage\\b",
+    "history": [
+      [
+        2003,
+        "Naproxen & rofecoxib",
+        "Small molecule",
+        4,
+        "Randomized trial",
+        "These anti-inflammatory drugs inhibit cyclooxygenases. Neither slowed progression in this trial. This does not test every immune mechanism.",
+        "https://pubmed.ncbi.nlm.nih.gov/12783912/"
+      ],
+      [
+        2024,
+        "AL002",
+        "Antibody",
+        3,
+        "First-in-human report",
+        "Agonism of the microglial receptor TREM2 was examined for target engagement and safety. This early report does not establish clinical efficacy.",
+        "https://pubmed.ncbi.nlm.nih.gov/39444037/"
+      ]
+    ]
+  },
+  {
+    "key": "apoe",
+    "name": "APOE & lipids",
+    "q": "Could modifying apoE expression, structure or isoform alter handling of lipids and amyloid?",
+    "nodes": [
+      "APOE isoform",
+      "Expression",
+      "Protein structure",
+      "Lipid transport",
+      "Aβ handling"
+    ],
+    "art": [
+      "dna",
+      "rna",
+      "strand",
+      "lipid",
+      "cluster"
+    ],
+    "pattern": "\\bapoe[234]?\\b|apo-e|\\blxr\\b|abca1|lipid transport",
+    "history": [
+      [
+        2016,
+        "Bexarotene",
+        "Small molecule",
+        2,
+        "Exploratory human trial",
+        "RXR activation was studied as an indirect way to alter apoE biology and amyloid handling. The primary analysis did not establish overall amyloid reduction.",
+        "https://pubmed.ncbi.nlm.nih.gov/26822146/"
+      ],
+      [
+        2018,
+        "ApoE4 structure corrector",
+        "Small molecule",
+        3,
+        "Human cell model",
+        "Researchers tested whether changing apoE4 conformation could counter toxic effects in neurons derived from human stem cells.",
+        "https://pubmed.ncbi.nlm.nih.gov/29632371/"
+      ],
+      [
+        2023,
+        "APOE2 gene delivery",
+        "Gene therapy",
+        1,
+        "Mouse preprint",
+        "Adding an APOE2 expression construct reduced amyloid deposition in a mouse model. This report was a preprint, not human evidence.",
+        "https://pubmed.ncbi.nlm.nih.gov/37645718/"
+      ]
+    ]
+  },
+  {
+    "key": "synapse",
+    "name": "Synaptic dysfunction",
+    "q": "Which part of neurotransmission is being changed to address cognitive symptoms?",
+    "nodes": [
+      "Presynaptic cell",
+      "Vesicle release",
+      "Synaptic cleft",
+      "Receptors",
+      "Neuronal response"
+    ],
+    "art": [
+      "neuron",
+      "lipid",
+      "dots",
+      "membrane",
+      "neuron"
+    ],
+    "pattern": "synap|neurotransmi|nmda|5-ht6|cholin|\\bgaba\\b|catecholamin",
+    "history": [
+      [
+        1998,
+        "Donepezil",
+        "Small molecule",
+        3,
+        "Randomized trial",
+        "Inhibiting acetylcholinesterase prolongs acetylcholine signaling in the cleft. The trial assessed symptomatic benefit.",
+        "https://pubmed.ncbi.nlm.nih.gov/9443470/"
+      ],
+      [
+        2003,
+        "Memantine",
+        "Small molecule",
+        4,
+        "Randomized trial",
+        "NMDA receptor antagonism modulates glutamatergic signaling. The trial enrolled people with moderate-to-severe disease. These trials were not head-to-head.",
+        "https://pubmed.ncbi.nlm.nih.gov/12672860/"
+      ]
+    ]
+  },
+  {
+    "key": "mitochondria",
+    "name": "Mitochondrial dysfunction",
+    "q": "Can reducing oxidative stress or supporting energy metabolism protect neurons?",
+    "nodes": [
+      "Energy substrates",
+      "NAD pool",
+      "Mitochondria",
+      "Oxidative stress",
+      "Cell injury"
+    ],
+    "art": [
+      "dots",
+      "cluster",
+      "mito",
+      "burst",
+      "neuron"
+    ],
+    "pattern": "mitochondri|nad\\+? metabolism|mitophagy",
+    "history": [
+      [
+        2011,
+        "MitoQ",
+        "Small molecule",
+        4,
+        "Mouse study",
+        "A mitochondria-targeted antioxidant was tested for protection against oxidative injury and early pathology in a transgenic model.",
+        "https://pubmed.ncbi.nlm.nih.gov/22049413/"
+      ],
+      [
+        2018,
+        "Nicotinamide riboside",
+        "NAD precursor",
+        2,
+        "Mouse study",
+        "NAD replenishment was investigated in a mouse model with impaired DNA repair. NAD biology extends beyond mitochondria.",
+        "https://pubmed.ncbi.nlm.nih.gov/29432159/"
+      ]
+    ]
+  },
+  {
+    "key": "proteostasis",
+    "name": "Proteostasis",
+    "q": "How could cells eliminate damaged proteins through autophagy and lysosomal pathways?",
+    "nodes": [
+      "Damaged cargo",
+      "Autophagy control",
+      "Autophagosome",
+      "Lysosome",
+      "Breakdown"
+    ],
+    "art": [
+      "plaque",
+      "membrane",
+      "vesicle",
+      "lipid",
+      "dots"
+    ],
+    "pattern": "autophag|lysosom|proteosta|progranulin|\\bmtor\\b|proteasom",
+    "history": [
+      [
+        2010,
+        "Rapamycin",
+        "Small molecule",
+        2,
+        "Mouse study",
+        "mTOR inhibition was associated with enhanced autophagy and reduced Aβ in a mouse model. mTOR has other functions as well.",
+        "https://pubmed.ncbi.nlm.nih.gov/20376313/"
+      ],
+      [
+        2014,
+        "Astrocytic TFEB",
+        "Gene expression",
+        4,
+        "Mouse study",
+        "Increasing TFEB in astrocytes enhanced lysosome formation and Aβ clearance in this model. This was experimental gene expression.",
+        "https://pubmed.ncbi.nlm.nih.gov/25031402/"
+      ],
+      [
+        2020,
+        "Nilotinib",
+        "Small molecule",
+        2,
+        "Exploratory clinical study",
+        "Repurposed kinase inhibition was studied for safety and biomarker effects. Autophagic clearance is a proposed mechanism, not a proven clinical explanation.",
+        "https://pubmed.ncbi.nlm.nih.gov/32468646/"
+      ]
+    ]
+  },
+  {
+    "key": "insulin",
+    "name": "Insulin resistance",
+    "q": "Can metabolic therapies alter brain insulin signaling or glucose use?",
+    "nodes": [
+      "Insulin delivery",
+      "Insulin receptor",
+      "Cell signaling",
+      "Glucose metabolism",
+      "Neuronal function"
+    ],
+    "art": [
+      "dots",
+      "membrane",
+      "cluster",
+      "mito",
+      "neuron"
+    ],
+    "pattern": "insulin|glp-?1|ppar|glucose metabol",
+    "history": [
+      [
+        2010,
+        "Rosiglitazone",
+        "Small molecule",
+        3,
+        "Phase 3 report",
+        "PPAR-γ activation was studied as an indirect insulin-sensitizing strategy. The trial did not establish cognitive efficacy.",
+        "https://pubmed.ncbi.nlm.nih.gov/20733306/"
+      ],
+      [
+        2012,
+        "Intranasal insulin",
+        "Peptide",
+        1,
+        "Pilot clinical report",
+        "Nasal delivery aimed to increase central insulin exposure. The pilot examined memory and functional outcomes.",
+        "https://pubmed.ncbi.nlm.nih.gov/21911655/"
+      ],
+      [
+        2020,
+        "Intranasal insulin",
+        "Peptide",
+        1,
+        "Multisite clinical report",
+        "The primary cohort did not show a significant cognitive benefit. Delivery device differences complicate comparison with the pilot.",
+        "https://pubmed.ncbi.nlm.nih.gov/32568367/"
+      ]
+    ]
+  },
+  {
+    "key": "bbb",
+    "name": "Blood–brain barrier",
+    "q": "Can delivery into the brain be improved without damaging the barrier?",
+    "nodes": [
+      "Bloodstream",
+      "Endothelium",
+      "Barrier transport",
+      "Brain exposure",
+      "Target engagement"
+    ],
+    "art": [
+      "dots",
+      "membrane",
+      "vesicle",
+      "dots",
+      "cluster"
+    ],
+    "pattern": "\\bbbb\\b|blood.brain|\\btfr\\b|transferrin receptor|brain.shutt",
+    "history": [
+      [
+        2018,
+        "Focused ultrasound",
+        "Device",
+        2,
+        "Human feasibility study",
+        "MRI-guided ultrasound with microbubbles was used to transiently open the barrier in a small study. Feasibility is distinct from clinical benefit.",
+        "https://pubmed.ncbi.nlm.nih.gov/30046032/"
+      ],
+      [
+        2020,
+        "Hippocampal targeting",
+        "Device",
+        2,
+        "Human feasibility study",
+        "The approach explored delivery access to deeper memory-related regions, including the hippocampus.",
+        "https://pubmed.ncbi.nlm.nih.gov/32284421/"
+      ],
+      [
+        2024,
+        "Ultrasound + aducanumab",
+        "Combination",
+        4,
+        "Three-participant study",
+        "Researchers compared regional amyloid changes after pairing ultrasound opening with an antibody. Clinical efficacy cannot be inferred from this small study.",
+        "https://pubmed.ncbi.nlm.nih.gov/38169490/"
+      ]
+    ]
+  },
+  {
+    "key": "neurons",
+    "name": "Neurodegeneration",
+    "q": "Can local growth factor delivery support vulnerable neuronal circuits?",
+    "nodes": [
+      "Growth factor supply",
+      "Receptor signaling",
+      "Axon support",
+      "Synaptic integrity",
+      "Neuron survival"
+    ],
+    "art": [
+      "dots",
+      "membrane",
+      "strand",
+      "vesicle",
+      "neuron"
+    ],
+    "pattern": "neuroprotect|neurodegener|\\bbdnf\\b|\\bngf\\b|neurotroph|neuronal survival",
+    "history": [
+      [
+        2005,
+        "NGF-expressing cells",
+        "Cell therapy",
+        1,
+        "Phase 1 report",
+        "Genetically modified cells were implanted to deliver nerve growth factor locally. Early observations required controlled testing.",
+        "https://pubmed.ncbi.nlm.nih.gov/15852017/"
+      ],
+      [
+        2009,
+        "BDNF delivery",
+        "Growth factor",
+        1,
+        "Animal models",
+        "Brain-derived neurotrophic factor was investigated for support of vulnerable circuits in animal models. This is distinct from NGF.",
+        "https://pubmed.ncbi.nlm.nih.gov/19198615/"
+      ],
+      [
+        2018,
+        "AAV2-NGF",
+        "Gene therapy",
+        1,
+        "Randomized clinical trial",
+        "A viral vector delivered the NGF gene. The trial did not demonstrate clinical benefit. Placement and distribution are important design questions.",
+        "https://pubmed.ncbi.nlm.nih.gov/29582053/"
+      ]
+    ]
+  }
+]
