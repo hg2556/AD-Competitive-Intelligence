@@ -89,7 +89,7 @@ const path=s=>/^[a-z]+\/[a-zA-Z0-9_-]+\/$/.test(s)?'/'+s:'/';
 let catalog,books,items=[];
 function links(rows){return rows.map(x=>'<div class="nxItem"><small>'+E(x.date)+' · '+E(x.kind)+'</small><br><a href="'+url(x.source)+'" target="_blank" rel="noreferrer">'+E(x.title)+' ↗</a></div>').join('')||'<p>No dated matches in this window.</p>'}
 function menu(){
- return '<div class="nxTabs">'+act('dashboard','My dashboard')+act('library','Follow & bookmark')+act('options','Email settings')+act('audit','Evidence checks')+act('guide','Guide')+(me?.owner?act('admin','Admin'):'')+'</div>'
+ return '<div class="nxTabs">'+act('dashboard','My dashboard')+act('library','Follow & bookmark')+act('options','Email settings')+'<a href="/evidence/">Drug evidence</a>'+act('guide','Guide')+(me?.owner?act('admin','Admin'):'')+'</div>'
 }
 async function saveSpace(a){
  const r=await api('space',{rev:me.rev,space:a});me.space=a;me.rev=r.rev
@@ -121,7 +121,7 @@ function guide(){
  'Saved searches|Use Save this search while signed in. Open your saved view from My dashboard. To receive updates, select a saved filter in Email settings. A match to ANY phrase, topic or selected search qualifies. Missing fields cannot satisfy strict filters. Sorting and visual layout are ignored.',
  'What gets delivered?|Choose the prior UTC day or week. Alerts are separate and require owner release. No email when no items match. Critical alerts run after release and scheduled processing. A study update may be administrative. Always open the source.',
  'Evidence and export|Evidence checks lists provisional records and design hypotheses. Only designated reviewers can authorize scientific edits. Print any profile or your report to PDF. Export account JSON contains private data. Keep it safe.',
- 'Privacy|Turn optional query history off to clear active entries. Account data → Delete account removes active synced records. Browser storage, existing email, service backups and suppression records are separate.'].map(t=>{const [a,b]=t.split('|');return '<details class="nxItem"><summary>'+a+'</summary><p>'+b+'</p></details>'}).join('')+'<div class="nxTabs">'+act('library','Find a profile')+act('audit','Explore evidence')+'</div>')
+ 'Privacy|Turn optional query history off to clear active entries. Account data → Delete account removes active synced records. Browser storage, existing email, service backups and suppression records are separate.'].map(t=>{const [a,b]=t.split('|');return '<details class="nxItem"><summary>'+a+'</summary><p>'+b+'</p></details>'}).join('')+'<div class="nxTabs">'+act('library','Find a profile')+'<a href="/evidence/">Drug evidence</a>'+'</div>')
 }
 function download(name,obj){pfDownload(name,new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}))}
 async function report(){
@@ -160,7 +160,7 @@ async function admin(request={}){
  const secret=$m('#adminKey')?.value;
  if(!secret){shell('Administrator',menu()+'<p>Owner account plus separate administrator key required. Never share your key.</p><input type="password" autocomplete="off" id="adminKey" aria-label="Administrator key">'+act('admin','Unlock summary'));return}
  const d=await api('admin',{secret,...request});
- shell('Operations',menu()+'<div class="nxHero">MAIL '+(d.sending?'ENABLED':'PAUSED')+'<h3>'+d.stats.members+' readers · '+d.stats.subscribed+' subscribers</h3>'+d.stats.new30+' newly joined in 30 days · '+d.stats.liveSessions+' accounts with open sessions</div>'+
+ shell('Operations',menu()+'<h3>Research operations</h3><div class="nxTabs">'+act('review','Review desk')+act('audit','Coverage audit')+act('internal:0','Source health')+act('internal:1','Database validation')+act('internal:2','FITE shortlist')+act('internal:3','Failure screening')+'</div>'+'<div class="nxHero">MAIL '+(d.sending?'ENABLED':'PAUSED')+'<h3>'+d.stats.members+' readers · '+d.stats.subscribed+' subscribers</h3>'+d.stats.new30+' newly joined in 30 days · '+d.stats.liveSessions+' accounts with open sessions</div>'+
  '<p>'+d.stats.saved+' searches saved · '+d.stats.suppressed+' suppressed · '+d.stats.criticalReleases+' recent alert releases</p>'+
  [['Provider events',d.mail],['Queue',d.outbox],['Popular follows · minimum five readers',d.popular],['Recent administrator actions',d.actions]].map(([l,a])=>'<h3>'+l+'</h3>'+a.map(x=>'<p>'+E(x.kind||x.state||x.label||x.action)+' · '+E(x.n??new Date(x.at).toISOString())+'</p>').join('')).join('')+
  '<p>Re-enter the owner key for each action. Review the original source and the exact message before authorizing delivery to opted-in readers.</p><input type="password" id="adminKey" autocomplete="off" aria-label="Owner key"><input id="revoke" placeholder="Reader email" aria-label="Reader email">'+act('revoke','Revoke sessions')+
@@ -174,6 +174,7 @@ async function action(key){
  if(k==='guide')return guide();
  if(k==='matrix')return matrix();
  if(k==='audit')return audit();
+ if(k==='internal'&&me?.owner){dlg.close();go(['Source health','Database validation','FITE shortlist','Failure screening'][+i]);return}
  if(k==='review'){dlg.close();go('Scientific Review & Approval Center');return}
  if(k==='exportAudit')return download('Atlas-checks.json',await get('audit'));
  if(!me){login();return}
@@ -232,7 +233,7 @@ pfOpenResult=function(r){
 const localComp=pfComparisonSave;
 pfComparisonSave=function(){let n=pfSpace.comparisons.length;localComp();if(me&&pfSpace.comparisons.length>n&&confirm('Also sync this comparison to your private account?')){const a=copy(space());a.comparisons.push(pfSpace.comparisons.at(-1));saveSpace(a).catch(()=>pfToast('Saved locally. Reopen account to retry.'))}};
 const front=document.createElement('button');front.id='readerLibrary';front.textContent='Explore profiles';front.onclick=()=>run(()=>library());nav.insertBefore(front,btn);
-const oldGuide=v5routes['User Guide'];v5routes['User Guide']=()=>{oldGuide();const g=document.createElement('div');g.className='panel';g.innerHTML='<h3>Accounts, notifications and evidence</h3>'+act('guide','Interactive reader guide')+' '+act('library','Search profiles')+' '+act('audit','Check evidence')+' '+act('matrix','Pipeline heatmap');g.onclick=ev=>{if(ev.target.dataset.m)run(()=>action(ev.target.dataset.m))};$('view').prepend(g)};
+const oldGuide=v5routes['User Guide'];v5routes['User Guide']=()=>{oldGuide();const g=document.createElement('div');g.className='panel';g.innerHTML='<h3>Accounts, notifications and evidence</h3>'+act('guide','Interactive reader guide')+' '+act('library','Search profiles')+' '+'<a href="/evidence/">Drug evidence</a>'+' '+act('matrix','Pipeline heatmap');g.onclick=ev=>{if(ev.target.dataset.m)run(()=>action(ev.target.dataset.m))};$('view').prepend(g)};
 css.textContent+=`
 #readerLibrary{border:1px solid #bce5de;color:white;background:#143d50;border-radius:9px;padding:10px;cursor:pointer}
 #atlasMember .nxTabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}#atlasMember .nxTabs button{padding:7px 9px}
