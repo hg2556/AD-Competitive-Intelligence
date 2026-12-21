@@ -13,9 +13,9 @@
 <section class="panel"><div class="nodegrid" id="nodes"></div>
 <div id="controls"><strong>Selected milestones · choose a pathway step to filter</strong><select aria-label="Therapeutic approach" id="mode"></select><button id="sort">Latest first</button><button id="reset">Reset</button></div>
 <div id="events"></div><div class="hint" id="hint"></div></section>
-<details id="info"><summary>How to interpret these figures</summary><p>These schematics organize intervention points. They simplify parallel pathways and feedback loops. Arrows show a conceptual sequence, not inevitable progression. Dates identify reports or US regulatory decisions, not invention dates. Effects from different trials cannot be compared directly.</p><p>APP means amyloid precursor protein. ASOs are antisense oligonucleotides. Small interfering RNA (siRNA) uses RNA interference. BACE1 and γ-secretase act at distinct cleavage steps. Aβ42 vaccination is placed across several Aβ forms. Phase and company entries below are separate from historical milestones.</p><p>Program membership is a text-based association using the target, mechanism or family. A program can appear under several topics. No automated association establishes clinical benefit, causal succession or expert approval.</p></details>
-<section class="section" id="cases"><div class="tag">Failure-Informed Therapeutic Evolution</div><div class="bar"><h2>What changed after a setback?</h2><button id="allCases"></button></div><p class="sub">These are comparisons. A different design does not establish why an earlier trial failed.</p><div id="comparisons" class="cards"></div></section>
-<section class="section" id="programs"><div class="tag">Database snapshot</div><div class="bar"><h2>Related programs</h2><button id="allPrograms"></button></div><p class="sub" id="numbers"></p><nav><input type="search" id="query" placeholder="Drug, company or target" aria-label="Search programs"><select id="stage" aria-label="Program stage"></select><button id="csv">Export filtered CSV</button></nav><div class="panel" id="records"></div><button id="more">Show more</button></section>
+<p class="hint" id="feed"></p><details id="info"><summary>How to interpret these figures</summary><p>Automatic publication entries use title matches. Registry entries require linked trial IDs and intervention names. Dots group reports by approach at each step. Counts reflect records, not independent trials or effect sizes. These schematics organize intervention points. They simplify parallel pathways and feedback loops. Arrows show a conceptual sequence, not inevitable progression. Dates identify reports or US regulatory decisions, not invention dates. Effects from different trials cannot be compared directly.</p><p>APP means amyloid precursor protein. ASOs are antisense oligonucleotides. Small interfering RNA (siRNA) uses RNA interference. BACE1 and γ-secretase act at distinct cleavage steps. Aβ42 vaccination is placed across several Aβ forms. Phase and company entries below are separate from historical milestones.</p><p>Program membership is a text-based association using the target, mechanism or family. A program can appear under several topics. No automated association establishes clinical benefit, causal succession or expert approval.</p></details>
+<section class="section" id="cases"><div class="tag">Failure-Informed Therapeutic Evolution</div><div class="bar"><h2>How did the strategy change?</h2><button id="allCases"></button></div><p class="sub">Design cards compare two sourced milestones. They do not count as reviewed failure cases. A different design does not establish why an earlier trial failed.</p><div id="comparisons" class="cards"></div></section>
+<section class="section" id="programs"><div class="tag">Database snapshot</div><div class="bar"><h2>Related programs</h2><button id="allPrograms"></button></div><p class="sub" id="numbers"></p><nav><input type="search" id="query" placeholder="Drug, company or target" aria-label="Search programs"><select id="stage" aria-label="Program stage"></select><button id="secondary">Additional topics</button><button id="csv">Export filtered CSV</button></nav><div class="panel" id="records"></div><button id="more">Show more</button></section>
 <footer class="sub">Research resource only. Curated milestones are updated editorially. Related programs and approved comparisons refresh on site rebuilds. <a href="https://neurodrugatlas.com/contact.html">Report a correction</a></footer>
 </main>
 <dialog id="detail"><button id="close">Close ×</button><div id="body"></div></dialog>
@@ -34,56 +34,69 @@ const options=(s,label,items)=>$(s).innerHTML='<option value="">'+label+'</optio
 const dialog=markup=>{$('body').innerHTML=markup;$('detail').showModal()};
 $('close').onclick=()=>$('detail').close();
 const tones={Antibody:['#204e93','#eaf1fc'],ASO:['#006454','#e2f4ee'],siRNA:['#006454','#e2f4ee'],'Small molecule':['#9a4225','#fcf0e7']};
+function draw(i){
+ const rows=p.history.filter(r=>(r[3]===i+1||(r[3]===0&&i>=2))&&(!$('mode').value||$('mode').value===r[2]));
+ const modes=[...new Set(rows.map(r=>r[2]))];
+ const marks=modes.map((m,n)=>{
+ const x=50+(n-(modes.length-1)/2)*Math.min(16,82/modes.length),c=(tones[m]||['#684189'])[0];
+ return '<path d="M50 64 L'+x+' 77" stroke="'+c+'" stroke-width="1"/><circle cx="'+x+'" cy="79" r="4" stroke="white" fill="'+c+'"><title>'+E(m)+'</title></circle>'
+ }).join('');
+ return icon(p.art[i]).replace('100 66','100 88').replace('</svg>',marks+'</svg>')+E(p.nodes[i])+'<small style="display:block;font-weight:400">'+rows.length+' reports</small>'
+}
+$('feed').textContent=D.sync+' • Select an approach to redraw the evidence overlay. Unplaced registry events span the row.';
 function timeline(){
- $('nodes').innerHTML=p.nodes.map((n,i)=>'<button aria-pressed="'+(step===i+1)+'">'+icon(p.art[i])+E(n)+'</button>').join('');
+ $('nodes').innerHTML=p.nodes.map((n,i)=>'<button aria-pressed="'+(step===i+1)+'">'+draw(i)+'</button>').join('');
  Array.from($('nodes').children).forEach((b,i)=>b.onclick=()=>{step=step===i+1?0:i+1;timeline();$('nodes').children[i].focus({preventScroll:true})});
- const history=p.history.filter(r=>(!step||step===r[3]||(!r[3]&&step>=3))&&(!$('mode').value||$('mode').value===r[2])).sort((a,b)=>desc?b[0]-a[0]:a[0]-b[0]);
+ const history=p.history.filter(r=>(!step||step===r[3]||(r[3]===0&&step>=3))&&(!$('mode').value||$('mode').value===r[2])).sort((a,b)=>desc?b[0]-a[0]:a[0]-b[0]);
  $('events').innerHTML=history.map(([year,n,m,j,label])=>{
- const colors=tones[m]||['#684189','#f4ecfa'],col=j||'3 / 6',yr=j===1?2:1,note=j>=4?'2 / 4':j===3?'4 / 6':j===0?'2 / 3':'3 / 6';
- return '<button class="event" style="--col:'+col+';--year:'+yr+';--note:'+note+';--tone:'+colors[0]+';--light:'+colors[1]+'"><time>'+year+'</time><span><b>'+E(n)+'</b><em>'+E(m)+'</em><em class="mobile">'+E(p.nodes[j-1]||'Multiple Aβ forms')+'</em></span><div class="note">'+E(label)+'</div></button>'
+ const colors=tones[m]||['#684189','#f4ecfa'],col=j===null?'1 / 6':j||'3 / 6',yr=j===1?2:1,note=j>=4?'2 / 4':j===3?'4 / 6':j===0?'2 / 3':'3 / 6';
+ return '<button class="event" style="--col:'+col+';--year:'+yr+';--note:'+note+';--tone:'+colors[0]+';--light:'+colors[1]+'"><time>'+year+'</time><span><b>'+E(n)+'</b><em>'+E(m)+(j===null?' · Step unresolved':'')+'</em><em class="mobile">'+E(j===null?'Step unresolved':p.nodes[j-1]||'Multiple Aβ forms')+'</em></span><div class="note">'+E(label)+'</div></button>'
  }).join('')||'<p class="empty">No selected milestones for this combination. Reset to see the whole pathway.</p>';
  Array.from($('events').children).forEach((b,i)=>b.onclick=()=>{
  if(!history[i])return;
  const [year,n,mode,j,label,note,u]=history[i];
- dialog('<div class="tag">'+year+' · '+E(label)+'</div><h2>'+E(n)+'</h2><b>'+E(mode)+' · '+E(p.nodes[j-1]||'Multiple Aβ forms')+'</b><p>'+E(note)+'</p>'+url(u,'Read primary source')+D.cases.filter(x=>[x.earlier,x.alternative].some(v=>v.toLowerCase().includes(n.toLowerCase()))).map(x=>url('https://neurodrugatlas.com/failures/'+x.id+'/','FITE '+x.id)).join(''))
+ dialog('<div class="tag">'+year+' · '+E(label)+'</div><h2>'+E(n)+'</h2><b>'+E(mode)+' · '+E(j===null?'Step unresolved':p.nodes[j-1]||'Multiple Aβ forms')+'</b><p>'+E(note)+'</p>'+url(u,'Read primary source')+D.cases.filter(x=>!x.design&&[x.earlier,x.alternative].some(v=>v.toLowerCase().includes(n.toLowerCase()))).map(x=>url('https://neurodrugatlas.com/failures/'+x.id+'/','FITE '+x.id)).join(''))
  });
  $('hint').textContent=history.length+' of '+p.history.length+' milestones · '+(step?p.nodes[step-1]:'All steps')+'. Select a row for study details and sources. Dates mark selected reports or approvals.';
  $('sort').textContent=desc?'Earliest first':'Latest first';
 }
 function cases(){
  const list=D.cases.filter(x=>allF||x.groups.includes(p.key));
- $('allCases').textContent=allF?'Show related only':'All FITE cases ('+D.cases.length+')';
- $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+E(x.id)+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+' → '+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case')+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All FITE cases to explore other pathways.</p>';
+ $('allCases').textContent=allF?'Show related only':'All comparisons ('+D.cases.length+')';
+ $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+E(x.id)+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+' → '+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+(x.design?'Design comparison · not a verified failure':url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'))+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All comparisons to explore other pathways.</p>';
 }
-const pool=()=>D.programs.filter(x=>allP||x.groups[p.key]);
+let extra=false;
+$('secondary').onclick=()=>{extra=!extra;allP=false;resetP()};
+const pool=()=>D.programs.filter(x=>extra?!Object.keys(x.groups).length:allP||x.groups[p.key]);
 function programs(reset=true){
  if(reset)limit=12;
+ $('secondary').textContent=extra?'Back to pathway':'Additional topics ('+D.programs.filter(x=>!Object.keys(x.groups).length).length+')';
  const q=$('query').value.trim().toLowerCase();
- filtered=pool().filter(x=>(!$('stage').value||x.stage===$('stage').value)&&[x.company,x.asset,x.target,x.moa,x.modality].join(' ').toLowerCase().includes(q)).sort((x,y)=>x.asset.localeCompare(y.asset));
+ filtered=pool().filter(x=>(!$('stage').value||x.stage===$('stage').value)&&[x.company,x.asset,x.target,x.moa,x.modality,x.classification].join(' ').toLowerCase().includes(q)).sort((x,y)=>x.asset.localeCompare(y.asset));
  $('numbers').textContent=filtered.length+' programs · '+new Set(filtered.map(x=>x.company).filter(Boolean)).size+' distinct organization labels · '+filtered.filter(x=>x.marks==='Verified').length+' expert verified. Includes historical and unverified entries.';
  $('allPrograms').textContent=allP?'Show related only':'All programs ('+D.programs.length+')';
- $('records').innerHTML=filtered.slice(0,limit).map(x=>'<button class="record"><b>'+E(x.asset)+'</b><span>'+E(x.company)+'</span><span>'+E(x.target)+'<small>'+E(x.modality)+'</small></span><span>'+E(x.stage)+'<small>'+E(x.marks)+'</small></span></button>').join('')||'<p class="empty">No programs match these filters.</p>';
+ $('records').innerHTML=filtered.slice(0,limit).map(x=>'<button class="record"><b>'+E(x.asset)+'<small>'+E(x.classification)+'</small></b><span>'+E(x.company)+'</span><span>'+E(x.target)+'<small>'+E(x.modality)+'</small></span><span>'+E(x.stage)+'<small>'+E(x.marks)+'</small></span></button>').join('')||'<p class="empty">No programs match these filters.</p>';
  $('more').hidden=limit>=filtered.length;
  Array.from($('records').children).forEach((b,i)=>b.onclick=()=>{
  const x=filtered[i];if(!x)return;
  const why=x.groups[p.key];
- dialog('<div class="tag">'+E(x.id)+' · '+E(x.marks)+'</div><h2>'+E(x.asset)+'</h2><p>'+E(x.company)+'</p><b>'+E(x.stage)+' · '+E(x.status)+'</b><p>'+E(x.target)+' · '+E(x.modality)+'</p><p>'+E(x.moa)+'</p><p>'+(why?'Matched on '+E(why==='moa'?'mechanism':why)+' · '+E(x[why]):'From the complete inventory')+'</p>'+url('https://neurodrugatlas.com/drugs/'+x.id+'/','Full assessment')+(Array.isArray(x.studyLinks)?x.studyLinks:[]).map(u=>url(u,u.split('/').pop())).join(''));
+ dialog('<div class="tag">'+E(x.id)+' · '+E(x.marks)+'</div><h2>'+E(x.asset)+'</h2><p>'+E(x.company)+'</p><b>'+E(x.stage)+' · '+E(x.status)+'</b><p>'+E(x.target)+' · '+E(x.modality)+'</p><p>'+E(x.moa)+'</p><p>Topic · '+E(x.classification)+' '+url(x.support,'Evidence')+'</p><p>'+(why==='classification'?'Proposed contextual link only · direct pathway action unconfirmed':why?'Matched on '+E(why==='moa'?'mechanism':why)+' · '+E(x[why]):'From the complete inventory')+'</p>'+url('https://neurodrugatlas.com/drugs/'+x.id+'/','Full assessment')+(Array.isArray(x.studyLinks)?x.studyLinks:[]).map(u=>url(u,u.split('/').pop())).join(''));
  })
 }
 function resetP(){$('query').value='';options('stage','All stages',pool().map(x=>x.stage));programs()}
 function select(key){
- p=D.paths.find(x=>x.key===key)||D.paths[0];step=0;allP=allF=desc=false;
+ p=D.paths.find(x=>x.key===key)||D.paths[0];step=0;extra=allP=allF=desc=false;
  $('title').textContent=p.name;$('question').textContent=p.q;
  $('switch').innerHTML=D.paths.map(x=>'<button aria-pressed="'+(x===p)+'">'+E(x.name)+'</button>').join('');
  Array.from($('switch').children).forEach((b,i)=>b.onclick=()=>{history.pushState(null,'','#'+D.paths[i].key);select(D.paths[i].key);$('switch').children[i].focus({preventScroll:true});if(innerWidth<801)$('title').scrollIntoView()});
- $('pc').textContent=pool().length+' programs ↓';$('fc').textContent=D.cases.filter(x=>x.groups.includes(p.key)).length+' FITE cases ↓';
+ $('pc').textContent=pool().length+' programs ↓';$('fc').textContent=D.cases.filter(x=>x.groups.includes(p.key)).length+' comparisons ↓';
  options('mode','All approaches',p.history.map(x=>x[2]));timeline();cases();resetP();
 }
 $('mode').onchange=timeline;$('sort').onclick=()=>{desc=!desc;timeline()};$('reset').onclick=()=>{desc=false;step=0;$('mode').value='';timeline()};
-$('allCases').onclick=()=>{allF=!allF;cases()};$('allPrograms').onclick=()=>{allP=!allP;resetP()};
+$('allCases').onclick=()=>{allF=!allF;cases()};$('allPrograms').onclick=()=>{extra=false;allP=!allP;resetP()};
 $('query').oninput=$('stage').onchange=()=>programs();$('more').onclick=()=>{limit+=12;programs(false)};
 $('csv').onclick=()=>{
- const cols=['id','asset','company','stage','status','target','modality','moa','marks'];
+ const cols=['id','asset','company','stage','status','target','modality','moa','classification','marks'];
  const csv=[cols,...filtered.map(x=>cols.map(k=>x[k]))].map(row=>row.map(s=>'"'+String(s).replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""')+'"').join(',')).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'}));a.download='Atlas-'+(allP?'all':p.key)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 };
