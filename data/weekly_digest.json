@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T23:46:29.698274+00:00",
+  "last_updated": "2026-12-21T03:43:30.281641+00:00",
   "records": [
     {
       "id": "118d7b691e2e202bcc85934c",
@@ -2105,6 +2105,39 @@
       "date_basis": "Detection date only; not a recent event",
       "event_date": null,
       "publication_date": "2024-04-23T00:00:00+00:00",
+      "first_detected": "2026-12-18T05:51:03.555068+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "b1e7807e1a7584fc157aa438",
+      "category": "Company announcement",
+      "date": "2026-12-18T05:51:03.555068+00:00",
+      "title": "[Newly discovered historical source] From Fujirebio talks to ADVANCE: Alzinova’s Road to 2027",
+      "source": "https://www.alzinova.com/news/from-fujirebio-talks-to-advance-alzinovas-road-to-2027",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "401b66f31243fb0317a7",
+        "company": "Alzinova",
+        "title": "From Fujirebio talks to ADVANCE: Alzinova’s Road to 2027",
+        "published": "2026-12-14",
+        "published_raw": "Mon, 14 Dec 2026 13:15:56 +0000",
+        "first_detected": "2026-12-18T05:51:03.555068+00:00",
+        "matched_keywords": [
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://www.alzinova.com/news/from-fujirebio-talks-to-advance-alzinovas-road-to-2027",
+        "review_status": "Pending review",
+        "collection_method": "RSS/Atom",
+        "date_status": "reported publication date",
+        "summary": "Alzinova has signed non-binding heads of terms with Fujirebio for a potential global license to its Alzheimer's blood test. We are also preparing the Phase IIa ADVANCE trial of vaccine candidate ALZ-101, with the first participant expected around the new year. CEO Tord Labuda discusses the terms, the past year, and the milestones ahead in 2027. The post From Fujirebio talks to ADVANCE: Alzinova’s Road to 2027 appeared first on Alzinova .",
+        "relevance_basis": "headline or description",
+        "candidate_matches": []
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-12-14T00:00:00+00:00",
       "first_detected": "2026-12-18T05:51:03.555068+00:00",
       "source_type": ""
     },
@@ -13405,75 +13438,42 @@
       "publication_date": "2026-12-16T00:00:00+00:00",
       "first_detected": "2026-12-18T05:09:02.935752+00:00",
       "source_type": ""
-    },
-    {
-      "id": "b1e7807e1a7584fc157aa438",
-      "category": "Company announcement",
-      "date": "2026-12-14T00:00:00+00:00",
-      "title": "[Recent publication] From Fujirebio talks to ADVANCE: Alzinova’s Road to 2027",
-      "source": "https://www.alzinova.com/news/from-fujirebio-talks-to-advance-alzinovas-road-to-2027",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "401b66f31243fb0317a7",
-        "company": "Alzinova",
-        "title": "From Fujirebio talks to ADVANCE: Alzinova’s Road to 2027",
-        "published": "2026-12-14",
-        "published_raw": "Mon, 14 Dec 2026 13:15:56 +0000",
-        "first_detected": "2026-12-18T05:51:03.555068+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s"
-        ],
-        "source": "https://www.alzinova.com/news/from-fujirebio-talks-to-advance-alzinovas-road-to-2027",
-        "review_status": "Pending review",
-        "collection_method": "RSS/Atom",
-        "date_status": "reported publication date",
-        "summary": "Alzinova has signed non-binding heads of terms with Fujirebio for a potential global license to its Alzheimer's blood test. We are also preparing the Phase IIa ADVANCE trial of vaccine candidate ALZ-101, with the first participant expected around the new year. CEO Tord Labuda discusses the terms, the past year, and the milestones ahead in 2027. The post From Fujirebio talks to ADVANCE: Alzinova’s Road to 2027 appeared first on Alzinova .",
-        "relevance_basis": "headline or description",
-        "candidate_matches": []
-      },
-      "classification": "Recent publication",
-      "date_basis": "Source publication date; underlying event not independently verified",
-      "event_date": null,
-      "publication_date": "2026-12-14T00:00:00+00:00",
-      "first_detected": "2026-12-18T05:51:03.555068+00:00",
-      "source_type": ""
     }
   ],
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
       "count": 375,
-      "source_date": "2026-12-20T23:02:12.555009+00:00"
+      "source_date": "2026-12-20T23:46:29.698274+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 453,
-      "source_date": "2026-12-20T23:39:39.361449+00:00"
+      "source_date": "2026-12-21T03:38:20.538123+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "source_date": "2026-12-20T23:46:16.499780+00:00"
+      "source_date": "2026-12-21T03:43:20.860187+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-20T23:46:29.638101+00:00"
+      "source_date": "2026-12-21T03:43:30.230004+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 325,
-      "source_date": "2026-12-20T23:46:12.521277+00:00"
+      "source_date": "2026-12-21T03:43:16.993981+00:00"
     }
   },
-  "window_start": "2026-12-13T23:46:29.698294+00:00",
-  "window_end": "2026-12-20T23:46:29.698294+00:00",
+  "window_start": "2026-12-14T03:43:30.281659+00:00",
+  "window_end": "2026-12-21T03:43:30.281659+00:00",
   "classification_counts": {
     "Undated source lead": 8,
-    "Newly discovered historical source": 361,
+    "Newly discovered historical source": 362,
     "Undated transaction lead": 3,
-    "Recent publication": 3
+    "Recent publication": 2
   },
   "first_seen_ledger": {
     "aaf45c6eec2b220665cf925a": "2026-12-12T22:23:41.628687+00:00",
