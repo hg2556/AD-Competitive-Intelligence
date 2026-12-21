@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Therapeutic Evolution Atlas | NeuroDrug Atlas</title><meta name="description" content="Explore ten Alzheimer’s mechanisms, historical drug designs, FITE comparisons and related programs."><link rel="canonical" href="https://neurodrugatlas.com/therapies/">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f4;color:#133a3c;font:16px/1.5 system-ui,sans-serif}a{color:#00685d;text-underline-offset:4px}header{background:#11393a;color:white}header div,main{max-width:1260px;margin:auto;padding:17px 32px}header div,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header a{color:white;text-decoration:none}header strong{font: bold 23px Georgia}main{padding-top:28px}h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(30px,3.5vw,52px)/1.1 Georgia,serif;letter-spacing:-.03em}h2{font-size:33px}h3{font-size:18px}small,.sub{color:#51696a;font-size:14px}.tag{font-size:12px;color:#006e60;font-weight:750;letter-spacing:.11em;text-transform:uppercase}button,select,input{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #bdccca;border-radius:7px;padding:9px 12px}input{cursor:text;max-width:100%}button:hover,select:hover{border-color:#167a70;background:#edf7f2}button[aria-pressed=true]{background:#006659;color:white;border-color:#006659}button:focus-visible,a:focus-visible{outline:3px solid #cc722c;outline-offset:3px}#switch{width:100%;margin:22px 0 25px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}#switch button{font-size:14px;font-weight:600;min-height:47px}#question{margin-top:6px;font-size:18px}.panel{border:1px solid #d2ded8;background:white;border-radius:14px;overflow:hidden;margin:18px 0}.pad{padding:20px}.nodegrid,.event{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:5px}.nodegrid{padding:14px;background:#e6f1ed}.nodegrid button{border:1px solid transparent;background:transparent;padding:8px 4px;position:relative;font-weight:650;font-size:15px}.nodegrid button:hover,.nodegrid button[aria-pressed=true]{background:white;border-color:#68aaa0;color:#133a3c}.nodegrid button:not(:last-child):after{content:'→';position:absolute;top:32%;right:-13px;color:#648f85;font-size:21px}svg{display:block;width:100%;height:78px}#controls{padding:15px 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px}#controls strong{margin-right:auto}#events{padding:0 14px}.event{border:0;border-top:1px solid #e2e7e5;width:100%;padding:10px 0;background:transparent;border-radius:0;text-align:left;position:relative;align-items:center}.event:hover{background:#f3f8f6}.event span{grid-row:1;grid-column:var(--col);color:var(--tone);background:var(--light);border-left:4px solid currentColor;border-radius:7px;display:block;padding:9px 10px;overflow-wrap:anywhere;font-size:14px}.event b,.event em{display:block}.event em{font-size:12px;font-style:normal}.event time{font-size:16px;font-weight:700;grid-column:var(--year);grid-row:1;padding-left:12px}.event .note{grid-column:var(--note);grid-row:1;text-align:right;justify-self:end;padding:0 12px;font-size:14px}.event .note:after{content:' ↗';color:#007064}.event .mobile{display:none}.hint{background:#f3f7f5;padding:14px 20px;font-size:14px}.section{margin:40px 0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}.card{border:1px solid #d1dfd8;background:white;border-radius:12px;padding:18px}.card p,dialog p{margin:9px 0}.card summary{cursor:pointer;color:#00685d;font-weight:650}.record{display:grid;grid-template-columns:1.25fr 1fr 1fr .9fr;gap:15px;border-bottom:1px solid #dbe5df;padding:14px 18px;text-align:left;width:100%;border-radius:0;border-width:0 0 1px;align-items:center;overflow-wrap:anywhere}.record:last-child{border:0}.record span{font-size:14px}.record small{display:block}dialog{max-width:min(590px,94vw);color:inherit;border:none;border-radius:15px;padding:25px;max-height:88vh}dialog::backdrop{background:#0e2d32aa}dialog button{float:right}dialog h2{margin:15px 0;font-size:29px}dialog a{display:inline-block;margin:6px 12px 6px 0}footer{padding:18px 0 50px}.empty{padding:22px}.muted{color:#527275}#stamp{font-size:13px}.bar+nav{justify-content:start;margin-top:12px}#info{margin:14px 0}#info summary{cursor:pointer}#info p{padding-top:8px}
+@media(max-width:800px){#switch{grid-template-columns:repeat(2,1fr);margin:15px 0}#switch button{padding:6px;font-size:13px}main,header div{padding:15px}header div{font-size:13px}.nodegrid{display:flex;flex-direction:column;padding:8px}.nodegrid button{display:flex;align-items:center;gap:13px;padding:0 7px;text-align:left}.nodegrid button svg{width:76px;height:45px}.nodegrid button:not(:last-child):after{content:'↓';top:78%;left:40px;right:auto;font-size:14px}.event{grid-template-columns:46px 1fr}.event span{grid-column:2;grid-row:1}.event time{grid-column:1;grid-row:1;padding:0;font-size:14px}.event .note{grid-column:2;grid-row:2;justify-self:start;text-align:left;padding:2px 0}.event .mobile{display:block;font-weight:500}.cards{grid-template-columns:1fr}.record{grid-template-columns:1fr 1fr;gap:7px}.record span:last-child{grid-column:1/-1}#controls{padding:12px}#controls strong{width:100%}#controls select{max-width:100%}#controls button{padding:8px}h2{font-size:27px}#question{font-size:16px}header strong{font-size:20px}#stamp{display:block}.bar{gap:8px}nav{gap:10px}input{width:100%}}
+@media print{header,#switch,#controls,nav,dialog,#more{display:none}.event,.card,.record{break-inside:avoid}body{background:white}*{print-color-adjust:exact}}
+@media(min-width:801px){.nodegrid{padding-inline:84px 190px}.nodegrid button{overflow-wrap:anywhere}.event{padding-inline:70px 176px;min-height:80px}.event time,.event .note{position:absolute;top:50%;transform:translateY(-50%);grid-column:auto;grid-row:auto}.event time{left:0}.event .note{right:0;width:174px}}</style></head><body>
+<header><div><strong><a href="https://neurodrugatlas.com/">NeuroDrug Atlas</a></strong><nav><a href="https://neurodrugatlas.com/evolution/">FITE trees ↗</a><a href="https://neurodrugatlas.com/evidence/">Program library ↗</a></nav></div></header>
+<main><div class="bar"><h1>Therapeutic Evolution Atlas</h1><span id="stamp"></span></div>
+<p class="sub">Select a mechanism to trace drug designs across time, compare setbacks and explore related programs.</p>
+<div id="switch" role="group" aria-label="Mechanisms"></div>
+<div class="bar"><h2 id="title"></h2><nav><a href="#cases" id="fc"></a><a href="#programs" id="pc"></a></nav></div>
+<p id="question"></p>
+<section class="panel"><div class="nodegrid" id="nodes"></div>
+<div id="controls"><strong>Selected milestones · choose a pathway step to filter</strong><select aria-label="Therapeutic approach" id="mode"></select><button id="sort">Latest first</button><button id="reset">Reset</button></div>
+<div id="events"></div><div class="hint" id="hint"></div></section>
+<details id="info"><summary>How to interpret these figures</summary><p>These schematics organize intervention points. They simplify parallel pathways and feedback loops. Arrows show a conceptual sequence, not inevitable progression. Dates identify reports or US regulatory decisions, not invention dates. Effects from different trials cannot be compared directly.</p><p>APP means amyloid precursor protein. ASOs are antisense oligonucleotides. Small interfering RNA (siRNA) uses RNA interference. BACE1 and γ-secretase act at distinct cleavage steps. Aβ42 vaccination is placed across several Aβ forms. Phase and company entries below are separate from historical milestones.</p><p>Program membership is a text-based association using the target, mechanism or family. A program can appear under several topics. No automated association establishes clinical benefit, causal succession or expert approval.</p></details>
+<section class="section" id="cases"><div class="tag">Failure-Informed Therapeutic Evolution</div><div class="bar"><h2>What changed after a setback?</h2><button id="allCases"></button></div><p class="sub">These are comparisons. A different design does not establish why an earlier trial failed.</p><div id="comparisons" class="cards"></div></section>
+<section class="section" id="programs"><div class="tag">Database snapshot</div><div class="bar"><h2>Related programs</h2><button id="allPrograms"></button></div><p class="sub" id="numbers"></p><nav><input type="search" id="query" placeholder="Drug, company or target" aria-label="Search programs"><select id="stage" aria-label="Program stage"></select><button id="csv">Export filtered CSV</button></nav><div class="panel" id="records"></div><button id="more">Show more</button></section>
+<footer class="sub">Research resource only. Curated milestones are updated editorially. Related programs and approved comparisons refresh on site rebuilds. <a href="https://neurodrugatlas.com/contact.html">Report a correction</a></footer>
+</main>
+<dialog id="detail"><button id="close">Close ×</button><div id="body"></div></dialog>
+<script>
+const D=/*PAYLOAD*/;
+const $=id=>document.getElementById(id), E=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const url=(u,label)=>{try{if(new URL(u).protocol==='https:')return '<a href="'+E(u)+'" rel="noopener" target="_blank">'+E(label)+' ↗</a>'}catch{}return ''};
+const seq=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+function icon(id){
+ const dot=(x,y,r=3,f='#057b72')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'" stroke="none"/>',line=(x,y,u,v,w=2)=>'<path d="M'+x+' '+y+'L'+u+' '+v+'" stroke-width="'+w+'"/>',wave=(a=1)=>seq(26,i=>dot(11+3*i,33+a*9*Math.sin(i*.32),2.5)),ring=(x,y,r)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#c6e4db"/>',mem=seq(11,i=>line(10+8*i,26,10+8*i,39,1)+dot(10+8*i,25)+dot(10+8*i,41)),star=seq(8,i=>'<g transform="rotate('+i*45+' 50 33)"><path d="M50 33L48 14L40 10M48 14L53 6"/></g>'),cloud=seq(9,i=>dot(50+Math.cos(i*2.4)*6*Math.sqrt(i),33+Math.sin(i*2.4)*6*Math.sqrt(i),4));
+ const shapes={rna:wave()+seq(13,i=>line(11+i*6,33+9*Math.sin(i*.64),11+i*6,23+9*Math.sin(i*.64),1)),dna:wave()+wave(-1)+seq(13,i=>line(11+i*6,33+9*Math.sin(i*.64),11+i*6,33-9*Math.sin(i*.64),1)),strand:wave(),modified:wave()+seq(4,i=>dot(14+18*i,20+9*Math.sin((1+6*i)*.32),5,'#bf5a32')),membrane:mem+line(48,9,48,55,7)+line(48,20,48,37,3),dots:seq(6,i=>dot(23+11*i,33+14*Math.sin(i*4),4)),cluster:cloud,plaque:seq(39,i=>{let x=50+Math.cos(i*2.4)*5*Math.sqrt(i),y=33+Math.sin(i*2.4)*4*Math.sqrt(i);return line(x-6,y-2,x+6,y+2,3)}),cell:star+ring(50,33,12)+dot(50,33,5),neuron:'<path d="M28 31Q51 43 77 31L88 23M77 31L89 39M28 31L20 13L9 10M20 13L25 6M28 31L9 27M28 31L18 49L25 59M18 49L8 51"/>'+ring(28,31,10)+dot(28,31),burst:star+dot(50,33,6,'#bf5a32'),lipid:ring(50,33,24)+cloud,vesicle:ring(50,33,28)+ring(50,33,23)+cloud,mito:'<rect x="12" y="12" width="76" height="42" rx="21" fill="#d3ece3"/><path d="M20 33Q25 10 30 32T40 32T50 32T60 32T70 32T80 32"/>'};
+ return '<svg viewBox="0 0 100 66" aria-hidden="true" stroke="#006c61" fill="none" stroke-linecap="round" stroke-width="2.3">'+shapes[id]+'</svg>'
+}
+let p,step=0,desc=false,allF=false,allP=false,limit=12,filtered=[];
+const options=(s,label,items)=>$(s).innerHTML='<option value="">'+label+'</option>'+[...new Set(items)].filter(Boolean).sort().map(v=>'<option>'+E(v)+'</option>').join('');
+const dialog=markup=>{$('body').innerHTML=markup;$('detail').showModal()};
+$('close').onclick=()=>$('detail').close();
+const tones={Antibody:['#204e93','#eaf1fc'],ASO:['#006454','#e2f4ee'],siRNA:['#006454','#e2f4ee'],'Small molecule':['#9a4225','#fcf0e7']};
+function timeline(){
+ $('nodes').innerHTML=p.nodes.map((n,i)=>'<button aria-pressed="'+(step===i+1)+'">'+icon(p.art[i])+E(n)+'</button>').join('');
+ Array.from($('nodes').children).forEach((b,i)=>b.onclick=()=>{step=step===i+1?0:i+1;timeline();$('nodes').children[i].focus({preventScroll:true})});
+ const history=p.history.filter(r=>(!step||step===r[3]||(!r[3]&&step>=3))&&(!$('mode').value||$('mode').value===r[2])).sort((a,b)=>desc?b[0]-a[0]:a[0]-b[0]);
+ $('events').innerHTML=history.map(([year,n,m,j,label])=>{
+ const colors=tones[m]||['#684189','#f4ecfa'],col=j||'3 / 6',yr=j===1?2:1,note=j>=4?'2 / 4':j===3?'4 / 6':j===0?'2 / 3':'3 / 6';
+ return '<button class="event" style="--col:'+col+';--year:'+yr+';--note:'+note+';--tone:'+colors[0]+';--light:'+colors[1]+'"><time>'+year+'</time><span><b>'+E(n)+'</b><em>'+E(m)+'</em><em class="mobile">'+E(p.nodes[j-1]||'Multiple Aβ forms')+'</em></span><div class="note">'+E(label)+'</div></button>'
+ }).join('')||'<p class="empty">No selected milestones for this combination. Reset to see the whole pathway.</p>';
+ Array.from($('events').children).forEach((b,i)=>b.onclick=()=>{
+ if(!history[i])return;
+ const [year,n,mode,j,label,note,u]=history[i];
+ dialog('<div class="tag">'+year+' · '+E(label)+'</div><h2>'+E(n)+'</h2><b>'+E(mode)+' · '+E(p.nodes[j-1]||'Multiple Aβ forms')+'</b><p>'+E(note)+'</p>'+url(u,'Read primary source')+D.cases.filter(x=>[x.earlier,x.alternative].some(v=>v.toLowerCase().includes(n.toLowerCase()))).map(x=>url('https://neurodrugatlas.com/failures/'+x.id+'/','FITE '+x.id)).join(''))
+ });
+ $('hint').textContent=history.length+' of '+p.history.length+' milestones · '+(step?p.nodes[step-1]:'All steps')+'. Select a row for study details and sources. Dates mark selected reports or approvals.';
+ $('sort').textContent=desc?'Earliest first':'Latest first';
+}
+function cases(){
+ const list=D.cases.filter(x=>allF||x.groups.includes(p.key));
+ $('allCases').textContent=allF?'Show related only':'All FITE cases ('+D.cases.length+')';
+ $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+E(x.id)+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+' → '+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case')+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All FITE cases to explore other pathways.</p>';
+}
+const pool=()=>D.programs.filter(x=>allP||x.groups[p.key]);
+function programs(reset=true){
+ if(reset)limit=12;
+ const q=$('query').value.trim().toLowerCase();
+ filtered=pool().filter(x=>(!$('stage').value||x.stage===$('stage').value)&&[x.company,x.asset,x.target,x.moa,x.modality].join(' ').toLowerCase().includes(q)).sort((x,y)=>x.asset.localeCompare(y.asset));
+ $('numbers').textContent=filtered.length+' programs · '+new Set(filtered.map(x=>x.company).filter(Boolean)).size+' distinct organization labels · '+filtered.filter(x=>x.marks==='Verified').length+' expert verified. Includes historical and unverified entries.';
+ $('allPrograms').textContent=allP?'Show related only':'All programs ('+D.programs.length+')';
+ $('records').innerHTML=filtered.slice(0,limit).map(x=>'<button class="record"><b>'+E(x.asset)+'</b><span>'+E(x.company)+'</span><span>'+E(x.target)+'<small>'+E(x.modality)+'</small></span><span>'+E(x.stage)+'<small>'+E(x.marks)+'</small></span></button>').join('')||'<p class="empty">No programs match these filters.</p>';
+ $('more').hidden=limit>=filtered.length;
+ Array.from($('records').children).forEach((b,i)=>b.onclick=()=>{
+ const x=filtered[i];if(!x)return;
+ const why=x.groups[p.key];
+ dialog('<div class="tag">'+E(x.id)+' · '+E(x.marks)+'</div><h2>'+E(x.asset)+'</h2><p>'+E(x.company)+'</p><b>'+E(x.stage)+' · '+E(x.status)+'</b><p>'+E(x.target)+' · '+E(x.modality)+'</p><p>'+E(x.moa)+'</p><p>'+(why?'Matched on '+E(why==='moa'?'mechanism':why)+' · '+E(x[why]):'From the complete inventory')+'</p>'+url('https://neurodrugatlas.com/drugs/'+x.id+'/','Full assessment')+(Array.isArray(x.studyLinks)?x.studyLinks:[]).map(u=>url(u,u.split('/').pop())).join(''));
+ })
+}
+function resetP(){$('query').value='';options('stage','All stages',pool().map(x=>x.stage));programs()}
+function select(key){
+ p=D.paths.find(x=>x.key===key)||D.paths[0];step=0;allP=allF=desc=false;
+ $('title').textContent=p.name;$('question').textContent=p.q;
+ $('switch').innerHTML=D.paths.map(x=>'<button aria-pressed="'+(x===p)+'">'+E(x.name)+'</button>').join('');
+ Array.from($('switch').children).forEach((b,i)=>b.onclick=()=>{history.pushState(null,'','#'+D.paths[i].key);select(D.paths[i].key);$('switch').children[i].focus({preventScroll:true});if(innerWidth<801)$('title').scrollIntoView()});
+ $('pc').textContent=pool().length+' programs ↓';$('fc').textContent=D.cases.filter(x=>x.groups.includes(p.key)).length+' FITE cases ↓';
+ options('mode','All approaches',p.history.map(x=>x[2]));timeline();cases();resetP();
+}
+$('mode').onchange=timeline;$('sort').onclick=()=>{desc=!desc;timeline()};$('reset').onclick=()=>{desc=false;step=0;$('mode').value='';timeline()};
+$('allCases').onclick=()=>{allF=!allF;cases()};$('allPrograms').onclick=()=>{allP=!allP;resetP()};
+$('query').oninput=$('stage').onchange=()=>programs();$('more').onclick=()=>{limit+=12;programs(false)};
+$('csv').onclick=()=>{
+ const cols=['id','asset','company','stage','status','target','modality','moa','marks'];
+ const csv=[cols,...filtered.map(x=>cols.map(k=>x[k]))].map(row=>row.map(s=>'"'+String(s).replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'}));a.download='Atlas-'+(allP?'all':p.key)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+$('stamp').textContent=(D.preview?'Preview · ':'Database · ')+new Date(D.updated).toLocaleString('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit'})+' UTC';
+for(const [id,section] of [['fc','cases'],['pc','programs']])$(id).onclick=e=>{e.preventDefault();$(section).scrollIntoView()};
+window.onpopstate=()=>select(location.hash.slice(1));select(location.hash.slice(1));
+</script></body></html>

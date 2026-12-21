@@ -283,6 +283,9 @@ def build(site,beacon):
     m['evidenceMarks']=marks;m['deals']=deals
     m['metrics'].update(verified=len(verified),v2=sum(x['stage']=='Phase 2' for x in verified),v3=sum(x['stage']=='Phase 3' for x in verified),vpre=sum(x['stage']=='Preclinical' for x in verified))
     write(site/'data/master.json',js(m))
+    import therapy_build
+    therapy_build.build(site,m,cases)
+    urls.add(ROOT+"therapies/")
     xml=site/'sitemap.xml'
     entries=set(re.findall(r'<loc>(.*?)</loc>',xml.read_text()))|urls
     write(xml,'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in sorted(entries))+'</urlset>')
