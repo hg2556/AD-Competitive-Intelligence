@@ -65,7 +65,7 @@ def build(site,master,cases):
     text=integrated(site,text,data)
     src.write_text(text)
     home=site/'index.html'
-    home.write_text(re.sub(r'edition\.js\?v=[a-f0-9]+','edition.js?v='+hashlib.sha256(src.read_bytes()).hexdigest()[:12],home.read_text().replace('</head>','<style>@media(min-width:1251px){.hybrid #mast nav{gap:1vw}.hybrid #mast nav a{font-size:14px}.hybrid #mast #edActions button{padding-inline:5px}.hybrid #mast #edActions #atlasLogin{padding:8px}}</style></head>',1)))
+    home.write_text(re.sub(r'edition\.js\?v=[a-f0-9]+','edition.js?v='+hashlib.sha256(src.read_bytes()).hexdigest()[:12],home.read_text().replace('src="member.js"','src="member.js?v='+hashlib.sha256((site/'member.js').read_bytes()).hexdigest()[:12]+'"').replace('</head>','<style>.ndaFold{margin:15px 0}.ndaFold>summary{cursor:pointer;padding:18px;font-weight:600;border-bottom:1px solid #c8d7d2}.ndaFold[open]{padding-bottom:16px}@media(min-width:1251px){.hybrid #mast nav{gap:1vw}.hybrid #mast nav a{font-size:14px}.hybrid #mast #edActions button{padding-inline:5px}.hybrid #mast #edActions #atlasLogin{padding:8px}}</style></head>',1)))
     print('Therapeutic Evolution Atlas',len(data['programs']),'programs,',len(data['cases']),'comparisons')
 
 def integrated(site,text,data):
@@ -94,6 +94,16 @@ def integrated(site,text,data):
           latest=str(last[0])+' · '+last[1]))
     info=dict(paths=cards,programs=sorted([{k:x[k] for k in ['id','asset','target','groups','company','modality','moa','marks','status','stage']} for x in data['programs']],key=lambda x:x['asset'].casefold()),
        cases=[x for x in data['cases'] if not x.get('design') and re.fullmatch('M[0-9]+',x['id'])])
+    info['signals']=signals(data['updated'])
+    filings=Path('data/filing_evidence.json')
+    info['forms']={}
+    if filings.exists():
+        for r in json.loads(filings.read_text()).get('records',[]):
+            for key in ('source','link'):
+                if r.get(key) and r.get('form'):info['forms'][r[key]]=r['form']
+
+    info['sync']=data['sync']
+    info['degraded']=data['health']['degraded']
     if not info['cases']:raise ValueError('FITE source missing')
     icons=content[content.index('function icon(id)'):content.index('let p,step=')]
     jsHome=(HERE/'therapy.html').read_text().split('id="homeModule">',1)[1].split('</script>',1)[0].replace('/*ATLAS_ICON*/',icons).replace('/*DISCOVERY_DATA*/null',json.dumps(info,ensure_ascii=False))
@@ -113,4 +123,36 @@ def integrated(site,text,data):
         if a not in text:raise ValueError('Atlas navigation marker changed: '+a)
         text=text.replace(a,b,1)
     text=text.replace("'Companies','Evolution','Intelligence'","'Companies','FITE','Intelligence'")
+    text=text.replace('<div class="hWrap">\n <div class="hGrid" style="margin-bottom:20px">','<div class="hWrap"><details class="ndaFold"><summary>More research tools, field notes and pipeline overview</summary>\n <div class="hGrid" style="margin-bottom:20px">',1)
+    if 'class="ndaFold"' in text:
+        text=text.replace('${dateLine}</div>','</details>${dateLine}</div>',1)
+    text=text.replace('function newsRow(x){return', 'function newsRow(x){x={...x,title:briefTitle(x)};return')
     return text
+
+def signals(stamp):
+    """Only day-resolved, source-linked observations in two full 30-day windows."""
+    from datetime import date
+    end=date.fromisoformat(stamp[:10])
+    def load(key,collection):
+        try:return json.loads((Path('data')/(key+'.json')).read_text())[collection]
+        except (KeyError,OSError,ValueError):return []
+    rows=[]
+    def add(day,title,url,kind,detail=''):
+        try:
+            if not day or not 0<=(end-date.fromisoformat(day)).days<60:return
+        except (ValueError,TypeError):return
+        if title and str(url).startswith('https://'):rows.append(dict(date=day,title=title,source=url,kind=kind,detail=detail))
+    for t in load('clinical_trials','trials'):
+        if 'alzheimer' in str(t.get('conditions','')).lower() or 'alzheimer' in str(t.get('title','')).lower():
+            add(t.get('actual_start'),t.get('title'),t.get('source'),'Trial starts',' '.join(t.get('interventions',[])))
+    for r in load('fda','records'):
+        for sub in r.get('submissions',[]):
+            raw=str(sub.get('submission_status_date') or '')
+            if not re.fullmatch('[0-9]{8}',raw):continue
+            link=next((x.get('url') for x in sub.get('application_docs',[]) if str(x.get('url')).startswith('https://')),None)
+            add(raw[:4]+'-'+raw[4:6]+'-'+raw[6:],str(r.get('drug'))+' • FDA submission status '+str(sub.get('submission_status')),link,'Regulatory')
+    for r in load('deal_intelligence','records'):
+        cats=' '.join(r.get('categories') or [])
+        kind='Financing' if re.search('financ|invest|fund',cats,re.I) else 'Deals'
+        add(r.get('date'),r.get('title'),r.get('source'),kind)
+    return rows

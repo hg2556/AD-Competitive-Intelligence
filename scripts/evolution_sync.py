@@ -55,7 +55,7 @@ QUESTIONS={
 'neurons':'Do delivery location and tissue distribution explain the gap between early observations and controlled testing?'}
 def get(base,params):
     req=Request(base+('?'+urlencode(params) if params else ''),headers={'User-Agent':'NeuroDrugAtlas/2 contact@neurodrugatlas.com'})
-    with urlopen(req,timeout=25) as f:return json.load(f)
+    with urlopen(req,timeout=12 if 'europepmc' in base else 25) as f:return json.load(f)
 def norm(s):return re.sub('[^a-z0-9]','',s.lower())
 def enrich(d,site=None):
     paths={p['key']:p for p in d['paths']}
@@ -87,12 +87,12 @@ TERMS={
 'tau':('tau aggregation','MAPT','tau seeding'),
 'immune':('microglia','TREM2','neuroinflammation'),
 'apoe':('APOE4','apolipoprotein E','lipid transport'),
-'synapse':('synaptic plasticity','synaptic dysfunction','NMDA receptor'),
+'synapse':('synaptic plasticity','synaptic dysfunction','NMDA receptor','synaptic loss','synaptic transmission','synapse loss','synaptic function','synaptogenesis'),
 'mitochondria':('mitochondrial dysfunction','mitophagy','mitochondrial biogenesis','mitochondrial respiration','NAD supplementation'),
-'proteostasis':('autophagy','lysosomal clearance','proteostasis'),
+'proteostasis':('autophagy','lysosomal clearance','proteostasis','lysosomal dysfunction','lysosome','proteasome','autophagic flux','protein clearance'),
 'insulin':('insulin resistance','intranasal insulin','insulin signaling'),
-'bbb':('blood brain barrier','focused ultrasound','transferrin receptor','receptor mediated transcytosis','brain shuttle'),
-'neurons':('neurotrophic','nerve growth factor','BDNF','neuronal survival','axon regeneration')}
+'bbb':('blood brain barrier','focused ultrasound','transferrin receptor','receptor mediated transcytosis','brain shuttle','neurovascular unit','brain barrier','BBB permeability','endothelial dysfunction','brain endothelial','neurovascular protection'),
+'neurons':('neurotrophic','nerve growth factor','BDNF','neuronal survival','axon regeneration','neuroprotection','neuronal death','neuronal loss','neuronal injury','neurogenesis','neurite outgrowth')}
 BAD=r'corrigend|errat|correct(?:ion|ed article)|retract|withdrawn article|commentary|letter to|editorial|meta.analysis|review|protocol for|cost.effect|economic|budget impact|pricing|simulation|in silico|docking|molecular dynamics|analogues?|analogs?|expression of concern|reply to|donepezil.based'
 NEG=r'\b(?:did not (?:meet|achieve|reach) (?:its |the |their )?(?:prespecified |pre.specified )?primary (?:efficacy )?end ?point|failed to meet (?:its |the )?primary (?:efficacy )?end ?point)\b'
 def has(pattern,text):return bool(re.search(pattern,text,re.I))
@@ -110,13 +110,13 @@ def paper(p,it):
     types=str(it.get('pubTypeList',''));pmid=str(it.get('pmid',''));year=str(it.get('pubYear',''))
     if not pmid.isdigit() or not year.isdigit() or not has('alzheimer',title) or has(BAD,title+' '+types) or str(it.get('isRetracted','')).lower() in ('y','true'):return
     hits=[r for r in p['history'] if has(r'(?<!\w)'+re.escape(r[1])+r'(?!\w)',title)]
-    terms=[s for s in TERMS[p['key']] if norm(s) in norm(title)]
+    terms=[s for s in TERMS[p['key']] if has(r'(?<!\w)'+r'[\W_]*'.join(map(re.escape,s.split()))+r'(?!\w)',title)]
     if not hits and not terms:return
     r=hits[0] if len({h[1] for h in hits})==1 else None
     level=category(title+' '+abstract[:800])
     trial=has('clinical trial|randomi[sz]ed|phase [123i]+',title+' '+types)
     intervention=has('treatment|delivery|improves?|protects?|restores?|inhibit|modulat|therap|targeting|reduces?|stimulat|agonist|reverses?|antibody',title)
-    if not (trial or intervention or r):return
+    if not (trial or intervention or r or terms):return
     reason=['Alzheimer title +20','named intervention +25' if r else 'pathway phrase +15']
     score=20+(25 if r else 15)
     for flag,value,tag in [(trial,20,'trial language'),(intervention,15,'intervention language'),(bool(abstract),10,'abstract'),(level in ('Cell','Animal','Human'),10,'model identified')]:
@@ -126,23 +126,51 @@ def paper(p,it):
         failure=next((s[:500] for s in re.split(r'(?<=[.!?])\s+',abstract) if has(NEG,s) and not has('previous|prior|earlier|although|would|if |other trial',s)),'')
     branch=next((t for t in terms if t.lower() not in [v.lower() for v in p['nodes']]),'')
     return make(p['key'],year,r[1] if r else (terms or ['Multiple agents'])[0],title,'https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/','Publication',level,score,', '.join(reason),branch,r[3] if r else None,r[2] if r else 'Discovery',failure,str(it.get('doi') or ''))
-def search(p,assets):
-    names=[r[1] for r in p['history']]+assets[:18]
-    tokens=sorted(set(list(TERMS[p['key']])+[n for n in names if re.fullmatch(r'[A-Za-z0-9 -]{4,35}',n)]))
-    q='SRC:MED AND TITLE:alzheimer* AND ('+' OR '.join('TITLE:"'+t+'"' for t in tokens)+') NOT PUB_TYPE:"Review"'
-    base='https://www.ebi.ac.uk/europepmc/webservices/rest/search'
-    try:js=get(base,dict(query=q,format='json',resultType='core',pageSize=24))
-    except Exception:
-        q='SRC:MED AND TITLE:alzheimer* AND ('+' OR '.join('TITLE:"'+t+'"' for t in TERMS[p['key']])+')'
-        js=get(base,dict(query=q,format='json',resultType='core',pageSize=12))
-    rows=[]
-    for it in js['resultList']['result']:
+def pubmed_snapshot():
+    try:
+        feed=json.loads(Path('data/pubmed.json').read_text())
+        stamp=feed['last_updated']
+        age=datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(stamp.replace('Z','+00:00'))
+        state=json.loads(os.getenv('AD_STEP_HEALTH') or '{}').get('pubmed')
+        fresh=bool(feed['articles']) and -3600<=age.total_seconds()<=36*3600 and state in (None,'success')
+        rows=[]
+        for r in feed['articles']:
+            y=re.search(r'\b(?:19|20)\d{2}\b',str(r.get('date')))
+            if y and int(y[0])<=datetime.date.today().year:
+                rows.append(dict(pmid=r.get('pmid'),pubYear=y[0],title=r.get('title'),pubTypeList=r.get('publication_types',[])))
+        return rows,stamp,fresh and bool(rows)
+    except Exception:return [],'',False
+
+def scan(p,assets,items):
+    candidates=[a for a in assets if len(a)>=5]
+    rx=re.compile(r'(?<!\w)('+'|'.join(re.escape(a) for a in sorted(candidates,key=len,reverse=True))+r')(?!\w)',re.I) if candidates else None
+    out={}
+    for it in items:
         x=paper(p,it)
-        if not x:
-            name=next((a for a in assets if len(a)>=5 and has(r'(?<!\w)'+re.escape(a)+r'(?!\w)',it.get('title',''))),None)
-            if name:x=paper(dict(p,history=p['history']+[[0,name,'Program match',None]]),it)
-        if x:rows.append(x)
-    return rows
+        if (not x or x['row'][2]=='Discovery') and rx:
+            m=rx.search(str(it.get('title','')))
+            if m:x=paper(dict(p,history=p['history']+[[0,m[0],'Program match',None]]),it) or x
+        if x and valid(x):out[x['row'][6]]=x
+    return list(out.values())
+
+def search(p,assets):
+    # Limit the number of terms and returned articles. Full text metadata is retained on the primary attempt.
+    base='https://www.ebi.ac.uk/europepmc/webservices/rest/search'
+    names=list(TERMS[p['key']])+[r[1] for r in p['history']]+assets[:4]
+    errors=[]
+    for mode,terms,size in [('core',names,8),('lite',names[:3],16)]:
+        q='SRC:MED AND TITLE:alzheimer* AND ('+' OR '.join('TITLE:"'+t+'"' for t in dict.fromkeys(terms) if re.fullmatch(r'[A-Za-z0-9 -]{3,48}',t))+')'
+        try:
+            res=get(base,dict(query=q,format='json',resultType=mode,pageSize=size))
+            if 'hitCount' not in res:raise ValueError('No hit count')
+            rows=scan(p,assets,res['resultList']['result'])
+            return rows,mode,errors
+        except Exception as exc:
+            errors.append(str(getattr(exc,'code',type(exc).__name__)))
+            if getattr(exc,'code',0) in (401,403,429):break
+            if mode=='core':time.sleep(1)
+    return [],'unavailable',errors
+
 def registry(ids,links):
     js=get('https://clinicaltrials.gov/api/v2/studies',{'filter.ids':','.join(ids),'pageSize':50})
     rows=[]
@@ -205,18 +233,40 @@ def refresh(d,site,prior=None,fixture=None):
     tasks={k:(search,p,sorted({x['asset'].split(' (')[0] for x in d['programs'] if k in x['groups']})) for k,p in paths.items()}
     ids=sorted(links)
     for i in range(0,len(ids),50):tasks['registry'+str(i//50)]=(registry,ids[i:i+50],links)
-    def ingest(rows):
+    def ingest(rows,fresh=True):
         for x in rows:
-            if valid(x):
-                db[identity(x)]=x
-                live.add(identity(x))
+            if not valid(x):continue
+            i=identity(x)
+            previous=db.get(i)
+            if not previous or (fresh and x['score']>=previous['score'] and not (previous['failure'] and not x['failure'])):
+                db[i]=x
+                if fresh:live.add(i)
+            elif fresh and previous==x:live.add(i)
+    diagnostics={};matchesByPath={}
+    local,stamp,fresh=pubmed_snapshot()
+    if fixture is None:
+        for k in paths:
+            matches=scan(paths[k],tasks[k][2],local)
+            matchesByPath[k]=matches
+            diagnostics[k]=dict(pubmed=len(matches),europe='offline',remote=0)
+            ingest(matches,fresh)
+            stats[k]=len(matches) if fresh else 'unavailable or stale PubMed'
     if online:
         with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
             futures={pool.submit(*v):k for k,v in tasks.items()}
             for future,k in futures.items():
                 try:
-                    rows=future.result();ingest(rows);stats[k]=len(rows)
-                except Exception as exc:stats[k]='unavailable '+type(exc).__name__
+                    result=future.result()
+                    if k in paths:
+                        rows,mode,errors=result
+                        diagnostics[k].update(europe=mode,remote=len(rows),attemptErrors=errors)
+                        if mode!='unavailable' or fresh:
+                            stats[k]=len({i for i in db if i[0]==k and i in live}|{identity(x) for x in rows}|{identity(x) for x in matchesByPath[k] if fresh})
+                    else:rows=result;stats[k]=len(rows)
+                    ingest(rows)
+                except Exception as exc:
+                    if k in paths:diagnostics[k]['europe']='unavailable'
+                    if k not in paths or not fresh:stats[k]='unavailable '+type(exc).__name__
     else:ingest(fixture or []);stats['mode']='offline'
     events={k:[] for k in paths};meta={};counts={}
     for k,p in paths.items():
@@ -243,12 +293,14 @@ def refresh(d,site,prior=None,fixture=None):
         if not counts[k]['comparisons']:raise ValueError('Missing comparison '+k)
     errors=sum(isinstance(v,str) and 'unavailable' in v for v in stats.values())
     gaps=[k for k,v in counts.items() if not v['selected']]
-    health=dict(noSelectedRetrieval=gaps,feeds=stats,coverage=counts,issues=errors,retained=sum(i not in live for i in db),records=len(db))
-    d.update(meta=meta,health=health,sync=('Offline snapshot' if not online else 'Partial refresh' if errors else 'Refresh complete')+' · '+str(sum(map(len,events.values())))+' selected automatic records')
+    degraded=[k for k,v in diagnostics.items() if v["europe"]=="unavailable"]
+    health=dict(literature=diagnostics,pubmedUpdated=stamp,pubmedFresh=fresh,pubmedScreened=len(local),degraded=degraded,noSelectedRetrieval=gaps,feeds=stats,coverage=counts,issues=errors,retained=sum(i not in live for i in db),records=len(db))
+    d.update(meta=meta,health=health,sync=('Offline snapshot' if not online else 'Partial refresh' if errors else 'Backup coverage' if degraded or not fresh else 'Refresh complete')+' · '+str(sum(map(len,events.values())))+' selected automatic records')
     if site:
         audit=dict(schema=3,updated=d['updated'],sync=d['sync'],health=health,events=events,archive=list(db.values()),classification=[{k:x[k] for k in ['id','asset','classification','groups']} for x in d['programs']])
         (site/'data'/'evolution-audit.json').write_text(json.dumps(audit,ensure_ascii=False))
         message=d['sync']+' • '+str(errors)+' source issues • '+str(len(d['cases']))+' comparisons including proposals'
+        if degraded:print('::warning::Europe PMC incomplete on '+', '.join(degraded)+'. Check PubMed fallback in audit.')
         if gaps:print('::warning::No selected automatic records for '+', '.join(gaps))
         print(('::warning::' if errors else '')+message)
         if os.getenv('GITHUB_STEP_SUMMARY'):
