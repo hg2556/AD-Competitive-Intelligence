@@ -59,6 +59,7 @@ while True:
             "primary_completion": status.get(
                 "primaryCompletionDateStruct", {}
             ),
+            "actual_start": (status.get("startDateStruct") or {}).get("date") if (status.get("startDateStruct") or {}).get("type")=="ACTUAL" else None,
             "last_update": status.get(
                 "lastUpdatePostDateStruct", {}
             ).get("date"),

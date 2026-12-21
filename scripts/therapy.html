@@ -52,7 +52,7 @@ function configure(){
  options('mode','All approaches',inventory().map(r=>r[2]));
 }
 for(const id of ['scope','model','decade'])$(id).onchange=()=>{if(id==='scope')topic='';timeline()};
-$('health').textContent=D.health.issues+' retrieval issues · '+D.health.retained+' archived source records not refreshed. '+Object.entries(D.health.feeds).map(([k,v])=>k+' '+v).join(' · ');
+$('health').textContent=D.health.issues+' retrieval issues · '+D.health.retained+' archived source records not refreshed. '+'PubMed screened '+D.health.pubmedScreened+' · snapshot '+(D.health.pubmedUpdated||'unavailable')+' · Europe PMC fallback needed on '+(D.health.degraded.join(', ')||'none')+' · '+Object.entries(D.health.feeds).map(([k,v])=>k+' '+v).join(' · ');
 function draw(i){
  const rows=active().filter(r=>(r[3]===i+1||(r[3]===0&&i>=2))&&(!$('mode').value||$('mode').value===r[2]));
  const modes=[...new Set(rows.map(r=>r[2]))];
@@ -132,9 +132,46 @@ const discoveryKey='nda.discovery.1';
 const localVisits=()=>{
  try{return JSON.parse(localStorage.getItem(discoveryKey)||'{}')}catch{return {}}
 };
-let preferences=localVisits()||{};
+function sanitizeHome(x){
+ const safe=(v,allowed,n)=>Array.isArray(v)?[...new Set(v.filter(i=>allowed.has(i)))].slice(0,n):[];
+ const remember=x?.remember===true;
+ return {follow:safe(x?.follow,new Set(discovery.paths.map(p=>p.key)),10),remember,recent:remember?safe(x?.recent,new Set(discovery.programs.map(p=>p.id)),6):[]}
+}
+const bridge=window.ndaHomeSync;
+let cloud=!!bridge?.read().settings;
+let preferences=sanitizeHome(cloud?bridge.read().settings:localVisits());
+let notifyHome=()=>{},drawHome=()=>{},saveIndex=0;
+window.addEventListener('nda-member',()=>{
+ const settings=bridge?.read().settings;
+ cloud=!!settings;preferences=sanitizeHome(settings||localVisits());saveIndex++;drawHome()
+});
 function persistHome(){
+ if(cloud){
+  const serial=++saveIndex;notifyHome('Saving…');
+  bridge.save(preferences).then(()=>{if(serial===saveIndex)notifyHome('Saved to your account.')}).catch(()=>{if(serial===saveIndex)notifyHome('Not saved. Reload account settings before retrying.')});
+  return true
+ }
  try{localStorage.setItem(discoveryKey,JSON.stringify(preferences));return true}catch{return false}
+}
+function briefTitle(x){
+ const title=String(x.title||'').replace(/\s+/g,' ').trim(),company=String(x.company||'').trim();
+ if(x.type==='Filings'||/sec\.gov\//i.test(x.source||'')){
+  const form=String(x.form||discovery.forms[x.source]||'').match(/^(?:6-K|10-[QK]|8-K|20-F)$/)?.[0]||'SEC filing';
+  const candidate=title.match(/lead (?:product |drug )?candidate,? ([A-Z][A-Za-z0-9-]{2,24})[, ]/);
+  const label=candidate?'Company profile mentions '+candidate[1]:/Alzheimer/i.test(title)?'mentions Alzheimer’s disease':/dementia/i.test(title)?'mentions dementia':'company disclosure';
+  return (company?company+' · ':'')+form+' · '+label
+ }
+ return title.length>122?title.slice(0,119).replace(/\s+\S*$/,'')+'…':title
+}
+function kindOf(x){
+ const t=x.title||'';
+ if(x.kind)return x.kind;
+ if(x.type==='Literature')return 'Publications';
+ if(/failed to meet|missed (its |the )?primary|did not meet|futility|discontinues? development|trial (?:halted|terminated)/i.test(t))return 'Setback signals';
+ if(/\bFDA\b|regulatory|clinical hold|marketing authori[sz]ation|\bEMA\b/.test(t))return 'Regulatory';
+ if(/\bfinancing\b|raises? [$£€]|series [a-f]\b|funding|public offering/i.test(t))return 'Financing';
+ if(x.type==='Deals'||/licens(?:e|ing)|acquisition|partnership|merger/i.test(t))return 'Deals';
+ return 'News & filings'
 }
 function visited(id){
  if(!preferences.remember||!discovery.programs.some(x=>x.id===id))return;
@@ -164,9 +201,9 @@ function startDiscovery(){
  });
  const relevant=/alzheimer|amyloid[ -]?(?:beta|β)|lecanemab|donanemab|aducanumab|tau (?:PET|pathology|tangles)|dementia due to AD/i;
  const unique=new Set();
- const stories=feed().filter(x=>x.type!=='Milestones'&&/^https:\/\//i.test(x.source)&&x.title&&relevant.test(x.title)&&!/market (?:report|outlook|forecast)|market\s*-\s*openpr|corrigendum|erratum/i.test(x.title)).map(x=>({...x,age:day-Math.floor(Date.parse(x.date.slice(0,10))/86400000),tags:list.filter((p,i)=>rx[i].test(x.title)).map(p=>p.key)})).filter(x=>{
+ const stories=[...discovery.signals,...feed()].filter(x=>x.type!=='Milestones'&&/^https:\/\//i.test(x.source)&&x.title&&(x.kind==='Trial starts'||x.kind==='Regulatory'||relevant.test(x.title))&&!/market (?:report|outlook|forecast)|market\s*-\s*openpr|corrigendum|erratum/i.test(x.title)).map(x=>({...x,age:day-Math.floor(Date.parse(x.date.slice(0,10))/86400000),tags:list.filter((p,i)=>rx[i].test(x.title+' '+(x.detail||''))).map(p=>p.key)})).sort((a,b)=>a.age-b.age).filter(x=>{
  const k=x.title.toLowerCase().replace(/[^a-z0-9]/g,'');
- if(x.age<0||x.age>=60||unique.has(k)||unique.has(x.source))return false;
+ if(!Number.isFinite(x.age)||x.age<0||x.age>=60||unique.has(k)||unique.has(x.source))return false;
  unique.add(k);unique.add(x.source);return true
  });
  const month=today.slice(0,7);
@@ -178,7 +215,7 @@ function startDiscovery(){
  const recent=stories.some(x=>x.age<7&&x.tags.includes(p.key));
  return '<a class="mechanism" href="'+link(p)+'"><div class="art">'+icon(p.art[[4,2,1,3,0,2,2,1,1,4][i]])+(recent?'<span>New coverage</span>':'')+'</div><strong>'+esc(p.name)+' ↗</strong><div>'+p.items.length+' programs · '+c+' FITE</div><small>Highest listed stage</small><b>'+esc(lead?lead.stage+' · '+(lead.modality||lead.asset):'No stage available')+'</b><small>Latest selected milestone</small><b>'+esc(p.latest)+'</b></a>'
  }
- const story=x=>'<div class="story"><small>'+esc(x.date.slice(0,10))+' · '+esc(x.type)+(x.alert?' · Screening lead':'')+'</small>'+source(x.source,x.title)+'</div>';
+ const story=x=>'<div class="story"><small>'+esc(x.date.slice(0,10))+' · '+esc(kindOf(x))+(x.alert?' · Screening lead':'')+'</small>'+source(x.source,briefTitle(x))+(briefTitle(x)!==x.title?'<details class="excerpt"><summary>Source excerpt</summary>'+esc(x.title)+'</details>':'')+'</div>';
  const tile=(title,body)=>'<section><small>'+title+'</small>'+body+'</section>';
  const options=programs.map(x=>'<option value="'+esc(x.id)+'">'+esc(x.asset)+'</option>').join('');
  root.innerHTML=`<style>
@@ -202,12 +239,12 @@ function startDiscovery(){
  .dark{background:#103e39;color:white}.dark a,.dark p,.dark small{color:#d4eee7}
  .story{padding:8px 0;border-top:1px solid #e0e9e5;font-size:14px}.story a{display:block}
  details{margin-top:10px}summary{cursor:pointer;font-weight:650}
- .picks{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.picks button{font-size:13px}
+ .excerpt{padding:8px 0;background:transparent;border:0;border-bottom:1px solid #dae5e0;border-radius:0;font-size:14px}.excerpt summary{color:#12584b}.story .excerpt{font-size:12px;color:#47645c}.story .excerpt summary{font-weight:500}.picks{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.picks button{font-size:13px}
  table{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:15px;font-size:14px}td,th{text-align:left;vertical-align:top;padding:9px;border-top:1px solid #d8e7df}th{width:22%}select{width:48%}
  .trend{display:grid;grid-template-columns:1.7fr 1fr auto;gap:12px;align-items:center;font-size:14px;padding:8px 0}.trend i{display:block;height:6px;border-radius:4px;background:#16766a}
  .smallnote{font-size:13px;margin:8px 0}
  @media(max-width:1080px){.rail{grid-auto-columns:32%}.grid{grid-template-columns:1fr 1fr}}
- @media(max-width:720px){.rail{grid-auto-columns:68%}.grid{grid-template-columns:1fr}.wrap{padding-top:22px}section,details{padding:16px}th,td{padding:5px;font-size:13px}.trend{grid-template-columns:1.5fr .6fr auto}}
+ @media(max-width:720px){.rail{grid-auto-columns:68%}.grid{grid-template-columns:1fr}.features{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.features section{flex:0 0 84%;scroll-snap-align:start}.week section{padding:14px}.wrap{padding-top:22px}section,details{padding:16px}th,td{padding:5px;font-size:13px}.trend{grid-template-columns:1.5fr .6fr auto}}
  @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
  </style><div class="wrap">
  <div class="row"><div><small class="eyebrow">01　 /　 What has been tried?</small><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">FITE trees ↗</a></div></div>
@@ -215,27 +252,42 @@ function startDiscovery(){
  <div class="rail" id="rail">${list.map(card).join('')}</div>
  <p class="smallnote">Stages include unverified records. Programs can appear under several mechanisms. FITE counts exclude proposed and design-only cards. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
  <div id="recent"></div>
- <div class="grid">
+ <div class="grid features">
  ${tile('Drug of the day','<h3>'+drugLink(drug)+'</h3><p>'+esc(drug.moa)+'</p><small>'+esc(drug.company)+' · '+esc(drug.stage)+' · '+esc(drug.marks)+'</small>')}
  <section class="dark"><small>02　 /　 Failure of the week</small><h3>${esc(failure.earlier.split(';')[0])}</h3><p>${esc(failure.observation)}</p><a href="failures/${esc(failure.id)}/">Why did it fall short? →</a></section>
  ${tile('03　 /　 Mechanism spotlight','<h3>'+esc(topic.name)+'</h3><p>'+esc(topic.q)+'</p><a href="'+link(topic)+'">What changed in the next approach? →</a>')}
  </div>
  <div class="row"><h2>This week in Alzheimer’s research</h2><a href="#atlas/brief">All intelligence →</a></div>
- <div class="grid">
+ <div class="grid week">
  ${tile('What changed this week?',stories.filter(x=>x.age<7&&(x.tags.length||/alzheimer|dementia/i.test(x.title))).slice(0,3).map(story).join('')||'<p>No matching dated headlines in this snapshot.</p>')}
  ${tile('Upcoming trial catalysts','<p class="smallnote">Estimated primary completions after '+esc(month)+'. Public results can come later.</p>'+(events.slice(0,3).map(x=>'<div class="story"><small>'+esc(x.date)+' · '+esc(x.id)+'</small>'+source('https://clinicaltrials.gov/study/'+x.id,x.name)+'</div>').join('')||'No future estimates available.')+'<a href="#atlas/brief?group=Milestones">Trial calendar →</a>')}
- ${tile('Trending mechanisms','<p class="smallnote">Matched headlines in the latest 30 days versus the previous 30 days. One story may cover multiple topics.</p><div id="trends"></div>')}
+ ${tile('Trending mechanisms','<p class="smallnote">Dated records over 30 days vs the previous 30. Ranked by change. Several topics may match one record.</p><select aria-label="Trend category" id="category" style="width:100%"></select><div id="trends"></div><small id="trendStatus"></small>')}
  </div>
- <section><div class="row"><h3>My research feed</h3><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics for this browser. These choices do not change your email subscriptions.</p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></section>
+ <details id="personal"><summary>My research feed and account sync</summary><div class="row"><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics without changing email subscriptions.</p><div id="sync" class="row"></div><p id="syncStatus" class="smallnote" role="status"></p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></details>
  <details id="compare"><summary>Compare two drugs</summary><p class="smallnote">Explore differences in reported mechanisms and development stages. These records do not establish relative effectiveness.</p><div class="row"><select id="first" aria-label="First drug">${options}</select><select id="second" aria-label="Second drug">${options}</select></div><div id="pair" aria-live="polite"></div></details>
  <details id="quiz"><summary>Test your knowledge · scientific quiz</summary><div id="questionBox"></div></details>
  <p class="smallnote">Daily and weekly selections rotate with dataset updates. Coverage reflects dated records available through ${esc(today)}.</p>
  </div>`;
+ if(innerWidth<=720){
+  root.querySelectorAll('.week section').forEach((box,i)=>{
+   if(!i)return;
+   const fold=document.createElement('details'),summary=document.createElement('summary');
+   summary.textContent=box.firstElementChild.textContent;box.firstElementChild.remove();fold.append(summary);
+   box.replaceWith(fold);fold.append(...box.childNodes)
+  })
+ }
  $('account').onclick=()=>command('account');
  const slide=n=>$('rail').scrollBy({left:n*($('rail').firstElementChild.offsetWidth+12)*(innerWidth>1080?5:1),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
  $('prev').onclick=()=>slide(-1);$('next').onclick=()=>slide(1);
- const counts=list.map(p=>{const records=stories.filter(x=>x.tags.includes(p.key)),n=records.filter(x=>x.age<30).length;return {...p,n,old:records.length-n}}).filter(p=>p.n||p.old).sort((a,b)=>(b.n-b.old)-(a.n-a.old)||b.n-a.n);
- $('trends').innerHTML=counts.slice(0,6).map(p=>'<a class="trend" href="'+link(p)+'"><span>'+esc(p.name)+'</span><i style="width:'+Math.round(100*p.n/Math.max(1,...counts.map(c=>c.n)))+'%"></i><span>'+p.n+' vs '+p.old+'</span></a>').join('')||'Too few matching headlines.';
+ const categories=['All sources','Trial starts','Publications','Regulatory','Setback signals','Deals','Financing','News & filings'];
+ $('category').innerHTML=categories.map(c=>'<option>'+esc(c)+'</option>').join('');
+ function trends(){
+ const filter=$('category').value;
+ const counts=list.map(p=>{const records=stories.filter(x=>x.tags.includes(p.key)&&(filter==='All sources'||kindOf(x)===filter)),n=records.filter(x=>x.age<30).length;return {...p,n,old:records.length-n,records}}).filter(p=>p.n||p.old).sort((a,b)=>(b.n-b.old)-(a.n-a.old)||b.n-a.n);
+ $('trends').innerHTML=counts.map(p=>'<details class="excerpt"><summary>'+esc(p.name)+' · '+p.n+' vs '+p.old+'</summary><a href="'+link(p)+'">Explore pathway →</a>'+p.records.map(story).join('')+'</details>').join('')||'<p>No matching dated records. Coverage may be incomplete.</p>';
+ $('trendStatus').textContent='Through '+today+' · '+discovery.sync+'. Setbacks are screening leads. Only actual, day-dated trial starts count.';
+ }
+ $('category').onchange=trends;trends();
  let followed=new Set(Array.isArray(preferences.follow)?preferences.follow:[]);
  function mine(){
   $('choices').innerHTML=list.map(p=>'<button aria-pressed="'+followed.has(p.key)+'">'+esc(p.name)+'</button>').join('')+'<button id="clear">Clear topics</button>';
@@ -244,9 +296,9 @@ function startDiscovery(){
   Array.from($('choices').children).forEach((b,i)=>b.onclick=()=>{const k=list[i]?.key;if(!k)followed.clear();else if(followed.has(k))followed.delete(k);else followed.add(k);preferences.follow=[...followed];const saved=persistHome();mine();if(!saved)$('mine').append(' Storage unavailable. Choices last for this view.');$('choices').children[i].focus({preventScroll:true})})
  }
  function recent(){
-  preferences=localVisits()||preferences;
+  if(!cloud)preferences=sanitizeHome(localVisits()||preferences);
   const ids=Array.isArray(preferences.recent)?preferences.recent:[];
-  $('recent').innerHTML='<details><summary>Recently viewed programs'+(ids.length?' · '+ids.length:'')+'</summary><p class="smallnote">Optional. Save up to six program IDs in this browser. Turning this off clears them.</p><button id="historyToggle">'+(preferences.remember?'Turn off and clear':'Enable recent history')+'</button> '+ids.map(id=>programs.find(x=>x.id===id)).filter(Boolean).map(drugLink).join(' · ')+'</details>';
+  $('recent').innerHTML='<details><summary>Recently viewed programs'+(ids.length?' · '+ids.length:'')+'</summary><p class="smallnote">Optional. Save up to six program IDs '+(cloud?'in your account':'in this browser')+'. Turning this off clears this list.</p><button id="historyToggle">'+(preferences.remember?'Turn off and clear':'Enable recent history')+'</button> '+ids.map(id=>programs.find(x=>x.id===id)).filter(Boolean).map(drugLink).join(' · ')+'</details>';
   $('historyToggle').onclick=()=>{preferences.remember=!preferences.remember;preferences.recent=[];let ok=persistHome();recent();$('recent').firstChild.open=true;if(!ok)$('recent').firstChild.append(' Browser storage unavailable.')}
  }
  function compare(){
@@ -262,8 +314,24 @@ function startDiscovery(){
   $('questionBox').innerHTML='<p>Which Atlas mechanism includes the '+r[0]+' milestone for '+esc(r[1])+'?</p><div class="picks">'+choices.map(x=>'<button>'+esc(x.name)+'</button>').join('')+'</div><div role="status" id="answer"></div>';
   Array.from($('questionBox').querySelectorAll('button')).forEach((b,j)=>b.onclick=()=>{$('answer').innerHTML='<b>'+(choices[j]===p?'Correct. ':'The Atlas places this under ' +esc(p.name)+'. ')+'</b>'+esc(r[5])+' '+source(r[6],'Read study')+' <button id="another">Next question →</button>';$('another').onclick=()=>{index++;quiz()}})
  }
- mine();recent();compare();quiz();
- window.addEventListener('pageshow',()=>{if(host.isConnected)recent()},{once:true})
+ notifyHome=message=>{$('syncStatus').textContent=message};
+ function syncUI(){
+  const signed=!!bridge?.read().signed;
+  $('sync').innerHTML='<small>'+(cloud?'Account sync on · includes recent programs only when history is enabled':'Browser only · no account sync')+'</small>'+(signed?'<button id="toggleSync">'+(cloud?'Disable and remove synced settings':'Sync topics & optional history')+'</button><button id="reloadSync">Reload account settings</button>':'');
+  if(!signed)return;
+  $('toggleSync').onclick=async()=>{
+   if(!confirm(cloud?'Remove the synced topics and recent program IDs from your account? Local settings will return. Workspace undo may retain a previous version for seven days.':'Copy these topics and any enabled recent history to your account? Future edits will sync. Your separate browser-only settings stay on this device.'))return;
+   $('toggleSync').disabled=true;
+   try{
+    await bridge.save(cloud?null:sanitizeHome(preferences));
+    window.dispatchEvent(new Event('nda-member'));notifyHome(cloud?'Saved. Sign in on another device to load your choices.':'Account copy removed. Browser-only settings restored.')
+   }catch{syncUI();notifyHome('Could not save. Reload account settings before retrying.')}
+  };
+  $('reloadSync').onclick=async()=>{try{await bridge.reload();notifyHome('Account settings reloaded.')}catch{notifyHome('Reload failed. Check your connection and sign-in.')}}
+ }
+ drawHome=()=>{if(!host.isConnected)return;followed=new Set(preferences.follow);mine();recent();syncUI();notifyHome('')};
+ drawHome();compare();quiz();
+ window.addEventListener('pageshow',e=>{if(host.isConnected){recent();if(e.persisted&&cloud)bridge.reload().catch(()=>notifyHome('Reload account settings to refresh.'))}},{once:true})
 }
 
 </script>

@@ -18,9 +18,9 @@ css.textContent=`
 `;document.head.append(css);
 const $m=s=>dlg.querySelector(s),E=s=>esc(String(s??''));
 function status(s,bad=false){const el=$m('.msg');if(el){el.textContent=s;el.className='msg'+(bad?' bad':'');el.scrollIntoView({block:'nearest'})}}
-function update(m){me=m;btn.textContent=m?'My account · Alerts':'Sign in · Alerts'}
+function update(m){me=m;window.dispatchEvent(new Event('nda-member'));btn.textContent=m?'My account · Alerts':'Sign in · Alerts'}
 async function api(path,data={}){
- const r=await fetch(endpoint+'/'+path,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'include',body:JSON.stringify({...data,account:me?.email}),signal:AbortSignal.timeout(15000)});
+ const r=await fetch(endpoint+'/'+path,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'include',keepalive:path==='space'&&new Blob([JSON.stringify(data)]).size<60000,body:JSON.stringify({...data,account:me?.email}),signal:AbortSignal.timeout(15000)});
  if(r.status===401){update(null);dlg.close()}
  const x=await r.json();if(!r.ok)throw Error(x.error);return x;
 }
@@ -256,6 +256,33 @@ pfSaveSearch=async function(global=false){
  update(await api('save',{global,view,title}));pfToast('Search saved in My account.');btn.textContent='Saved ✓ · My account';
  }catch(e){alert('Could not save your search. '+e.message)}
 };
+// Discovery settings share the authenticated, revision-checked workspace.
+let homeQueue=Promise.resolve();
+const projection=()=>me?.space?.homePreferences?copy(me.space.homePreferences):null;
+window.ndaHomeSync=Object.freeze({
+ read:()=>({signed:!!me,settings:projection()}),
+ async reload(){
+  if(!me)throw Error('Sign in first.');
+  const owner=me.email;await homeQueue.catch(()=>{});
+  const m=await api('me');
+  if(owner!==me?.email||m.email!==owner)throw Error('Account changed. Reload the page.');
+  update(m)
+ },
+ save(value){
+  const owner=me?.email;
+  const snapshot=value===null?null:copy(value);
+  homeQueue=homeQueue.catch(()=>{}).then(async()=>{
+   if(!owner||owner!==me?.email)throw Error('Sign in again.');
+   const a=copy(space()),rev=me.rev;
+   if(snapshot===null)delete a.homePreferences;
+   else a.homePreferences=snapshot;
+   const r=await api('space',{rev,space:a});
+   if(me?.email!==owner||me.rev!==rev)throw Error('Reload account settings.');
+   me.space=a;me.rev=r.rev
+  });
+  return homeQueue
+ }
+});
 const ready=api('me').then(update).catch(()=>{});
 btn.onclick=async()=>{await ready;if(pending)return;if(!me)return login();run(async()=>{try{update(await api('me'));dashboard()}catch{login()}})};
 let pendingFollow=window.atlasJump?.startsWith('#follow=')?window.atlasJump.slice(8):'';
