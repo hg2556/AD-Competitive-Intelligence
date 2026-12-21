@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T03:43:20.860187+00:00",
+  "last_updated": "2026-12-21T14:27:17.483275+00:00",
   "total_records": 6,
   "new_records": 0,
   "records": [
@@ -151,6 +151,7 @@
     "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
     "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
     "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm",
+    "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008183/f6k_122126.htm",
     "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/a6kcoverpagepressreleaseq3.htm",
     "https://www.sec.gov/Archives/edgar/data/1121404/000119312526393653/d517247d6k.htm",
     "https://www.sec.gov/Archives/edgar/data/1121404/000119312526410232/d143371d6k.htm",
@@ -159,6 +160,7 @@
     "https://www.sec.gov/Archives/edgar/data/1121404/000119312526479101/d168002d6k.htm",
     "https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/d98484d6k.htm",
     "https://www.sec.gov/Archives/edgar/data/1121404/000119312526492860/d203112d6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1121404/000119312526504391/d247711d6k.htm",
     "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001294/e7977_8-k.htm",
     "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001348/e8009_8k.htm",
     "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001351/e8011_8-k.htm",
@@ -193,8 +195,8 @@
     "company_news_available": true,
     "sec_filings_available": true,
     "sec_fetch_enabled": true,
-    "sec_attempted": 0,
-    "sec_successful": 0,
+    "sec_attempted": 2,
+    "sec_successful": 2,
     "errors": []
   },
   "limitations": "Company headlines and selected recent SEC primary documents only; not complete deal coverage. No exhibit retrieval. Review all amounts, dates, counterparties, AD relevance and stage at transaction before publication."

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T03:43:16.993981+00:00",
-  "total_records": 222,
+  "last_updated": "2026-12-21T14:27:12.834435+00:00",
+  "total_records": 224,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -3861,6 +3861,38 @@
       "related_primary_source": null
     },
     {
+      "id": "7826db657227a1bc1dc9",
+      "title": "Linking Behavioral Phenotypes to Signaling Pathways: Network Mechanisms and Target Preferences of Traditional Chinese Medicine in Alzheimer's Disease.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43219467/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "6dd63441578459b35789",
+      "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43200916/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 11",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4045,39 +4077,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-21T03:37:04.034285+00:00"
+      "timestamp": "2026-12-21T14:20:14.341390+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-21T03:38:20.538123+00:00"
+      "timestamp": "2026-12-21T14:21:35.661069+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-21T03:37:21.205307+00:00"
+      "timestamp": "2026-12-21T14:20:32.651793+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-21T03:43:15.364551+00:00"
+      "timestamp": "2026-12-21T14:27:10.518684+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-20T23:46:12.521277+00:00"
+      "timestamp": "2026-12-21T03:43:16.993981+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-20T23:46:12.521277+00:00"
+      "timestamp": "2026-12-21T03:43:16.993981+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-21T03:37:25.299485+00:00"
+      "timestamp": "2026-12-21T14:20:36.733114+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-21T03:37:30.080587+00:00"
+      "timestamp": "2026-12-21T14:20:41.916525+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-21T03:43:16.958676+00:00"
+      "timestamp": "2026-12-21T14:27:12.789598+00:00"
     }
   }
 }
