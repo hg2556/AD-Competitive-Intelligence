@@ -2,6 +2,8 @@ import json,os,datetime as dt,re,hashlib,collections,subprocess,shutil,sys
 from pathlib import Path
 sys.path.insert(0,str(Path('lab').resolve()))
 from sources import collect,terms,matches
+from research import domain,target_check,enrich
+from digest import append
 dest=Path('site/lab')
 def load(p):return json.loads(Path(p).read_text())
 def save(p,v):Path(p).write_text(json.dumps(v,ensure_ascii=False,separators=(',',':')))
@@ -24,6 +26,7 @@ prior=ledger['state']
 require(not ledger['runs'] or ledger['runs'][-1]['stamp']<=stamp,'Refuse out-of-order snapshot')
 db,failed=collect(rows,day,os.getenv('LAB_OFFLINE')=='1')
 registry={t['nct_id']:t for t in load('site/data/clinical_trials.json')['trials']}
+secondary=enrich(d,registry,day,os.getenv('LAB_OFFLINE')=='1',terms,matches)
 detail=load('site/data/evidence_center.json')['studies']
 by={x['id']:x for x in rows}
 names=collections.defaultdict(list)
@@ -69,7 +72,7 @@ for r in rows:
         status+=' · These stop reasons alone do not establish lack of efficacy.'
     if 'Target engagement' in signal and 'Clinical outcome' not in signal:
         status+=' · Engagement language found without matched clinical-outcome language. Clinical benefit remains unresolved.'
-    cards[i]=dict(id=i,asset=r['asset'],status=status,observations=trials,papers=papers,checked=c.get('day'),signals=signal,flags=flags,
+    cards[i]=dict(id=i,leads=r.get("leads",[]),asset=r['asset'],status=status,observations=trials,papers=papers,checked=c.get('day'),signals=signal,flags=flags,
         assessments=[v for v in d['reviews'] if v['id']==i],statistics=r['statistics'],paths=r['paths'],moa=r['moa'],target=r['target'],
         grade='Reported statistics' if r['statistics'] else 'Intervention text matched' if any(t['direct'] for t in trials) else 'Linked evidence only' if trials or papers else 'Insufficient links')
 for n,t in registry.items():
@@ -81,13 +84,13 @@ def screen(a,b):
     x,y=by[a],by[b]
     shared=sorted(set(x['paths'])&set(y['paths']))
     if not shared:return 'No common mapped pathway'
-    if x['target']!=y['target'] or x['target'] in (None,'','Undisclosed','Multi-target','Unknown'):return 'Target equivalence not established'
+    if target_check(x['target'],y['target']) not in ('Exact','Normalized synonym'):return 'Target equivalence not established'
     if any(matches(x['asset'],case['earlier']) and matches(y['asset'],case['alternative']) for case in d['cases']):return 'Already curated'
     if any({x['asset'],y['asset']}=={z['from'],z['to']} for z in d['fite']):return 'Existing supplemental case'
     if set(x['ids'])&set(y['ids']):return 'Shared trial'
-    if x['modality']==y['modality'] or not x['modality'] or not y['modality']:return 'Modality change not established'
+    if not x['modality'] or not y['modality']:return 'Modality change not established'
     if any(y['asset']==z['from'] for z in d['fite']):return 'Check conflicting discontinuation evidence'
-    if not x['moa'] or not y['moa'] or x['moa']==y['moa']:return 'No documented design contrast'
+    if not x['moa'] or not y['moa']:return 'No documented design contrast'
     before=[t for t in cards[a]['observations'] if t['direct'] and t['category'] and t['reason'] and t['start']]
     after=[t for t in cards[b]['observations'] if t['direct'] and t['status'] in active and t['start']]
     if not before:return 'Earlier stop or intervention requires verification'
@@ -97,8 +100,13 @@ def screen(a,b):
             if l['start']>=r['start'] or r['start']>str(day):continue
             if not all(str(z.get('source')).startswith('https://') for z in (x,y)):return 'Missing program source'
             if any(registry[t['id']]['status']!=t['status'] for t in (l,r)):return 'Status mismatch'
-            return dict(id=a+'-'+b,left=a,right=b,paths=shared,before=l,after=r,design=[x['moa'],y['moa']],sources=[x['source'],y['source']],targets=[x['target'],y['target']],modalities=[x['modality'],y['modality']])
-    return 'Start order not established'
+            contrast='Modality'
+            domains=[domain(l),domain(r)]
+            if x['modality']==y['modality']:
+                if not all(domains) or domains[0]==domains[1]:continue
+                contrast='Endpoint design'
+            return dict(id=a+'-'+b,contrast=contrast,domains=domains,left=a,right=b,paths=shared,before=l,after=r,design=[x['moa'],y['moa']],sources=[x['source'],y['source']],targets=[x['target'],y['target']],modalities=[x['modality'],y['modality']])
+    return 'No dated, supported endpoint or modality difference'
 def resolve(name):return names[name][0]['id'] if len(names[name])==1 else None
 allpairs={};queue=[]
 def consider(a,b):
@@ -107,7 +115,9 @@ def consider(a,b):
     allpairs[result['id']]=result
     return 'Design contrast supported'
 for p in d['pairs']:
-    queue.append(dict(earlier=p['asset'],later=p['alternative'],finding=consider(resolve(p['asset']),resolve(p['alternative']))))
+    aa,bb=resolve(p['asset']),resolve(p['alternative'])
+    ta,tb=[by[z]['target'] if z else None for z in (aa,bb)]
+    queue.append(dict(targets=[ta,tb],relationship=target_check(ta,tb),earlier=p['asset'],later=p['alternative'],finding=consider(resolve(p['asset']),resolve(p['alternative']))))
 for a in cards:
     if any(t['category'] for t in cards[a]['observations']):
         for b in cards:consider(a,b)
@@ -123,11 +133,15 @@ benchmark=dict(n=len(seen),counts=counts,precision=counts['TP']/max(1,counts['TP
 policy=load('lab/publication.json') if Path('lab/publication.json').exists() else {}
 require(policy.get('mode','publish') in ['publish','hold'],'Bad publication mode')
 if policy.get('mode')=='hold' or counts['FP']:allpairs={}
+for k,x in list(allpairs.items()):
+    if any((by[x[label]]['screen'].get('external') or {}).get('tag')=='conflict' for label in ('left','right')):allpairs.pop(k)
 for k in policy.get('exclude',[]):allpairs.pop(k,None)
 state={}
 def fact(k,title,value,links,kind):
     state[k]=dict(title=title,value=value,links=list(dict.fromkeys(u for u in links if str(u).startswith('https://'))),kind=kind)
 for i,c in cards.items():
+    for item in c.get('leads',[]):
+        fact(i+'/lead/'+item['n'],c['asset'],'Candidate link, verify identity · '+item['title'],[item['source']],'Protocol')
     links=[t['source'] for t in c['observations']]+[p['source'] for p in c['papers']]+[by[i].get('source')]
     fact(i,c['asset'],c['status']+' · '+', '.join(c['signals']+c['flags']),links,'Interpretation')
     for t in c['observations']:fact(i+'/'+t['id'],c['asset']+' · '+t['id'],str(t['status'])+' '+t['reason']+' '+str(t['endpoints']),[t['source']],'Protocol')
@@ -135,13 +149,17 @@ for i,c in cards.items():
     for j,v in enumerate(c['assessments']):fact(i+'/review/'+str(j),c['asset'],v['axis']+' · '+v['stance']+' · '+v['claim'],[v['reference']],'Editorial')
     for v in c['statistics']:fact(i+'/result/'+digest([v['n'],v['endpoint'],v['time']]),c['asset'],v['endpoint']+' '+str(v['time'])+' '+json.dumps(v['analyses'],sort_keys=True),[url(v['n'])],'Results')
 for k,x in allpairs.items():
-    fact(k,by[x['left']]['asset']+' / '+by[x['right']]['asset'],x['before']['category']+' · '+' vs '.join(x['design']),[x['before']['source'],x['after']['source']]+x['sources'],'Comparison')
+    fact(k,by[x['left']]['asset']+' / '+by[x['right']]['asset'],x['before']['category']+' · '+' vs '.join(x['design'])+(' · '+str(x['domains']) if x['contrast']=='Endpoint design' else ''),[x['before']['source'],x['after']['source']]+x['sources'],'Comparison')
 # Candidate pairs without predictions for a separate reviewer.
 audit_sample=[]
 for x in queue:
     a,b=resolve(x['earlier']),resolve(x['later'])
     if a and b and a!=b and (a,b) not in {(v['left'],v['right']) for v in audit_sample}:
         audit_sample.append(dict(left=a,right=b,programs=[by[a]['asset'],by[b]['asset']],links=[url(n) for n in by[a]['ids']+by[b]['ids']],reviewer='',date='',source='',independent=False,eligible=None))
+for x in allpairs.values():
+    a,b=x['left'],x['right']
+    if not any(v['left']==a and v['right']==b for v in audit_sample):audit_sample.append(dict(left=a,right=b,programs=[by[a]['asset'],by[b]['asset']],links=[url(n) for n in by[a]['ids']+by[b]['ids']],reviewer='',date='',source='',independent=False,eligible=None))
+audit_sample.sort(key=lambda v:digest([v['left'],v['right']]))
 save(dest/'review-sample.json',audit_sample)
 changes=[]
 if ledger['runs']:
@@ -164,10 +182,35 @@ if ledger.get('week')!=list(week):
     ledger['week']=list(week)
 ledger['state']=state
 ledger['runs']=ledger['runs'][-90:]
-save(dest/'daily.json',dict(stamp=stamp,weekly=ledger['weekly'],runs=ledger['runs'],cards=cards,comparisons=list(allpairs.values()),queue=queue,history=oldTrials,benchmark=benchmark,curated=len(d['cases']),held=policy.get('mode')=='hold' or bool(counts['FP'])))
+papers=[p for c in cards.values() for p in c['papers']]
+numeric=[]
+for n,t in registry.items():
+    measures=[]
+    for x in (t.get('master_results') or {}).get('measures',[]):
+        groups={g.get('id'):g.get('title') for g in x.get('groups') or []}
+        tests=[]
+        for q in x.get('analyses') or []:
+            if q.get('pValue') is None and q.get('paramValue') is None:continue
+            tests.append(dict(groups=[groups.get(g,g) for g in q.get('groupIds') or []],type=q.get('paramType'),estimate=q.get('paramValue'),ci=q.get('ciPctValue'),lo=q.get('ciLowerLimit'),hi=q.get('ciUpperLimit'),p=q.get('pValue')))
+        if tests:measures.append(dict(title=x['title'],time=x.get('time'),unit=x.get('unit'),tests=tests))
+    if measures:numeric.append(dict(n=n,title=t['title'],measures=measures,interventions=t.get('interventions',[])))
+report={'numericTrials':len(numeric),'access':dict(collections.Counter(p.get('provider') or p['mode'] for p in papers)),
+        'secondary':secondary,'full':sum(p['mode']=='Open text' for p in papers),
+        'unresolved':sum(not c['observations'] for c in cards.values()),
+        'email':append(ledger,day,cards,allpairs),'relationship':dict(collections.Counter(q['relationship'] for q in queue)),
+        'same':sum(x['contrast']=='Endpoint design' for x in allpairs.values()),
+        'quantitative':sum(bool(c['statistics']) for c in cards.values()),
+        'crossChecks':sum(bool(r['screen']['external']) for r in rows),'registryGate':load('site/data/bridge_status.json').get('available',False)}
+require(len(cards)==len(rows) and len(queue)==len(d['pairs']),'Audit incomplete')
+require(all(x['source'].startswith('https://') for c in cards.values() for x in c['papers']),'Invalid publication URL')
+require(len(set(v['n'] for v in numeric))==len(numeric),'Duplicate statistics')
+save(dest/'retrieval.json',report)
+save(dest/'daily.json',dict(numeric=numeric,report=report,stamp=stamp,weekly=ledger['weekly'],runs=ledger['runs'],cards=cards,comparisons=list(allpairs.values()),queue=queue,history=oldTrials,benchmark=benchmark,curated=len(d['cases']),held=policy.get('mode')=='hold' or bool(counts['FP'])))
 for name in ['today.html','today.js']:shutil.copy('lab/'+name,dest/name)
 page=dest/'today.html'
 page.write_text(page.read_text().replace('src="today.js"','src="today.js?v='+digest((dest/'today.js').read_text())+'"'))
+entry=dest/'entry.js'
+entry.write_text(entry.read_text().replace('CURATED_TOTAL',str(len(d['cases']))).replace('COMPUTED_TOTAL',str(len(allpairs))))
 for name in ['index.html','fite.html']:
     page=Path('site')/name
     if page.exists():page.write_text(re.sub(r'/lab/entry.js[?]v=[a-z0-9]+','/lab/entry.js?v='+digest((dest/'entry.js').read_text()),page.read_text()))
@@ -182,8 +225,10 @@ for name in ['index.html','fite.html']:
 require(len(cards)==len(rows) and len(queue)==len(d['pairs']),'Coverage changed')
 require(len({(x['before']['id'],x['after']['id'],x['left'],x['right']) for x in allpairs.values()})==len(allpairs),'Duplicates')
 require(reason('Sponsor decision. Not based on safety concerns.')=='Sponsor or design decision','Negation regression')
-require(all(x['targets'][0]==x['targets'][1] and x['before']['start']<x['after']['start'] and x['before']['id']!=x['after']['id'] for x in allpairs.values()),'Publication eligibility failed')
+require(all(target_check(*x['targets']) in ('Exact','Normalized synonym') and x['before']['start']<x['after']['start'] and x['before']['id']!=x['after']['id'] for x in allpairs.values()),'Publication eligibility failed')
 subprocess.run(['node','--check',str(dest/'today.js')],check=True)
+require(all(v['modalities'][0]!=v['modalities'][1] or (all(v['domains']) and v['domains'][0]!=v['domains'][1]) for v in allpairs.values()),'Ambiguous contrast')
+require(target_check('Tau','MAPT')=='Normalized synonym' and target_check('Amyloid-beta','Amyloid-beta oligomers')!='Exact','Target normalization')
 save(hist,ledger)
 final=ledger['runs'][-1]
 if os.getenv('GITHUB_STEP_SUMMARY'):

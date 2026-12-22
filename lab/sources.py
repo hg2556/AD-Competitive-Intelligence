@@ -1,6 +1,7 @@
 """Bounded Europe PMC screening. Store identifiers and topic labels, no article text."""
 import datetime as dt,json,time,urllib.parse,urllib.request,re,xml.etree.ElementTree as ET
 from pathlib import Path
+from research import full,contextual
 from concurrent.futures import ThreadPoolExecutor
 API='https://www.ebi.ac.uk/europepmc/webservices/rest/'
 def request(path,limit=2500000):
@@ -26,7 +27,7 @@ def lookup(item):
         except Exception:
             if attempt:return rid,None
             time.sleep(1)
-    results={}
+    results={};attempts=0
     for p in papers:
         pmid=str(p.get('pmid',''))
         title=p.get('title') or ''
@@ -35,14 +36,14 @@ def lookup(item):
         text=title+' '+abstract
         mode='Abstract' if abstract else 'Title'
         pmc=p.get('pmcid') or ''
-        if p.get('isOpenAccess')=='Y' and re.fullmatch('PMC[0-9]+',pmc) and not results:
-            try:
-                xml=ET.fromstring(request(pmc+'/fullTextXML',4000000))
-                paragraphs=[' '.join(el.itertext()) for el in xml.findall('.//body//p')]
-                selected=[z for z in paragraphs if any(matches(n,z) for n in names)]
-                if selected:text+=' '+' '.join(selected);mode='Open text'
-            except Exception:mode+=' · XML unavailable'
-        results[pmid]=dict(title=title[:250],date=p.get('firstPublicationDate'),source='https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/',mode=mode,tags=tags(text))
+        provider=None;errors=[];body=''
+        if p.get('isOpenAccess')=='Y' and re.fullmatch('PMC[0-9]+',pmc) and attempts<2:
+            attempts+=1
+            body,provider,errors=full(pmc,names,matches)
+            if body:mode='Open text'
+        context=contextual(abstract+' '+body,names,matches)
+        labelset=sorted({v.split(' · ')[0] for v in context}|set(tags(title+' '+abstract+' '+body)).intersection({'Negative language','Correction notice'}))
+        results[pmid]=dict(title=title[:250],date=p.get('firstPublicationDate'),source='https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/',mode=mode,tags=labelset,context=context,provider=provider,errors=errors,pmc=pmc if body else None)
     return rid,results
 def collect(rows,day,offline):
     path=Path('data/atlas-literature-cache.json')
@@ -53,7 +54,8 @@ def collect(rows,day,offline):
         if not n:continue
         old=db.get(x['id'],{})
         if old.get('names')!=n:db.pop(x['id'],None);old={}
-        if old.get('day')!=str(day):queue.append((old.get('attempt',''),x['id'],n))
+        repair=any('XML unavailable' in p.get('mode','') for p in old.get('papers',{}).values()) and not old.get('repaired')
+        if repair or old.get('attempt')!=str(day):queue.append(('' if repair else old.get('attempt','0000'),x['id'],n))
     queue=sorted(queue)
     failed=[]
     if not offline:
@@ -65,7 +67,9 @@ def collect(rows,day,offline):
                     continue
                 prev=db.get(rid,{}).get('papers',{})
                 papers={**prev,**found}
+                for k,v in prev.items():
+                    if v.get('mode')=='Open text' and k in found and found[k]['mode']!='Open text':papers[k]={**v,'cached':True}
                 ids=sorted(papers,key=lambda k:papers[k]['date'] or '',reverse=True)[:15]
-                db[rid]=dict(names=terms(next(x for x in rows if x['id']==rid)['asset']),day=str(day),attempt=str(day),papers={k:papers[k] for k in ids})
+                db[rid]=dict(repaired=True,names=terms(next(x for x in rows if x['id']==rid)['asset']),day=str(day),attempt=str(day),papers={k:papers[k] for k in ids})
         path.write_text(json.dumps(db,ensure_ascii=False))
     return db,failed
