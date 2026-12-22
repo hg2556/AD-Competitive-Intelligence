@@ -9,7 +9,11 @@
  a.href='/lab/'+(id?'?id='+id:'')
  a.textContent=id?'Investigate evidence & compare trials →':'Research lab   ·   Explore failures, trial designs and commercial scenarios →'
  a.style.cssText='display:block;padding:14px 18px;margin:14px 0;background:#103e46;color:#fff;border-radius:10px;font:600 15px/1.5 system-ui'
- anchor.after(a)
+ const daily=a.cloneNode(false);delete daily.dataset.researchLink
+ daily.href='/lab/today.html'+(id?'?id='+id:'')
+ daily.textContent=id?'Evidence and interpretation history →':'What changed overnight?   ·   Evidence, interpretations and FITE →'
+ daily.style.background='#14685e'
+ anchor.after(daily,a)
  }
  add()
  new MutationObserver(add).observe(document.body,{childList:true,subtree:true})

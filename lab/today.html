@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Overnight findings · NeuroDrug Atlas</title><link rel="stylesheet" href="style.css"><style>
+#counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:18px}#counts div{background:#205159;border-radius:12px;padding:15px}#counts b{display:block;font:32px Georgia;color:#b6f4dc}a{margin-right:.55rem}h2{font-size:28px}article{border-top:3px solid #388574}summary{padding:4px}#pages{display:flex;gap:12px;align-items:center}p{max-width:76ch}.warning{border-left:3px solid #c98227;padding-left:12px}header small{color:#cff7ed}#changes{scroll-margin-top:16px}</style>
+<header><a href="/">← Home</a> <a href="/lab/">Research Lab</a> <a href="/fite.html">FITE</a><h1>What changed overnight?</h1><small id="asof"></small><div id="counts"></div></header>
+<main><p id="note">Checking the latest build…</p><nav id="tabs"></nav>
+<label>Search this view <input type="search" id="find" placeholder="Drug, trial ID, target or keyword"></label>
+<label id="chooser">Compare with previous run<select id="run"></select></label>
+<section id="changes" aria-live="polite"></section><div id="pages"></div>
+<details><summary>Methods, weekly review and benchmark</summary><div id="methods"></div></details>
+<footer><a href="daily.json">Download evidence and changes</a> Research use only. Verify claims using the original sources.</footer></main>
+<script src="today.js" defer></script></html>

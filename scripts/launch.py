@@ -59,17 +59,19 @@ CONTACTS = {
                               'Program or comparison: \nStatement to review: \nSuggested revision and reasoning: \nDOI, trial ID or source URL and date: ')
 }
 
+ROUTES = {'General inquiry':EMAIL, 'Database correction':'corrections@neurodrugatlas.com',
+          'Feedback':'feedback@neurodrugatlas.com','Scientific correction':'research@neurodrugatlas.com'}
 def mailto(topic, body=''):
     fields = {'subject': 'NeuroDrug Atlas | ' + topic}
     if body:
         fields['body'] = body.replace('\n','\r\n')
-    return escape('mailto:' + EMAIL + '?' + urlencode(fields, quote_via=quote))
+    return escape('mailto:' + ROUTES.get(topic,EMAIL) + '?' + urlencode(fields, quote_via=quote))
 
 def contact_page():
     options = ''.join(
         f'<option value="{mailto(topic,body)}" data-note="{escape(note)}">{topic}</option>'
         for topic,(note,body) in CONTACTS.items())
-    return f"""<p>All topics reach <strong style="overflow-wrap:anywhere">{EMAIL}</strong>. Choose a topic to prepare the subject and message in your email app.</p>
+    return f"""<p>Selected inbox <strong id="inbox" style="overflow-wrap:anywhere">{EMAIL}</strong>. Choose a topic to prepare the subject and message in your email app.</p>
     <label for="mailTopic"><strong>What can we help with?</strong></label>
     <select id="mailTopic" style="display:block;width:100%;font:inherit;color:#143e38;background:white;padding:12px;border:1px solid #688680;border-radius:6px;margin-top:8px">{options}</select>
     <p id="mailHint" aria-live="polite">{CONTACTS['General inquiry'][0]}</p>
@@ -79,6 +81,7 @@ def contact_page():
       const topic=document.getElementById('mailTopic');
       function sync(){{
         document.getElementById('mailDraft').href=topic.value;
+        document.getElementById('inbox').textContent=topic.value.slice(7).split('?')[0];
         document.getElementById('mailHint').textContent=topic.selectedOptions[0].dataset.note;
       }}
       topic.addEventListener('change',sync);
@@ -136,7 +139,7 @@ def build():
     pages=json.loads((a/'pages.json').read_text())
     pages['founder']=['Founder','Himanshu Pawankumar Gupta, PhD, founded NeuroDrug Atlas to study therapeutic design after clinical setbacks.',founder()]
     pages['about'][2]=pages['about'][2].split('<h3>How to cite')[0]+'<a class="fpAction" href="founder.html">Meet Himanshu Gupta, PhD →</a>'+citation()
-    pages['contact']=['Contact', 'Email '+EMAIL+' for questions, feedback and corrections.',contact_page()]
+    pages['contact']=['Contact', 'Choose the correct inbox for questions, feedback and corrections.',contact_page()]
     pages['privacy'][2] += '<h3>Email correspondence</h3><p>Contact buttons open your email app. If you send a message, Cloudflare Email Routing forwards it to the project inbox, including your sender address. Correspondence is separate from the public approval workflow. Please use public sources and omit sensitive information.</p>'
     pages['privacy'][2] += """<h3>Optional accounts and weekly emails</h3><p>Cloudflare Workers and D1 process sign-in, your email address, explicitly saved searches and email choices. Account searches are linked to your email, and administrators with database access can see these records. We do not automatically save every query to the account. Local workspace items and shared links remain separate. Avoid patient or confidential details.</p><p>Cloudflare Turnstile checks sign-ins. An essential session cookie lasts up to seven days. Resend processes login codes and requested digests and alerts. Topics can reveal interests. Subscribe only if comfortable receiving them by email. Unsubscribe from the message or your account. Account deletion removes active account records, preferences and synced searches. Short-lived abuse controls, service logs, provider backups and delivered messages may persist. Questions? Email contact@neurodrugatlas.com.</p>"""
     pages['privacy'][2]+="""<h3>Workspace and delivery</h3><p>Saved views, followed entities, notes, bookmarks, comparisons, delivery choices and optional history can sync to your account. Browser-only data can remain on this device. Use account export or deletion to manage your records. We use short-lived recovery copies, service logs, delivery events and a suppression list to prevent unwanted mail. Aggregated counts help monitor service reliability. Administrator access is restricted. Do not enter confidential or patient information.</p>"""
