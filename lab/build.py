@@ -71,3 +71,7 @@ for p in [site/'index.html',*(site/'drugs').glob('AD-*/index.html')]:
         if '</body>' not in html:raise ValueError(str(p))
         p.write_text(html.replace('</body>',f'<script defer src="/lab/entry.js?v={rev}"></script></body>',1))
 print('Research lab',len(rows),'programs',len(trials),'linked IDs',len(delta),'changes',len(reviews),'editorial records')
+
+import runpy
+runpy.run_path('lab/validate.py',run_name='__main__')
+runpy.run_path('lab/generate.py',run_name='__main__')
