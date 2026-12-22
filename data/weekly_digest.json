@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-21T22:02:56.494124+00:00",
+  "last_updated": "2026-12-22T01:32:20.208589+00:00",
   "records": [
+    {
+      "id": "837b1ad65f3198d765b05317",
+      "category": "Screened alert",
+      "date": "2026-12-22T01:31:59.491456+00:00",
+      "title": "[Undated source lead] Time for adversarial collaboration in Alzheimer's disease and related dementia?",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43135776/",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "cea9484f5fe91f284aa1",
+        "title": "Time for adversarial collaboration in Alzheimer's disease and related dementia?",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43135776/",
+        "source_type": "PubMed",
+        "company": null,
+        "date": null,
+        "first_detected": "2026-12-22T01:31:59.491456+00:00",
+        "categories": [
+          "Potential corporate event"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "becb3bd9207e0fc02fc403f7"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Undated source lead",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": null,
+      "first_detected": "2026-12-22T01:31:59.491456+00:00",
+      "source_type": "pubmed"
+    },
     {
       "id": "118d7b691e2e202bcc85934c",
       "category": "Screened alert",
@@ -13444,33 +13478,33 @@
     "weekly_digest.json": {
       "status": "available",
       "count": 375,
-      "source_date": "2026-12-21T20:24:46.961832+00:00"
+      "source_date": "2026-12-21T22:02:56.494124+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 453,
-      "source_date": "2026-12-21T21:55:31.402779+00:00"
+      "source_date": "2026-12-22T01:25:55.585524+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "source_date": "2026-12-21T22:02:43.772903+00:00"
+      "source_date": "2026-12-22T01:32:07.381922+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-21T22:02:56.443762+00:00"
+      "source_date": "2026-12-22T01:32:20.137927+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 325,
-      "source_date": "2026-12-21T22:02:40.398260+00:00"
+      "count": 326,
+      "source_date": "2026-12-22T01:32:01.838352+00:00"
     }
   },
-  "window_start": "2026-12-14T22:02:56.494139+00:00",
-  "window_end": "2026-12-21T22:02:56.494139+00:00",
+  "window_start": "2026-12-15T01:32:20.208618+00:00",
+  "window_end": "2026-12-22T01:32:20.208618+00:00",
   "classification_counts": {
-    "Undated source lead": 8,
+    "Undated source lead": 9,
     "Newly discovered historical source": 362,
     "Undated transaction lead": 3,
     "Recent publication": 2
@@ -14259,7 +14293,8 @@
     "418d4c9ed9a9f961a4ad0b6b": "2026-12-18T16:14:53.422772+00:00",
     "b5b44cf17a72222abf4fcab4": "2026-12-18T16:14:53.422772+00:00",
     "31c86420e6ce619a499626dd": "2026-12-18T16:14:53.422772+00:00",
-    "118d7b691e2e202bcc85934c": "2026-12-19T02:00:48.262240+00:00"
+    "118d7b691e2e202bcc85934c": "2026-12-19T02:00:48.262240+00:00",
+    "837b1ad65f3198d765b05317": "2026-12-22T01:31:59.491456+00:00"
   },
   "note": "Rolling seven days. Publication, explicit event and detection dates are distinct. Deal leads remain unverified; missing transaction dates never inferred from SEC filing dates. No notification delivery."
 }
