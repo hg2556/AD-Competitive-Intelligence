@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T04:02:13.944051+00:00",
+  "last_updated": "2026-12-22T18:06:15.638856+00:00",
   "records": [
     {
       "time": "2026-12-18T05:56:27.808985+00:00",
@@ -1846,6 +1846,71 @@
       ],
       "delta": -9,
       "regression": true
+    },
+    {
+      "time": "2026-12-22T18:05:11.127175+00:00",
+      "companies": [
+        "AB Science",
+        "ADEL Pharma",
+        "ADvantage Therapeutics",
+        "Acadia Pharmaceuticals",
+        "Acumen Pharmaceuticals",
+        "AgeneBio",
+        "Alector",
+        "Alnylam Pharmaceuticals",
+        "Alpha Cognition",
+        "AlzeCure Pharma",
+        "Alzheon",
+        "Anavex Life Sciences",
+        "Annovis Bio",
+        "AriBio",
+        "Arrowhead Pharmaceuticals",
+        "Atalanta Therapeutics",
+        "Axsome Therapeutics",
+        "BioArctic",
+        "BnH Research",
+        "Bristol Myers Squibb",
+        "Cognition Therapeutics",
+        "GABAeron",
+        "Genentech",
+        "General Biophysics",
+        "Halia Therapeutics",
+        "Helse Stavanger HF",
+        "Hengrui Pharmaceuticals",
+        "IGC Pharma",
+        "INmune Bio",
+        "Innovimmune",
+        "JCR Pharma",
+        "MTI Biotech",
+        "Merck",
+        "Moleac",
+        "Neurim Pharmaceuticals",
+        "Neurimmune",
+        "NewAmsterdam Pharma",
+        "Ono Pharmaceutical",
+        "Origami Therapeutics",
+        "Priavoid",
+        "ProMIS Neurosciences",
+        "Prothena",
+        "Sanofi",
+        "SciNeuro Pharmaceuticals",
+        "T3D Therapeutics",
+        "Teikoku Pharma",
+        "Therini Bio",
+        "Voyager Therapeutics",
+        "Wavebreak Therapeutics"
+      ],
+      "retrieved": 49,
+      "configured": 110,
+      "total": 122,
+      "relevant": 35,
+      "pipelines": 64,
+      "lost": [
+        "Alzinova"
+      ],
+      "gained": [],
+      "delta": -1,
+      "regression": false
     }
   ]
 }

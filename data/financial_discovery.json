@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T04:01:33.084381+00:00",
+  "last_updated": "2026-12-22T18:05:31.318139+00:00",
   "records": [
     {
       "company": "Biogen",
@@ -3635,19 +3635,6 @@
       "candidates": []
     },
     {
-      "company": "Cassava Sciences, Inc.",
-      "origins": [
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
       "company": "Celerion",
       "origins": [
         "registry"
@@ -4364,6 +4351,27 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
+    },
+    {
+      "company": "Filana Therapeutics, Inc.",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "confirm relevance and identity",
+      "candidates": [
+        {
+          "cik": "1069530",
+          "title": "FILANA THERAPEUTICS, INC.",
+          "tickers": [
+            "FLNA"
+          ]
+        }
+      ]
     },
     {
       "company": "Firalis SA",
@@ -11572,6 +11580,19 @@
       "candidates": []
     },
     {
+      "company": "University Hospital, Strasbourg, France",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "University Hospital, Toulouse",
       "origins": [
         "website lead"
@@ -12561,11 +12582,11 @@
     }
   ],
   "metrics": {
-    "organizations": 871,
+    "organizations": 872,
     "monitored": 122,
     "monitored_matched": 37,
     "distinct_issuers": 37,
-    "review_entries": 834,
+    "review_entries": 835,
     "current_issuers": 31,
     "retrieval_failures": 0
   },
