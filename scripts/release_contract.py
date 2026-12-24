@@ -53,6 +53,78 @@ def feed(rows,alerts):
         if not valid(g.get('source')) and valid(row.get('source')):g['source']=row['source']
     return sorted(groups.values(),key=lambda x:(x.get('date') or '',x['event_id']),reverse=True)
 
+def evidence_day(value,asof):
+    try:
+        d=date.fromisoformat(str(value)[:10]);return str(d) if str(d)<=asof else None
+    except (ValueError,TypeError):return None
+
+def recovery(site,out,m):
+    """A release read model, not an approval queue or another collector."""
+    day=m['updated'][:10]
+    lab=read(site/'lab/daily.json')
+    cards=lab['cards']
+    if set(cards)!=set(out['programs']):raise ValueError('Lab and canonical program IDs disagree')
+    queue=unique(read(site/'data/pipeline_revalidation.json')['records'],'program_id')
+    baselines={x['id']:x for x in out['baseline']}
+    assessments=unique(read(site/'data/scientific_assessments.json')['records'],'program')
+    sources=unique(read(site/'data/pipeline_update_queue.json')['records'],'id')
+    rows={}
+    states=Counter()
+    for r in m['science']:
+        pid=r['id'];card=cards[pid];p=out['programs'][pid]
+        records=[];seen=set();unresolved_dates=0;rejected=0
+        # Existing lab merges new retrieval and source-linked archive; preserve all distinct citations.
+        for raw in card.get('papers',[]):
+            url=raw.get('source')
+            if not valid(url):rejected+=1;continue
+            key=canonical_url(url)
+            if key in seen:continue
+            when=evidence_day(raw.get('date'),day)
+            if raw.get('date') and not when:
+                rejected+=1;continue
+            unresolved_dates+=not bool(when);seen.add(key)
+            records.append(dict(source=url,title=raw.get('title','Untitled publication'),date=when,mode=raw.get('mode','Unknown'),provider=raw.get('provider'),correction='Correction notice' in raw.get('tags',[]),repair=raw.get('repair_status')))
+        for row in sources[pid].get('company_evidence_leads',[]):
+            url=row.get('source')
+            if not valid(url) or canonical_url(url) in seen:continue
+            when=evidence_day(row.get('published'),day)
+            if row.get('published') and not when:rejected+=1;continue
+            seen.add(canonical_url(url))
+            records.append(dict(source=url,title=row.get('title') or 'Company evidence lead',date=when,mode='Company/registry lead',provider=None,correction=False,repair=None))
+        links=p['registry']
+        exact=sum(bool(x['matched_aliases']) and not x['conflict'] for x in links)
+        errors=[x for x in links if x['conflict']]
+        issues=str(assessments.get(pid,{}).get('flags',''))
+        if any(x['correction'] for x in records):state='Correction / retraction review'
+        elif errors or 'Missing direct confirmation' in issues:state='Registry source conflict or unavailable'
+        elif not exact:state='Identity or combination unresolved'
+        elif not any(x['date'] for x in records):state='Dated program-level evidence missing'
+        else:state='Evidence packet available; requires scientific review'
+        if r['baseline']:states[state]+=1
+        rows[pid]=dict(asset=r['asset'],baseline=r['baseline'],company=r['company'],stage=r['stage'],status=r['status'],approval='No automated approval',triage=state,curated_source=r.get('source') if valid(r.get('source')) else None,exact_trial_links=exact,registry=links,publications=records,linked_protocols=len(links),open_text=sum(x['mode']=='Open text' for x in records),undated_publications=unresolved_dates,excluded_invalid_or_future=rejected,issues=issues)
+    summary=dict(programs=len(rows),baseline=len(baselines),baseline_with_open_text=sum(rows[k]['open_text']>0 for k in baselines),baseline_with_dated_lead=sum(any(v['date'] for v in rows[k]['publications']) for k in baselines),baseline_triage=dict(states),programs_with_open_text=sum(r['open_text']>0 for r in rows.values()),open_text_links=sum(r['open_text'] for r in rows.values()),failed_full_text_links=sum(v.get('provider')=='Unavailable' for r in rows.values() for v in r['publications']),undated_publication_links=sum(r['undated_publications'] for r in rows.values()),excluded_invalid_or_future=sum(r['excluded_invalid_or_future'] for r in rows.values()),new_approvals=0)
+    # Separate unknown from observed zero; a single source domain may represent numerous directory labels.
+    orgs=out['organizations'];coverage=unique(read(site/'data/source_coverage.json')['records'],'company')
+    for o in orgs.values():
+        c=coverage.get(o['name'],{})
+        o['coverage']=dict(news=c.get('news_status','Unknown'),pipeline=c.get('pipeline_status','Unknown'),last_news_success=c.get('last_news_success'),financial='Source linked' if o.get('financial_ref') else 'Unknown',market_cap='Dated estimate or quote' if o.get('cap') else 'Unknown')
+    summary.update(orgs_with_financial_ref=sum(bool(o.get('financial_ref')) for o in orgs.values()),orgs_with_equity_ref=sum(bool(o.get('equity_ref')) for o in orgs.values()),orgs_with_annual_revenue=sum(o.get('sales') is not None and valid(o.get('sales_source')) for o in orgs.values()),orgs_with_pipeline_checked=sum(o['coverage']['pipeline']=='checked' for o in orgs.values()),orgs_with_news_retrieved=sum(o['coverage']['news']=='retrieved' for o in orgs.values()))
+    return dict(snapshot=day,scope='Candidate evidence only; no automatic changes to curated stages, classifications or approval',summary=summary,programs=rows)
+
+def verify_recovery(report):
+    rec=report['recovery']
+    if set(rec['programs'])!=set(report['programs']):raise ValueError('Recovery ID scope mismatch')
+    if rec['summary']['new_approvals']!=0:raise ValueError('Automated recovery may not approve')
+    baseline={x['id'] for x in report['baseline']}
+    if {k for k,x in rec['programs'].items() if x['baseline']}!=baseline:raise ValueError('Baseline coverage mismatch')
+    for r in rec['programs'].values():
+        if r['approval']!='No automated approval':raise ValueError('Recovery cannot approve')
+        seen=set()
+        for v in r['publications']:
+            key=canonical_url(v['source'])
+            if not valid(v['source']) or key in seen or (v['date'] and not evidence_day(v['date'],rec['snapshot'])):raise ValueError('Invalid/duplicate/future evidence reference')
+            seen.add(key)
+
 def build(site=Path('site')):
     data=site/'data';D=lambda n:read(data/(n+'.json'))
     m=D('master');u=unique(D('company_universe')['records'],'company');p=unique(m['science'],'id');t=unique(D('clinical_trials')['trials'],'nct_id');n=unique(D('normalized_entities')['records'],'id')
@@ -164,6 +236,13 @@ def build(site=Path('site')):
         categories.append(dict(key=key,name=z['name'],programs=members,curated=curated,screened=pairs))
     metrics=dict(programs=len(p),directory_names=len(u),registry_trials=len(t),baseline=len(baseline),baseline_exact=sum(x['evidence_state'].startswith('Exact') for x in baseline),baseline_linked=sum(bool(x['links']) for x in baseline),new_approvals=0,collector_entries=coverage['metrics']['collector_entries'],configured_news=coverage['metrics']['configured_news'],confirmed_news=coverage['metrics']['news_retrieved'],official_source=sum(valid(x.get('official_source')) for x in u.values()),finance=len(finance),original_briefing_records=original_count,original_briefing_unique=original_unique,feed_inputs=len(rows),feed_events=len(merged),feed_duplicates=len(rows)-len(merged),curated_fite=len(f['curated_profiles']),marketcap_profiles=sum(bool(o.get('cap')) for o in orgs.values()),category_count=len(categories),categories_with_comparisons=sum(bool(x['curated'] or x['screened']) for x in categories),validation_warnings=len(D('validation_report')['issues']),target_collector_95=(95*coverage['metrics']['collector_entries']+99)//100,target_all_names_95=(95*len(u)+99)//100)
     out=dict(schema=1,updated=m['updated'],authoritative_inputs=refs,programs=programs,organizations=orgs,ownership=ownership,baseline=baseline,source_queue=source_queue,therapeutic_categories=categories,metrics=metrics,validation_issues=D('validation_report')['issues'])
+    # Recovery provenance is anchored to the exact published evidence input files.
+    for f,field,key in [(data/'scientific_assessments.json','records','program'),(data/'pipeline_update_queue.json','records','id'),(site/'lab/daily.json','cards','program_id')]:
+        ref=read(f)
+        out['authoritative_inputs']['recovery:'+f.name]=dict(file=f.relative_to(site).as_posix(),key=key,collection=field,sha256=hashlib.sha256(f.read_bytes()).hexdigest(),rows=len(ref[field]))
+    out['recovery']=recovery(site,out,m)
+    verify_recovery(out)
+    print('Scientific evidence recovery',json.dumps(out['recovery']['summary'],sort_keys=True))
     write(data/'release-quality.json',out)
     health(site,out)
     company_screen(site)
@@ -199,7 +278,11 @@ def health(site,out):
     base=table(['Program','Registry evidence','Review state'],[[a('/drugs/'+r['id']+'/',r['asset'])+' · '+h(r['company']), ' · '.join(a(z['source'],z['id']+' '+str(z['status'] or 'Unknown')) for z in r['links']) or 'No linked ID',h(r['evidence_state'])] for r in out['baseline']])
     cats=table(['Category','Programs','Curated comparisons','Screened hypotheses'],[[a('/therapies/#'+r['key'],r['name']),h(len(r['programs'])),h(len(r['curated'])),h(len(r['screened']))] for r in out['therapeutic_categories']])
     gap=table(['Organization','Sources','Collector status'],[[h(x['name']),a(x['official'],'Company source') if valid(x['official']) else 'Unknown',h(x['news_status'])] for x in out['source_queue']])
+    recover=out['recovery']
+    rs=table(['Measure','Value'],[[h(k.replace('_',' ').capitalize()),h(v)] for k,v in recover['summary'].items()])
+    rr=table(['Program','Review priority','Dated or undated source links'],[[a('/drugs/'+pid+'/',r['asset'])+' · '+h(r['company']),h(r['triage']),'<details><summary>'+str(len(r['publications']))+' evidence leads</summary>'+''.join('<p>'+a(v['source'],v['title'])+' · '+h(v['date'])+' · '+h(v['mode'])+'</p>' for v in r['publications'])+'</details>'] for pid,r in recover['programs'].items() if r['baseline']])
+    orgtable=table(['Organization','News','Pipeline','Financial','Market cap'],[[h(o['name']),h(o['coverage']['news']),h(o['coverage']['pipeline']),h(o['coverage']['financial']),h(o['coverage']['market_cap'])] for o in out['organizations'].values()])
     warnings=''.join('<li>'+h(x['message'])+'</li>' for x in out['validation_issues'])
     path=site/'quality';path.mkdir(exist_ok=True)
-    path.joinpath('index.html').write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evidence coverage · NeuroDrug Atlas</title><meta name="robots" content="noindex"><style>body{{font:15px/1.5 system-ui;color:#123c36;background:#faf9f4;margin:0}}header{{background:#103f39;color:white;padding:24px 5%}}header a{{color:#bde8da}}main{{width:min(94%,1100px);margin:24px auto}}details,section{{background:white;border:1px solid #d8e1dc;padding:18px;margin:12px 0;border-radius:10px}}summary{{cursor:pointer;font-weight:600}}.scroll{{overflow:auto;max-height:500px}}table{{border-collapse:collapse;width:100%}}th,td{{padding:9px;text-align:left;border-bottom:1px solid #eee}}th{{position:sticky;top:0;background:#f0f5ef}}a{{color:#07675c}}h1,h2{{font-family:Georgia,serif;font-weight:normal}}small{{color:#52665d}}</style><header><a href="/">NeuroDrug Atlas</a><h1>Evidence and release coverage</h1><p>{h(out['updated'])} UTC</p></header><main><section><h2>Research integrity</h2><p>Exact registry matches are identity evidence only. They do not establish drug-level status, efficacy, or approval. Directory names include aliases, collaborators and institutions. Source coverage distinguishes configuration from retrieval.</p>{summary}</section><details><summary>Outstanding baseline evidence ({m['baseline']})</summary>{base}</details><details><summary>Source discovery queue</summary>{gap}</details><details open><summary>Therapeutic coverage</summary>{cats}<p>Screened hypotheses need scientific review. Empty categories remain explicitly unknown.</p></details><details><summary>Validation warnings</summary><ul>{warnings}</ul></details><p>{a('/data/release-quality.json','Machine-readable audit and source manifest')}</p></main></html>''')
+    path.joinpath('index.html').write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evidence coverage · NeuroDrug Atlas</title><meta name="robots" content="noindex"><style>body{{font:15px/1.5 system-ui;color:#123c36;background:#faf9f4;margin:0}}header{{background:#103f39;color:white;padding:24px 5%}}header a{{color:#bde8da}}main{{width:min(94%,1100px);margin:24px auto}}details,section{{background:white;border:1px solid #d8e1dc;padding:18px;margin:12px 0;border-radius:10px}}summary{{cursor:pointer;font-weight:600}}.scroll{{overflow:auto;max-height:500px}}table{{border-collapse:collapse;width:100%}}th,td{{padding:9px;text-align:left;border-bottom:1px solid #eee}}th{{position:sticky;top:0;background:#f0f5ef}}a{{color:#07675c}}h1,h2{{font-family:Georgia,serif;font-weight:normal}}small{{color:#52665d}}</style><header><a href="/">NeuroDrug Atlas</a><h1>Evidence and release coverage</h1><p>{h(out['updated'])} UTC</p></header><main><section><h2>Research integrity</h2><p>Exact registry matches are identity evidence only. They do not establish drug-level status, efficacy, or approval. Directory names include aliases, collaborators and institutions. Source coverage distinguishes configuration from retrieval.</p>{summary}</section><section><h2>Scientific evidence recovery</h2><p>Screened evidence leads; no automated approval. Undated sources are not current events. Missing fields are unknown.</p>{rs}</section><details><summary>Drug-level review packets ({m['baseline']})</summary>{rr}</details><details><summary>Company completeness by field</summary>{orgtable}</details><details><summary>Outstanding baseline evidence ({m['baseline']})</summary>{base}</details><details><summary>Source discovery queue</summary>{gap}</details><details open><summary>Therapeutic coverage</summary>{cats}<p>Screened hypotheses need scientific review. Empty categories remain explicitly unknown.</p></details><details><summary>Validation warnings</summary><ul>{warnings}</ul></details><p>{a('/data/release-quality.json','Machine-readable audit and source manifest')}</p></main></html>''')
 if __name__=='__main__':build()

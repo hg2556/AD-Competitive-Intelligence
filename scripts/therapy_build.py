@@ -115,14 +115,15 @@ def integrated(site,text,data):
     for a,b in [
         ("'Intelligence','User Guide']","'Intelligence','User Guide','Therapeutic Atlas']"),
         ("'brief','guide']","'brief','guide','therapies']"),
-        ("[0,3,1,2,4].map","[0,6,3,1,2,4].map"),
-        ("[0,3,1,2,4,-2]","[0,6,3,1,2,4,-2]"),
+        ("[0,3,1,2,4].map","[0,6,1,2,4].map"),
+        ("[0,3,1,2,4,-2]","[0,6,1,2,4,-2]"),
         ('href="evolution/">Explore therapeutic evolution →','href="#atlas/therapies">Therapeutic Evolution Atlas →'),
         ('<div class="hMetrics">',strip+'<div class="hMetrics">'),
         ('if(i===0)home();',route)]:
         if a not in text:raise ValueError('Atlas navigation marker changed: '+a)
         text=text.replace(a,b,1)
-    text=text.replace("'Companies','Evolution','Intelligence'","'Companies','FITE','Intelligence'")
+    text=text.replace("'Companies','Therapeutic Atlas','Intelligence'","'Companies','FITE','Intelligence'").replace("'Companies','Evolution','Intelligence'","'Companies','FITE','Intelligence'")
+    text=text.replace("[0,6,1,2,4,-2][j]===i", "[0,6,1,2,4,-2][j]===(i===3?6:i)")
     text=text.replace('<div class="hWrap">\n <div class="hGrid" style="margin-bottom:20px">','<div class="hWrap"><details class="ndaFold"><summary>More research tools, field notes and pipeline overview</summary>\n <div class="hGrid" style="margin-bottom:20px">',1)
     if 'class="ndaFold"' in text:
         text=text.replace('${dateLine}</div>','</details>${dateLine}</div>',1)

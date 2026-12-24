@@ -137,11 +137,13 @@ def prepare(offline):
     old=read('data/source_directory.json',{});cache=old.get('discovery',{});previous=old.get('website_candidates',{})
     if not offline:
         with ThreadPoolExecutor(max_workers=5) as pool:
-            cutoff=datetime.now(timezone.utc).timestamp()-7*86400
+            previous_coverage=read('data/source_coverage.json',{'records':[]})
+            failed_homes={sites[r['company']] for r in previous_coverage['records'] if r['company'] in sites and r.get('news_status') in ('failed','no items')}
+            now_ts=datetime.now(timezone.utc).timestamp()
             def due(site):
-                try:return cache.get(site,{}).get('status')!='checked' or datetime.fromisoformat(cache[site]['checked_at']).timestamp()<cutoff
+                try:return datetime.fromisoformat(cache[site]['checked_at']).timestamp()<now_ts-(2 if site in failed_homes or cache[site].get('status')!='checked' else 7)*86400
                 except (ValueError,KeyError,TypeError):return True
-            urls=sorted(site for site in set(sites.values()) if due(site))
+            urls=sorted((site for site in set(sites.values()) if due(site)),key=lambda u:(cache.get(u,{}).get('checked_at',''),u))[:60]
             print('Homepage rediscovery',len(urls),'of',len(set(sites.values())),'due')
             for site,res in zip(urls,pool.map(inspect,urls)):
                 if res['status']=='unavailable':res['links']=cache.get(site,{}).get('links',[])
@@ -152,7 +154,7 @@ def prepare(offline):
             f=item['field'];u=item['url']
             if host(u)!=host(site):continue
             if f in ('pipeline_url','rss','source_page') and not row.get(f):row[f]=u
-            elif f in ('source_page','investor') and u!=row.get('source_page'):more.append(u)
+            elif f in ('source_page','investor','rss') and u!=row.get('source_page') and u!=row.get('rss'):more.append(u)
         if site in cfg['homepages'].values() or n in reviews:more.append(site)
         if not row.get('source_page') and more:row['source_page']=more[0]
         more=[u for u in more if u!=row.get('source_page')]

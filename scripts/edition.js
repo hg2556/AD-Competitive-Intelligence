@@ -191,8 +191,6 @@ function home(){
  const clock=valid?'<time id="ndaTime" datetime="'+E(stamp.toISOString())+'">'+E(fmt(false))+'</time> <button style="background:transparent;border:none;color:#096859;text-decoration:underline;cursor:pointer;padding:6px" id="ndaZone">Show UTC</button>':E(data.updated||'Unavailable');
  const dateLine='<div class="edLine edDate"><span>Alzheimer’s disease research</span><span>Dataset updated '+clock+(valid&&Date.now()-stamp>48*3600000?' <strong style="color:#99422b">Snapshot over 48 hours old</strong>':'')+'</span></div>';
 
- const latest=feed().filter(x=>x.date&&x.type!=='Milestones'&&x.title&&/^https?:\/\//i.test(x.source)&&
-   (x.type==='Deals'||x.type==='Filings'||/alzheimer|dementia|amyloid|tau (?:pet|protein|pathology)|neurodegenerat/i.test(x.title))).slice(0,4);
  const companies=orgs.filter(x=>x.drugs.length&&data.finance.some(y=>clean(y.company)===clean(x.company)));
  const focus=companies[Math.floor(stamp.getTime()/86400000)%companies.length]||orgs.find(x=>x.drugs.length);
  const focusBody=focus?'<h2>'+E(focus.company)+'</h2><p>'+focus.drugs.length+' linked program'+(focus.drugs.length===1?'':'s')+' · '+E([...new Set(focus.drugs.map(x=>x.family))].slice(0,3).join(' / '))+'</p><div class="edLine">'+action('spotlight','Company profile →')+'<a href="research/?company='+encodeURIComponent(focus.company)+'">Equity research ↗</a></div>':pageLink(2,'Browse companies →');
@@ -219,11 +217,8 @@ function home(){
  <div class="hLine hMinor">${tool('Preclinical',num(m.preclinical)+' preclinical records')}${action('families','By mechanism →')}</div></section>
  ${feature()}</div>
  <a href="releases/" class="hFite"><div><small>Data library　 /　 Quarterly editions</small><h2>Download the evidence report and datasets</h2></div><span>↗</span></a>
- <div class="hGrid hLower"><section class="hLatest"><div class="hLine"><h2>Latest intelligence</h2>${pageLink(4,'All updates →')}</div>
- ${latest.map(newsRow).join('')||'<p>No dated updates in this snapshot.</p>'}
- <div class="edLine">${pageLink(4,'Trial milestones →','?group=Milestones')}${tool('Weekly digest report','Weekly report')}</div></section>
- <div class="hStack"><section class="hCard"><small>Company spotlight</small>${focusBody}</section>
- <section class="hCard hBrief"><small>Weekly newsletter</small><h2>Follow the research that matters to you.</h2><p>Choose topics or companies in your account’s email settings. Select weekly delivery and save your preferences.</p><div class="edLine">${action('account','Account & alerts →')}${tool('Weekly digest report','Read the report')}</div></section></div></div>
+ <div class="hGrid"><section class="hCard"><small>Company spotlight</small>${focusBody}</section>
+ <section class="hCard hBrief"><small>Weekly newsletter</small><h2>Follow the research that matters to you.</h2><p>Choose topics or companies in your account’s email settings. Select weekly delivery and save your preferences.</p><div class="edLine">${action('account','Account & alerts →')}${tool('Weekly digest report','Read the report')}</div></section></div>
  <div class="hTools">${line('Research tools','<a href="research/">Equity research ↗</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+action('tools','All tools'))}</div>
  ${dateLine}</div>`;
  const spot=site.querySelector('[data-ed=spotlight]');
