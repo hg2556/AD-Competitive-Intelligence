@@ -37,7 +37,8 @@ try:
     if offline:raise ValueError('Offline')
     external=gate.report(m,get('review_desk'),registry,gate.download(),dt.datetime.now(dt.timezone.utc).date())
 except Exception as exc:
-    print('::warning::External registry gate unavailable or rejected',type(exc).__name__,getattr(exc,'code',''))
+    external['reason']='Offline build; external verification not attempted' if offline else ('External gated registry feed unavailable (HTTP %s); no automatic promotion' % exc.code if getattr(exc,'code',None) else 'External feed unavailable or rejected; no automatic promotion')
+    print('::warning::'+external['reason'])
 write(data/'bridge_status.json',{k:v for k,v in external.items() if k!='rows'})
 # Never infer efficacy or failure from a registry state or from a title.
 patterns=[r'genetic|GWAS|variant|genome',r'postmortem|autopsy|neuropatholog',r'mouse|mice|rat model|preclinical',r'brain exposure|blood.brain|cerebrospinal|pharmacokinet',r'target engagement|receptor occupancy',r'biomarker|plasma|PET imaging|CSF',r'clinical efficacy|cognitive|CDR.SB|ADAS.Cog|iADRS',r'safety|adverse event|tolerab',r'inclusion criteria|enrichment|eligib',r'early.stage|prodromal|presymptomatic',r'strategic|sponsor decision|financing']
