@@ -24,7 +24,7 @@ def write(site, path, text):
 
 def table(headers, rows, label):
     head = ''.join(f'<th scope="col">{h(x)}</th>' for x in headers)
-    body = ''.join('<tr>' + ''.join(f'<td>{x}</td>' for x in row) + '</tr>' for row in rows)
+    body = ''.join('<tr>' + ''.join(f'<td data-label="{h(n)}">{x}</td>' for n, x in zip(headers, row)) + '</tr>' for row in rows)
     return f'<div class="scroll" tabindex="0" role="region" aria-label="{h(label)}"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
@@ -36,12 +36,13 @@ def intelligence(site, feed, beacon):
     body = f'''<nav class="views" aria-label="Views"><a href="#latest">Latest</a><a href="#week">This week</a><a href="#calendar">Trial calendar</a></nav>
 <div class="filters"><label>Search<input id="q" type="search" placeholder="Drug, company, trial ID"></label>
 <label class="updates">Type<select id="kind"><option value="">All types</option>{kinds}</select></label>
-<label class="updates">Source<select id="tier"><option value="">Primary and registry</option><option value="all">All, including news coverage</option>{tiers}</select></label>
+<label class="updates">Period<select id="period"><option value="">All available dates</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label><label class="updates">Source<select id="tier"><option value="">Primary and registry</option><option value="all">All, including news coverage</option>{tiers}</select></label>
 <label class="updates check"><input id="broad" type="checkbox"> Include items not specific to Alzheimer’s</label></div>
+<div class="brief-tools" aria-label="Research exports"><div><strong>Build your research brief</strong><p class="note" id="brief-note">Select events below to include their dates, evidence labels and original sources. No login required; selection stays in this page.</p></div><div class="brief-actions"><button id="brief-export" type="button" disabled>Download selected brief</button><button id="csv-export" type="button" disabled>Export filtered CSV</button><button id="brief-clear" type="button" disabled>Clear selection</button></div><p id="brief-status" role="status"></p></div>
 <p id="count" role="status">Loading updates…</p><div id="list"></div><button id="more" hidden>Show more</button>
 <noscript><p>This list needs JavaScript. The same data: <a href="/data/feed.json">feed.json</a>.</p></noscript>
 <details><summary>How this list is built</summary><p>{c["collected"]} items were collected for the last {feed["window_days"]} days. {c["merged"]} repeats were merged into {c["published"]} updates. {c["held"].get("off topic", 0)} off-topic and {c["held"].get("undated", 0)} undated items were left out.</p>
-<p><b>Primary source</b> means a company newsroom, SEC filing or publication. <b>Registry record</b> means ClinicalTrials.gov. <b>Secondary coverage</b> is reporting by others. A <b>screened lead</b> was found by keyword and is not confirmed. No label means that the Atlas has checked the claim itself.</p>
+<p><b>Primary source</b> means a company newsroom, SEC filing or publication. <b>Registry record</b> means ClinicalTrials.gov. <b>Secondary coverage</b> is reporting by others. A <b>screened lead</b> was found by keyword and is not confirmed. Source labels do not mean that the Atlas has independently checked the claim itself.</p>
 <p><a href="/data/feed.json">Download the feed</a></p></details>
 <p class="note">Want this by email? <a href="/#atlas/home">Sign in on the home page</a> and choose weekly delivery.</p>'''
     write(site, 'intelligence/', document('intelligence/', 'Intelligence', 'Alzheimer’s drug development updates, one entry per event, newest first. Primary and registry sources are shown by default.',
@@ -75,7 +76,7 @@ def health(site, db, state, release, beacon):
         status = {'ok': 'Complete', 'reused': 'Reused recent data', 'failed': 'Failed, earlier data kept'}.get(past and past['status'], 'No run recorded')
         rows.append([h(pipeline.SERVICES[item['service']]), h(item['name'].capitalize()),
                      f'<span class="{"bad" if past and past["status"] == "failed" else ""}">{status}</span>' + (f'<br><small>{h(past["error"])}</small>' if past and past.get('error') else ''),
-                     h((past or {}).get('last_success') or 'Not recorded')[:16].replace('T', ' '), h(str((past or {}).get('seconds', '')))])
+                     h((past or {}).get('last_success') or 'Not recorded')[:16].replace('T', ' '), h(str((past or {}).get('seconds', ''))) + ('<br>'+h(past['rollback']) if past and past.get('rollback') else '')])
     failed = [r for r in rows if 'class="bad"' in r[2]]
     recorded = [r for r in rows if 'No run recorded' not in r[2]]
     if not recorded:
@@ -96,7 +97,7 @@ def health(site, db, state, release, beacon):
 <h2>Source coverage of {s["monitored"]} monitored companies</h2><p>The target is 95%. Each kind of source is counted separately, because a trial record is not a substitute for a company’s own disclosure.</p>{table(["Source", "Companies covered"], [[h(k), share(v)] for k, v in coverage], "Source coverage")}
 {evidence_queue(release)}
 <h2>Changes proposed for review · {len(proposals)}</h2><p>The registry disagrees with the recorded stage or status. Nothing changes until the owner approves it.</p><details><summary>Show proposals</summary>{table(["Program", "Field", "Recorded", "Registry", "Evidence"], [[f'<a href="/drugs/{h(p["program"])}/">{h(p["asset"])}</a>', h(p["field"]), h(p["current"]), h(p["registry"]), f'<a href="{h(p["evidence"])}">{h(p["trial"])}</a>'] for p in proposals], "Proposals")}</details>
-<h2>Automation</h2>{table(["Service", "Step", "Latest result", "Last success, UTC", "Seconds"], rows, "Automation steps")}
+<h2>Automation</h2><p>Latest recorded ingestion and build steps; publication outcome and scheduled alert status are verified in GitHub Actions. A successful collector can still have individual source gaps.</p>{table(["Service", "Step", "Latest result", "Last success, UTC", "Seconds"], rows, "Automation steps")}
 <p>{'<a href="/data/pipeline_health.json">Run history</a> · ' if state["runs"] else ''}<a href="/data/atlas_db.json">Unified database</a> · <a href="/data/release-quality.json">Source checksums</a></p>'''
     write(site, 'health/', document('health/', 'Platform status', 'What the Atlas checked, what it could not check, and when each source last worked.', body, beacon, index=False))
 

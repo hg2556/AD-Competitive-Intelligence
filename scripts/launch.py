@@ -218,7 +218,8 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     boot += ''.join('<link rel="preload" as="fetch" crossorigin="anonymous" href="data/'+key+'.json">' for key in ['home','feed'])
     style_id=hashlib.sha256((site/'hybrid.css').read_bytes()).hexdigest()[:12]
     boot += f'<link rel="stylesheet" href="hybrid.css?v={style_id}"><link rel="preload" as="image" href="neuron.webp" fetchpriority="high"><link rel="preload" as="font" href="Geist.ttf" crossorigin>'
-    public=s.replace('</head>',boot+'</head>',1)
+    from search_order import canonical_search
+    public=canonical_search(s).replace('</head>',boot+'</head>',1)
     rev=hashlib.sha256((site/'edition.js').read_bytes()).hexdigest()[:12]
     (site/path).write_text(public.replace('</body>',f'<script defer src="edition.js?v={rev}"></script></body>',1))
     for p in Path('data').rglob('*'):
@@ -261,6 +262,8 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     release_contract.build(site)
     import hub
     hub.build(site,beacon)
+    import insights
+    insights.build(site,beacon)
     import shell
     shell.apply(site)
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))

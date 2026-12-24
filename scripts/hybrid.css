@@ -112,3 +112,5 @@ body.hybrid{--book:Geist,Arial,sans-serif;--pine:#0b3532;background:#f6f8f5}
 .hybrid #folio .edDate span:last-child{display:block}
 }
 @media print{.hStory[aria-hidden=true],#noteKeys{display:none}.hHero{background:white;padding:10px}#folio .hHero :is(h1,p){color:black}}
+
+.ndaJourney{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:18px}.ndaJourney a{display:flex;flex-direction:column;gap:5px;padding:14px;border:1px solid #cad8ce;border-radius:8px;text-decoration:none;color:#123c36;background:#fff}.ndaJourney a:hover,.ndaJourney a:focus-visible{border-color:#087667;background:#f0f7f2}.ndaJourney span{font-size:13px;color:#45635a}.ndaJourney strong{font-size:16px}@media(max-width:780px){.ndaJourney{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:400px){.ndaJourney a{padding:10px}}

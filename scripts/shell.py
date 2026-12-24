@@ -12,14 +12,14 @@ LOGO = '<img src="/mark.svg" alt="" width="34" height="34">'
 SECTIONS = [
     ('home', 'Home', '/#atlas/home', []),
     ('atlas', 'Therapeutic Atlas', '/#atlas/therapies', [
-        ('Pathways', '/therapies/'), ('Comparisons', '/evolution/'), ('Design risks', '/scorecards/'),
+        ('Pathways', '/therapies/'), ('Landscape', '/landscape/'), ('Comparisons', '/evolution/'), ('Design risks', '/scorecards/'),
         ('About FITE', '/fite.html'), ('Evidence labels', '/evolution/methods/')]),
     ('pipeline', 'Drug Pipeline', '/#atlas/programs', [
-        ('Programs', '/#atlas/programs'), ('Evidence directory', '/evidence/'), ('Readout ledger', '/readouts/')]),
+        ('Programs', '/#atlas/programs'), ('Evidence directory', '/evidence/'), ('Trial design check', '/design/'), ('Readout ledger', '/readouts/')]),
     ('companies', 'Companies', '/#atlas/developers', [
         ('Directory', '/#atlas/developers'), ('Company pages', '/equity/'), ('Valuation worksheet', '/research/')]),
     ('intelligence', 'Intelligence', '/intelligence/', [
-        ('Updates and calendar', '/intelligence/'),
+        ('Updates and calendar', '/intelligence/'), ('Readouts to watch', '/watch/'),
         ('Changes since last run', '/lab/today.html')]),
     ('research', 'Research', '/library/', [
         ('Library', '/library/'), ('Research lab', '/lab/'), ('Datasets', '/releases/'), ('Methods', '/methods.html'),
@@ -27,9 +27,9 @@ SECTIONS = [
 ]
 # The first match decides the section of a page. Pages outside the list show no active section.
 PLACES = [
-    (r'lab/today\.html', 'intelligence'), (r'intelligence/', 'intelligence'),
-    (r'therapies/|evolution/|failures/|scorecards/|mechanisms/|fite\.html', 'atlas'),
-    (r'drugs/|trials/|evidence/|readouts/', 'pipeline'), (r'companies/|equity/|research/', 'companies'),
+    (r'lab/today\.html', 'intelligence'), (r'intelligence/|watch/', 'intelligence'),
+    (r'therapies/|landscape/|evolution/|failures/|scorecards/|mechanisms/|fite\.html', 'atlas'),
+    (r'drugs/|design/|trials/|evidence/|readouts/', 'pipeline'), (r'companies/|equity/|research/', 'companies'),
     (r'library/|lab/|releases/|methods\.html', 'research'),
 ]
 # Headers written by the older page templates.

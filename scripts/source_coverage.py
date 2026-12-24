@@ -143,7 +143,7 @@ def prepare(offline):
             def due(site):
                 try:return datetime.fromisoformat(cache[site]['checked_at']).timestamp()<now_ts-(2 if site in failed_homes or cache[site].get('status')!='checked' else 7)*86400
                 except (ValueError,KeyError,TypeError):return True
-            urls=sorted((site for site in set(sites.values()) if due(site)),key=lambda u:(cache.get(u,{}).get('checked_at',''),u))[:60]
+            urls=sorted((site for site in set(sites.values()) if due(site)),key=lambda u:(u not in failed_homes,cache.get(u,{}).get('checked_at',''),u))[:60]
             print('Homepage rediscovery',len(urls),'of',len(set(sites.values())),'due')
             for site,res in zip(urls,pool.map(inspect,urls)):
                 if res['status']=='unavailable':res['links']=cache.get(site,{}).get('links',[])
@@ -152,7 +152,7 @@ def prepare(offline):
         row=companies[n];more=row.get('news_sources',[])
         for item in cache.get(site,{}).get('links',[]):
             f=item['field'];u=item['url']
-            if host(u)!=host(site):continue
+            if host(u)!=host(site) and not (host(u).endswith('.'+host(site)) or host(site).endswith('.'+host(u))):continue
             if f in ('pipeline_url','rss','source_page') and not row.get(f):row[f]=u
             elif f in ('source_page','investor','rss') and u!=row.get('source_page') and u!=row.get('rss'):more.append(u)
         if site in cfg['homepages'].values() or n in reviews:more.append(site)

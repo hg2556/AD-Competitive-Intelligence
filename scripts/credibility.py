@@ -304,6 +304,7 @@ def build(site,beacon):
     write(site/'data/master.json',js(m))
     # The homepage needs a fraction of master.json. Detailed tools still load the full file when opened.
     light={k:v for k,v in m.items() if k not in ('news','leads','safety','ci','pairs','land','feeds','coverage')}
+    light['organizationMeta']={c['name']:{k:c.get(k) for k in ('classification','classification_status','country','listing','ticker','trial_count','source')} for c in db['companies']}
     light['sites']=[{k:x.get(k) for k in ('country','trial','name','source') if x.get(k)} for x in m['sites']]
     write(site/'data/home.json',json.dumps(light,ensure_ascii=False,separators=(',',':')))
     import therapy_build

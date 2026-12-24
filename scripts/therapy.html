@@ -194,26 +194,26 @@ function startDiscovery(){
  const source=(u,n)=>/^https:\/\//i.test(u)?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>':esc(n);
  const drugLink=x=>'<a href="drugs/'+esc(x.id)+'/">'+esc(x.asset)+' ↗</a>';
  const list=paths.map(p=>({...p,items:programs.filter(x=>x.groups[p.key])}));
- const topic=pick(list,day),drug=pick(programs,day),failure=pick(cases,week);
+ const topic=pick(list,day),drug=pick(programs,day),failure=pick(cases.filter(x=>!x.pending),week);
  const rx=list.map(p=>{
  const names=[...p.terms,...p.items.map(x=>x.asset.split(' (')[0]).filter(n=>n.length>=5)];
  return new RegExp('(?:^|[^a-z0-9])(?:'+names.map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?:$|[^a-z0-9])','i')
  });
  const relevant=/alzheimer|amyloid[ -]?(?:beta|β)|lecanemab|donanemab|aducanumab|tau (?:PET|pathology|tangles)|dementia due to AD/i;
  const unique=new Set();
- const stories=[...discovery.signals,...feed().filter(x=>x.type!=='Registry')].filter(x=>/^https:\/\//i.test(x.source)&&x.title&&(x.kind==='Trial starts'||x.kind==='Regulatory'||relevant.test(x.title))&&!/market (?:report|outlook|forecast)|market\s*-\s*openpr|corrigendum|erratum/i.test(x.title)).map(x=>({...x,age:day-Math.floor(Date.parse(x.date.slice(0,10))/86400000),tags:list.filter((p,i)=>rx[i].test(x.title+' '+(x.detail||''))).map(p=>p.key)})).sort((a,b)=>a.age-b.age).filter(x=>{
+ const stories=[...(discovery.signals||[]).filter(x=>x.kind==='Trial starts'),...feed().filter(x=>x.type!=='Registry')].filter(x=>/^https:\/\//i.test(x.source)&&x.title&&(x.kind==='Trial starts'||x.kind==='Regulatory'||relevant.test(x.title))&&!/market (?:report|outlook|forecast)|market\s*-\s*openpr|corrigendum|erratum/i.test(x.title)).map(x=>({...x,age:day-Math.floor(Date.parse(x.date.slice(0,10))/86400000),tags:list.filter((p,i)=>rx[i].test(x.title+' '+(x.detail||''))).map(p=>p.key)})).sort((a,b)=>a.age-b.age).filter(x=>{
  const k=x.title.toLowerCase().replace(/[^a-z0-9]/g,'');
  if(!Number.isFinite(x.age)||x.age<0||x.age>=60||unique.has(k)||unique.has(x.source))return false;
  unique.add(k);unique.add(x.source);return true
  });
  const month=today.slice(0,7);
- const events=updates.calendar.filter(x=>x.month>month).map(x=>({date:x.day||x.month,id:x.trial,name:x.title}));
+ const next=data.insights?.watch.next||[];
  const stageOrder=['Approved for AD','Phase 3','Phase 2b','Phase 2','Phase 1','Preclinical'];
  function card(p,i){
  const lead=stageOrder.map(s=>p.items.find(x=>x.stage===s&&!/stopped|fail|withdraw|discontinu|terminated/i.test(x.status))).find(Boolean);
- const c=cases.filter(c=>c.groups.includes(p.key)).length;
+ const matches=cases.filter(c=>c.groups.includes(p.key)), c=matches.filter(x=>!x.pending).length, proposed=matches.filter(x=>x.pending).length;
  const recent=stories.some(x=>x.age<7&&x.tags.includes(p.key));
- return '<a class="mechanism" href="'+link(p)+'"><div class="art">'+icon(p.art[[4,2,1,3,0,2,2,1,1,4][i]])+(recent?'<span>New coverage</span>':'')+'</div><strong>'+esc(p.name)+' ↗</strong><div>'+p.items.length+' programs · '+c+' comparisons</div><small>Highest listed stage</small><b>'+esc(lead?lead.stage+' · '+(lead.modality||lead.asset):'No stage available')+'</b><small>Latest selected milestone</small><b>'+esc(p.latest)+'</b></a>'
+ return '<a class="mechanism" href="'+link(p)+'"><div class="art">'+icon(p.art[[4,2,1,3,0,2,2,1,1,4][i]])+(recent?'<span>New coverage</span>':'')+'</div><strong>'+esc(p.name)+' ↗</strong><div>'+p.items.length+' programs · '+c+' curated · '+proposed+' proposed</div><small>Highest listed stage</small><b>'+esc(lead?lead.stage+' · '+(lead.modality||lead.asset):'No stage available')+'</b><small>Latest selected milestone</small><b>'+esc(p.latest)+'</b></a>'
  }
  const story=x=>'<div class="story"><small>'+esc(x.date.slice(0,10))+' · '+esc(kindOf(x))+(x.alert?' · Screening lead':'')+'</small>'+source(x.source,briefTitle(x))+(briefTitle(x)!==x.title?'<details class="excerpt"><summary>Source excerpt</summary>'+esc(x.title)+'</details>':'')+'</div>';
  const tile=(title,body)=>'<section><small>'+title+'</small>'+body+'</section>';
@@ -230,6 +230,7 @@ function startDiscovery(){
  section,.mechanism,details{border-radius:16px;background:white;border:1px solid #d7e3de;padding:21px;min-width:0;overflow-wrap:anywhere}
  .mechanism{font-size:14px;font-weight:400;scroll-snap-align:start;padding:15px;color:#163f39}
  .mechanism:hover{border-color:#248477;text-decoration:none}.mechanism strong{display:block;font-size:17px;line-height:1.25;min-height:44px}
+ @media(min-width:700px) and (max-width:1300px){.mechanism strong{font-size:14.5px;letter-spacing:-.03em}}
  .mechanism b{font-weight:500;font-size:13px}.mechanism small{margin-top:12px}
  .art{display:flex;align-items:center;justify-content:space-between;height:68px;margin-bottom:9px}
  svg{width:72px;max-height:65px}.art span{font-size:11px;color:#00685d;background:#dcf3e9;border-radius:12px;padding:3px 7px}
@@ -246,11 +247,19 @@ function startDiscovery(){
  @media(max-width:1080px){.rail{grid-auto-columns:32%}.grid{grid-template-columns:1fr 1fr}}
  @media(max-width:720px){.rail{grid-auto-columns:68%}.grid{grid-template-columns:1fr}.features{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.features section{flex:0 0 84%;scroll-snap-align:start}.week section{padding:14px}.wrap{padding-top:22px}section,details{padding:16px}th,td{padding:5px;font-size:13px}.trend{grid-template-columns:1.5fr .6fr auto}}
  @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+ .ask{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 34px}.ask a{display:block;border-top:3px solid #16766a;padding:12px 4px 4px 0;color:#123c36}.ask strong{display:block;font-size:18px;line-height:1.25;letter-spacing:-.02em}.ask span{display:block;font-weight:400;font-size:14px;color:#455e5b;margin-top:6px}
+ @media(max-width:1080px){.ask{grid-template-columns:1fr 1fr}}@media(max-width:480px){.ask{grid-template-columns:1fr;gap:4px}}
  </style><div class="wrap">
+ <h2 style="margin-bottom:16px">What do you want to know?</h2>
+ <nav class="ask" aria-label="Start with a question">
+ <a href="watch/"><strong>Which trials are nearing completion?</strong><span>${data.insights?.watch.count??''} Phase 2 and 3 estimated completions in 18 months</span></a>
+ <a href="landscape/"><strong>Where is it crowded?</strong><span>Ten mechanisms by stage, and what was stopped</span></a>
+ <a href="design/"><strong>Is my trial design unusual?</strong><span>Compare a plan with ${data.insights?.design.trials??''} registered trials</span></a>
+ </nav>
  <div class="row"><div><small class="eyebrow">01　 /　 What has been tried?</small><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">All comparisons</a></div></div>
  <p>Follow a target from early experiments to clinical trials. Switch mechanisms to compare approaches.</p>
  <div class="rail" id="rail">${list.map(card).join('')}</div>
- <p class="smallnote">Stages include unverified records. Programs can appear under several mechanisms. Comparison counts cover reviewed cases only. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
+ <p class="smallnote">Stages include unverified records. Programs can appear under several mechanisms. Proposed comparisons await expert review; curated and proposed counts are separate. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
  <div id="recent"></div>
  <div class="grid features">
  ${tile('Drug of the day','<h3>'+drugLink(drug)+'</h3><p>'+esc(drug.moa)+'</p><small>'+esc(drug.company)+' · '+esc(drug.stage)+' · '+esc(drug.marks)+'</small>')}
@@ -260,7 +269,7 @@ function startDiscovery(){
  <div class="row"><h2>This week in Alzheimer’s research</h2><a href="intelligence/">All intelligence →</a></div>
  <div class="grid week">
  ${tile('What changed this week?',stories.filter(x=>x.age<7&&(x.tags.length||/alzheimer|dementia/i.test(x.title))).sort((a,b)=>(a.tier==='secondary')-(b.tier==='secondary')).slice(0,3).map(story).join('')||'<p>No matching dated headlines in this snapshot.</p>')}
- ${tile('Upcoming trial catalysts','<p class="smallnote">Estimated primary completions after '+esc(month)+'. Public results can come later.</p>'+(events.slice(0,3).map(x=>'<div class="story"><small>'+esc(x.date)+' · '+esc(x.id)+'</small>'+source('https://clinicaltrials.gov/study/'+x.id,x.name)+'</div>').join('')||'No future estimates available.')+'<a href="intelligence/#calendar">Trial calendar →</a>')}
+ ${tile('Upcoming trial completions','<p class="smallnote">Estimated completion of Phase 2 and 3 trials. Results usually come later.</p>'+(next.map(x=>'<div class="story"><small>'+esc(x.date)+' · '+esc(x.phase)+' · '+esc(x.company)+'</small><a href="drugs/'+esc(x.drug)+'/">'+esc(x.name)+'</a></div>').join('')||'<p>No estimated dates in this window.</p>')+'<a href="watch/">All readouts to watch →</a>')}
  ${tile('Trending mechanisms','<p class="smallnote">Dated records over 30 days vs the previous 30. Ranked by change. Several topics may match one record.</p><select aria-label="Trend category" id="category" style="width:100%"></select><div id="trends"></div><small id="trendStatus"></small>')}
  </div>
  <details id="personal"><summary>My research feed and account sync</summary><div class="row"><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics without changing email subscriptions.</p><div id="sync" class="row"></div><p id="syncStatus" class="smallnote" role="status"></p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></details>

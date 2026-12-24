@@ -60,19 +60,24 @@ def stage_phases(stage):
 
 def identity(asset, trial, aliases):
     """Reuse the existing name matcher, then documented aliases for the components it could not find."""
-    # All combination components must appear in intervention names or documented aliases.
-    names = ' | '.join((trial.get('interventions') or []) + (trial.get('synonyms') or []))
+    # Every component must appear in the study title, its interventions or a documented alias.
+    names = ' | '.join((trial.get('interventions') or []) + (trial.get('synonyms') or []) + [str(trial.get('title') or '')])
     known = {a['name'].casefold(): a['match'] for a in aliases if isinstance(a,dict) and 'name' in a and 'match' in a}
     parts = [v.strip() for v in asset.split('+') if v.strip()]
     def present(part):
         main = re.split(r'\s*\(', part)[0].strip()
         options = [main] + re.findall(r'\(([^)]+)\)', part)
         return any(found(k,names) or (k.casefold() in known and found(known[k.casefold()], names)) for k in options if k)
-    return 'Intervention text or documented alias' if parts and all(present(p) for p in parts) else ''
+    return 'Study title, intervention text or documented alias' if parts and all(present(p) for p in parts) else ''
 
 
 def alzheimer(trial):
-    return bool(re.search(r"alzheimer", str(trial.get('conditions') or trial.get('title')), re.I))
+    conditions = str(trial.get('conditions') or '')
+    if re.search('alzheimer', conditions, re.I):
+        return True
+    # A title can establish the disease, unless the registry lists a different one.
+    other = re.search(r'vascular|lewy|frontotemporal|parkinson|huntington|amyloidosis|heart failure|healthy volunteers?|healthy participants?|oncolog|carcinoma', conditions, re.I)
+    return not other and bool(re.search('alzheimer', str(trial.get('title')), re.I))
 
 
 def assess(program, registry, aliases, today, review=None, fda=None):

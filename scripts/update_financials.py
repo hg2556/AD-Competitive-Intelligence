@@ -179,7 +179,7 @@ def resolve(people,index,prior=None,overrides=None):
         elif len(key.replace(' ',''))<6 and hinted!=ids:issue='short name requires confirmation'
         if not issue and hinted and hinted!=ids:issue='ticker conflict'
         if not issue and (prior or {}).get(norm(n)) not in (None,str(next(iter(ids)))):issue='CIK changed'
-        if not issue and p['origins'] in (['registry'],['website lead']) and n not in (overrides or {}):
+        if not issue and p['origins'] in (['registry'],['website lead']) and n not in (overrides or {}) and not (p['origins']==['registry'] and hinted==ids and len(ticks)==1 and re.search(r'\bdeveloper\b',p['classification'],re.I) and not re.search(r'unverified|pending|needs|review|unconfirmed',p['classification']+' '+p['listing'],re.I)):
             issue='confirm relevance and identity'
         r=dict(p,status='review',reason=issue or reason,candidates=[
             dict(cik=str(i),title=next(iter(byid[i].values())),tickers=sorted(byid[i])) for i in sorted(ids|hinted)])
@@ -260,6 +260,9 @@ def collect(p,get,old):
         row.update(source_status='fetch_failed',review_status='Retrieval failed',error=str(exc)[:220],reported_facts={})
     if not row['reported_facts']:
         row['prior_snapshot']=old.get('reported_facts') or old.get('prior_snapshot',{})
+    if row.get('source_status')=='fetch_failed':
+        row['prior_filing_links']=old.get('filings') or old.get('prior_filing_links',[])
+        row['prior_history']=old.get('history') or old.get('prior_history',[])
     return row
 
 def export(rows,issuers,preview=False):
@@ -305,6 +308,9 @@ def run(get,preview=False):
         i=p.get('cik')
         if i and i not in issuers:
             issuers[i]=collect(p,get,old.get(i,{}))
+    for i,prior in old.items():
+        if i not in issuers:
+            issuers[i]={**prior,'source_status':'not_revalidated','review_status':'Historical filing retained; issuer requires revalidation'}
     errors=[dict(company=r['company'],error=r['error']) for r in issuers.values() if 'error' in r]
     export(rows,issuers)
     if not any(r['reported_facts'] for r in issuers.values()):
