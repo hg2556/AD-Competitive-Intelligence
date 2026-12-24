@@ -96,8 +96,9 @@ def build():
     cache=Path('data/equity-cache.json')
     state={} if pack else json.loads((cache if cache.exists() else here/'seed.json').read_text())
     state={n:state.get(n,{}) for n in universe}
+    offline=os.getenv('ATLAS_OFFLINE')=='1' or os.getenv('GITHUB_EVENT_NAME')=='pull_request'
     start=time.monotonic()
-    for n in sorted(state,key=lambda n:state[n].get('attempt',''))[:len(state) if pack else 40]:
+    for n in ([] if offline else sorted(state,key=lambda n:state[n].get('attempt','')))[:len(state) if pack else 40]:
         x=state[n]
         if not pack and (time.monotonic()-start>80 or x.get('attempt')==today):continue
         x['attempt']=today
@@ -110,7 +111,7 @@ def build():
     for n in sorted(state,key=lambda n:state[n].get('checked','')):
         if n in fin or n not in mapping:continue
         x=state[n]
-        if pack or (x.get('checked')!=today and time.monotonic()-start<110):
+        if not offline and (pack or (x.get('checked')!=today and time.monotonic()-start<110)):
             x['checked']=today
             try:
                 x['supplement']=extra(mapping[n])
@@ -123,7 +124,7 @@ def build():
         x['issuer']=f.get('issuer')
         for forms in [('10-K','20-F'),('10-Q',)]:
             doc=next((i for i in f.get('filings',[]) if i['form'] in forms),None)
-            if not doc:continue
+            if not doc or offline:continue
             d=x.setdefault('docs',{})
             if d.get(forms[0],{}).get('accn')==doc['accn']:continue
             if not pack and time.monotonic()-start>140:break

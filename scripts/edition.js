@@ -2,8 +2,8 @@
 ;(()=>{
 const E=x=>esc(String(x??'')), by=id=>document.getElementById(id), one=s=>document.querySelector(s);
 const main=by('view').parentNode, head=one('.ndaBrand'), legacyNav=by('pf-navigation');
-const pages=['Home','Pipeline','Companies','Evolution','Intelligence','User Guide'];
-const navigation=()=>[0,3,1,2,4].map(i=>pageLink(i)).join('')+'<a href="library/">Library</a>';
+const pages=['Home','Drug Pipeline','Companies','Therapeutic Atlas','Intelligence','User Guide'];
+const navigation=()=>[0,3,1,2,4].map(i=>pageLink(i)).join('')+'<a href="research/">Research</a>';
 const sections=['home','programs','developers','evolution','brief','guide'];
 const pageLink=(i,label=pages[i],args='')=>'<a href="#atlas/'+sections[i]+args+'">'+E(label)+'</a>';
 const action=(key,label,style='')=>'<button type="button" class="'+style+'" data-ed="'+E(key)+'">'+E(label)+'</button>';
@@ -241,6 +241,18 @@ function bars(rows,k,jump=false){
 let stream;
 function feed(){
  if(stream)return stream;
+ if(extra.some(x=>x.event_id)){
+  const flagged=new Set(alerts.map(x=>x.source).filter(Boolean));
+  const lookup=new Map(data.news.map(x=>[x.source,x]));
+  const items=extra.map(x=>({...lookup.get(x.source),...x,company:x.company||lookup.get(x.source)?.company||x.extra||'',type:x.kind==='Filing'?'Filings':x.kind==='Publication'?'Literature':x.kind==='Deal'?'Deals':'News',channel:x.channel||x.kind,alert:x.alert||flagged.has(x.source)}));
+  const studies=data.events.filter(x=>x.date>=data.updated.slice(0,7)).map(x=>({...x,type:'Milestones',title:x.name,channel:'Estimated primary completion'})).sort((a,b)=>-dates(a,b));
+  // Keep agreement economics and undated/historical discovery accessible.
+  const deals=data.deals.map(x=>({...x,type:'Deals',title:[x.kind,x.buyer,x.seller,x.asset].filter(Boolean).join(' · ')}));
+  const sources=new Set(items.filter(x=>x.type==='Deals').map(x=>x.source));
+  const observed=new Set(items.flatMap(x=>x.sources?.length?x.sources:[x.source]));
+  const otherNews=data.news.filter(x=>!observed.has(x.source)).map(x=>({...x,type:/SEC/.test(x.channel)?'Filings':/Publication/.test(x.channel)?'Literature':'News'}));
+  return stream=[...items,...deals.filter(x=>!sources.has(x.source)),...otherNews].sort(dates).concat(studies);
+ }
  const recent=new Map, seen=new Set, flagged=new Set(alerts.map(x=>x.source).filter(Boolean));
  const literature=extra.filter(x=>x.kind==='Publication').map(x=>({...x,type:'Literature',channel:'Publication'}));
  const gains=alerts.filter(x=>x.date&&x.title).map(x=>({...x,type:'News',channel:x.review_status}));
@@ -266,7 +278,7 @@ function feed(){
  return true}).concat(studies);
  return stream
 }
-function newsRow(x){return '<article class="edNews"><small>'+E(x.date||'Undated')+' · '+E(x.channel||x.type)+(x.alert?' · Screening alert':'')+'</small><h3>'+ (ref(x.source,x.title+' →')||E(x.title))+'</h3></article>'}
+function newsRow(x){return '<article class="edNews"><small>'+E(x.date||'Undated')+' · '+E(x.channel||x.type)+(x.alert?' · Screening alert':'')+'</small><h3>'+ (ref(x.source,x.title+' →')||E(x.title))+'</h3>'+((x.sources||[]).length>1?'<small>'+x.sources.filter(s=>s!==x.source).map(s=>ref(s,'Additional source ↗')).join(' · ')+'</small>':'')+'</article>'}
 function organizations(){
  const map=new Map(data.companies.map(c=>[clean(c.company),{...c,drugs:[]}]));
  for(const r of D['Company Index'].rows){const k=clean(r[0]);map.set(k,{...(map.get(k)||{company:r[0],drugs:[]}),listing:r[11],ticker:r[7]})}

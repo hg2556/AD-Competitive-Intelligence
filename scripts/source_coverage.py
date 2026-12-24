@@ -137,7 +137,12 @@ def prepare(offline):
     old=read('data/source_directory.json',{});cache=old.get('discovery',{});previous=old.get('website_candidates',{})
     if not offline:
         with ThreadPoolExecutor(max_workers=5) as pool:
-            urls=sorted(set(sites.values()))
+            cutoff=datetime.now(timezone.utc).timestamp()-7*86400
+            def due(site):
+                try:return cache.get(site,{}).get('status')!='checked' or datetime.fromisoformat(cache[site]['checked_at']).timestamp()<cutoff
+                except (ValueError,KeyError,TypeError):return True
+            urls=sorted(site for site in set(sites.values()) if due(site))
+            print('Homepage rediscovery',len(urls),'of',len(set(sites.values())),'due')
             for site,res in zip(urls,pool.map(inspect,urls)):
                 if res['status']=='unavailable':res['links']=cache.get(site,{}).get('links',[])
                 cache[site]=res
@@ -154,7 +159,7 @@ def prepare(offline):
         row['news_sources']=list(dict.fromkeys(more))
     active={names[x['company']] for x in universe if x.get('ongoing_trial_count')}
     unknown=(set(names.values())|set(companies))-set(sites)-set(reviews)
-    todo=sorted(unknown,key=lambda n:(n not in companies,previous.get(n,{}).get('attempted_at',''),n not in active,n))
+    todo=sorted(unknown,key=lambda n:(previous.get(n,{}).get('attempted_at',''),n not in active,n not in companies,n))
     if not offline:
         for n in todo[:min(30,max(0,int(cfg['website_lookups_per_run'])))]:
             res=lookup(n)
@@ -197,10 +202,10 @@ def report(offline):
     save('source_review_queue.json',dict(last_updated=now(),records=queue))
     from collections import Counter
     metrics['configured_news']=sum(r['collector_entry'] and r['news_status']!='unconfigured' for r in rows)
-    metrics['target_percent']=90
+    metrics['target_percent']=95
     metrics['configured_percent']=round(100*metrics['configured_news']/len(cfg),1)
     metrics['news_percent']=round(100*metrics['news_retrieved']/len(cfg),1)
-    metrics['target_count']=(90*len(cfg)+99)//100
+    metrics['target_count']=(95*len(cfg)+99)//100
     metrics['additional_successes_needed']=max(0,metrics['target_count']-metrics['news_retrieved'])
     metrics['lookup_history']=dict(Counter(x['status'] for x in src['website_candidates'].values()))
     metrics['fallback_history']=dict(Counter(x.get('fallback_status','not run') for x in src['website_candidates'].values()))
