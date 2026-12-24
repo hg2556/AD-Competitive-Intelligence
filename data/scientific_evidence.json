@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T18:04:08.360953+00:00",
-  "total_records": 230,
+  "last_updated": "2026-12-24T04:26:06.935655+00:00",
+  "total_records": 233,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -2831,6 +2831,44 @@
       "match_scope": "summary or unresolved"
     },
     {
+      "id": "5583913548f27211d126",
+      "title": "Alnylam Reports Additional Positive Interim Phase 1 Results for ALN-APP, in Development for Alzheimer’s Dise",
+      "source": "https://investors.alnylam.com/press-release/2023/alnylam-reports-additional-positive-interim-phase-1-results-for-aln-app-in-development-for-alzheimers-disease-and-cerebral-amyloid-angiopathy",
+      "source_type": "Company announcement",
+      "company": "Alnylam Pharmaceuticals",
+      "date": "2023-10-25",
+      "first_detected": "2026-12-24T04:19:16.979720+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "a24ca1893f768644a4fd1d10"
+      ],
+      "related_primary_source": null
+    },
+    {
+      "id": "00923fb4627da466d157",
+      "title": "Alnylam Reports Updated Positive Interim Phase 1 Results for ALN-APP, in Development for Alzheimer’s Disease",
+      "source": "https://investors.alnylam.com/press-release/2023/alnylam-reports-updated-positive-interim-phase-1-results-for-aln-app-in-development-for-alzheimers-disease-and-cerebral-amyloid-angiopathy",
+      "source_type": "Company announcement",
+      "company": "Alnylam Pharmaceuticals",
+      "date": "2023-07-17",
+      "first_detected": "2026-12-24T04:19:16.979720+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "65fa3a329c9ea36e0d262b93"
+      ],
+      "related_primary_source": null
+    },
+    {
       "id": "55772ebed9751c9ac4b8",
       "title": "Bidirectional interplay of the gut microbiota and herbal medicine in Alzheimer's disease: Mechanisms and therapeutic prospects.",
       "source": "https://pubmed.ncbi.nlm.nih.gov/43045019/",
@@ -3989,6 +4027,25 @@
       "match_scope": "summary or unresolved"
     },
     {
+      "id": "b4eb085edb9bd93a80df",
+      "title": "Immuno-DNAzyme Cascade Nanopore Assay for Alzheimer's Disease Biomarker p-Tau217 in Human Serum.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43231322/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": null,
+      "first_detected": "2026-12-24T04:26:04.128268+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "dd1ac67825cb1676cf6d92ac"
+      ],
+      "related_primary_source": null
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4173,39 +4230,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-23T17:54:53.125708+00:00"
+      "timestamp": "2026-12-24T04:17:08.075072+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-23T17:58:50.226355+00:00"
+      "timestamp": "2026-12-24T04:19:16.979720+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-23T17:55:17.621426+00:00"
+      "timestamp": "2026-12-24T04:17:32.756020+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-23T18:04:06.270549+00:00"
+      "timestamp": "2026-12-24T04:26:04.128268+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-22T18:05:13.941380+00:00"
+      "timestamp": "2026-12-23T18:04:08.360953+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-22T18:05:13.941380+00:00"
+      "timestamp": "2026-12-23T18:04:08.360953+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-23T17:55:20.638897+00:00"
+      "timestamp": "2026-12-24T04:17:34.230818+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-23T17:55:28.056042+00:00"
+      "timestamp": "2026-12-24T04:17:39.465744+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-23T18:04:08.321657+00:00"
+      "timestamp": "2026-12-24T04:26:06.882601+00:00"
     }
   }
 }

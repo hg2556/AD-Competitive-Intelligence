@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-23T18:04:27.139066+00:00",
+  "last_updated": "2026-12-24T04:26:28.624464+00:00",
   "records": [
     {
       "id": "875045",
       "company": "Biogen",
       "ticker": "BIIB",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -2743,7 +2743,7 @@
       "id": "59478",
       "company": "Eli Lilly",
       "ticker": "LLY",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -5602,7 +5602,7 @@
       "id": "1114448",
       "company": "Novartis",
       "ticker": "NVS",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001114448.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001114448.json",
@@ -6126,7 +6126,7 @@
       "id": "1653087",
       "company": "Alector",
       "ticker": "ALEC",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -10497,7 +10497,7 @@
       "id": "1576885",
       "company": "Acumen Pharmaceuticals",
       "ticker": "ABOS",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -14254,7 +14254,7 @@
       "id": "1559053",
       "company": "Prothena",
       "ticker": "PRTA",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -18016,7 +18016,7 @@
       "id": "874015",
       "company": "Ionis Pharmaceuticals",
       "ticker": "IONS",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -18368,6 +18368,13 @@
         }
       ],
       "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-23",
+          "accession": "0001140361-26-049478",
+          "items": "1.01,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/ef20088499_8k.htm"
+        },
         {
           "form": "8-K",
           "date": "2026-12-10",
@@ -21638,7 +21645,7 @@
       "id": "1455365",
       "company": "Cognition Therapeutics",
       "ticker": "CGTX",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -25047,7 +25054,7 @@
       "id": "1314052",
       "company": "Anavex Life Sciences",
       "ticker": "AVXL",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-06-30",
@@ -25415,13 +25422,6 @@
           "accession": "0001731122-26-000957",
           "items": "8.01",
           "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226000957/e7790_8-k.htm"
-        },
-        {
-          "form": "8-K",
-          "date": "2026-06-26",
-          "accession": "0001731122-26-000889",
-          "items": "8.01",
-          "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226000889/e7745_8-k.htm"
         }
       ],
       "source_status": "retrieved",
@@ -28179,7 +28179,7 @@
       "id": "1121404",
       "company": "Sanofi",
       "ticker": "SNY",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121404.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001121404.json",
@@ -28702,7 +28702,7 @@
       "id": "1651625",
       "company": "AC Immune",
       "ticker": "ACIU",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001651625.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001651625.json",
@@ -29291,7 +29291,7 @@
       "id": "1551152",
       "company": "AbbVie",
       "ticker": "ABBV",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -32568,7 +32568,7 @@
       "id": "1070494",
       "company": "Acadia Pharmaceuticals",
       "ticker": "ACAD",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -36159,7 +36159,7 @@
       "id": "1178670",
       "company": "Alnylam Pharmaceuticals",
       "ticker": "ALNY",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -39348,7 +39348,7 @@
       "id": "1655923",
       "company": "Alpha Cognition",
       "ticker": "ACOG",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -43091,7 +43091,7 @@
       "id": "1477845",
       "company": "Annovis Bio",
       "ticker": "ANVS",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -46420,7 +46420,7 @@
       "id": "879407",
       "company": "Arrowhead Pharmaceuticals",
       "ticker": "ARWR",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -49722,7 +49722,7 @@
       "id": "1579428",
       "company": "Axsome Therapeutics",
       "ticker": "AXSM",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -53914,7 +53914,7 @@
       "id": "1580149",
       "company": "BioVie",
       "ticker": "BIVI",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -57212,7 +57212,7 @@
       "id": "14272",
       "company": "Bristol Myers Squibb",
       "ticker": "BMY",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -60880,7 +60880,7 @@
       "id": "1714899",
       "company": "Denali Therapeutics",
       "ticker": "DNLI",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -64861,7 +64861,7 @@
       "id": "1650664",
       "company": "Editas Medicine",
       "ticker": "EDIT",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -69142,7 +69142,7 @@
       "id": "1438569",
       "company": "Grifols",
       "ticker": "GRFS",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001438569.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001438569.json",
@@ -69631,7 +69631,7 @@
       "id": "1326205",
       "company": "IGC Pharma",
       "ticker": "IGC",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -69999,6 +69999,13 @@
         }
       ],
       "current_reports": [
+        {
+          "form": "8-K",
+          "date": "2026-12-23",
+          "accession": "0001185185-26-006222",
+          "items": "1.01,2.03,3.02,9.01",
+          "source": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006222/igc8k122326.htm"
+        },
         {
           "form": "8-K",
           "date": "2026-12-15",
@@ -73402,7 +73409,7 @@
       "id": "1711754",
       "company": "INmune Bio",
       "ticker": "INMB",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -76591,7 +76598,7 @@
       "id": "200406",
       "company": "Johnson & Johnson",
       "ticker": "JNJ",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-27",
@@ -80073,7 +80080,7 @@
       "id": "1755237",
       "company": "Korsana Biosciences",
       "ticker": "KRSA",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -83535,7 +83542,7 @@
       "id": "1907108",
       "company": "Lexeo Therapeutics",
       "ticker": "LXEO",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -87153,7 +87160,7 @@
       "id": "1806540",
       "company": "Lycia Therapeutics",
       "ticker": "LYCA",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -88334,7 +88341,7 @@
       "id": "1770069",
       "company": "MapLight Therapeutics",
       "ticker": "MPLT",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -91009,7 +91016,7 @@
       "id": "310158",
       "company": "Merck",
       "ticker": "MRK",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -94571,7 +94578,7 @@
       "id": "1875091",
       "company": "NeuroSense Therapeutics",
       "ticker": "NRSN",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875091.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001875091.json",
@@ -94941,7 +94948,7 @@
       "id": "1936258",
       "company": "NewAmsterdam Pharma",
       "ticker": "NAMS",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -99161,7 +99168,7 @@
       "id": "353278",
       "company": "Novo Nordisk",
       "ticker": "NVO",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000353278.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0000353278.json",
@@ -99633,7 +99640,7 @@
       "id": "1374339",
       "company": "ProMIS Neurosciences",
       "ticker": "PMN",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -103019,7 +103026,7 @@
       "id": "1640266",
       "company": "Voyager Therapeutics",
       "ticker": "VYGR",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -107179,7 +107186,7 @@
       "id": "1590560",
       "company": "uniQure",
       "ticker": "QURE",
-      "checked_at": "2026-12-23T18:04:27.139066+00:00",
+      "checked_at": "2026-12-24T04:26:28.624464+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
