@@ -107,6 +107,8 @@ def unify(rows,db,feed):
         x['facts']=next((part['facts'] for part in parts if part.get('facts')),{})
         x['programs']=[{k:drugs[i][k] for k in ('id','name','stage','mechanism','status','source','verification')} for i in firm['drugs'] if i in drugs]
         x['calendar']=[c for c in feed['calendar'] if c['company'] in labels or set(c['drugs'])&set(firm['drugs'])][:12]
+        x['events']=[r for r in feed['records'] if r['company']==firm['name'] and r['kind'] in ('Company','Financial','Deal','Regulatory')]
+        x['filing_register']=[f for f in feed.get('filings',[]) if f['company']==firm['name']]
         x['firm']=firm
         x.setdefault('filings',[])
         for k in ('screened','more','error','date','issuer'):x.setdefault(k,None)
