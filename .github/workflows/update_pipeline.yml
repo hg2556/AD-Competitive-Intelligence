@@ -56,130 +56,133 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
 
-      - name: Verify installation
+      - name: Quality control / Verify installation
         run: python scripts/master_check.py
 
-      - name: Run regression checks
+      - name: Quality control / Run regression checks
         run: python -m unittest discover -s tests -v
 
-      - name: Apply approved scientific updates
+      - name: Evidence verification / Apply approved scientific updates
         env:
           AD_REVIEWER_IDS: ${{ vars.AD_REVIEWER_IDS }}
         run: |
           python scripts/apply_verified_updates.py --apply
           python scripts/review_center.py apply
 
-      - name: Update clinical trials
+      - name: Ingestion / Update clinical trials
         run: python scripts/update_clinical_trials.py
         
-      - name: Discover global AD companies
+      - name: Entity resolution / Discover global AD companies
         id: discovery
         continue-on-error: true
         run: python scripts/discover_companies.py
     
-      - name: Update PubMed publications
+      - name: Ingestion / Update PubMed publications
         id: pubmed
         continue-on-error: true
         env:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
         run: python scripts/update_pubmed.py
 
-      - name: Update FDA regulatory data
+      - name: Ingestion / Update FDA regulatory data
         id: fda
         continue-on-error: true
         run: python scripts/update_fda.py
 
-      - name: Update SEC company filings
+      - name: Ingestion / Update SEC company filings
         id: sec
         continue-on-error: true
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/update_sec.py
      
-      - name: Discover company websites and collection sources
+      - name: Entity resolution / Discover company websites and collection sources
         run: python scripts/source_coverage.py prepare
 
-      - name: Update company announcements
+      - name: Ingestion / Update company announcements
         run: python scripts/update_companies.py
       
-      - name: Monitor configured company pipelines
+      - name: Ingestion / Monitor configured company pipelines
         run: python scripts/update_company_pipelines.py
 
-      - name: Reconcile company source coverage
+      - name: Quality control / Reconcile company source coverage
         run: python scripts/source_coverage.py report
 
-      - name: Build unified cross-source intelligence
+      - name: Intelligence generation / Build unified cross-source intelligence
         run: python scripts/build_unified_intelligence.py
 
-      - name: Classify intelligence events
+      - name: Intelligence generation / Classify intelligence events
         id: events
         continue-on-error: true
         run: python scripts/classify_intelligence.py
 
-      - name: Build advanced scientific intelligence
+      - name: Intelligence generation / Build advanced scientific intelligence
         run: python scripts/build_intelligence.py
          
-      - name: Update business development intelligence
+      - name: Ingestion / Update business development intelligence
         id: deals
         continue-on-error: true
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/update_deals.py
 
-      - name: Build FITE therapeutic evolution intelligence
+      - name: Intelligence generation / Build FITE therapeutic evolution intelligence
         run: python scripts/build_fite.py
 
-      - name: Build integrated drug and clinical intelligence
+      - name: Intelligence generation / Build integrated drug and clinical intelligence
         run: python scripts/build_integrated.py
 
         
-      - name: Normalize AD entities
+      - name: Entity resolution / Normalize AD entities
         run: python scripts/normalize_entities.py
 
-      - name: Build pipeline verification queue
+      - name: Evidence verification / Build pipeline verification queue
         run: python scripts/revalidate_pipeline.py
 
-      - name: Standardize clinical results
+      - name: Evidence verification / Standardize clinical results
         run: python scripts/extract_clinical_results.py
 
-      - name: Prepare FITE scientific review packets
+      - name: Evidence verification / Prepare FITE scientific review packets
         run: python scripts/analyze_moa.py
 
-      - name: Build target relationship network
+      - name: Intelligence generation / Build target relationship network
         run: python scripts/build_target_network.py
 
-      - name: Track historical pipeline changes
+      - name: Intelligence generation / Track historical pipeline changes
         run: python scripts/build_history.py
 
-      - name: Build rolling weekly intelligence digest
+      - name: Intelligence generation / Build rolling weekly intelligence digest
         run: python scripts/build_weekly_digest.py
 
-      - name: Update company financial intelligence
+      - name: Ingestion / Update company financial intelligence
         id: finance
         continue-on-error: true
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/update_financials.py
 
-      - name: Screen EDGAR reports as an independent evidence stream
+      - name: Evidence verification / Screen EDGAR reports as an independent evidence stream
         env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python scripts/filing_news.py
 
-      - name: Check registered studies and reconcile trial links
+      - name: Evidence verification / Check registered studies and reconcile trial links
         run: python scripts/evidence_review.py
 
-      - name: Check ownership, history and evidence coverage
+      - name: Entity resolution / Check ownership, history and evidence coverage
         run: python scripts/continuity.py
 
-      - name: Build organization profiles and evidence coverage
+      - name: Intelligence generation / Build organization profiles and evidence coverage
         run: python scripts/build_company_profiles.py
 
-      - name: Validate AD database before publication
+      - name: Quality control / Validate AD database before publication
         run: python scripts/validate_database.py
       
-      - name: Build and verify intelligence views
+      - name: Publication / Build and verify intelligence views
         env:
           CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
           ATLAS_PUBLISH_FMP: ${{ vars.ATLAS_PUBLISH_FMP }}
@@ -195,9 +198,10 @@ jobs:
           node --check scripts/platform.js
           node --check scripts/evidence_center.js
           python scripts/check_release.py
-
-      - name: Save database updates
-        run: bash scripts/publish_checked.sh
+          node --check scripts/edition.js
+          node Checks/model.cjs
+          node Checks/worker.mjs
+          node lab/smoke.cjs
 
       - name: Check public files and record recovery checksum
         run: |
@@ -210,6 +214,9 @@ jobs:
           path: site/
           if-no-files-found: error
           retention-days: 14
+
+      - name: Save database updates
+        run: bash scripts/publish_checked.sh
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
