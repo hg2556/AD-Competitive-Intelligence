@@ -8,6 +8,7 @@ here=Path(__file__).parent
 site=Path('site')
 today=dt.datetime.now(dt.timezone.utc).date().isoformat()
 pack=os.getenv('PACK_SEED')
+collect=os.getenv('ATLAS_OFFLINE')!='1' and os.getenv('ATLAS_COLLECT')!='no'
 def dump(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'))
 def data(k):return json.loads((site/'data'/(k+'.json')).read_text())
 def norm(s):
@@ -88,17 +89,44 @@ def extra(c):
         a=r['accessionNumber'][i]
         docs.append(dict(accn=a,form=v,filed=r['filingDate'][i],end=r['reportDate'][i],url='https://www.sec.gov/Archives/edgar/data/%d/%s/%s'%(c,a.replace('-',''),r['primaryDocument'][i])))
     return dict(issuer=raw['name'],ticker=next(iter(raw.get('tickers',[])),None),filings=docs[:100])
+def unify(rows,db,feed):
+    '''One record per company. Alias and division labels from the registry are folded into it.'''
+    drugs={x['id']:x for x in db['drugs']}
+    out={};aliases={}
+    for firm in db['companies']:
+        labels=[firm['name'],*(m['name'] for m in firm['members'])]
+        parts=[rows[n] for n in labels if n in rows]
+        x={}
+        for part in parts:
+            for k,v in part.items():
+                if k in ('rows','news','deals','windows','facts','programs'):continue
+                if x.get(k) in (None,'',[],{}):x[k]=v
+        x['rows']={}
+        for part in parts:x['rows'].update({k:v for k,v in part['rows'].items() if k not in x['rows'] or x['rows'][k][0].startswith('Atlas')})
+        for k in ('news','deals','windows'):x[k]=list({dump(v):v for part in parts for v in part.get(k,[])}.values())
+        x['facts']=next((part['facts'] for part in parts if part.get('facts')),{})
+        x['programs']=[{k:drugs[i][k] for k in ('id','name','stage','mechanism','status','source','verification')} for i in firm['drugs'] if i in drugs]
+        x['calendar']=[c for c in feed['calendar'] if c['company'] in labels or set(c['drugs'])&set(firm['drugs'])][:12]
+        x['firm']=firm
+        x.setdefault('filings',[])
+        for k in ('screened','more','error','date','issuer'):x.setdefault(k,None)
+        for k in ('classification','country','ticker'):x[k]=firm.get(k) or x.get(k)
+        out[firm['name']]=x
+        for n in labels[1:]+[r['former'] for r in firm.get('former',[])]:
+            if n!=firm['name']:aliases[n]=firm['name']
+    missing=set(rows)-set(out)-set(aliases)
+    if missing:raise ValueError('Companies missing from the unified database: '+', '.join(sorted(missing)[:5]))
+    return out,aliases
 def build():
     universe={x['company']:x for x in data('company_universe')['records']}
     fin={x['company']:x for x in data('company_financials')['records']}
     master=data('master')
     ad={x['nct_id']:x for x in data('clinical_trials')['trials']}
     cache=Path('data/equity-cache.json')
-    state={} if pack else json.loads((cache if cache.exists() else here/'seed.json').read_text())
+    state={} if pack or not cache.exists() else json.loads(cache.read_text())
     state={n:state.get(n,{}) for n in universe}
-    offline=os.getenv('ATLAS_OFFLINE')=='1' or os.getenv('GITHUB_EVENT_NAME')=='pull_request'
     start=time.monotonic()
-    for n in ([] if offline else sorted(state,key=lambda n:state[n].get('attempt','')))[:len(state) if pack else 40]:
+    for n in sorted(state,key=lambda n:state[n].get('attempt',''))[:len(state) if pack else 40 if collect else 0]:
         x=state[n]
         if not pack and (time.monotonic()-start>80 or x.get('attempt')==today):continue
         x['attempt']=today
@@ -111,7 +139,7 @@ def build():
     for n in sorted(state,key=lambda n:state[n].get('checked','')):
         if n in fin or n not in mapping:continue
         x=state[n]
-        if not offline and (pack or (x.get('checked')!=today and time.monotonic()-start<110)):
+        if pack or collect and (x.get('checked')!=today and time.monotonic()-start<110):
             x['checked']=today
             try:
                 x['supplement']=extra(mapping[n])
@@ -124,10 +152,10 @@ def build():
         x['issuer']=f.get('issuer')
         for forms in [('10-K','20-F'),('10-Q',)]:
             doc=next((i for i in f.get('filings',[]) if i['form'] in forms),None)
-            if not doc or offline:continue
+            if not doc:continue
             d=x.setdefault('docs',{})
             if d.get(forms[0],{}).get('accn')==doc['accn']:continue
-            if not pack and time.monotonic()-start>140:break
+            if not pack and (not collect or time.monotonic()-start>140):break
             try:d[forms[0]]=filing(doc)
             except Exception:print('Unparsed',n,doc['accn'])
     cache.parent.mkdir(exist_ok=True)
@@ -149,22 +177,14 @@ def build():
         def linked(k,*keys):return linked_rows[k,norm(n)]
         out[n]=dict({k:u.get(k) for k in ('classification','country','parent_company','official_source','pipeline_url','listing_status','classification_evidence')}|x,rows=rows,ticker=f.get('ticker') or u.get('ticker'),facts=f.get('reported_facts',{}),filings=f.get('filings',[])[:10],news=linked('news','company'),deals=linked('deals','buyer','seller'),windows=linked('windows','company'),programs=linked('science','company'))
         out[n].pop('supplement',None)
-        p=site/'companies'/slug(n)/'index.html'
-        if p.exists() and '/equity/?company=' not in p.read_text():
-            p.write_text(p.read_text().replace('</h1>','</h1><p><a href="/equity/?company='+url.quote(n,safe='')+'">Revenue, markets &amp; clinical portfolio →</a></p>',1))
+    db=data('atlas_db')
+    out,aliases=unify(out,db,data('feed'))
     target=site/'equity'
     target.mkdir(exist_ok=True)
     template=(here/'view.html').read_text().replace('ASOF',today)
     (target/'index.html').write_text(template.replace('/*DATA*/null','null'))
-    (target/'directory.json').write_text(dump({n:slug(n) for n in sorted(out)}))
+    (target/'directory.json').write_text(dump(dict(companies={n:slug(n) for n in sorted(out)},aliases=aliases)))
     for n,x in out.items():(target/(slug(n)+'.json')).write_text(dump(x))
     if pack:Path('Company_Research.html').write_text(template.replace('/*DATA*/null',dump(out).replace('<','\\u003c')))
-    js=site/'edition.js'
-    if js.exists():
-        s=js.read_text()
-        if 'equity/?company=' not in s:js.write_text(s.replace("sheet(x.company,'<p>'+E(", """sheet(x.company,'<p><a href="/equity/?company='+encodeURIComponent(x.company)+'">Revenue, markets &amp; clinical portfolio →</a></p><p>'+E(""",1))
-    p=site/'index.html'
-    if js.exists():p.write_text(re.sub(r'edition\.js\?v=[a-f0-9]+','edition.js?v='+hashlib.sha256(js.read_bytes()).hexdigest()[:12],p.read_text()))
-    if 'equity-entry' not in p.read_text():p.write_text(p.read_text().replace('</body>','''<script id="equity-entry">(()=>{let i=0,t=setInterval(()=>{let r=document.getElementById('ndaDiscover')?.shadowRoot,b=r?.querySelector('#rail');if(b&&!r.querySelector('#equityLink'))b.insertAdjacentHTML('afterend','<a id="equityLink" style="display:inline-block;padding:12px;color:#056963;font-weight:bold;background:white" href="/equity/">Company research · Revenue, markets &amp; trials →</a>');if(++i>50)clearInterval(t)},300)})()</script></body>''',1))
     print('Company profiles',len(out),'issuer matches',sum(bool(x['issuer']) for x in out.values()))
 if __name__=='__main__':build()

@@ -93,6 +93,7 @@ TERMS={
 'insulin':('insulin resistance','intranasal insulin','insulin signaling'),
 'bbb':('blood brain barrier','focused ultrasound','transferrin receptor','receptor mediated transcytosis','brain shuttle','neurovascular unit','brain barrier','BBB permeability','endothelial dysfunction','brain endothelial','neurovascular protection'),
 'neurons':('neurotrophic','nerve growth factor','BDNF','neuronal survival','axon regeneration','neuroprotection','neuronal death','neuronal loss','neuronal injury','neurogenesis','neurite outgrowth')}
+ARCHIVE=Path('data/evolution_archive.json')
 BAD=r'corrigend|errat|correct(?:ion|ed article)|retract|withdrawn article|commentary|letter to|editorial|meta.analysis|review|protocol for|cost.effect|economic|budget impact|pricing|simulation|in silico|docking|molecular dynamics|analogues?|analogs?|expression of concern|reply to|donepezil.based'
 NEG=r'\b(?:did not (?:meet|achieve|reach) (?:its |the |their )?(?:prespecified |pre.specified )?primary (?:efficacy )?end ?point|failed to meet (?:its |the )?primary (?:efficacy )?end ?point)\b'
 def has(pattern,text):return bool(re.search(pattern,text,re.I))
@@ -208,10 +209,14 @@ def refresh(d,site,prior=None,fixture=None):
         if not any(r[6]==row[6] for r in paths[k]['history']):paths[k]['history'].append(row)
     online=site and os.getenv('GITHUB_EVENT_NAME')!='pull_request' and os.environ.get('ATLAS_OFFLINE')!='1' and fixture is None
     stats={};db={};live=set()
-    if prior is None and online:
-        try:prior=get('https://neurodrugatlas.com/data/evolution-audit.json',{})
-        except Exception:stats['archive']='unavailable'
-    if online and (not isinstance(prior,dict) or not ('events' in prior or 'archive' in prior)):
+    if prior is None and site and fixture is None:
+        try:prior=json.loads(ARCHIVE.read_text())
+        except (OSError,ValueError):prior=None
+        if not prior and online:
+            # First run after installation: import the archive from the published site once.
+            try:prior=get('https://neurodrugatlas.com/data/evolution-audit.json',{})
+            except Exception:stats['archive']='unavailable'
+    if online and fixture is None and (not isinstance(prior,dict) or not ('events' in prior or 'archive' in prior)):
         raise RuntimeError('Cannot retrieve previous evolution-audit.json. Preserving the deployed archive. Retry this build.')
     prior=prior or {}
     for x in prior.get('archive',[]):
@@ -251,7 +256,7 @@ def refresh(d,site,prior=None,fixture=None):
             diagnostics[k]=dict(pubmed=len(matches),europe='offline',remote=0)
             ingest(matches,fresh)
             stats[k]=len(matches) if fresh else 'unavailable or stale PubMed'
-    if online:
+    if online and os.getenv('ATLAS_COLLECT')!='no':
         with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
             futures={pool.submit(*v):k for k,v in tasks.items()}
             for future,k in futures.items():
@@ -267,7 +272,7 @@ def refresh(d,site,prior=None,fixture=None):
                 except Exception as exc:
                     if k in paths:diagnostics[k]['europe']='unavailable'
                     if k not in paths or not fresh:stats[k]='unavailable '+type(exc).__name__
-    else:ingest(fixture or []);stats['mode']='offline'
+    else:ingest(fixture or []);stats['mode']='saved archive'
     events={k:[] for k in paths};meta={};counts={}
     for k,p in paths.items():
         seed=list(p['history']);seen=set();p['related']=[];p['branches']={}
@@ -295,10 +300,11 @@ def refresh(d,site,prior=None,fixture=None):
     gaps=[k for k,v in counts.items() if not v['selected']]
     degraded=[k for k,v in diagnostics.items() if v["europe"]=="unavailable"]
     health=dict(literature=diagnostics,pubmedUpdated=stamp,pubmedFresh=fresh,pubmedScreened=len(local),degraded=degraded,noSelectedRetrieval=gaps,feeds=stats,coverage=counts,issues=errors,retained=sum(i not in live for i in db),records=len(db))
-    d.update(meta=meta,health=health,sync=('Offline snapshot' if not online else 'Partial refresh' if errors else 'Backup coverage' if degraded or not fresh else 'Refresh complete')+' · '+str(sum(map(len,events.values())))+' selected automatic records')
+    d.update(meta=meta,health=health,sync=('Saved archive' if stats.get('mode') else 'Partial refresh' if errors else 'Backup coverage' if degraded or not fresh else 'Refresh complete')+' · '+str(sum(map(len,events.values())))+' selected automatic records')
     if site:
         audit=dict(schema=3,updated=d['updated'],sync=d['sync'],health=health,events=events,archive=list(db.values()),classification=[{k:x[k] for k in ['id','asset','classification','groups']} for x in d['programs']])
         (site/'data'/'evolution-audit.json').write_text(json.dumps(audit,ensure_ascii=False))
+        if online:ARCHIVE.write_text(json.dumps(dict(schema=3,updated=d['updated'],archive=audit['archive']),ensure_ascii=False)+'\n')
         message=d['sync']+' • '+str(errors)+' source issues • '+str(len(d['cases']))+' comparisons including proposals'
         if degraded:print('::warning::Europe PMC incomplete on '+', '.join(degraded)+'. Check PubMed fallback in audit.')
         if gaps:print('::warning::No selected automatic records for '+', '.join(gaps))

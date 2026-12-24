@@ -20,6 +20,9 @@ FAMILY={'Amyloid-beta':'Amyloid-beta','Amyloid-beta / BBB':'Amyloid-beta','Gamma
 STATES=['Addressed','Partially addressed','Unresolved','Contradictory evidence','Insufficient evidence','Not applicable']
 def validate(x,msg):
     if not x:raise ValueError(msg)
+def moved(site,path,target,title):
+    '''Keep an old address working after its page has been merged into another.'''
+    write(site/path/'index.html',f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{h(title)} | NeuroDrug Atlas</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{ROOT.rstrip("/")+target.split("#")[0]}"><meta http-equiv="refresh" content="0;url={h(target)}"></head><body><p>This page moved to <a href="{h(target)}">{h(title)}</a>.</p></body></html>')
 def literature(rows,day):
     import os,urllib.parse,urllib.request,time
     f=Path('data/atlas_literature.json')
@@ -54,16 +57,13 @@ def build(site,beacon):
     audit={x['id']:x['flags'] for x in read(site/'data/audit.json')['flags']}
     def mark(e):
         return ed['publicReviewers'].get(e.get('reviewer')) or 'Authorized reviewer'
+    # One verification result per program, decided in verification.py. Only the review workflow yields "Verified".
+    db=read(site/'data/atlas_db.json')
+    checks={x['id']:x['verification'] for x in db['drugs']}
+    validate(set(checks)==set(byid),'Unified database is out of step with the program list')
     def proof(x):
-        e=log.get('P-'+x['id'],{});v=e.get('values',{})
-        date=e.get('reviewed_on') or (e.get('applied') or '')[:10]
-        same=v.get('stage')==x['stage'] and v.get('status')==x['status']
-        approved=e.get('action')=='approved' and bool(e.get('authorization')) and same and safe(e.get('source')) and date
-        label='Baseline · recheck' if x['baseline'] else 'Recorded · unverified'
-        if approved and not x['baseline']:
-            age=(now-dt.date.fromisoformat(date)).days
-            label='Verified' if 0<=age<=90 and not desk.get(e['key'],{}).get('changed') and (x.get('posted') or '')[:10]<=date else 'Recheck due'
-        return dict(label=label,date=date if approved else '',reviewer=mark(e) if approved else '',source=e.get('source') if approved else '')
+        v=checks[x['id']];approved=v['state'] in ('verified','recheck')
+        return dict(label=v['label'],state=v['state'],reason=v['reason'],date=(v.get('date') if approved else v.get('checked')) or '',reviewer=mark(log.get('P-'+x['id'],{})) if approved else '',source=v.get('evidence') or '')
     marks={k:proof(x) for k,x in byid.items()}
     verified=[x for x in rows if marks[x['id']]['label']=='Verified']
     urls=set()
@@ -79,8 +79,8 @@ def build(site,beacon):
         write(p,doc)
     for ext in ['js','css']:shutil.copy('scripts/evidence.'+ext,site/('evidence.'+ext))
     axes=''.join(f'<li><b>F{i:02} · {h(t)}</b><p>{h(QUESTIONS[i-1])}</p></li>' for i,t in enumerate(TAX,1))
-    page('evolution/methods/','How to read the evidence','Each comparison separates the observed outcome from possible explanations. Design changes can be assessed without assuming that a previous trial caused the change.',f'''<h2>Stage and status</h2><p>Verified requires an authorized program review with matching stage and status, a dated source, no baseline flag, no newer linked registry posting or changed review flag, and a review within 90 days. The label covers those two fields only. A data refresh is not a review.</p><h2>How designs are compared</h2><p>Each branch connects related approaches. A grade describes the evidence for the later approach. It cannot establish the cause of an earlier result. A common pathway alone is weak context. Automated publication matches are leads. See the <a href="/fite.html">FITE grading method</a>.</p><h2>Twelve review questions</h2><p>Codes mark questions for investigation. Count a cause only when a source documents it. Several factors can coexist.</p><ol>{axes}</ol><h2>Design assessment</h2><p>{h(" · ".join(STATES))}. A status other than insufficient evidence requires an attributed assessment. These assessments do not predict clinical success.</p>''')
-    cases={};known=set()
+    page('evolution/methods/','How to read the evidence','Each comparison separates the observed outcome from possible explanations. Design changes can be assessed without assuming that a previous trial caused the change.',f'''<h2>Stage and status</h2><p>Verified requires an authorized program review with matching stage and status, a dated source, no baseline flag, no newer linked registry posting or changed review flag, and a review within 90 days. The label covers those two fields only. A data refresh is not a review.</p><h2>What each program label means</h2><dl>'''+''.join(f'<dt><b>{h(db["labels"]["verification"][k])}</b></dt><dd>{h(v)}</dd>' for k,v in db['labels']['meaning'].items())+f'''</dl><p>Registry labels are produced by comparing the record with ClinicalTrials.gov every day. They confirm that a study exists and what it reports, not that the drug works.</p><h2>How designs are compared</h2><p>Each branch connects related approaches. A grade describes the evidence for the later approach. It cannot establish the cause of an earlier result. A common pathway alone is weak context. Automated publication matches are leads. See the <a href="/fite.html">FITE grading method</a>.</p><h2>Twelve review questions</h2><p>Codes mark questions for investigation. Count a cause only when a source documents it. Several factors can coexist.</p><ol>{axes}</ol><h2>Design assessment</h2><p>{h(" · ".join(STATES))}. A status other than insufficient evidence requires an attributed assessment. These assessments do not predict clinical success.</p>''')
+    cases={};known=set();names={x['key']:x['name'] for x in db['mechanisms']}
     for src in read('data/fite_intelligence.json')['curated_profiles']:
         c=src['curated_comparison'];i=c['Comparison ID']
         validate(re.fullmatch(r'M\d+',i) and i not in cases,'Duplicate case ID')
@@ -90,6 +90,17 @@ def build(site,beacon):
         i=k[2:];rec=e['record'];v=e['values'];c=rec['current']
         if i in cases or not re.fullmatch(r'[A-Za-z0-9-]+',i):continue
         cases[i]=dict(pathway='Reviewed comparisons',earlier=c['Original'],alternative=c['Alternative'],observation=e['reason'],hypothesis='No causal attribution',difference=v['difference'],risk=v['uncertainty'],grade='Reviewed comparison',date=e['reviewed_on'],author=mark(e),old=e['source'],new='',other='',open=False,codes=[])
+    # Source-checked comparisons waiting for the owner's scientific review. They never count as reviewed.
+    for c in db['comparisons']:
+        i=c['id']
+        if i in cases or not i.startswith('S'):continue
+        waiting=c['review']!='curated'
+        unanswered=c['later'].startswith('No confirmed')
+        validate(re.fullmatch(r'S[0-9]+',i) and len(c['sources'])>=(1 if unanswered else 2) and all(safe(u) for u in c['sources']),'Comparison needs a public source for each side '+i)
+        cases[i]=dict(pathway=names[c['categories'][0]],earlier=c['earlier'],alternative=c['later'],observation=c['observed'],hypothesis=c['hypothesis'],difference=c['difference'],risk=c['uncertainty'],grade='Sources linked · expert review pending' if waiting else 'Reviewed comparison',result=c['result'],date=c['checked'],author='Expert review pending' if waiting else 'Authorized reviewer',old=c['sources'][0],new='' if unanswered else c['sources'][1],other=(c['sources']+['',''])[2],open=unanswered,codes=[],pending=waiting)
+        if c.get('program'):cases[i]['program']=c['program']
+    for c in db['comparisons']:
+        if c['id'] in cases:cases[c['id']]['categories']=c['categories']
     paths=collections.defaultdict(list)
     for i,c in cases.items():
         signature=tuple(key(c[k]) for k in ['earlier','alternative','observation'])
@@ -98,20 +109,28 @@ def build(site,beacon):
     def branch(i):
         c=cases[i];end='Open question' if c['open'] else c['alternative'].split(';')[0]
         return f'<a class="evBranch" href="/failures/{i}/"><span>{h(c["earlier"].split(";")[0])}</span><b>→</b><span>{h(end)}</span><small>{h(c["grade"])}</small></a>'
-    def lineage(p):return '/evolution/'+slug(p)+'/'
+    def lineage(c):return '/therapies/#'+((c.get('categories') or [''])[0])
     for i,c in cases.items():
         code=''.join(f'<p>F{j:02} · {h(QUESTIONS[j-1])}</p>' for j in c['codes'])
         related=''.join(branch(j) for j in paths[c['pathway']] if j!=i)
-        successor=''.join(a('/drugs/'+x['id']+'/',x['asset']) for x in rows if x['asset']==ALT.get(i))
-        page('failures/'+i+'/',i+' · '+c['earlier'].split(';')[0],c['pathway']+' · '+c['grade'],f'''<p>{a(lineage(c["pathway"]),"View pathway")}　 Reviewed {h(c["date"])} · {h(c["author"])}</p>
+        successor=''.join(a('/drugs/'+x['id']+'/',x['asset']) for x in rows if x['asset']==ALT.get(i) or x['id']==c.get('program'))
+        page('failures/'+i+'/',i+' · '+c['earlier'].split(';')[0],c['pathway']+' · '+c['grade'],f'''<p>{a(lineage(c),"View pathway")}　 {'Sources linked' if c.get('pending') else 'Reviewed'} {h(c["date"])} · {h(c["author"])}</p>
         <div class="evPair"><section><small>OBSERVED SETBACK</small><h2>{h(c["earlier"])}</h2><p>{h(c["observation"])}</p>{link(c['old'],'Historical evidence')}<h3>Possible explanation</h3>{h(c["hypothesis"])}</section>
-        <section><small>{'NO CONFIRMED DIRECT SUCCESSOR' if c['open'] else 'COMPARISON'}</small><h2>{h(c['alternative'])}</h2><p>{h(c['difference'])}</p>{link(c['new'],'Comparison source')} {successor}<h3>Remaining uncertainty</h3>{h(c['risk'])}</section></div><h2>Design questions</h2>{code}{link(c['other'],'Additional evidence')}{related}''',[c['old'],c['new'],c['other']],safe(c['old']))
+        <section><small>{'NO CONFIRMED DIRECT SUCCESSOR' if c['open'] else 'COMPARISON'}</small><h2>{h(c['alternative'])}</h2><p>{h(c['difference'])}</p>{link(c['new'],'Comparison source')} {successor}{('<h3>Later result</h3>'+h(c['result'])) if c.get('result') else ''}<h3>Remaining uncertainty</h3>{h(c['risk'])}</section></div>{'<h2>Design questions</h2>'+code if code else ''}{link(c['other'],'Additional evidence')}{related}''',[c['old'],c['new'],c['other']],safe(c['old']))
     forest=''
-    for p,group in paths.items():
+    for k,name in names.items():
+        group=[i for i,c in cases.items() if k in c.get('categories',[])]
+        validate(group,'No comparison for '+name)
         tree=''.join(branch(i) for i in group)
-        page(lineage(p).strip('/')+'/',p+' · Therapeutic evolution','Select a branch to compare a historical setback with another approach or an unresolved question.',tree,[cases[i]['old'] for i in group])
-        forest+=f'<details open class="evTree"><summary>{h(p)} · {len(group)}</summary>{tree}{a(lineage(p),"Pathway page")}</details>'
-    page('evolution/','What changed after a setback?','Failure-Informed Therapeutic Evolution (FITE) compares evidence across Alzheimer’s programs. Arrows indicate comparisons, not documented succession.',f'''<nav>{a('/evolution/methods/','12 review questions')} {a('/#atlas/evolution','Detailed comparisons')} {a('/scorecards/','Risk assessments')}</nav><input id="evQuery" type="search" placeholder="Find a drug or pathway" aria-label="Filter comparisons"><button id="evExpand">Collapse all</button><p id="evTotal" aria-live="polite"></p>{forest}''')
+        pending=sum(bool(cases[i].get('pending')) for i in group)
+        forest+=f'<details open class="evTree" id="{k}"><summary>{h(name)} · {len(group)}{" · "+str(pending)+" awaiting expert review" if pending else ""}</summary>{tree}{a("/therapies/#"+k,"Pathway, timeline and programs")}</details>'
+    other=[i for i,c in cases.items() if not c.get('categories')]
+    if other:forest+='<details open class="evTree"><summary>Other reviewed comparisons</summary>'+''.join(branch(i) for i in other)+'</details>'
+    # Former pathway pages now live in the Therapeutic Atlas. Their addresses keep working.
+    for p,group in paths.items():
+        moved(site,'evolution/'+slug(p)+'/',lineage(cases[group[0]]),p)
+    reviewed=len(cases)-sum(bool(c.get('pending')) for c in cases.values())
+    page('evolution/','What changed after a setback?','Failure-Informed Therapeutic Evolution (FITE): documented setbacks compared with later designs, across ten therapeutic categories. Arrows indicate comparisons, not documented succession.',f'''<p>{len(cases)} comparisons · {reviewed} reviewed · {len(cases)-reviewed} with sources linked and expert review pending. A comparison can appear in more than one category.</p><input id="evQuery" type="search" placeholder="Find a drug or pathway" aria-label="Filter comparisons"><button id="evExpand">Collapse all</button><p id="evTotal" aria-live="polite"></p>{forest}''')
     registry={t['nct_id']:t for t in read('data/clinical_trials.json')['trials']}
     derived={2:'target engagement|occupancy',3:'cerebrospinal|brain penetration',4:'dose|titration',5:'mild|early|prodromal|preclinical',6:'inclusion|eligibility|age ',7:'biomarker|amyloid pet|tau pet|p-tau',8:'CDR|ADAS|ADCS|MMSE|primary outcome',9:'safety|adverse|ARIA',10:'recruitment|enrollment|randomized'}
     ratings={}
@@ -142,7 +161,7 @@ def build(site,beacon):
     for k,x in sorted(byid.items(),key=lambda pair:pair[1]['asset'].casefold()):
         z=marks[k];asset=x['asset'];fam=x['family']
         for co in x['company'].split(' / '):orgs[key(co)].append(x)
-        detail=' · '.join(filter(None,[z['label'],z['date'],z['reviewer']]))
+        detail=' · '.join(filter(None,[z['label'],z['date'] and 'checked '+z['date'],z['reviewer']]))
         historical=[i for i,c in cases.items() if ALT.get(i)==asset]
         contextual=[i for i,c in cases.items() if FAMILY.get(c['pathway'])==fam and i not in historical]
         focus={j for i in historical for j in cases[i]['codes']}
@@ -170,7 +189,7 @@ def build(site,beacon):
                 evidence+=''.join('<p>Comparison rationale · '+h(cases[i]['difference'])+' '+a('/failures/'+i+'/',i)+'</p>' for i in historical if j in cases[i]['codes'])
             score+=f'<details><summary>F{j:02} · {h(TAX[j-1])} — {h(assessment["state"] if assessment else "Insufficient evidence")}</summary><p>{h(q)}</p>{evidence}</details>'
         papersHTML=''.join('<p>'+h(p['type'])+' · '+link(p['source'],p['title'])+'</p>' for p in pubs[k])
-        badge=f'<div class="evBox"><b>{h(detail)}</b> {link(z["source"],"Review source")}<p>Stage and status · {link(x.get("source"),"Program record")} {a("/mechanisms/"+slug(fam)+"/",fam)}</p>'
+        badge=f'<div class="evBox"><b>{h(detail)}</b> {link(z["source"],"Evidence")}<p>{h(z["reason"])}</p><p>Stage and status · {link(x.get("source"),"Program record")} {a("/mechanisms/"+slug(fam)+"/",fam)}</p>'
         card=f'''<h2>Which design risks remain?</h2><p>{len([1 for t in ratings if t[0]==k])} of 12 questions assessed. {a('/evolution/methods/','Scoring method')}</p>'''
         card+='<p>'+str(len(signals))+' questions have related trial text. Text matches are prompts for review.</p>'
         if historical:card+='<h3>Matched comparisons</h3>'+''.join(branch(i) for i in historical)+'<p>Review first · '+', '.join(h(TAX[j-1]) for j in sorted(focus))+'</p>'
@@ -207,12 +226,12 @@ def build(site,beacon):
     for d in m['deals']:
         sig=tuple(key(d.get(t)) for t in ('date','buyer','seller','asset','kind','total','source'))
         if sig not in seen:deals.append(d);seen.add(sig)
-    for c in m['companies']:
-        co=c['company'];ck=key(co);prog=orgs[ck]
-        related=[d for d in deals if ck in [key(d.get('buyer')),key(d.get('seller'))]]
-        finance=sorted([r for r in m['finance'] if key(r.get('company'))==ck],key=lambda r:r.get('date') or '',reverse=True)
-        from urllib.parse import quote
-        block='<div class="evBox"><h2>Scientific and commercial evidence</h2>'+a('/research/?company='+quote(co),'Issuer research')+' · '+a('/#atlas/developers?q='+quote(co),'Company workspace')
+    from urllib.parse import quote
+    for c in db['companies']:
+        co=c['name'];same={key(n) for n in [co,*(x['name'] for x in c['members'])]};prog=[byid[i] for i in c['drugs'] if i in byid]
+        related=[d for d in deals if same&{key(d.get('buyer')),key(d.get('seller'))}]
+        finance=sorted([r for r in m['finance'] if key(r.get('company')) in same],key=lambda r:r.get('date') or '',reverse=True)
+        block='<div class="evBox"><h2>Scientific and commercial evidence</h2>'+a('/equity/?company='+quote(co),'Financials, trials, deals and catalysts')+' · '+a('/research/?company='+quote(co),'Valuation worksheet')
         for x in prog:block+='<p>'+a('/drugs/'+x['id']+'/',x['asset'])+' · '+h(marks[x['id']]['label'])+'</p>'
         if finance:block+='<p>Latest matched financial period · '+h(finance[0]['date'])+' '+link(finance[0].get('source'),'Source')+'</p>'
         for d in related:block+='<p>'+h(' · '.join(str(d.get(t) or 'Unspecified') for t in ('date','asset','kind','stage','total')))+' '+link(d.get('source'),'Terms')+'</p>'
@@ -253,7 +272,7 @@ def build(site,beacon):
     entries=(entries or '<p>No prospective expectations have been published.</p>')+'<details><summary>Changes to estimated completion months</summary>'+(revised or 'No date changes observed since logging began.')+'</details>'
     page('readouts/','Readout ledger','Forecasts are dated before a readout. Outcome assessments are recorded separately.',(entries or '<p>No prospective expectations have been published.</p>')+'<h2>Registry watchlist</h2><p>Estimated primary completion months can change and are not forecast results dates.</p>'+''.join('<p>'+h(x['date'])+' · '+link(x['source'],x['name'])+'</p>' for x in watch))
     quarter=f'{now.year}-Q{(now.month-1)//3+1}'
-    payload={'date':day,'records':[dict(id=k,asset=x['asset'],stage=x['stage'],status=x['status'],label=marks[k]['label'],reviewed=marks[k]['date'],evidence=marks[k]['source'] or x['source'],family=x['family']) for k,x in byid.items()],'cases':[{k:c[k] for k in ['pathway','old','new','grade','open','codes']}|{'id':i} for i,c in cases.items()]}
+    payload={'date':day,'records':[dict(id=k,asset=x['asset'],stage=x['stage'],status=x['status'],label=marks[k]['label'],baseline=bool(x['baseline']),reviewed=marks[k]['date'],evidence=marks[k]['source'] or x['source'],family=x['family']) for k,x in byid.items()],'cases':[{k:c[k] for k in ['pathway','old','new','grade','open','codes']}|{'id':i,'reviewed':not c.get('pending')} for i,c in cases.items()]}
     state['quarters'].setdefault(quarter,payload)
     write(history,js(state));write(site/history,js(state))
     if Path('data/atlas_literature.json').exists():write(site/'data/atlas_literature.json',js(cache))
@@ -269,7 +288,7 @@ def build(site,beacon):
                 w.writerow(["'"+t if t.lstrip().startswith(('=','+','-','@')) else t for t in vals])
             write(site/path/(typ+'.csv'),'\ufeff'+buf.getvalue())
         listing+='<p>'+a('/'+path,tag+' · '+d['date'])+'</p>'
-        n=sum(x['label']=='Verified' for x in d['records']);b=sum(x['label'].startswith('Baseline') for x in d['records'])
+        n=sum(x['label']=='Verified' for x in d['records']);b=sum(x.get('baseline',x['label'].startswith('Baseline')) for x in d['records'])
         counts=collections.Counter(x['pathway'] for x in d['cases'])
         report=f'<h2>Evidence coverage</h2><p>{n} of {len(d["records"])} programs met the stage and status verification criteria. {b} were marked baseline. {sum(x["open"] for x in d["cases"])} of {len(d["cases"])} comparisons have no confirmed direct successor.</p><h2>Comparisons by pathway</h2>'+''.join(f'<p>{h(k)} · {v}</p>' for k,v in counts.most_common())
         report+='<p>These counts describe coverage, not failure rates. The first build in each quarter is retained.</p><nav>'+a('atlas.json','JSON')+a('records.csv','Programs CSV')+a('cases.csv','Comparisons CSV')+'</nav><p>Cite NeuroDrug Atlas, '+tag+' edition, '+d['date']+'. SHA-256 of JSON</p><code>'+hashlib.sha256(js(d).encode()).hexdigest()+'</code>'
@@ -280,9 +299,13 @@ def build(site,beacon):
     markup='<noscript><h1>NeuroDrug Atlas</h1><p>Compare Alzheimer’s trial setbacks and subsequent design choices.</p>'+a('/evolution/','Therapeutic evolution')+' · '+a('/evidence/','Drug records')+' · '+a('/readouts/','Readouts')+'</noscript>'
     write(home,home.read_text().replace('</body>',markup+'</body>',1))
     # Build a read-only presentation layer. No changes to source decisions.
-    m['evidenceMarks']=marks;m['deals']=deals
+    m['evidenceMarks']=marks;m['deals']=deals;m['quality']=db['quality']
     m['metrics'].update(verified=len(verified),v2=sum(x['stage']=='Phase 2' for x in verified),v3=sum(x['stage']=='Phase 3' for x in verified),vpre=sum(x['stage']=='Preclinical' for x in verified))
     write(site/'data/master.json',js(m))
+    # The homepage needs a fraction of master.json. Detailed tools still load the full file when opened.
+    light={k:v for k,v in m.items() if k not in ('news','leads','safety','ci','pairs','land','feeds','coverage')}
+    light['sites']=[{k:x.get(k) for k in ('country','trial','name','source') if x.get(k)} for x in m['sites']]
+    write(site/'data/home.json',json.dumps(light,ensure_ascii=False,separators=(',',':')))
     import therapy_build
     therapy_build.build(site,m,cases)
     urls.add(ROOT+"therapies/")

@@ -60,7 +60,7 @@ function mount(data){
  }
  save();
  const stale=k=>!!(batch[k]||draft[k])&&(batch[k]||draft[k]).version!==index.get(k)?.version;
- const groupsList=['FITE proposals','Programs','FITE shortlist','Trial links','Discovery'];
+ const groupsList=['FITE proposals','Programs','FITE shortlist','Atlas comparisons','Trial links','Discovery'];
  const title=r=>r.title+' '+r.company;
  const active=r=>['pending','deferred'].includes(r.state)&&!r.archived;
  const linked=r=>new Set((r.links||[]).filter(x=>/^https:\/\//i.test(x))).size;

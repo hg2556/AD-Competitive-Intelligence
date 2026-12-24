@@ -1,0 +1,24 @@
+/* Shared header. Every rule is scoped to .ndaBar so page styles stay untouched. */
+.ndaBar{all:initial;display:block;box-sizing:border-box;background:#faf9f4;border-bottom:1px solid #cad5cb;font:16px/1.5 Arial,sans-serif;color:#123c36}
+.ndaBar *{box-sizing:border-box}
+.ndaBarIn{display:flex;align-items:center;gap:8px 34px;flex-wrap:wrap;width:min(1180px,90%);margin:auto;padding:12px 0 0}
+.ndaBar .ndaLogo{display:flex;align-items:center;gap:8px;color:#123c36;font:700 23px/1 Georgia,serif;letter-spacing:-1px;text-decoration:none;padding:4px 0 12px}
+.ndaBar .ndaLogo em{font-style:normal;color:#a34b2e}
+.ndaBar .ndaLogo img{width:34px;height:34px;display:block}
+.ndaBar nav{all:unset;display:flex}
+.ndaBar .ndaMain{gap:4px 24px;flex-wrap:wrap;margin-left:auto}
+.ndaBar nav a{color:#36534b;background:none;border:0;border-radius:0;font:600 15px/1.3 Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.ndaBar .ndaMain a{padding:10px 0 13px;border-bottom:3px solid transparent;margin:0}
+.ndaBar nav a:hover{color:#075f53;text-decoration:underline;text-underline-offset:4px}
+.ndaBar .ndaMain a[aria-current]{color:#075f53;border-color:#075f53}
+.ndaBar .ndaSub{display:block;background:#e6eee7}
+.ndaBar .ndaSub div{display:flex;gap:4px 26px;flex-wrap:wrap;width:min(1180px,90%);margin:auto;padding:9px 0}
+.ndaBar .ndaSub a{font-size:14px;font-weight:500;padding:4px 0;margin:0}
+.ndaBar .ndaSub a[aria-current]{color:#123c36;font-weight:700}
+.ndaBar a:focus-visible{outline:3px solid #a34b2e;outline-offset:3px}
+.ndaBar .ndaSkip{position:absolute;left:-999px;top:0;background:#123c36;color:#fff;padding:10px 16px;font:600 15px Arial,sans-serif;z-index:99}
+.ndaBar .ndaSkip:focus{left:0}
+#ndaContent{outline:0;height:0;margin:0;padding:0}
+@media(max-width:900px){.ndaBar .ndaMain{margin:0;width:100%}.ndaBar .ndaLogo{padding-bottom:0}}
+@media(max-width:560px){.ndaBar .ndaMain{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 12px}.ndaBar .ndaMain a{font-size:14px;padding:8px 0}.ndaBar .ndaSub div{flex-wrap:nowrap;overflow-x:auto;gap:20px}}
+@media print{.ndaBar{display:none}}

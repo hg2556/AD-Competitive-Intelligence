@@ -1,8 +1,8 @@
 .evPage{margin:0;background:#f5f7f3;color:#103831;font:17px/1.6 Geist,system-ui,sans-serif}
 @font-face{font-family:Geist;src:url(/Geist.ttf);font-display:swap}
 .evPage main{max-width:1080px;margin:auto;padding:0 5vw 55px;overflow-wrap:anywhere}
-.evPage :is(nav,footer){display:flex;gap:10px 24px;flex-wrap:wrap;align-items:center;padding:21px 0;font-size:15px}
-.evPage nav a:first-child{margin-right:auto;font-weight:700}
+.evPage main :is(nav,footer){display:flex;gap:10px 24px;flex-wrap:wrap;align-items:center;padding:21px 0;font-size:15px}
+.evPage main{padding-top:24px}
 .evPage header{background:linear-gradient(105deg,#002d29 15%,#062e2adb 70%,#062e2a66),url(/neuron.webp) right 40%/cover;color:white;padding:clamp(22px,5vw,55px);border-radius:20px;margin-bottom:25px}
 .evPage h1{font-size:clamp(32px,5vw,63px);line-height:1.07;letter-spacing:-.045em;max-width:21ch;margin:22px 0}
 .evPage header p{max-width:62ch;color:#e0f8e9}

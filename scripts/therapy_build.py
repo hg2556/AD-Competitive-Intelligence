@@ -26,7 +26,7 @@ def prepare(master,cases):
     comparisons=[]
     for i,x in cases.items():
         if not re.fullmatch('[A-Za-z0-9-]+',i):raise ValueError('Bad case ID')
-        groups=maptext(x['pathway'])
+        groups=x.get('categories') or maptext(x['pathway'])
         if not groups:
             groups=maptext(x['earlier']+' '+x['alternative'])
             for row in programs:
@@ -43,25 +43,17 @@ def build(site,master,cases):
     evolution_sync.enrich(data,site)
     dest=site/'therapies';dest.mkdir(exist_ok=True)
     (dest/'index.html').write_text(render(data))
-    for folder,records in [('failures',data['cases']),('drugs',data['programs']),('evolution',[{'id':'','groups':[]}])]:
+    for folder,records in [('failures',data['cases']),('drugs',data['programs'])]:
         for row in records:
             if row.get('design'):continue
             path=site/folder/row['id']/'index.html'
             if not path.exists():continue
             links=' '.join('<a href="/therapies/#'+x['key']+'">'+html.escape(x['name'])+' →</a>' for x in data['paths'] if x['key'] in row['groups'])
-            if not links and folder=='drugs':continue
+            if not links:continue
             text=path.read_text()
-            nav='<aside style="padding:14px;background:#edf5f1;margin:14px auto;max-width:1100px"><a href="/therapies/">Therapeutic Evolution Atlas</a>　'+links+'</aside>'
+            nav='<aside style="padding:14px;background:#edf5f1;margin:14px auto;max-width:1100px">Therapeutic Atlas · '+links+'</aside>'
             path.write_text(text.replace('</nav>','</nav>'+nav,1) if '</nav>' in text else text.replace('</main>',nav+'</main>',1))
-    # Patch the generated asset only. Preserve the owner's full edition.js and bridge.
     src=site/'edition.js';text=src.read_text()
-    anchor='<a href="therapies/">Therapeutic Evolution Atlas →</a>'
-    for token,replacement in [
-        ("'All pathways','<a href=\"evolution/", "'All pathways','"+anchor+"<a href=\"evolution/"),
-        ("'All mechanisms',tool('Trial monitor')","'All mechanisms','"+anchor+"'+tool('Trial monitor')"),
-        ("bars(data.science,'family',true)","'"+anchor+"'+bars(data.science,'family',true)")]:
-        if token in text:text=text.replace(token,replacement,1)
-        else:print('::warning::Check the Atlas navigation in edition.js')
     text=integrated(site,text,data)
     src.write_text(text)
     home=site/'index.html'
@@ -78,12 +70,6 @@ def integrated(site,text,data):
     module="export function mount(host,key){const root=host.attachShadow({mode:'open'});root.innerHTML="+json.dumps(markup)+";"+js+"\n}"
     rev=hashlib.sha256(module.encode()).hexdigest()[:12]
     (site/'therapies'/'section.js').write_text(module)
-    route="""if(i===6){
-       site.innerHTML='<div id="atlasScience"><p>Opening the Atlas…</p></div>';
-       const box=by('atlasScience'),key=params.get('path')||'amyloid';
-       import('./therapies/section.js?v=VERSION').then(mod=>{if(box.isConnected){box.textContent='';mod.mount(box,key)}}).catch(()=>{if(box.isConnected)site.innerHTML='<a href="therapies/">Open the full Atlas →</a>'})
-    }else if(i===0)home();""".replace('VERSION',rev)
-    strip='<div id="ndaDiscover"></div>'
     import evolution_sync
     cards=[]
     for i,p in enumerate(data['paths']):
@@ -107,27 +93,9 @@ def integrated(site,text,data):
     if not info['cases']:raise ValueError('FITE source missing')
     icons=content[content.index('function icon(id)'):content.index('let p,step=')]
     jsHome=(HERE/'therapy.html').read_text().split('id="homeModule">',1)[1].split('</script>',1)[0].replace('/*ATLAS_ICON*/',icons).replace('/*DISCOVERY_DATA*/null',json.dumps(info,ensure_ascii=False))
-    text=text.replace('Why did Alzheimer’s<br>trials fall short?', 'How Alzheimer’s<br>therapies evolve').replace('Compare the evidence behind earlier setbacks with the design of today’s Alzheimer’s therapies.', 'Explore drug targets, learn why trials fell short and see what researchers are trying next.')
-    if 'function home(){' not in text or 'const spot=site.querySelector' not in text:raise ValueError('Check homepage integration')
-    text=text.replace('function home(){',jsHome+'\nfunction home(){',1).replace('const spot=site.querySelector',"""try{startDiscovery()}catch(error){console.error(error);by('ndaDiscover').innerHTML='<a href="#atlas/therapies">Explore mechanisms →</a>'}
- const spot=site.querySelector""",1)
-    text=text.replace('href="therapies/"','href="#atlas/therapies"')
-    for a,b in [
-        ("'Intelligence','User Guide']","'Intelligence','User Guide','Therapeutic Atlas']"),
-        ("'brief','guide']","'brief','guide','therapies']"),
-        ("[0,3,1,2,4].map","[0,6,1,2,4].map"),
-        ("[0,3,1,2,4,-2]","[0,6,1,2,4,-2]"),
-        ('href="evolution/">Explore therapeutic evolution →','href="#atlas/therapies">Therapeutic Evolution Atlas →'),
-        ('<div class="hMetrics">',strip+'<div class="hMetrics">'),
-        ('if(i===0)home();',route)]:
-        if a not in text:raise ValueError('Atlas navigation marker changed: '+a)
-        text=text.replace(a,b,1)
-    text=text.replace("'Companies','Therapeutic Atlas','Intelligence'","'Companies','FITE','Intelligence'").replace("'Companies','Evolution','Intelligence'","'Companies','FITE','Intelligence'")
-    text=text.replace("[0,6,1,2,4,-2][j]===i", "[0,6,1,2,4,-2][j]===(i===3?6:i)")
-    text=text.replace('<div class="hWrap">\n <div class="hGrid" style="margin-bottom:20px">','<div class="hWrap"><details class="ndaFold"><summary>More research tools, field notes and pipeline overview</summary>\n <div class="hGrid" style="margin-bottom:20px">',1)
-    if 'class="ndaFold"' in text:
-        text=text.replace('${dateLine}</div>','</details>${dateLine}</div>',1)
-    text=text.replace('function newsRow(x){return', 'function newsRow(x){x={...x,title:briefTitle(x)};return')
+    for marker,code in [('/*HOME_MODULE*/',jsHome),('SECTION_VERSION',rev)]:
+        if text.count(marker)!=1:raise ValueError('Missing marker in edition.js: '+marker)
+        text=text.replace(marker,code)
     return text
 
 def signals(stamp):

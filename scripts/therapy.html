@@ -5,7 +5,7 @@
 @media print{header,#switch,#controls,nav,dialog,#more{display:none}.event,.card,.record{break-inside:avoid}body{background:white}*{print-color-adjust:exact}}
 @media(min-width:801px){.nodegrid{padding-inline:84px 190px}.nodegrid button{overflow-wrap:anywhere}.event{padding-inline:70px 176px;min-height:80px}.event time,.event .note{position:absolute;top:50%;transform:translateY(-50%);grid-column:auto;grid-row:auto}.event time{left:0}.event .note{right:0;width:174px}}#branches{display:flex;gap:8px;flex-wrap:wrap;padding:12px}#branches button{background:#ecf5f2;border-left:3px solid teal}#branches button[aria-pressed=true]{background:#103e39;color:white}#branches b{width:100%}#controls{flex-wrap:wrap}#controls>*{max-width:100%}.subnav{padding:10px 0;display:flex;gap:16px;flex-wrap:wrap}#quality{margin:14px 0;padding:12px;background:#edf3f1;overflow-wrap:anywhere}#quality summary{cursor:pointer}#quality p{max-width:78ch}.event span{min-width:0} .note{overflow-wrap:anywhere} @media(max-width:800px){#controls{display:flex}#controls select{flex:1 1 125px}} </style></head><body>
 <header><div><strong><a href="https://neurodrugatlas.com/">NeuroDrug Atlas</a></strong><nav><a href="https://neurodrugatlas.com/evolution/">FITE trees ↗</a><a href="https://neurodrugatlas.com/evidence/">Program library ↗</a></nav></div></header>
-<main><div class="subnav"><a href="/#atlas/home">Home</a><a href="/#atlas/programs">Pipeline</a><a href="/#atlas/evolution">Detailed FITE comparisons</a><a href="/evolution/">FITE trees</a><a href="/evidence/">Evidence directory</a><a href="/quality/">Evidence recovery &amp; coverage</a></div><div class="bar"><h1>Therapeutic Evolution Atlas</h1><span id="stamp"></span></div>
+<main><div class="subnav"><a href="/#atlas/home">Home</a><a href="/#atlas/programs">Pipeline</a><a href="/evolution/">Detailed FITE comparisons</a><a href="/quality/">Evidence recovery &amp; coverage</a><a href="/evidence/">Evidence directory</a></div><div class="bar"><h1>Therapeutic Evolution Atlas</h1><span id="stamp"></span></div>
 <p class="sub">Select a mechanism to trace drug designs across time, compare setbacks and explore related programs.</p>
 <div id="switch" role="group" aria-label="Mechanisms"></div>
 <div class="bar"><h2 id="title"></h2><nav><a href="#cases" id="fc"></a><a href="#programs" id="pc"></a></nav></div>
@@ -82,7 +82,7 @@ function timeline(){branches();
 function cases(){
  const list=D.cases.filter(x=>allF||x.groups.includes(p.key));
  $('allCases').textContent=allF?'Show related only':'All comparisons ('+D.cases.length+')';
- $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+(x.signal?'Proposed · check source':x.design?'Design comparison':E(x.id))+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+(x.signal?' vs ':' → ')+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+(x.signal?'Automated signal · pending review':x.design?'Design comparison · not a verified failure':url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'))+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All comparisons to explore other pathways.</p>';
+ $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+(x.signal?'Proposed · check source':x.pending?'Sources linked · expert review pending':x.design?'Design hypothesis':E(x.id))+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+(x.signal?' vs ':' → ')+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+(x.signal?'Automated signal · pending review':x.pending?'Design comparison · not a verified failure · '+url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'):x.design?'Design hypothesis · not a verified failure':url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'))+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All comparisons to explore other pathways.</p>';
 }
 let extra=false;
 $('secondary').onclick=()=>{extra=!extra;allP=false;resetP()};
@@ -201,19 +201,19 @@ function startDiscovery(){
  });
  const relevant=/alzheimer|amyloid[ -]?(?:beta|β)|lecanemab|donanemab|aducanumab|tau (?:PET|pathology|tangles)|dementia due to AD/i;
  const unique=new Set();
- const stories=[...discovery.signals,...feed()].filter(x=>x.type!=='Milestones'&&/^https:\/\//i.test(x.source)&&x.title&&(x.kind==='Trial starts'||x.kind==='Regulatory'||relevant.test(x.title))&&!/market (?:report|outlook|forecast)|market\s*-\s*openpr|corrigendum|erratum/i.test(x.title)).map(x=>({...x,age:day-Math.floor(Date.parse(x.date.slice(0,10))/86400000),tags:list.filter((p,i)=>rx[i].test(x.title+' '+(x.detail||''))).map(p=>p.key)})).sort((a,b)=>a.age-b.age).filter(x=>{
+ const stories=[...discovery.signals,...feed().filter(x=>x.type!=='Registry')].filter(x=>/^https:\/\//i.test(x.source)&&x.title&&(x.kind==='Trial starts'||x.kind==='Regulatory'||relevant.test(x.title))&&!/market (?:report|outlook|forecast)|market\s*-\s*openpr|corrigendum|erratum/i.test(x.title)).map(x=>({...x,age:day-Math.floor(Date.parse(x.date.slice(0,10))/86400000),tags:list.filter((p,i)=>rx[i].test(x.title+' '+(x.detail||''))).map(p=>p.key)})).sort((a,b)=>a.age-b.age).filter(x=>{
  const k=x.title.toLowerCase().replace(/[^a-z0-9]/g,'');
  if(!Number.isFinite(x.age)||x.age<0||x.age>=60||unique.has(k)||unique.has(x.source))return false;
  unique.add(k);unique.add(x.source);return true
  });
  const month=today.slice(0,7);
- const events=[...new Map(data.events.filter(x=>/alzheimer/i.test(x.name)&&x.date&&x.date.slice(0,7)>month&&/^NCT\d{8}$/.test(x.id)&&!/TERMINATED|WITHDRAWN|COMPLETED/.test(x.status)).map(x=>[x.id,x])).values()].sort((a,b)=>a.date.localeCompare(b.date));
+ const events=updates.calendar.filter(x=>x.month>month).map(x=>({date:x.day||x.month,id:x.trial,name:x.title}));
  const stageOrder=['Approved for AD','Phase 3','Phase 2b','Phase 2','Phase 1','Preclinical'];
  function card(p,i){
  const lead=stageOrder.map(s=>p.items.find(x=>x.stage===s&&!/stopped|fail|withdraw|discontinu|terminated/i.test(x.status))).find(Boolean);
  const c=cases.filter(c=>c.groups.includes(p.key)).length;
  const recent=stories.some(x=>x.age<7&&x.tags.includes(p.key));
- return '<a class="mechanism" href="'+link(p)+'"><div class="art">'+icon(p.art[[4,2,1,3,0,2,2,1,1,4][i]])+(recent?'<span>New coverage</span>':'')+'</div><strong>'+esc(p.name)+' ↗</strong><div>'+p.items.length+' programs · '+c+' FITE</div><small>Highest listed stage</small><b>'+esc(lead?lead.stage+' · '+(lead.modality||lead.asset):'No stage available')+'</b><small>Latest selected milestone</small><b>'+esc(p.latest)+'</b></a>'
+ return '<a class="mechanism" href="'+link(p)+'"><div class="art">'+icon(p.art[[4,2,1,3,0,2,2,1,1,4][i]])+(recent?'<span>New coverage</span>':'')+'</div><strong>'+esc(p.name)+' ↗</strong><div>'+p.items.length+' programs · '+c+' comparisons</div><small>Highest listed stage</small><b>'+esc(lead?lead.stage+' · '+(lead.modality||lead.asset):'No stage available')+'</b><small>Latest selected milestone</small><b>'+esc(p.latest)+'</b></a>'
  }
  const story=x=>'<div class="story"><small>'+esc(x.date.slice(0,10))+' · '+esc(kindOf(x))+(x.alert?' · Screening lead':'')+'</small>'+source(x.source,briefTitle(x))+(briefTitle(x)!==x.title?'<details class="excerpt"><summary>Source excerpt</summary>'+esc(x.title)+'</details>':'')+'</div>';
  const tile=(title,body)=>'<section><small>'+title+'</small>'+body+'</section>';
@@ -247,20 +247,20 @@ function startDiscovery(){
  @media(max-width:720px){.rail{grid-auto-columns:68%}.grid{grid-template-columns:1fr}.features{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.features section{flex:0 0 84%;scroll-snap-align:start}.week section{padding:14px}.wrap{padding-top:22px}section,details{padding:16px}th,td{padding:5px;font-size:13px}.trend{grid-template-columns:1.5fr .6fr auto}}
  @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
  </style><div class="wrap">
- <div class="row"><div><small class="eyebrow">01　 /　 What has been tried?</small><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">FITE trees ↗</a></div></div>
+ <div class="row"><div><small class="eyebrow">01　 /　 What has been tried?</small><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">All comparisons</a></div></div>
  <p>Follow a target from early experiments to clinical trials. Switch mechanisms to compare approaches.</p>
  <div class="rail" id="rail">${list.map(card).join('')}</div>
- <p class="smallnote">Stages include unverified records. Programs can appear under several mechanisms. FITE counts exclude proposed and design-only cards. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
+ <p class="smallnote">Stages include unverified records. Programs can appear under several mechanisms. Comparison counts cover reviewed cases only. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
  <div id="recent"></div>
  <div class="grid features">
  ${tile('Drug of the day','<h3>'+drugLink(drug)+'</h3><p>'+esc(drug.moa)+'</p><small>'+esc(drug.company)+' · '+esc(drug.stage)+' · '+esc(drug.marks)+'</small>')}
  <section class="dark"><small>02　 /　 Failure of the week</small><h3>${esc(failure.earlier.split(';')[0])}</h3><p>${esc(failure.observation)}</p><a href="failures/${esc(failure.id)}/">Why did it fall short? →</a></section>
  ${tile('03　 /　 Mechanism spotlight','<h3>'+esc(topic.name)+'</h3><p>'+esc(topic.q)+'</p><a href="'+link(topic)+'">What changed in the next approach? →</a>')}
  </div>
- <div class="row"><h2>This week in Alzheimer’s research</h2><a href="#atlas/brief">All intelligence →</a></div>
+ <div class="row"><h2>This week in Alzheimer’s research</h2><a href="intelligence/">All intelligence →</a></div>
  <div class="grid week">
- ${tile('What changed this week?',stories.filter(x=>x.age<7&&(x.tags.length||/alzheimer|dementia/i.test(x.title))).slice(0,3).map(story).join('')||'<p>No matching dated headlines in this snapshot.</p>')}
- ${tile('Upcoming trial catalysts','<p class="smallnote">Estimated primary completions after '+esc(month)+'. Public results can come later.</p>'+(events.slice(0,3).map(x=>'<div class="story"><small>'+esc(x.date)+' · '+esc(x.id)+'</small>'+source('https://clinicaltrials.gov/study/'+x.id,x.name)+'</div>').join('')||'No future estimates available.')+'<a href="#atlas/brief?group=Milestones">Trial calendar →</a>')}
+ ${tile('What changed this week?',stories.filter(x=>x.age<7&&(x.tags.length||/alzheimer|dementia/i.test(x.title))).sort((a,b)=>(a.tier==='secondary')-(b.tier==='secondary')).slice(0,3).map(story).join('')||'<p>No matching dated headlines in this snapshot.</p>')}
+ ${tile('Upcoming trial catalysts','<p class="smallnote">Estimated primary completions after '+esc(month)+'. Public results can come later.</p>'+(events.slice(0,3).map(x=>'<div class="story"><small>'+esc(x.date)+' · '+esc(x.id)+'</small>'+source('https://clinicaltrials.gov/study/'+x.id,x.name)+'</div>').join('')||'No future estimates available.')+'<a href="intelligence/#calendar">Trial calendar →</a>')}
  ${tile('Trending mechanisms','<p class="smallnote">Dated records over 30 days vs the previous 30. Ranked by change. Several topics may match one record.</p><select aria-label="Trend category" id="category" style="width:100%"></select><div id="trends"></div><small id="trendStatus"></small>')}
  </div>
  <details id="personal"><summary>My research feed and account sync</summary><div class="row"><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics without changing email subscriptions.</p><div id="sync" class="row"></div><p id="syncStatus" class="smallnote" role="status"></p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></details>

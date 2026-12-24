@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "note": "Only explicit, documented equivalences. Legal suffixes (Inc., Ltd., GmbH and similar) are handled in scripts/entities.py. Never add a fuzzy match. Dated ownership changes live in ownership_evidence.json.",
+ "companies": [
+  {
+   "canonical": "AbbVie",
+   "members": [
+    "AbbVie (prior sponsor, Abbott)"
+   ],
+   "relationship": "alias",
+   "basis": "Dataset label for the same sponsor"
+  },
+  {
+   "canonical": "Anavex Life Sciences",
+   "members": [
+    "Anavex Australia Pty Ltd.",
+    "Anavex Germany GmbH"
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Araclon Biotech",
+   "members": [
+    "Araclon Biotech S.L."
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Astellas Pharma Inc",
+   "members": [
+    "Astellas Pharma US, Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Axon Neuroscience",
+   "members": [
+    "Axon Neuroscience SE"
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Bristol Myers Squibb",
+   "members": [
+    "BMS",
+    "Karuna Therapeutics, Inc., a Bristol Myers Squibb company"
+   ],
+   "relationship": "affiliate",
+   "basis": "Abbreviation, and the registry name states the parent"
+  },
+  {
+   "canonical": "Daewoong Pharmaceutical Co. LTD.",
+   "members": [
+    "Daewoong Bio Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Eisai",
+   "members": [
+    "Eisai China Inc.",
+    "Eisai Korea Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "GSK",
+   "members": [
+    "GlaxoSmithKline",
+    "Bellus Health Inc. - a GSK company"
+   ],
+   "relationship": "affiliate",
+   "basis": "GlaxoSmithKline is the former legal style of GSK. The other registry name states the parent"
+  },
+  {
+   "canonical": "Grifols",
+   "members": [
+    "Grifols Biologicals, LLC",
+    "Instituto Grifols, S.A."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "H. Lundbeck A/S",
+   "members": [
+    "Lundbeck Canada Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Hyundai Pharm",
+   "members": [
+    "Hyundai Pharmaceutical Co., LTD."
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Ionis Pharmaceuticals",
+   "members": [
+    "Ionis"
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Johnson & Johnson",
+   "members": [
+    "J&J",
+    "JANSSEN Alzheimer Immunotherapy Research & Development, LLC",
+    "Janssen Korea, Ltd., Korea",
+    "Janssen Pharmaceutica",
+    "Janssen Pharmaceutica N.V., Belgium",
+    "Janssen Pharmaceutical K.K.",
+    "Janssen Pharmaceuticals",
+    "Janssen Research & Development, LLC",
+    "Janssen Scientific Affairs, LLC",
+    "Janssen, LP",
+    "Janssen-Cilag Farmaceutica Ltda.",
+    "Janssen-Cilag Pty Ltd",
+    "Janssen-Cilag S.p.A.",
+    "Janssen-Cilag, S.A.",
+    "Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",
+    "Xian-Janssen Pharmaceutical Ltd."
+   ],
+   "relationship": "affiliate",
+   "basis": "Janssen is the pharmaceutical arm of Johnson & Johnson"
+  },
+  {
+   "canonical": "Klotho Sciences",
+   "members": [
+    "Klotho Sciences Australia Pty Ltd."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Merck",
+   "members": [
+    "Merck Sharp & Dohme LLC"
+   ],
+   "relationship": "alias",
+   "basis": "US company. Merck KGaA, Darmstadt is a separate company and is not merged"
+  },
+  {
+   "canonical": "Merck KGaA, Darmstadt, Germany",
+   "members": [
+    "Merck Serono S.P.A., Italy"
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Mylan Inc.",
+   "members": [
+    "Pfizer's Upjohn has merged with Mylan to form Viatris Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Registry name states the merger"
+  },
+  {
+   "canonical": "Novartis",
+   "members": [
+    "Novartis Korea Ltd.",
+    "Novartis Pharmaceuticals"
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Ono Pharmaceutical",
+   "members": [
+    "Ono Pharma USA Inc"
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Otsuka Pharmaceutical Co., Ltd.",
+   "members": [
+    "Otsuka America Pharmaceutical",
+    "Otsuka Pharmaceutical Development & Commercialization, Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Pfizer",
+   "members": [
+    "Wyeth is now a wholly owned subsidiary of Pfizer"
+   ],
+   "relationship": "affiliate",
+   "basis": "Registry name states the parent"
+  },
+  {
+   "canonical": "Prothena",
+   "members": [
+    "Prothena Biosciences Ltd."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Protgen",
+   "members": [
+    "Shenzhen Protgen Co., Ltd."
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Roche",
+   "members": [
+    "Hoffmann-La Roche",
+    "Roche Pharma AG",
+    "Genentech",
+    "Genentech, Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Genentech is a member of the Roche Group"
+  },
+  {
+   "canonical": "SciNeuro Pharmaceuticals",
+   "members": [
+    "SciNeuro"
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Shanghai Auzone Biological",
+   "members": [
+    "Shanghai Auzone Biological Technology Co., Ltd."
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Shanghai Synergy Pharmaceutical",
+   "members": [
+    "Shanghai Synergy Pharmaceutical Sciences Co., Ltd."
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Shire",
+   "members": [
+    "Baxalta now part of Shire"
+   ],
+   "relationship": "affiliate",
+   "basis": "Registry name states the parent"
+  },
+  {
+   "canonical": "Sichuan Jishengtang Pharma",
+   "members": [
+    "Sichuan Jishengtang Pharmaceutical Co., Ltd."
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Sunnybrook",
+   "members": [
+    "Sunnybrook Research"
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Takeda",
+   "members": [
+    "Takeda Pharmaceuticals North America, Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Teikoku Pharma",
+   "members": [
+    "Teikoku Pharma USA, Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Teva Pharmaceutical Industries, Ltd.",
+   "members": [
+    "Teva Branded Pharmaceutical Products R&D, Inc."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "UCB Pharma",
+   "members": [
+    "UCB Biopharma SRL"
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",
+   "members": [
+    "Shanghai Greenvalley Pharmaceutical Co., Ltd."
+   ],
+   "relationship": "alias",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Hengrui Pharmaceuticals",
+   "members": [
+    "Shanghai Hengrui Pharmaceutical Co., Ltd."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  },
+  {
+   "canonical": "Luye Pharma",
+   "members": [
+    "Shandong Luye Pharmaceutical Co., Ltd."
+   ],
+   "relationship": "affiliate",
+   "basis": "Same name with a legal form, country or division added"
+  }
+ ],
+ "renames": [
+  {
+   "canonical": "Filana Therapeutics, Inc.",
+   "former": "Cassava Sciences",
+   "date": "2026-03-10",
+   "source": "https://www.nasdaq.com/press-release/cassava-sciences-announces-name-change-filana-therapeutics-inc-2026-03-10"
+  },
+  {
+   "canonical": "LeonaBio",
+   "former": "Athira Pharma",
+   "date": null,
+   "source": "https://www.biospace.com/press-releases/athira-pharma-announces-name-change-to-leonabio-inc-with-new-ticker-lona"
+  }
+ ],
+ "drugs": [
+  {
+   "program": "AD-0012",
+   "name": "Etalanetug",
+   "alias": "E2814",
+   "match": "E2814",
+   "source": "https://www.biospace.com/press-releases/eisai-presents-new-data-on-anti-tau-antibody-etalanetug-e2814-at-ctad-2025",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0023",
+   "name": "MLC901",
+   "alias": "MLC 901",
+   "match": "MLC 901",
+   "source": "https://clinicaltrials.gov/study/NCT07191028",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0038",
+   "name": "Aldesleukin",
+   "alias": "Interleukin-2 (Proleukin)",
+   "match": "Proleukin",
+   "source": "https://clinicaltrials.gov/study/NCT05468073",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0054",
+   "name": "KarXT",
+   "alias": "X/T (xanomeline and trospium chloride)",
+   "match": "X/T",
+   "source": "https://clinicaltrials.gov/study/NCT07212062",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0060",
+   "name": "Enrupatinib",
+   "alias": "EI-1071",
+   "match": "EI-1071",
+   "source": "https://www.medchemexpress.com/enrupatinib.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0075",
+   "name": "Posdinemab",
+   "alias": "JNJ-63733657",
+   "match": "JNJ-63733657",
+   "source": "https://www.alzheimer-europe.org/news/johnson-johnson-discontinues-autonomy-tau-antibody-study-ad",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0085",
+   "name": "Tisolagiline",
+   "alias": "KDS2010",
+   "match": "KDS2010",
+   "source": "https://en.wikipedia.org/wiki/Tisolagiline",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0089",
+   "name": "Exercised plasma",
+   "alias": "ExPlas",
+   "match": "ExPlas",
+   "source": "https://clinicaltrials.gov/study/NCT05068830",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0094",
+   "name": "Contraloid acetate",
+   "alias": "PRI-002",
+   "match": "PRI-002",
+   "source": "https://clinicaltrials.gov/study/NCT06182085",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0096",
+   "name": "Edaravone",
+   "alias": "TTYP01",
+   "match": "TTYP01",
+   "source": "https://navigator.reaganudall.org/shanghai-auzone-biological-technology-co",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0107",
+   "name": "Brexanolone",
+   "alias": "Allopregnanolone",
+   "match": "Allopregnanolone",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211371s007lbl.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0163",
+   "name": "RG6434",
+   "alias": "RO7568282",
+   "match": "RO7568282",
+   "source": "https://www.neurologylive.com/view/roche-launches-phase-2-tarbela-ad-trial-nlrp3-inhibitor-alzheimer-disease",
+   "checked": "2026-12-24"
+  },
+  {
+   "program": "AD-0049",
+   "name": "AAmAb",
+   "alias": "Donanemab",
+   "match": "Donanemab",
+   "source": "https://clinicaltrials.gov/study/NCT07167966",
+   "checked": "2026-12-24"
+  }
+ ]
+}

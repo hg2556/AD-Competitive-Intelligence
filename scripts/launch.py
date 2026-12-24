@@ -28,10 +28,6 @@ def verify():
         if 'recovery' in report:
             from release_contract import verify_recovery
             verify_recovery(report)
-            js=(site/'edition.js').read_text()
-            check('[0,6,1,2,4].map' in js,'Incorrect primary navigation')
-            check('[0,6,3,1,2,4].map' not in js,'Duplicate Atlas route')
-            check('Detailed FITE comparisons' in (site/'therapies/index.html').read_text(),'FITE access missing')
         records=json.loads((site/'data/briefing.json').read_text())['records']
         check(len({r['event_id'] for r in records})==len(records),'Duplicate intelligence events')
         for n in ['equity-cache.json','atlas-literature-cache.json','lab-literature.json','marketcap-cache.json']:
@@ -124,7 +120,6 @@ def citation():
     try{await navigator.clipboard.writeText(text.textContent);msg.textContent="Copied"}
     catch{window.getSelection().selectAllChildren(text);msg.textContent="Press Ctrl+C or ⌘C to copy"}
     }</script>"""
-DOC_HEAD='<header id="mast"><div class="edWrap"><div class="edBar"><a class="edLogo" href="./#atlas/home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true" style="display:block;max-height:40px" fill="none"><path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/><g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g><path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/><g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g><g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g></svg>NeuroDrug <em>Atlas</em></a><div class="fpCredit"><a href="library/">Research library</a>\u3000 <a href="contact.html">Contact</a></div></div><nav aria-label="Atlas sections"><a href="./#atlas/home">Home</a><a href="./#atlas/therapies">Therapeutic Atlas</a><a href="./#atlas/programs">Drug Pipeline</a><a href="./#atlas/developers">Companies</a><a href="./#atlas/brief">Intelligence</a><a href="research/">Research</a></nav></div></header>'
 DOC_STYLE="<style>\nbody.paper{margin:0;background:#faf9f4;color:#123c36;font:16px/1.65 Arial,sans-serif}\n.paper .ndaDoc{margin:44px auto 62px;background:none;border:0;border-radius:0;padding:0;width:min(90%,860px);max-width:none}\n.paper .ndaDoc :is(h1,h2,h3){font-family:Georgia,'Noto Serif',serif;font-weight:400;line-height:1.15;letter-spacing:-.7px;color:#123c36;margin:32px 0 14px}\n.paper .ndaDoc h2{font-size:38px}.paper .ndaDoc h3{font-size:28px}\n.paper .ndaDoc p{font-size:17px;color:#344e46;margin:12px 0 20px}\n.paper .fpCard{border:0;border-top:2px solid #123c36;border-bottom:1px solid #c4d1c7;background:none;color:#123c36;padding:26px 0 30px;border-radius:0;margin:0}\n.paper .fpCard small{color:#a34b2e;font:700 12px Arial;letter-spacing:1.8px}\n.paper .fpCard h1{font-size:clamp(32px,4.1vw,52px);letter-spacing:-1.7px;margin:14px 0 10px;text-wrap:balance}\n.paper .fpCard p{margin:0;color:#3d5d52}.paper .fpLinks{gap:10px;margin-top:22px}\n.paper .fpLinks a,.paper .fpAction{background:transparent;border:1px solid #afc3bb;color:#0a6055;border-radius:5px;font:600 14px Arial;padding:12px 15px;text-decoration:none}\n.paper .fpLinks a:last-child,.paper .fpLinks a:hover,.paper .fpAction{background:#123c36;color:white}\n.paper .fpNote,.paper .fpCitation{border:0;border-radius:0;border-left:3px solid #197663;background:#e6eee7;color:#123c36;padding:20px 24px;margin:28px 0}\n.paper .fpCitation{border-top:1px solid #bacdc2;border-left:0;background:transparent;padding:24px 0 0}.paper .fpCitation h3{margin:0}.paper .fpCitation p{font-size:15px}\n.paper .fpLinks a:focus-visible,.paper a:focus-visible{outline:3px solid #a34b2e;outline-offset:3px}\n.paper #mast .fpCredit{font-size:14px}\n@media(max-width:760px){.paper #mast{position:static}.paper #mast nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;padding-bottom:10px}.paper #mast nav a{padding:7px 0;font-size:14px}.paper #mast .fpCredit{display:none}.paper .ndaDoc{margin:20px auto 36px}.paper .fpLinks{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paper .fpLinks a{font-size:13px;text-align:center;padding:12px 4px}.paper .fpCard h1{letter-spacing:-1px}.paper .ndaDoc h3{font-size:24px}}\n</style>"
 
 def founder():
@@ -148,6 +143,8 @@ def structured(k,t,desc,url):
     if k=='founder':page['mainEntity']={'@id':person['@id']}
     return json.dumps({'@context':'https://schema.org','@graph':[page,person,org]}).replace('<',r'\u003c')
 
+# Collector caches. They stay in the repository but no page or download uses them.
+WORKING_FILES=['equity-cache.json','atlas-literature-cache.json','lab-literature.json','evolution_archive.json','marketcap-cache.json','financial_discovery.json','retrieval_history.json']
 def build():
     token=os.getenv('CLOUDFLARE_WEB_ANALYTICS_TOKEN','').strip()
     check(not token or re.fullmatch('[0-9a-fA-F]{32}',token),'Use only the 32 hex character public analytics beacon token')
@@ -160,7 +157,7 @@ def build():
     pages['privacy'][2] += """<h3>Optional accounts and weekly emails</h3><p>Cloudflare Workers and D1 process sign-in, your email address, explicitly saved searches and email choices. Account searches are linked to your email, and administrators with database access can see these records. We do not automatically save every query to the account. Local workspace items and shared links remain separate. Avoid patient or confidential details.</p><p>Cloudflare Turnstile checks sign-ins. An essential session cookie lasts up to seven days. Resend processes login codes and requested digests and alerts. Topics can reveal interests. Subscribe only if comfortable receiving them by email. Unsubscribe from the message or your account. Account deletion removes active account records, preferences and synced searches. Short-lived abuse controls, service logs, provider backups and delivered messages may persist. Questions? Email contact@neurodrugatlas.com.</p>"""
     pages['privacy'][2]+="""<h3>Workspace and delivery</h3><p>Saved views, followed entities, notes, bookmarks, comparisons, delivery choices and optional history can sync to your account. Browser-only data can remain on this device. Use account export or deletion to manage your records. We use short-lived recovery copies, service logs, delivery events and a suppression list to prevent unwanted mail. Aggregated counts help monitor service reliability. Administrator access is restricted. Do not enter confidential or patient information.</p>"""
     head='<header class="ndaBrand"><div><h1><a href="./"><img src="mark.svg" alt="" width="46" height="46">NeuroDrug Atlas</a></h1><div class="fpCredit"><a href="founder.html">About the founder ↗</a></div></div><span>Alzheimer’s disease · Drug development intelligence</span><a href="library/">Research library</a><a href="about.html">About the Atlas ↗</a></header>'
-    foot='<footer class="ndaFoot"><div>'+''.join('<a href="'+k+'.html">'+v[0]+'</a>' for k,v in pages.items())+'<a href="./#atlas/guide">User guide</a><a href="./releases/">Datasets</a></div><div>© 2026 NeuroDrug Atlas · <a href="founder.html">Founded and developed by Himanshu Gupta, PhD</a> · Independent research resource · No medical or investment advice</div></footer>'
+    foot='<footer class="ndaFoot"><div>'+''.join('<a href="'+k+'.html">'+v[0]+'</a>' for k,v in pages.items())+'<a href="./#atlas/guide">User guide</a><a href="./releases/">Datasets</a><a href="./health/">Platform status</a></div><div>© 2026 NeuroDrug Atlas · <a href="founder.html">Founded and developed by Himanshu Gupta, PhD</a> · Independent research resource · No medical or investment advice</div></footer>'
     homefoot=foot.replace('<a href="founder.html">Founded and developed by Himanshu Gupta, PhD</a> · ','')
     def meta(k,t,desc):
         url=base+(k+'.html' if k else '')
@@ -200,15 +197,25 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
 </style><script>
 (function(){
  const root=document.documentElement;
+ // The detailed tools request about 17 MB of data. Hold those requests until a visitor opens one of the tools.
+ const load=window.fetch.bind(window),waiting=[];
+ let open;const opened=new Promise(done=>{open=done});
+ let started=false;
+ window.fetch=(url,options)=>{
+  if(started||typeof url!=='string'||!url.startsWith('./data/'))return load(url,options);
+  const later=opened.then(()=>load(url,{...options,signal:undefined}));
+  waiting.push(later);return later;
+ };
+ window.ndaTools=()=>{started=true;open();return Promise.allSettled(waiting)};
  root.classList.add('ndaStarting');
  const finished=()=>root.classList.remove('ndaStarting');
- window.setTimeout(finished,10000);
+ window.setTimeout(()=>{finished();if(!document.body.classList.contains('edition'))window.ndaTools()},10000);
  window.addEventListener('error',function(event){
-   if(event.target?.getAttribute?.('src')?.startsWith('edition.js'))finished();
+   if(event.target?.getAttribute?.('src')?.startsWith('edition.js')){window.ndaTools();finished()}
  },true);
 })();
 </script>"""
-    boot += ''.join('<link rel="preload" as="fetch" crossorigin="anonymous" href="data/'+key+'.json">' for key in ['master','briefing','alerts','evidence_center'])
+    boot += ''.join('<link rel="preload" as="fetch" crossorigin="anonymous" href="data/'+key+'.json">' for key in ['home','feed'])
     style_id=hashlib.sha256((site/'hybrid.css').read_bytes()).hexdigest()[:12]
     boot += f'<link rel="stylesheet" href="hybrid.css?v={style_id}"><link rel="preload" as="image" href="neuron.webp" fetchpriority="high"><link rel="preload" as="font" href="Geist.ttf" crossorigin>'
     public=s.replace('</head>',boot+'</head>',1)
@@ -216,18 +223,18 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     (site/path).write_text(public.replace('</body>',f'<script defer src="edition.js?v={rev}"></script></body>',1))
     for p in Path('data').rglob('*'):
         check(not p.is_symlink() and (p.is_dir() or p.suffix in ['.json','.csv','.html']) and not p.name.startswith('.'),'Unexpected public file '+str(p))
-    shutil.copytree('data',site/'data',ignore=shutil.ignore_patterns('equity-cache.json','atlas-literature-cache.json','lab-literature.json','marketcap-cache.json'))
+    shutil.copytree('data',site/'data',ignore=shutil.ignore_patterns(*WORKING_FILES))
     shutil.copy('scripts/member.js',site/'member.js')
     check(s.count('src="member.js"')==1,'Account integration error')
     shutil.copy('scripts/reader.css',site/'reader.css')
     for k,(title,description,body) in pages.items():
         policy='Cloudflare Web Analytics is enabled for these Atlas pages.' if token else 'This build includes no Cloudflare analytics beacon.'
-        (site/(k+'.html')).write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+meta(k,('Himanshu Gupta, PhD · Founder' if k=='founder' else title)+' | NeuroDrug Atlas',description)+DOC_STYLE+'</head><body class="paper">'+DOC_HEAD+'<main class="ndaDoc">'+('' if k=='founder' else '<h2>'+title+'</h2><p>'+description+'</p>')+body.replace('ANALYTICS_STATE',policy)+'</main>'+foot+'</body></html>')
+        (site/(k+'.html')).write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+meta(k,('Himanshu Gupta, PhD · Founder' if k=='founder' else title)+' | NeuroDrug Atlas',description)+DOC_STYLE+'</head><body class="paper"><main class="ndaDoc">'+('' if k=='founder' else '<h2>'+title+'</h2><p>'+description+'</p>')+body.replace('ANALYTICS_STATE',policy)+'</main>'+foot+'</body></html>')
     for page in site.glob('*.html'):
         doc=page.read_text()
-        check(doc.count('class="fpCredit"')==1,'Missing credit')
         check(doc.count('data-cf-beacon=')==int(bool(token)),'Analytics count')
         if page.name=='index.html':
+            check(doc.count('class="fpCredit"')==1,'Missing credit')
             check(NAME not in doc and 'Founded and developed by Himanshu' not in doc,'Unexpected founder credit')
             continue
         check('Selected research' not in doc,'Research list still present')
@@ -244,22 +251,18 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     atlas_release.build(site,s,beacon)
     import research_build
     research_build.build(site)
-    research=site/'research/index.html'
-    bar=DOC_HEAD.replace('href="./','href="../').replace('href="library/','href="../library/').replace('href="research/','href="../research/').replace('href="contact.html','href="../contact.html')
-    research.write_text(re.sub(r'<header>.*?</header>',lambda m:bar,research.read_text(),count=1).replace('<title>', '<link rel="stylesheet" href="../edition.css"><title>',1).replace('</style>', '</style><style>body #mast{width:100%;display:block}#mast nav a{font:600 15px Arial}#mast .edLogo{font-family:Georgia,serif}#mast .fpCredit a{font:600 14px Arial} @media(max-width:760px){#mast .fpCredit{display:none}#mast nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0}#mast nav a{font-size:14px;padding:7px 0}#mast{position:static}}</style>',1))
     check('Research publications' not in (site/PROFILE).read_text(),'Unexpected publications link')
     import credibility
     credibility.build(site,beacon)
     import runpy
     runpy.run_path('lab/build.py',run_name='__main__')
     runpy.run_path('equity/build.py',run_name='__main__')
-    runpy.run_path('scripts/release_contract.py',run_name='__main__')
-    check((site/'data/release-quality.json').is_file() and (site/'quality/index.html').is_file(),'Missing release contract')
-    for sub,anchor,label in [('research/index.html','/quality/','Evidence coverage & methods'),('therapies/index.html','/quality/','Comparison coverage & open evidence questions'),('research/index.html','/equity/','Company research & valuation'),('research/index.html','/lab/','Research Lab'),('research/index.html','/library/','Reference library')]:
-        dest=site/sub
-        if dest.exists():
-            content=dest.read_text()
-            if anchor not in content:dest.write_text(content.replace('</body>',f'<p style="text-align:center"><a href="{anchor}">{label}</a></p></body>',1))
+    import release_contract
+    release_contract.build(site)
+    import hub
+    hub.build(site,beacon)
+    import shell
+    shell.apply(site)
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
 if __name__=='__main__':
     if '--verify' not in sys.argv:build()

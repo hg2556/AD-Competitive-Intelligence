@@ -50,6 +50,15 @@ def queues(m,e,log):
     for r in m['leads']:
         key='D-'+digest([r['source'],r['asset'],r['company']])[:22]
         add(key,'Discovery',r['asset'],r['company'],{'Origin':r['kind'],'Trial':r.get('trial'),'Status':r.get('status')},{'asset':r['asset'],'company':r['company'] or ''},[r.get('title'),r.get('phase'),r.get('date'),'Approval adds a reviewed lead only.'],[r['source']],'Verify identity')
+    # The proposed historical cases use the existing owner-authorized review ledger,
+    # not a separate approval system or an automatic scientific promotion.
+    for r in read(CONFIG/'therapy_comparisons.json')['records']:
+        if r['review_status'] != 'pending':
+            continue
+        add('Q-'+r['id'],'Atlas comparisons',r['earlier']+' → '+r['later'],'',
+            {'Claim fingerprint':digest(r)}, {'decision':'Confirm this exact source-linked comparison'},
+            [r['observed'],r['hypothesis'],r['difference'],r['uncertainty'],r['later_result']],
+            [r['earlier_source'],r['later_source'],r['extra_source']], 'Expert review pending')
     for k,x in last.items():
         if k not in out:
             out[k]=dict(x['record'],archived=True)
@@ -57,6 +66,9 @@ def queues(m,e,log):
         x=last.get(k,{})
         r['state']=x.get('state',r.get('initial','pending'));r['last']=x.get('id','')
         if x.get('values'):r['proposal']=x['values']
+        if k.startswith('Q-') and x and r['current']!=x['record']['current']:
+            r['changed']=True
+            r['state']='pending'
         if x and r['state']=='approved' and (r['notes']!=x['record']['notes'] or r['links']!=x['record']['links']):
             r['changed']=True
         r['version']=digest(r)
@@ -172,6 +184,9 @@ def apply():
                     cur=r['current'];require(n not in ncts(cur[TRIAL]),'Already linked')
                     change(TRIAL,cur[TRIAL],'; '.join(ncts(cur[TRIAL])+[n]))
                     if not cur[CT]:change(CT,cur[CT],'https://clinicaltrials.gov/study/'+n)
+                elif k.startswith('Q-'):
+                    require(auth is not None,'Atlas comparisons require authenticated owner/delegate approval')
+                    require(values==r['proposal'] and source in r['links'],'Review the exact case and a listed source')
                 elif k.startswith(('F-','S-')):
                     n=values['trial'];require(re.fullmatch('NCT[0-9]{8}',n) and n in r.get('allowed',[r['current'].get('Trial')]),'Select a listed comparator trial')
                     require(len(values['difference'])>=10 and len(values['uncertainty'])>=10,'State the difference and limitations')

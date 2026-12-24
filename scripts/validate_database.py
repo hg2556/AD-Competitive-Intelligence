@@ -125,7 +125,7 @@ def validate():
     if future: warn('future_news','company_news.json',f'{future} announcements have future publication dates')
     _,mon=load('company_pipeline_monitor.json',ids='id')
     failed=sum('fail' in str(r.get('status','')).lower() for r in mon)
-    checked=sum(str(r.get('status','')).startswith('Page checked') for r in mon)
+    checked=sum(str(r.get('status','')).startswith(('Page checked','Official site checked')) for r in mon)
     metrics.update(pipeline_sources_checked=checked,pipeline_fetch_failures=failed)
     if failed or not checked: warn('pipeline_retrieval','company_pipeline_monitor.json',f'{checked} pages checked; {failed} failures')
     if names and len(mon)!=len(names): warn('pipeline_config_mismatch','company_pipeline_monitor.json','Monitor count differs from configured entries')
