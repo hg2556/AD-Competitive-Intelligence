@@ -263,7 +263,7 @@ let stream;
 function feed(){
  return stream??=updates.records.map(({kind,...x})=>({...x,type:feedTypes[kind]||kind,source:x.sources[0].url,alert:x.flagged}))
 }
-function newsRow(x){x={...x,title:briefTitle(x)};return '<article class="edNews"><small>'+E(x.date||'Undated')+' · '+E(x.channel||x.type)+(x.alert?' · Unconfirmed lead':'')+'</small><h3>'+ (ref(x.source,x.title+' →')||E(x.title))+'</h3>'+(x.sources.length>1?'<small>'+x.sources.slice(1).map(s=>ref(s.url,'Additional source ↗')).join(' · ')+'</small>':'')+'</article>'}
+function newsRow(x){x={...x,title:briefTitle(x)};return '<article class="edNews"><small>'+E(x.date||'Undated')+' · '+E(x.channel||x.type)+(x.alert?' · Unconfirmed lead':'')+'</small><h3>'+ (ref(x.source,x.title+' →')||E(x.title))+'</h3>'+(x.summary?'<p>'+E(x.summary)+'</p>':'')+(x.implication?'<p><strong>Equity research:</strong> '+E(x.implication)+'</p>':'')+(x.sources.length>1?'<small>'+x.sources.slice(1).map(s=>ref(s.url,'Additional source ↗')).join(' · ')+'</small>':'')+'</article>'}
 const canon=name=>data.canonical[name]||name;
 function organizations(){
  const known=v=>v&&!/not verified|unknown/i.test(v)?v:'';
@@ -300,7 +300,7 @@ function catalogPage(){
  const i=mode,g=params.get('group')||'',ph=params.get('phase')||'';
  const configs={
  1:['Drug pipeline','Explore candidates across development stages, including historical programs.',[...new Set(data.science.map(x=>x.family))].sort(),'All mechanisms','<a href="evidence/">Evidence directory</a><a href="readouts/">Readout ledger</a>'+tool('Trial monitor')+tool('Outcome plots')+tool('World map')+tool('Preclinical','Preclinical watch')+action('fulltable','Advanced table & saving')],
- 2:['Companies','Explore organizations and their linked programs. Select a name for financials, coverage and transactions.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries','<a href="equity/">Company pages →</a><a href="research/">Valuation worksheet</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')]
+ 2:['Companies','Explore organizations and their linked programs. Open Company research for the full analyst page, or use Quick overview for a compact summary.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries','<a href="equity/">Company research →</a><a href="research/">Valuation worksheet</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')]
  };
  const [name,note,choices,label,links]=configs[i];
  const orgFilters=i===2?opt('All organization roles',[...new Set(orgs.map(x=>x.classification))].sort(),params.get('role')).replace('edGroup','edRole')+opt('All source coverage',['Linked programs','Collected newsroom','Matched filing','Official pipeline'],params.get('coverage')).replace('edGroup','edCoverage'):'';
@@ -327,14 +327,14 @@ function results(){
  const n=filtered.length,chart=params.get('chart');
  by('edResult').innerHTML='<div class="edLine edCount"><b role="status">'+num(n)+' '+['','programs','organizations'][i]+'</b>'+(i===1?action('chart',chart?'List view':'Chart by stage')+action('compare','Compare ('+selected.size+'/4)'):'')+action('share','Copy link')+'</div>'+
  (!n?'<p>No records match these filters. Try clearing one.</p>':chart&&i===1?bars(filtered,'stage'):filtered.slice(0,pageSize).map((x,j)=>{
- if(i===2)return '<div class="edRecord">'+action('org:'+j,x.company,'edTitle')+'<span>'+E(x.country||'Country unreported')+'</span><span>'+E(x.listing||'Listing unverified')+'<br><small>'+E(x.classification)+'</small></span><span>'+x.drugs.length+' linked program'+(x.drugs.length===1?'':'s')+'</span></div>';
+ if(i===2)return '<div class="edRecord">'+'<div><a class="edTitle" href="equity/?company='+encodeURIComponent(x.company)+'">'+E(x.company)+'</a><br>'+action('org:'+j,'Quick overview')+'</div>'+'<span>'+E(x.country||'Country unreported')+'</span><span>'+E(x.listing||'Listing unverified')+'<br><small>'+E(x.classification)+'</small></span><span>'+x.drugs.length+' linked program'+(x.drugs.length===1?'':'s')+'</span></div>';
  return '<div class="edRecord"><div>'+action('drug:'+x.id,x.asset,'edTitle')+'<br>'+E(x.company)+'<br><a href="drugs/'+encodeURIComponent(x.id)+'/">Assessment ↗</a> · '+E(data.evidenceMarks?.[x.id]?.label||'Unverified')+' '+(data.evidenceMarks?.[x.id]?.date?'· checked '+E(data.evidenceMarks[x.id].date):'')+'</div><span>'+E(x.family)+'</span><span>'+E(x.stage)+'<br><small>'+E(x.status)+'</small></span><label><input type="checkbox" data-pick="'+E(x.id)+'" '+(selected.has(x.id)?'checked':'')+'> Compare</label></div>'
  }).join('')+(pageSize<n?action('more','Show more ↓'):''))
 }
 function guide(){
  site.innerHTML='<div class="edIntro"><small>USER GUIDE</small><h1>What would you like to find?</h1><p>Select a starting point. All tools opens the full report directory from any page.</p></div>'+
  [['Explore the evidence','Select a dot row or filter by stage. Open a drug name for sources and trial links. Select two to four candidates to compare.',pageLink(1,'Browse programs →')+tool('Clinical evidence')],
- ['Research a company','Search by company or drug. Open a company to inspect its programs, financial disclosures and transactions.',pageLink(2,'Browse companies →')+tool('Compare issuers')],
+ ['Research a company','Search by company or drug. Open the company name to go directly to the full Company research page; Quick overview shows a short summary.',pageLink(2,'Browse companies →')+tool('Compare issuers')],
  ['Interpret a setback','Compare the historical observation with a later design. Expand each pair for the hypothesis and remaining uncertainty.',pageLink(3,'Read comparisons →')],
  ['Track an event','Intelligence lists dated updates by source tier, with the trial calendar and weekly view. Calendar dates are registry estimates unless a company has given guidance.',pageLink(4,'See updates →')+tool('Alerts')],
  ['Save and revisit','Workspace stores items on this browser. For device sync, use your account and import your own local entries. Use Search to save a query.',action('space','Workspace')+action('account','Account & alerts')],

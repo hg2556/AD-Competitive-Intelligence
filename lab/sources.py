@@ -124,7 +124,7 @@ def collect(rows,day,offline):
                 for k,v in prev.items():
                     if k in found and v.get('mode')=='Open text' and found[k]['mode']!='Open text':papers[k]={**v,'cached':True}
                 db[rid]=dict(old,names=n,day=str(day),attempt=str(day),failed=False,papers=papers)
-            for rid,pmid,record in pool.map(repair_one,[(i,p,n) for _,i,p,n in sorted(repairs,key=lambda x:(not supplement(db[x[1]]['papers'][x[2]].get('title')),x[0]))[:16]]):
+            for rid,pmid,record in pool.map(repair_one,[(i,p,n) for _,i,p,n in sorted(repairs,key=lambda x:(x[0],x[1],x[2]))[:32]]):
                 old=db.get(rid,{}).get('papers',{}).get(pmid)
                 if not old:continue
                 if record and (record['mode']=='Open text' or old.get('mode')!='Open text'):

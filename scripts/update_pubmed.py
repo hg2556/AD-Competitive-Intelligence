@@ -33,8 +33,16 @@ def request(endpoint, params):
 
     time.sleep(0.5)
 
-    with urllib.request.urlopen(url, timeout=60) as response:
-        return json.load(response)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=35) as response:
+                value=json.load(response)
+            if value.get('error') or value.get('ERROR'):raise ValueError('PubMed response error')
+            return value
+        except (OSError,ValueError):
+            if attempt==2:raise
+            time.sleep(2**attempt)
+
 
 search = request("esearch.fcgi", {
     "db": "pubmed",
@@ -75,6 +83,9 @@ for start in range(0, len(ids), 100):
             "source": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
             "review_status": "Pending scientific review"
         })
+
+if ids and len(articles)<len(ids):raise RuntimeError('Partial PubMed metadata response; retaining previous snapshot')
+if not ids:raise RuntimeError('Empty PubMed response; previous snapshot retained')
 
 path = Path("data/pubmed.json")
 path.parent.mkdir(exist_ok=True)
