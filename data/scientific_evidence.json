@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T04:26:06.935655+00:00",
-  "total_records": 233,
+  "last_updated": "2026-12-24T04:58:22.898156+00:00",
+  "total_records": 234,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -4046,6 +4046,22 @@
       "related_primary_source": null
     },
     {
+      "id": "ed87e02d178516b55871",
+      "title": "Converging neuroprotective mechanisms of polyphenols in neonatal hypoxia-ischemia and Alzheimer's disease.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43234211/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 23",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4230,39 +4246,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:17:08.075072+00:00"
+      "timestamp": "2026-12-24T04:50:55.213999+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:19:16.979720+00:00"
+      "timestamp": "2026-12-24T04:51:52.524292+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:17:32.756020+00:00"
+      "timestamp": "2026-12-24T04:51:19.252114+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:26:04.128268+00:00"
+      "timestamp": "2026-12-24T04:58:20.181222+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-23T18:04:08.360953+00:00"
+      "timestamp": "2026-12-24T04:26:06.935655+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-23T18:04:08.360953+00:00"
+      "timestamp": "2026-12-24T04:26:06.935655+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:17:34.230818+00:00"
+      "timestamp": "2026-12-24T04:51:22.494990+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:17:39.465744+00:00"
+      "timestamp": "2026-12-24T04:51:27.612040+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:26:06.882601+00:00"
+      "timestamp": "2026-12-24T04:58:22.845659+00:00"
     }
   }
 }
