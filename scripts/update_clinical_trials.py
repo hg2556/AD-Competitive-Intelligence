@@ -1,5 +1,6 @@
 from master_outcomes import summary
 import json
+import time
 import urllib.request
 import urllib.parse
 from pathlib import Path
@@ -18,8 +19,16 @@ trials = {}
 while True:
     url = BASE_URL + "?" + urllib.parse.urlencode(params)
 
-    with urllib.request.urlopen(url, timeout=60) as response:
-        data = json.load(response)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=40) as response:
+                data = json.load(response)
+            if not isinstance(data.get('studies'),list):raise ValueError('Registry result missing')
+            break
+        except (OSError,ValueError):
+            if attempt==2:raise
+            time.sleep(2**attempt)
+
 
     for study in data.get("studies", []):
         protocol = study.get("protocolSection", {})
@@ -71,6 +80,7 @@ while True:
     if not token:
         break
 
+    if token==params.get('pageToken'):raise ValueError('Repeated registry page token')
     params["pageToken"] = token
 
 path = Path("data")
@@ -82,6 +92,8 @@ previous = {}
 if output.exists():
     old = json.loads(output.read_text())
     previous = {t["nct_id"]: t for t in old.get("trials", [])}
+
+if not trials or (previous and len(trials)<.90*len(previous)):raise ValueError('Registry snapshot unexpectedly small; retaining previous data')
 
 changes = []
 

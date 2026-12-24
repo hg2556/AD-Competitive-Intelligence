@@ -17,7 +17,7 @@ SECTIONS = [
     ('pipeline', 'Drug Pipeline', '/#atlas/programs', [
         ('Programs', '/#atlas/programs'), ('Evidence directory', '/evidence/'), ('Trial design check', '/design/'), ('Readout ledger', '/readouts/')]),
     ('companies', 'Companies', '/#atlas/developers', [
-        ('Directory', '/#atlas/developers'), ('Company pages', '/equity/'), ('Valuation worksheet', '/research/')]),
+        ('Directory', '/#atlas/developers'), ('Company research', '/equity/'), ('Valuation worksheet', '/research/')]),
     ('intelligence', 'Intelligence', '/intelligence/', [
         ('Updates and calendar', '/intelligence/'), ('Readouts to watch', '/watch/'),
         ('Changes since last run', '/lab/today.html')]),

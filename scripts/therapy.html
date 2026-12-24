@@ -81,7 +81,7 @@ function timeline(){branches();
 }
 function cases(){
  const list=D.cases.filter(x=>allF||x.groups.includes(p.key));
- $('allCases').textContent=allF?'Show related only':'All comparisons ('+D.cases.length+')';
+ $('allCases').textContent=allF?'Show related only':'All cards ('+D.cases.length+')';
  $('comparisons').innerHTML=list.map(x=>'<article class="card"><small>'+(x.signal?'Proposed · check source':x.pending?'Sources linked · expert review pending':x.design?'Design hypothesis':E(x.id))+' · '+E(x.pathway)+'</small><h3>'+E(x.earlier.split(';')[0])+(x.signal?' vs ':' → ')+E(x.open?'Open question':x.alternative.split(';')[0])+'</h3><p>'+E(x.observation)+'</p><details><summary>Compare designs</summary><p><b>Earlier approach</b> · '+E(x.earlier)+'</p><p><b>'+(x.open?'Unresolved question':'Alternative')+'</b> · '+E(x.alternative)+'</p><p>'+E(x.difference)+'</p><p><b>Hypothesis</b> · '+E(x.hypothesis)+'</p><p><b>Uncertainty</b> · '+E(x.risk)+'</p><p>'+url(x.old,'Earlier source')+'　'+url(x.new,'Comparison source')+'</p></details><p>'+(x.signal?'Automated signal · pending review':x.pending?'Design comparison · not a verified failure · '+url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'):x.design?'Design hypothesis · not a verified failure':url('https://neurodrugatlas.com/failures/'+x.id+'/','Full FITE case'))+'</p></article>').join('')||'<p class="empty">No curated comparison has been linked here. Use All comparisons to explore other pathways.</p>';
 }
 let extra=false;
@@ -108,7 +108,7 @@ function select(key){
  $('title').textContent=p.name;$('question').textContent=p.q;
  $('switch').innerHTML=D.paths.map(x=>'<button aria-pressed="'+(x===p)+'">'+E(x.name)+'</button>').join('');
  Array.from($('switch').children).forEach((b,i)=>b.onclick=()=>{history.pushState(null,'','#'+D.paths[i].key);select(D.paths[i].key);$('switch').children[i].focus({preventScroll:true});if(innerWidth<801)$('title').scrollIntoView()});
- $('pc').textContent=pool().length+' programs ↓';$('fc').textContent=D.cases.filter(x=>x.groups.includes(p.key)).length+' comparisons ↓';
+ $('pc').textContent=pool().length+' programs ↓';$('fc').textContent=D.cases.filter(x=>x.groups.includes(p.key)&&!x.design&&!x.pending).length+' curated · '+D.cases.filter(x=>x.groups.includes(p.key)&&x.pending&&!x.design).length+' proposed · '+D.cases.filter(x=>x.groups.includes(p.key)&&x.design).length+' design/signal cards ↓';
  configure();timeline();cases();resetP();
 }
 $('mode').onchange=timeline;$('sort').onclick=()=>{desc=!desc;timeline()};$('reset').onclick=()=>{desc=false;step=0;configure();timeline()};

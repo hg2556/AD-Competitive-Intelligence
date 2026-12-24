@@ -37,10 +37,11 @@ def feed(rows,alerts):
         k=(str(row.get('date') or ''),norm(row['title']),lane)
         # A common short heading can refer to distinct sources.
         if len(k[1])<30:k+=(canonical_url(row.get('source')),)
+        if row.get('canonical_event_id'):k=('canonical',row['canonical_event_id'])
         if k in groups and groups[k].get('company') and row.get('company') and norm(groups[k]['company'])!=norm(row['company']):
             k+=(norm(row['company']),)
         if k not in groups:
-            groups[k]=dict(row,event_id=digest(k),variants=[],sources=[],alert=False)
+            groups[k]=dict(row,event_id=row.get('canonical_event_id') or digest(k),variants=[],sources=[],alert=False)
         g=groups[k]
         v={k:row[k] for k in ('source','kind','channel','company','extra','title','date') if k in row}
         if v not in g['variants']:g['variants'].append(v)
@@ -223,13 +224,16 @@ def build(site=Path('site')):
             rows.append(dict(date=day,title=x['title'],source=x['source'],kind='Screening alert',channel=x.get('review_status') or 'Pending review',company=x.get('company'),extra=x.get('company') or '',alert=True,types=['Intelligence'],families=[],stages=[],states=[],listings=[]))
     from unified_db import clean_url
     canonical_feed=D('feed')
-    event_urls={clean_url(src['url']):ev for ev in canonical_feed['records'] if ev['kind'] in ('Company','Regulatory') for src in ev['sources']}
+    event_urls={clean_url(src['url']):ev for ev in canonical_feed['records'] if ev['kind'] in ('Company','Regulatory','Financial','Deal') for src in ev['sources']}
     for x in rows:
         event=event_urls.get(clean_url(x.get('source')))
-        if event and x.get('kind') in ('Company news','Syndicated headline','Screening alert'):
-            x.update(title=event['title'],company=event['company'],extra=event['company'],date=event['date'],links=[src['url'] for src in event['sources']])
+        if event and x.get('kind') in ('Company news','Syndicated headline','Screening alert','Filing','Corporate filing','SEC filing'):
+            x.update(title=event['title'],company=event['company'],extra=event['company'],date=event['date'],canonical_event_id=event['id'],summary=event.get('summary',''),implication=event.get('implication',''),links=[src['url'] for src in event['sources']])
         elif 'news.google.com' in str(x.get('source')) and 'syndicated' in str(x.get('channel','')).lower():
             x.update(company='',extra='Attribution unresolved')
+    for event in canonical_feed['records']:
+        if event.get('filings'):
+            rows.append(dict(title=event['title'],date=event['date'],source=event['sources'][0]['url'],links=[s['url'] for s in event['sources']],kind='Filing',company=event['company'],extra=event['company'],canonical_event_id=event['id'],summary=event.get('summary',''),implication=event.get('implication',''),types=['Company','Intelligence'],families=[],stages=[],states=[],listings=[]))
     merged=feed(rows,alerts)
     if not merged:raise ValueError('Briefing empty')
     # No older date inferred from detection timestamp, no critical-alert ledger modifications.
@@ -253,6 +257,7 @@ def build(site=Path('site')):
         c['curated']=[i for i in z['comparisons'] if cby[i]['review']=='curated']
         c['proposed']=[i for i in z['comparisons'] if cby[i]['review']!='curated']
     metrics=dict(programs=len(p),directory_names=len(u),registry_trials=len(t),baseline=len(baseline),baseline_exact=sum(x['evidence_state'].startswith('Exact') for x in baseline),baseline_linked=sum(bool(x['links']) for x in baseline),new_approvals=0,collector_entries=coverage['metrics']['collector_entries'],configured_news=coverage['metrics']['configured_news'],confirmed_news=coverage['metrics']['news_retrieved'],official_source=sum(valid(x.get('official_source')) for x in u.values()),finance=len(finance),original_briefing_records=original_count,original_briefing_unique=original_unique,feed_inputs=len(rows),feed_events=len(merged),feed_duplicates=len(rows)-len(merged),curated_fite=sum(c['review']=='curated' for c in db['comparisons']),proposed_fite=sum(c['review']!='curated' for c in db['comparisons']),marketcap_profiles=sum(bool(o.get('cap')) for o in orgs.values()),category_count=len(categories),categories_with_comparisons=sum(bool(x['curated'] or x['screened']) for x in categories),categories_with_any_comparison=sum(bool(x['curated'] or x['proposed']) for x in categories),validation_warnings=len(D('validation_report')['issues']),target_collector_95=(95*coverage['metrics']['collector_entries']+99)//100,target_all_names_95=(95*len(u)+99)//100)
+    metrics.update(filing_documents=len(canonical_feed.get('filings',[])),filings_with_source_notes=sum(bool(f.get('related_accessions')) for f in canonical_feed.get('filings',[])),categories_with_curated_fite=sum(bool(x['curated']) for x in categories),categories_with_proposed_fite=sum(bool(x['proposed']) for x in categories))
     out=dict(schema=1,updated=m['updated'],authoritative_inputs=refs,programs=programs,organizations=orgs,ownership=ownership,baseline=baseline,source_queue=source_queue,therapeutic_categories=categories,metrics=metrics,validation_issues=D('validation_report')['issues'])
     for name in ['scientific_assessments','pipeline_update_queue']:
         f=data/(name+'.json');refs[name]=dict(file='data/'+f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest())

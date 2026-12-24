@@ -31,7 +31,7 @@
   const dateFloor = days => new Date(day(feed.updated.slice(0,10)) - (days-1)*864e5).toISOString().slice(0,10);
   function selected() {
     const tier = $('tier').value;
-    return feed.records.filter(r =>
+    return feed.records.filter(r => (!query.get('event') || r.id===query.get('event')) &&
       (!$('period').value || r.date >= dateFloor(Number($('period').value))) &&
       (!$('kind').value || r.kind === $('kind').value) &&
       (tier === 'all' || (tier ? r.tier === tier : r.tier === 'primary' || r.tier === 'registry')) &&
@@ -42,6 +42,10 @@
   const question = {Company:'What changed in development? Check the underlying announcement.',Regulatory:'Check jurisdiction, indication and label before interpreting impact.',Financial:'Check reporting period, cash use and other products.',Deal:'Check deal terms, closing conditions and rights.',Publication:'Check methods, study population and limitations.', 'Clinical trial':'Check intervention, design and registry change.'};
   const entry = r => `<article><time datetime="${esc(r.date)}">${nice(r.date)}</time><div><h3>${link(r.sources[0].url, r.title)}</h3>
     <p><span class="tier ${esc(r.tier)}">${esc(feed.tiers[r.tier])}</span> · ${esc(r.kind)}${r.company ? ' · ' + (r.company === r.channel ? '' : `<a href="/equity/?company=${encodeURIComponent(r.company)}">${esc(r.company)}</a> · `) : ' · '}${esc(r.channel)}${r.drugs.map(d => ` · <a href="/drugs/${esc(d)}/">${esc(name(d))}</a>`).join('')}</p>
+    ${(r.reported_facts||[]).length?'<details><summary>Reported financial facts (period-specific)</summary>'+r.reported_facts.map(f=>'<p>'+esc(f.concept)+' · '+esc(f.unit)+' '+esc(Number(f.value).toLocaleString('en-US'))+' · '+esc([f.start,f.end].filter(Boolean).join(' to '))+' · '+link(f.source,'Filing')+'</p>').join('')+'</details>':''}
+    ${r.summary?'<p>'+esc(r.summary)+'</p>':''}${r.implication?'<p><strong>Equity analyst implications:</strong> '+esc(r.implication)+'</p>':''}
+    ${r.status_signal?'<p>'+esc(r.status_signal)+'</p>':''}${r.evidence_state?'<p class="note">'+esc(r.evidence_state)+'</p>':''}
+    ${(r.related_events||[]).map(id=>{const other=feed.records.find(e=>e.id===id);return other?'<p>Related development: <a href="?event='+encodeURIComponent(id)+'">'+esc(other.title)+'</a></p>':''}).join('')}
     <p class="note">${esc(question[r.kind]||'Inspect the cited source.')}</p><label class="brief-pick"><input type="checkbox" data-event="${esc(r.id)}" ${picked.has(r.id)?'checked':''}> Add to research brief</label>
     ${r.sources.length > 1 ? `<p>Also reported by ${r.sources.slice(1, 6).map(s => link(s.url, s.label)).join(', ')}</p>` : ''}</div></article>`;
 
@@ -71,7 +75,7 @@
     const rows=feed.records.filter(r=>picked.has(r.id));
     const lines=['# NeuroDrug Atlas research brief','Snapshot: '+feed.updated,'Selected events: '+rows.length,'Source labels identify provenance, not independent verification. Registry dates are not guaranteed readouts.',''];
     for(const r of rows){
-      lines.push('## '+r.title,r.date+' | '+r.kind+' | '+(feed.tiers[r.tier]||r.tier)+' | '+(r.company||'Attribution unresolved'),'Programs: '+r.drugs.map(name).join(', '),'Research question: '+(question[r.kind]||'Inspect original source.'),'Sources:');
+      lines.push('## '+r.title,r.date+' | '+r.kind+' | '+(feed.tiers[r.tier]||r.tier)+' | '+(r.company||'Attribution unresolved'),'Programs: '+r.drugs.map(name).join(', '),'Research question: '+(question[r.kind]||'Inspect original source.'),r.summary||'',r.implication||'',r.evidence_state||'','Sources:');
       for(const s of r.sources)if(safe(s.url))lines.push('- '+s.label+': '+s.url);
       lines.push('');
     }

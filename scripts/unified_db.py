@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qsl, urlencode
 
-import entities, verification
+import entities, verification, corporate_events
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -124,6 +124,9 @@ def same_story(a, b):
     # Never collapse different trials or different publications merely because a URL is shared.
     if a['kind'] in ('Clinical trial','Publication') or b['kind'] in ('Clinical trial','Publication'):
         return a['kind']==b['kind'] and clean_url(a['source'])==clean_url(b['source'])
+    aa,bb=corporate_events.accession(a['source']),corporate_events.accession(b['source'])
+    if aa and bb:
+        return aa==bb
     if clean_url(a['source']) and clean_url(a['source']) == clean_url(b['source']):
         return True
     if abs((full_day(a['date']) - full_day(b['date'])).days) > 4:
@@ -135,10 +138,21 @@ def same_story(a, b):
     if not x or not y:
         return False
     # Avoid joining different financial periods and opposing action/negation.
+    filing=a.get('filing') or b.get('filing')
+    if filing:
+        other=b if a.get('filing') else a
+        if not a['company'] or a['company']!=b['company'] or a['date']!=b['date'] or other['kind']!='Company':return False
+        if filing.get('headline'):
+            fx,fy=words(filing['headline']),words(other['title'])
+            if len(fx&fy)>=7 and len(fx&fy)/max(len(fx),len(fy))>=.8:return True
+        if '2.02' in filing.get('items',[]) and re.search(r'\b(?:reports?|announces?)\b.{0,80}\b(?:quarter|financial results|earnings)\b',other['title'],re.I) and re.search(r'financial results|earnings',other['title'],re.I):return True
+        if not filing.get('asset'):return False
+        return bool(re.search(r'(?<!\w)'+re.escape(filing['asset'])+r'(?!\w)',other['title'],re.I) and re.search(r'miss|did not meet|fail',other['title'],re.I))
     if a['kind'] != b['kind'] or bool(re.search(r'\b(?:not|failed|reject|discontinu)\w*',a['title'],re.I)) != bool(re.search(r'\b(?:not|failed|reject|discontinu)\w*',b['title'],re.I)):
         return False
     overlap = len(x & y) / min(len(x), len(y))
     who = a['company'] and a['company'] == b['company']
+    if a['company'] and b['company'] and a['company']!=b['company']:return False
     return (overlap >= .8 and len(x & y) >= 5) or (who and overlap >= .65 and len(x & y) >= 4)
 
 
@@ -174,6 +188,16 @@ def cluster(items):
                 seen.add(u)
                 links.append(dict(label=x['channel'], url=x['source'], title=x['title'], date=x['date']))
         lead.update(event_key=list(lead.get('signature') or event_signature(lead['title'])), sources=links, drugs=sorted(set(sum((x['drugs'] for x in g), []))), companies=sorted({c for x in g for c in x['companies']}), merged=len(g) - 1, flagged=any(x['flagged'] for x in g))
+        filings={x['filing']['accession']:x['filing'] for x in g if x.get('filing')}
+        if filings:
+            lead['filings']=list(filings.values())
+            best=next(iter(filings.values()))
+            lead.update(summary=best['summary'],implication=best['implication'],status_signal=best['status_signal'],category=best['category'],evidence_state=best['evidence_state'],reported_facts=best.get('reported_facts',[]))
+            for f in filings.values():
+                for u in (f['source'],f['detail_source']):
+                    if clean_url(u) not in seen:
+                        seen.add(clean_url(u));links.append(dict(label='SEC EDGAR',url=u,title=f['title'],date=f['date']))
+        lead.pop('filing',None)
         lead.pop('source', None)
         out.append(lead)
     return out
@@ -201,7 +225,7 @@ def build_feed(master, db, companies, today):
             if f['drugs'] and len(short) >= 5 and not re.search(r'academi|generic|university|hospital|clinic|college', short, re.I):
                 firm_names.append((re.compile(r'(?<!\w)' + re.escape(short) + r'(?!\w)'), f['name']))
 
-    def add(day, title, source, kind, tier, channel, company='', drugs=(), basis='', extra=''):
+    def add(day, title, source, kind, tier, channel, company='', drugs=(), basis='', extra='', filing=None):
         d = full_day(day)
         if not d or len(str(day)) < 10:
             held['undated'] += 1
@@ -244,7 +268,7 @@ def build_feed(master, db, companies, today):
             if len(territories)==1:sig=(next(iter(ids)),'approval',territories[0])
         relevant = bool(ids or AD.search(title + ' ' + extra))
         near = sorted({who} | {c for i in ids for c in drug_company[i]} - {''}) if ids and len(ids) <= 3 else [who]
-        items.append(dict(signature=sig,date=str(d), title=title, source=source, kind=kind, tier=tier, channel=channel, company=who, companies=[c for c in near if c], drugs=sorted(ids), relevant=relevant, basis=basis, flagged=clean_url(source) in alert_urls))
+        items.append(dict(signature=sig,date=str(d), title=title, source=source, kind=kind, tier=tier, channel=channel, company=who, companies=[c for c in near if c], drugs=sorted(ids), relevant=relevant, basis=basis, flagged=clean_url(source) in alert_urls, filing=filing))
 
     for x in master['news']:
         ch = x.get('channel') or ''
@@ -257,13 +281,14 @@ def build_feed(master, db, companies, today):
         else:
             add(x.get('date'), x['title'], x['source'], 'Company', 'secondary', ch or 'Secondary coverage', '' if ch.startswith('Syndicated') else x.get('company'), basis='Article date')
     forms = {'8-K': 'Current report', '6-K': 'Foreign issuer report', '10-Q': 'Quarterly report', '10-K': 'Annual report', '20-F': 'Annual report'}
-    for x in load('filing_evidence.json', default={'records': []})['records']:
-        if x.get('match'):
-            add(x['date'], f"{x['company']}: {forms.get(x['form'], 'SEC filing')} ({x['form']}) mentions {x['match']}", x.get('link') or x['source'], 'Financial', 'primary', 'SEC EDGAR', x['company'], basis='SEC filing date', extra='alzheimer')
-    for x in load('company_financials.json')['records']:
-        for f in x.get('filings', [])[:4]:
-            if f['form'] in ('10-Q', '10-K', '20-F'):
-                add(f['filed'], f"{x['company']} filed its {forms[f['form']].lower()} for the period ending {f['end']}", f['url'], 'Financial', 'primary', 'SEC EDGAR', x['company'], basis='SEC filing date')
+    filings=corporate_events.project(load('sec_filings.json',default={'filings':[]})['filings'],load('company_financials.json')['records'],load('filing_evidence.json',default={'records':[]})['records'],companies.canonical)
+    evidence={x['accession']:x for x in load('filing_evidence.json',default={'records':[]})['records']}
+    for f in filings:
+        detail=evidence.get(f['accession'],{})
+        # All filings are available in the register; include material AD hits and source notes in the feed.
+        if not (detail.get('match') or f['accession'] in corporate_events.NOTES or f['form'] in ('10-Q','10-K','20-F')):continue
+        kind='Company' if f['category']=='Clinical outcome' else 'Financial'
+        add(f['date'],f['title'],f['detail_source'],kind,'primary','SEC EDGAR',f['company'],basis='SEC filing date',extra='alzheimer' if detail.get('match') or f['accession'] in corporate_events.NOTES else '',filing=f)
     for x in master['deals']:
         add(x.get('date'), f"{x['kind']}: {x['buyer']} and {x['seller']} · {x['asset']}", x.get('source'), 'Deal', 'primary', 'Transaction announcement', x['buyer'], basis='Announcement date', extra='alzheimer')
     for t in load('clinical_trials.json')['trials']:
@@ -287,12 +312,16 @@ def build_feed(master, db, companies, today):
 
     rows = cluster(items)
     for r in rows:
-        r['id'] = 'E' + entities.hashlib.sha256((r['title'] + r['date']).encode()).hexdigest()[:12]
+        r['id'] = 'E' + entities.hashlib.sha256(('sec:'+r['filings'][0]['accession'] if r.get('filings') else r['title']+r['date']).encode()).hexdigest()[:12]
         r['drugs'] = r['drugs'][:8]
     collisions=Counter(r['id'] for r in rows)
     for r in rows:
         if collisions[r['id']]>1:
             r['id']='E'+entities.hashlib.sha256((r['title']+r['date']+r['kind']+clean_url(r['sources'][0]['url'])).encode()).hexdigest()[:16]
+    by_accession={f['accession']:r['id'] for r in rows for f in r.get('filings',[])}
+    for f in filings:f['event_id']=by_accession.get(f['accession'],'')
+    for r in rows:
+        r['related_events']=sorted({by_accession[a] for f in r.get('filings',[]) for a in f['related_accessions'] if a in by_accession and by_accession[a]!=r['id']})
     rows.sort(key=lambda r: (r['date'], r['relevant'], -list(TIERS).index(r['tier'])), reverse=True)
     trial_rows = {t['nct_id']: t for t in load('clinical_trials.json')['trials']}
     trial_company = {n: companies.canonical(t.get('company')) for n,t in trial_rows.items()}
@@ -317,7 +346,7 @@ def build_feed(master, db, companies, today):
             said.add((company, end))
             guidance.append(dict(window=w['window'], by=end, company=company, title=whole(tidy(w['title'])), date=w['date'], source=w['source']))
     guidance.sort(key=lambda w: w['by'])
-    return dict(schema=SCHEMA, updated=master['updated'], window_days=WINDOW, drug_names={d['id']: d['name'] for d in db['drugs']}, tiers=TIERS, kinds=KINDS, records=rows, calendar=calendar, guidance=guidance, counts=dict(collected=len(items), merged=len(items) - len(rows), published=len(rows), alzheimer=sum(r['relevant'] for r in rows), calendar=len(calendar), held=dict(held)))
+    return dict(schema=SCHEMA, updated=master['updated'], window_days=WINDOW, drug_names={d['id']: d['name'] for d in db['drugs']}, tiers=TIERS, kinds=KINDS, records=rows, filings=filings, calendar=calendar, guidance=guidance, counts=dict(collected=len(items), merged=len(items) - len(rows), published=len(rows), alzheimer=sum(r['relevant'] for r in rows), calendar=len(calendar), held=dict(held)))
 
 
 # ---------------------------------------------------------------- entities and evidence
