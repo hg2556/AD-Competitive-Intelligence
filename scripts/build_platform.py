@@ -92,7 +92,7 @@ def main():
     issuers=[]
     for r in read('company_financials.json'):
         end=(r.get('latest_report') or {}).get('end')
-        current=bool(valid_date(end) and 0<=(today-valid_date(end)).days<=180 and r.get('reported_facts') and r.get('source_status')!='fetch_failed')
+        current=bool(valid_date(end) and 0<=(today-valid_date(end)).days<=180 and r.get('reported_facts') and r.get('source_status') not in ('fetch_failed','not_revalidated'))
         issuers.append(dict(company=r['company'],ticker=r.get('ticker'),end=end,current=current,history=r.get('history',[]),
               cash=exposure(end,r.get('period_groups',{})) if current else None,filings=r.get('filings',[]),source=r.get('source'),status=r.get('review_status')))
     events=catalysts(trials,config('reviewed_events.json',[]),today)

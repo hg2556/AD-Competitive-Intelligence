@@ -141,6 +141,10 @@ def main():
     events=sorted({(r['date'],r['name'],r['source']):r for r in events}.values(),key=lambda x:x['date'])
     news={}
     for a in [dict(company=r['company'],title=r['title'],date=r['date'],source=s,channel='Newsroom') for r in p['articles'] for s in r['sources']]+feeds['news']+[dict(company=r['company'],title=r['excerpt'] or r['form'],date=r['date'],source=r['link'] or r['source'],channel='SEC • filing date') for r in e['filings'] if r['match']]:
+        if str(a.get('channel','')).startswith('Syndicated') or 'news.google.com' in str(a.get('source','')):
+            from unified_db import event_signature
+            sig=event_signature(a['title'])
+            a=dict(a, company=({'vy7523':'Voyager Therapeutics','donanemab':'Eli Lilly'}.get(sig[0],'') if sig else ''), query_company=a.get('query_company') or a.get('company',''))
         k=(norm(re.split(' - ',a['title'])[0]),a['date'])
         news.setdefault(k,dict(a,links=[]))['links'].append(a['source'])
     windows=[]

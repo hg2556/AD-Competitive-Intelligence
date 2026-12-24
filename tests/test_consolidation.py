@@ -66,6 +66,30 @@ class Verification(unittest.TestCase):
         self.assertEqual(set(verification.LABELS), set(verification.MEANING))
 
 
+class LiveFindings(unittest.TestCase):
+    """Errors found on the published site on 24 December 2026."""
+
+    def test_runway_counts_short_term_securities(self):
+        money = lambda value, end='2026-09-30': dict(value=value, end=end)
+        use = dict(burn=10, months=5.0, start='2026-01-01', end='2026-09-30')
+        self.assertEqual(unified_db.runway(money(50), money(30), use)['months'], 8.0)
+        self.assertFalse(unified_db.runway(money(50), money(30, '2025-12-31'), use)['securities_included'])
+        self.assertEqual(unified_db.runway(money(50), None, use)['months'], 5.0)
+        self.assertIsNone(unified_db.runway(None, money(30), use))
+
+    def test_study_title_can_name_the_drug_and_the_disease(self):
+        trial = dict(title='Safety of GSK4527226 [AL101] in Early Alzheimer’s Disease', interventions=['GSK4527226'], conditions=['Agitation'])
+        self.assertTrue(verification.identity('AL101', trial, []))
+        self.assertTrue(verification.alzheimer(trial))
+        self.assertFalse(verification.identity('AL101 + donanemab', trial, []))
+        self.assertFalse(verification.alzheimer(dict(title='Healthy participants', conditions=['Healthy'])))
+
+    def test_calendar_leaves_out_unrelated_studies(self):
+        self.assertTrue(unified_db.on_topic('A study of X', ['Alzheimer Disease']))
+        self.assertFalse(unified_db.on_topic('Daratumumab in AL amyloidosis', ['AL Amyloidosis']))
+        self.assertFalse(unified_db.on_topic('Heart failure outcomes', None))
+
+
 class Feed(unittest.TestCase):
     def test_guidance_windows(self):
         for text, end in [('Q4 2026', '2026-12-31'), ('First Quarter 2027', '2027-03-31'), ('mid-2027', '2027-06-30'), ('H2 2026', '2026-12-31'), ('soon', None)]:

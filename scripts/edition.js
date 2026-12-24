@@ -124,7 +124,7 @@ function openNote(n){
   by('nfLabel').textContent=a.length+' '+unit+(selected<0?'':' · '+parts[selected][0]);
   by('nfRows').innerHTML=a.slice(0,limit).map(x=>{
    const title=x.title||x.name||x.asset||x.ticker||x.id||x.company||x.buyer;
-   const desc=[x.id||x.trial,x.company||x.buyer,x.date,x.stage,x.status,x.baseline?'Baseline only · recheck':''].filter(v=>v&&v!==title).join(' · ');
+   const desc=[x.id||x.trial,x.company||x.buyer,x.date,x.stage,x.status,x.baseline?'Not yet confirmed':''].filter(v=>v&&v!==title).join(' · ');
    const links=[...new Set([x.source,...(Array.isArray(x.studyLinks)?x.studyLinks:[])].filter(u=>typeof u==='string'&&/^https?:\/\//i.test(u)))];
    return '<div style="overflow-wrap:anywhere;padding:12px 0;border-bottom:1px solid #dae5e3"><b>'+E(title)+'</b><br>'+E(desc)+'<br>'+(links.map((url,i)=>ref(url,'Source '+(i+1)+' ↗')).join(' · ')||'No external link supplied')+'</div>'
   }).join('');
@@ -218,8 +218,14 @@ function home(){
  (totalOther?'<details class="hOther"><summary class="hBar">'+bar('Other stages ▾',totalOther)+'</summary>'+others.map(([k,n])=>pageLink(1,k+' · '+n,'?phase='+encodeURIComponent(k))).join('')+'</details>':'');
  site.innerHTML=`
  <section class="hHero"><div class="hWrap"><h1>How Alzheimer’s<br>therapies evolve</h1>
- <p>Explore drug targets, learn why trials fell short and see what researchers are trying next.</p>
+ <p>Why past trials fell short, what is running now and what reads out next. Sourced and updated daily.</p>
  <div class="hCtas"><a href="#atlas/therapies">Open the Therapeutic Atlas →</a>${pageLink(1,'Browse the drug pipeline')}</div></div></section>
+ <section class="hWrap ndaJourney" aria-label="Choose your research task">
+ <a href="#atlas/therapies"><strong>Understand a mechanism</strong><span>Biology, milestones and FITE comparisons</span></a>
+ <a href="intelligence/#calendar"><strong>Track clinical catalysts</strong><span>Company guidance and registry estimates</span></a>
+ <a href="equity/"><strong>Research a company</strong><span>Financials, pipeline and peer screening</span></a>
+ <a href="intelligence/#latest"><strong>Build a research brief</strong><span>Filter events and export cited evidence</span></a>
+ </section>
  <div id="ndaDiscover"></div><div class="hMetrics"><div class="hWrap edLine" style="padding-block:19px">${lead} <a href="evidence/">See every record</a> <a href="evolution/methods/">What the labels mean</a></div></div>
  <div class="hWrap"><details class="ndaFold"><summary>More research tools, field notes and pipeline overview</summary>
  <div class="hGrid" style="margin-bottom:20px">
@@ -266,6 +272,12 @@ function organizations(){
  for(const c of data.companies){const name=canon(c.company),k=clean(name),old=map.get(k);map.set(k,{...c,...old,company:name,country:known(old?.country)||known(c.country),drugs:[]})}
  for(const r of D['Company Index'].rows){const name=canon(r[0]),k=clean(name);map.set(k,{...(map.get(k)||{company:name,drugs:[]}),listing:r[11],ticker:r[7]})}
  for(const x of data.science)for(const name of x.company.split(' / ')){const label=canon(name.trim()),k=clean(label);if(!map.has(k))map.set(k,{company:label,drugs:[]});const c=map.get(k);if(!c.drugs.includes(x))c.drugs.push(x)}
+ for(const c of map.values()){
+  const record=data.organizationMeta?.[c.company]||{};
+  c.classification=record.classification||'Classification unreported';c.classificationStatus=record.classification_status;
+  c.registryCount=record.trial_count;c.sources=record.source||{};
+  c.country=known(record.country)||c.country;c.ticker=record.ticker||c.ticker;c.listing=known(record.listing)||c.listing;
+ }
  return [...map.values()].sort((x,y)=>y.drugs.length-x.drugs.length||x.company.localeCompare(y.company))
 }
 function profile(type,id){
@@ -278,7 +290,7 @@ function company(x){
  const chart=years.length>1?'<h3>Cash at period end</h3>'+years.map(y=>'<div class="edMoney"><span>'+E(y.date)+'</span><i style="width:'+100*y.cash/Math.max(1,...years.map(z=>z.cash))+'%"></i><span>'+money(y.cash)+'</span></div>').join('')+'<p>Cash only. Marketable securities may be separate.</p>':'';
  const stories=feed().filter(y=>y.companies.some(same)).slice(0,4);
  const deals=data.deals.filter(y=>[y.buyer,y.seller].some(same));
- sheet(x.company,'<p>'+E([x.country,x.listing,latest?.ticker||x.ticker].filter(v=>v&&!/unknown|not verified/i.test(v)).join(' · ')||'Directory record')+'</p><div class="edLine">'+'<a href="equity/?company='+encodeURIComponent(x.company)+'">Open company page →</a><a href="research/?company='+encodeURIComponent(x.company)+'">Valuation worksheet</a>'+action('full:'+x.company,'Full profile & follow')+action('related:'+x.company,'Find related records')+'</div><h3>Programs · '+x.drugs.length+'</h3>'+x.drugs.map(r=>'<div class="edLine">'+action('drug:'+r.id,r.asset)+' <a href="drugs/'+encodeURIComponent(r.id)+'/">Evidence ↗</a>'+' '+E(r.stage)+' · '+E(r.family)+'</div>').join('')+
+ sheet(x.company,'<p>'+E([x.country,x.listing,latest?.ticker||x.ticker].filter(v=>v&&!/unknown|not verified/i.test(v)).join(' · ')||'Directory record')+'</p><p>'+E(x.classification||'Classification unreported')+' · '+E(x.classificationStatus||'Classification not independently verified')+'</p><div class="edLine">'+'<a href="equity/?company='+encodeURIComponent(x.company)+'">Open company page →</a><a href="research/?company='+encodeURIComponent(x.company)+'">Valuation worksheet</a>'+action('full:'+x.company,'Full profile & follow')+action('related:'+x.company,'Find related records')+'</div><h3>Programs · '+x.drugs.length+'</h3>'+x.drugs.map(r=>'<div class="edLine">'+action('drug:'+r.id,r.asset)+' <a href="drugs/'+encodeURIComponent(r.id)+'/">Evidence ↗</a>'+' '+E(r.stage)+' · '+E(r.family)+'</div>').join('')+
  '<p>Includes known aliases and divisions of this company.</p><h3>Reported financials</h3>'+(latest?'<p>'+E(latest.date)+' · Cash '+money(latest.cash)+' · R&D '+money(latest.rd)+' ('+E(latest.period)+')</p>'+ref(latest.source,'Filing data →'):'No matched financial record.')+
  chart+'<details><summary>Transactions ('+deals.length+')</summary>'+deals.map(y=>'<p>'+E([y.kind,y.date,y.asset,y.total].join(' · '))+' '+ref(y.source)+'</p>').join('')+'</details><h3>Latest coverage</h3>'+(stories.map(newsRow).join('')||'No exact matches.'))
 }
@@ -291,9 +303,10 @@ function catalogPage(){
  2:['Companies','Explore organizations and their linked programs. Select a name for financials, coverage and transactions.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries','<a href="equity/">Company pages →</a><a href="research/">Valuation worksheet</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')]
  };
  const [name,note,choices,label,links]=configs[i];
+ const orgFilters=i===2?opt('All organization roles',[...new Set(orgs.map(x=>x.classification))].sort(),params.get('role')).replace('edGroup','edRole')+opt('All source coverage',['Linked programs','Collected newsroom','Matched filing','Official pipeline'],params.get('coverage')).replace('edGroup','edCoverage'):'';
  const grades=i===1?'<select id="evGrade" aria-label="Evidence status"><option value="">All evidence states</option>'+[...new Set(Object.values(data.evidenceMarks).map(x=>x.label))].sort().map(t=>'<option '+(params.get('grade')===t?'selected':'')+'>'+t+'</option>').join('')+'</select>':'';
- site.innerHTML='<div class="edIntro"><small>NEURODRUG ATLAS &nbsp; / &nbsp; '+name.toUpperCase()+'</small><h1>'+name+'</h1><p>'+note+'</p><div class="edLine">'+links+'</div></div><div class="edFilters">'+field(['','Drug, developer or target','Name, ticker or drug'][i],params.get('q')||'')+opt(label,choices,g)+(i===1?opt('All stages',[...new Set(data.science.map(x=>x.stage))].sort((a,b)=>stageRank(a)-stageRank(b)),ph).replace('edGroup','edPhase')+opt('All statuses',[...new Set(data.science.map(x=>x.status))].sort(),params.get('status')).replace('edGroup','edStatus'):'')+grades+action('reset','Clear')+'</div><div id="edResult"></div>';
- for(const [id,k] of [['evGrade','grade'],['edQuery','q'],['edGroup','group'],['edPhase','phase'],['edStatus','status']])if(by(id))by(id).oninput=e=>{put(k,e.target.value);results()};
+ site.innerHTML='<div class="edIntro"><small>NEURODRUG ATLAS &nbsp; / &nbsp; '+name.toUpperCase()+'</small><h1>'+name+'</h1><p>'+note+'</p><div class="edLine">'+links+'</div></div><div class="edFilters">'+field(['','Drug, developer or target','Name, ticker or drug'][i],params.get('q')||'')+opt(label,choices,g)+(i===1?opt('All stages',[...new Set(data.science.map(x=>x.stage))].sort((a,b)=>stageRank(a)-stageRank(b)),ph).replace('edGroup','edPhase')+opt('All statuses',[...new Set(data.science.map(x=>x.status))].sort(),params.get('status')).replace('edGroup','edStatus'):'')+grades+orgFilters+action('reset','Clear')+'</div><div id="edResult"></div>';
+ for(const [id,k] of [['evGrade','grade'],['edQuery','q'],['edGroup','group'],['edPhase','phase'],['edStatus','status'],['edRole','role'],['edCoverage','coverage']])if(by(id))by(id).oninput=e=>{put(k,e.target.value);results()};
  results()
 }
 function results(){
@@ -303,13 +316,18 @@ function results(){
  if(g&&g!==[null,x.family,x.country][i])return false;
  if(i===1&&params.get("grade")&&data.evidenceMarks?.[x.id]?.label!==params.get("grade"))return false;
  if(i===1&&(f&&x.stage!==f||s&&s!==x.status))return false;
+ if(i===2){
+  if(params.get('role')&&x.classification!==params.get('role'))return false;
+  const key=params.get('coverage');
+  if(key&&!({'Linked programs':x.drugs.length,'Collected newsroom':x.sources.news,'Matched filing':x.sources.filings,'Official pipeline':x.sources.pipeline})[key])return false;
+ }
  const text=clean(i===1?[x.asset,x.company,x.target,x.moa,x.family,x.id].join(' '):[x.company,x.ticker,x.country,...x.drugs.map(y=>y.asset)].join(' '));
  return q.every(w=>text.includes(w))
  });
  const n=filtered.length,chart=params.get('chart');
  by('edResult').innerHTML='<div class="edLine edCount"><b role="status">'+num(n)+' '+['','programs','organizations'][i]+'</b>'+(i===1?action('chart',chart?'List view':'Chart by stage')+action('compare','Compare ('+selected.size+'/4)'):'')+action('share','Copy link')+'</div>'+
  (!n?'<p>No records match these filters. Try clearing one.</p>':chart&&i===1?bars(filtered,'stage'):filtered.slice(0,pageSize).map((x,j)=>{
- if(i===2)return '<div class="edRecord">'+action('org:'+j,x.company,'edTitle')+'<span>'+E(x.country||'Country unreported')+'</span><span>'+E(x.listing||'Listing unverified')+'</span><span>'+x.drugs.length+' linked program'+(x.drugs.length===1?'':'s')+'</span></div>';
+ if(i===2)return '<div class="edRecord">'+action('org:'+j,x.company,'edTitle')+'<span>'+E(x.country||'Country unreported')+'</span><span>'+E(x.listing||'Listing unverified')+'<br><small>'+E(x.classification)+'</small></span><span>'+x.drugs.length+' linked program'+(x.drugs.length===1?'':'s')+'</span></div>';
  return '<div class="edRecord"><div>'+action('drug:'+x.id,x.asset,'edTitle')+'<br>'+E(x.company)+'<br><a href="drugs/'+encodeURIComponent(x.id)+'/">Assessment ↗</a> · '+E(data.evidenceMarks?.[x.id]?.label||'Unverified')+' '+(data.evidenceMarks?.[x.id]?.date?'· checked '+E(data.evidenceMarks[x.id].date):'')+'</div><span>'+E(x.family)+'</span><span>'+E(x.stage)+'<br><small>'+E(x.status)+'</small></span><label><input type="checkbox" data-pick="'+E(x.id)+'" '+(selected.has(x.id)?'checked':'')+'> Compare</label></div>'
  }).join('')+(pageSize<n?action('more','Show more ↓'):''))
 }
@@ -381,7 +399,7 @@ window.addEventListener('hashchange',route);
 top.hidden=site.hidden=back.hidden=true;
 Promise.all(['home','feed'].map(x=>fetch('data/'+x+'.json',{signal:AbortSignal.timeout(9500)}).then(r=>r.json()).catch(()=>null))).then(([d,f])=>{
  if(!d||!f)throw Error('Data files unavailable');
- data=d;updates=f;orgs=organizations();if(by('atlasLogin'))by('edActions').append(by('atlasLogin'));top.hidden=false;document.body.classList.add('edition');
+ data=d;updates=f;window.ndaCanonicalFeed=f;orgs=organizations();if(by('atlasLogin'))by('edActions').append(by('atlasLogin'));top.hidden=false;document.body.classList.add('edition');
  const mark=top.querySelector('svg').cloneNode(true);mark.setAttribute('xmlns','http://www.w3.org/2000/svg');
  const favicon=one('link[rel=icon]');if(favicon)favicon.href='data:image/svg+xml,'+encodeURIComponent(mark.outerHTML);
  if(window.atlasJump?.startsWith('#atlas/')&&!location.hash)history.replaceState(null,'',window.atlasJump);

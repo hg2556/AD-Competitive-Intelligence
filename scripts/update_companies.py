@@ -120,7 +120,7 @@ def published(page,body,url):
 
 def collect(c):
     name=c['company']; canonical=c.get('canonical_company') or name
-    status={'company':name,'source':c.get('source_page') or c.get('rss') or c.get('pipeline_url') or next(iter(c.get('news_sources',[])),None),'attempts':[]}; records=[]; seen=set(); robots={}; cache={}; candidates={}; indexes=[]; done_indexes=set(); budget=36; start=time.monotonic()
+    status={'company':name,'source':c.get('source_page') or c.get('rss') or c.get('pipeline_url') or next(iter(c.get('news_sources',[])),None),'attempts':[]}; records=[]; seen=set(); robots={}; cache={}; candidates={}; indexes=[]; done_indexes=set(); budget=48 if c.get('recovery_priority') else 36; start=time.monotonic()
     keywords=list(dict.fromkeys(c.get('keywords',[])+['Alzheimer','Alzheimer’s','Alzheimer disease','amyloid','tau']+c.get('candidate_keywords',[])))
     roots=[u for u in [c.get('source_page'),c.get('rss'),c.get('pipeline_url'),*c.get('news_sources',[])] if isinstance(u,str) and u.startswith('https://')]
     # Only configured organization hosts and their sibling subdomains discovered by explicit links.
@@ -206,7 +206,7 @@ def collect(c):
     indexes.extend([u for u in [c.get('source_page'),*c.get('news_sources',[])] if u])
     # A verified pipeline page can reveal a linked official news index; it is not a news article.
     if c.get('pipeline_url') and len(indexes)<3:indexes.append(c['pipeline_url'])
-    while indexes and len(done_indexes)<5:
+    while indexes and len(done_indexes)<(8 if c.get('recovery_priority') else 5):
         u=indexes.pop(0)
         if u in done_indexes:continue
         done_indexes.add(u);attempt(u,'HTML index',index)
@@ -220,7 +220,7 @@ def collect(c):
     def priority(item):
         u,(title,hint)=item
         return (bool(matches(title+' '+u.replace('-',' '),keywords)),date(hint) or '',bool(title))
-    for u,(title,hint) in sorted(candidates.items(),key=priority,reverse=True)[:18]:
+    for u,(title,hint) in sorted(candidates.items(),key=priority,reverse=True)[:24 if c.get('recovery_priority') else 18]:
         if budget<=0 or time.monotonic()-start>110:break
         def article(raw,final):
             p=Page(raw); j=next((a for o in p.structured for a in json_articles(o)),{}); t=j.get('headline') or p.meta.get('og:title') or clean(' '.join(p.head)) or title
@@ -277,6 +277,7 @@ def main():
     previous={x['company']:x for x in old.get('source_status',[])}
     for c in sources:
         extra=backups.get(c['company'],[])
+        c['recovery_priority']=bool(previous.get(c['company']) and not previous[c['company']].get('items_retrieved'))
         roots=[x for x in [c.get('source_page'),c.get('rss'),c.get('pipeline_url'),*extra,*c.get('news_sources',[])] if x]
         good=[u for u in previous.get(c['company'],{}).get('successful_indexes',[]) if any(allowed(u,r) for r in roots)]
         c['news_sources']=list(dict.fromkeys(extra+good+c.get('news_sources',[])))

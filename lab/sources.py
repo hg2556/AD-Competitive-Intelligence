@@ -39,6 +39,9 @@ def pubmed_fallback(names):
         out.append(dict(pmid=m.findtext('PMID'),title=title,abstractText=abstract,firstPublicationDate=date,metadata_provider='PubMed'))
     return out
 
+def supplement(title):
+    return bool(re.match(r'\s*(?:abstract supplement|conference abstracts?|meeting abstracts?)\s*[:.]?',title or '',re.I))
+
 def paper_record(p,names,allow_full=True):
     pmid=str(p.get('pmid') or '')
     title=p.get('title') or ''
@@ -48,9 +51,10 @@ def paper_record(p,names,allow_full=True):
     pmc=p.get('pmcid') or ''
     oa=p.get('isOpenAccess')=='Y' and bool(re.fullmatch('PMC[0-9]+',pmc))
     provider=None;errors=[];body=''
-    if oa and allow_full:
+    if oa and allow_full and not supplement(title):
         body,provider,errors=full(pmc,names,matches)
         if body:mode='Open text'
+    if supplement(title):provider='Abstract supplement — individual article not established'
     context=contextual(abstract+' '+body,names,matches)
     labelset=sorted({v.split(' · ')[0] for v in context}|set(tags(title+' '+abstract+' '+body)).intersection({'Negative language','Correction notice'}))
     return dict(title=title[:250],date=p.get('firstPublicationDate'),source='https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/',mode=mode,tags=labelset,context=context,provider=provider,errors=errors,pmc=pmc if body else None,oa_candidate=pmc if oa else None,metadata_provider=p.get('metadata_provider','Europe PMC'))
@@ -101,8 +105,8 @@ def collect(rows,day,offline):
             queue.append((old.get('attempt',''),not x.get('baseline',False),x['id'],n))
         for pmid,p in old.get('papers',{}).items():
             if p.get('mode')=='Open text':continue
-            if p.get('provider')=='Unavailable' or (p.get('oa_candidate') and not p.get('provider')):
-                try:ready=(day-dt.date.fromisoformat(p.get('repair_attempt',''))).days>=3
+            if p.get('provider')=='Unavailable' or (p.get('oa_candidate') and not p.get('provider')) or supplement(p.get('title')) and not p.get('supplement_rechecked'):
+                try:ready=(day-dt.date.fromisoformat(p.get('repair_attempt',''))).days>=2 or supplement(p.get('title')) and not p.get('supplement_rechecked')
                 except ValueError:ready=True
                 if ready:repairs.append((p.get('repair_attempt',''),x['id'],pmid,n))
     failed=[]
@@ -120,13 +124,14 @@ def collect(rows,day,offline):
                 for k,v in prev.items():
                     if k in found and v.get('mode')=='Open text' and found[k]['mode']!='Open text':papers[k]={**v,'cached':True}
                 db[rid]=dict(old,names=n,day=str(day),attempt=str(day),failed=False,papers=papers)
-            for rid,pmid,record in pool.map(repair_one,[(i,p,n) for _,i,p,n in sorted(repairs)[:10]]):
+            for rid,pmid,record in pool.map(repair_one,[(i,p,n) for _,i,p,n in sorted(repairs,key=lambda x:(not supplement(db[x[1]]['papers'][x[2]].get('title')),x[0]))[:16]]):
                 old=db.get(rid,{}).get('papers',{}).get(pmid)
                 if not old:continue
                 if record and (record['mode']=='Open text' or old.get('mode')!='Open text'):
                     # Never replace useful abstract/metadata with less informative retry.
                     if record['mode']=='Title' and old.get('mode')=='Abstract':record={**old,'provider':record['provider'],'errors':record['errors']}
                     old.update(record)
+                if record and supplement(record.get('title')):old['supplement_rechecked']=True
                 old['repair_attempt']=str(day)
                 old['repair_status']='open text recovered' if old.get('mode')=='Open text' else 'not recovered'
         tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(db,ensure_ascii=False));tmp.replace(path)

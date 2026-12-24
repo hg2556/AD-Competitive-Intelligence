@@ -98,15 +98,46 @@ def tidy(title):
     return s if len(s) <= 220 else s[:217].rsplit(' ', 1)[0] + '…'
 
 
+def ad_trial(t):
+    """Strict AD catalyst scope; healthy-volunteer-only studies stay in the general registry."""
+    if not t:
+        return False
+    title = str(t.get('title') or '')
+    conditions = ' '.join(t.get('conditions') or [])
+    if OFF_TOPIC.search(title + ' ' + conditions) or re.search(r'\bhealthy (?:participants|volunteers|subjects|adults)\b', title, re.I) and not re.search(r'alzheimer', title, re.I):
+        return False
+    return bool(re.search(r'alzheimer', title + ' ' + conditions, re.I)) and t.get('status') not in ('WITHDRAWN','TERMINATED','SUSPENDED')
+
+
+def event_signature(title):
+    """Conservative explicit event anchors, not an embedding-based guess.
+    Geography and action must agree; never merge different regulatory decisions."""
+    t = title.casefold().replace('’', "'")
+    if re.search(r'\b(?:kisunla|kisunra|donanemab)\b',t) and re.search(r'\b(?:south korea|korea|korean)\b',t) and re.search(r'\bapprov(?:al|ed|es|e)\b',t) and not re.search(r'not approved|reject|seek|pending|expected|application',t):
+        return ('donanemab','approval','south-korea')
+    if re.search(r'\bvoyager\b|\bvy7523\b',t) and re.search(r'discontinu|jettison|scrap|move on|fails?|failure|abandon|stopp',t) and re.search(r'tau|vy7523|alzheimer',t) and not re.search(r'vy1706.*(?:discontinu|fail)|(?:discontinu|fail).*vy1706',t):
+        return ('vy7523','development-setback','voyager')
+    return ()
+
+
 def same_story(a, b):
+    # Never collapse different trials or different publications merely because a URL is shared.
+    if a['kind'] in ('Clinical trial','Publication') or b['kind'] in ('Clinical trial','Publication'):
+        return a['kind']==b['kind'] and clean_url(a['source'])==clean_url(b['source'])
     if clean_url(a['source']) and clean_url(a['source']) == clean_url(b['source']):
         return True
+    if abs((full_day(a['date']) - full_day(b['date'])).days) > 4:
+        return False
+    sa,sb=a.get('signature') or event_signature(a['title']),b.get('signature') or event_signature(b['title'])
+    if sa or sb:
+        return bool(sa and sa==sb)
     x, y = words(a['title']), words(b['title'])
-    if not x or not y or abs((full_day(a['date']) - full_day(b['date'])).days) > 4:
+    if not x or not y:
+        return False
+    # Avoid joining different financial periods and opposing action/negation.
+    if a['kind'] != b['kind'] or bool(re.search(r'\b(?:not|failed|reject|discontinu)\w*',a['title'],re.I)) != bool(re.search(r'\b(?:not|failed|reject|discontinu)\w*',b['title'],re.I)):
         return False
     overlap = len(x & y) / min(len(x), len(y))
-    if a['kind'] == 'Clinical trial' or b['kind'] == 'Clinical trial' or 'Publication' in (a['kind'], b['kind']):
-        return x == y
     who = a['company'] and a['company'] == b['company']
     return (overlap >= .8 and len(x & y) >= 5) or (who and overlap >= .65 and len(x & y) >= 4)
 
@@ -141,8 +172,8 @@ def cluster(items):
             u = clean_url(x['source'])
             if u and u not in seen:
                 seen.add(u)
-                links.append(dict(label=x['channel'], url=x['source']))
-        lead.update(sources=links, drugs=sorted(set(sum((x['drugs'] for x in g), []))), companies=sorted({c for x in g for c in x['companies']}), merged=len(g) - 1, flagged=any(x['flagged'] for x in g))
+                links.append(dict(label=x['channel'], url=x['source'], title=x['title'], date=x['date']))
+        lead.update(event_key=list(lead.get('signature') or event_signature(lead['title'])), sources=links, drugs=sorted(set(sum((x['drugs'] for x in g), []))), companies=sorted({c for x in g for c in x['companies']}), merged=len(g) - 1, flagged=any(x['flagged'] for x in g))
         lead.pop('source', None)
         out.append(lead)
     return out
@@ -190,8 +221,17 @@ def build_feed(master, db, companies, today):
             m = re.match(r'(.{25,}?)\s+-\s+([^-]{2,45})$', ' '.join(title.split()))
             title, channel = (m[1], m[2]) if m else (title, 'News search')
         title = tidy(title)
+        sig=event_signature(title)
+        if tier in ('secondary','screened') and (channel=='News search' or 'news.google.com' in host(source)):
+            # Search query company is not evidence of the article subject.
+            company=''
+        if sig==('vy7523','development-setback','voyager'):
+            company='Voyager Therapeutics'
+        elif sig==('donanemab','approval','south-korea'):
+            company='Eli Lilly'
         if not company:
-            company = next((n for rx, n in firm_names if rx.search(title)), '')
+            hits={n for rx,n in firm_names if rx.search(title)}
+            company=next(iter(hits)) if len(hits)==1 else ''
         if tier == 'primary' and kind == 'Company' and not official(source, company, sites.get(companies.canonical(company), ())):
             tier, channel = 'secondary', host(source)
         who = companies.canonical(company) if company else ''
@@ -199,9 +239,12 @@ def build_feed(master, db, companies, today):
         for rx, pid in patterns:
             if rx.search(title):
                 ids.add(pid)
+        if not sig and len(ids)==1 and re.search(r'\bapprov(?:al|ed|es|e)\b',title,re.I) and not re.search(r'not approved|reject|seek|pending|expected|application|recommend|committee',title,re.I):
+            territories=[key for key,rx in [('US',r'\bFDA\b|United States|\bUS\b'),('EU',r'European Commission|European Union|\bEU\b'),('JP',r'Japan|Japanese'),('CN',r'China|Chinese'),('UK',r'United Kingdom|\bUK\b|MHRA'),('KR',r'Korea|Korean')] if re.search(rx,title,re.I)]
+            if len(territories)==1:sig=(next(iter(ids)),'approval',territories[0])
         relevant = bool(ids or AD.search(title + ' ' + extra))
         near = sorted({who} | {c for i in ids for c in drug_company[i]} - {''}) if ids and len(ids) <= 3 else [who]
-        items.append(dict(date=str(d), title=title, source=source, kind=kind, tier=tier, channel=channel, company=who, companies=[c for c in near if c], drugs=sorted(ids), relevant=relevant, basis=basis, flagged=clean_url(source) in alert_urls))
+        items.append(dict(signature=sig,date=str(d), title=title, source=source, kind=kind, tier=tier, channel=channel, company=who, companies=[c for c in near if c], drugs=sorted(ids), relevant=relevant, basis=basis, flagged=clean_url(source) in alert_urls))
 
     for x in master['news']:
         ch = x.get('channel') or ''
@@ -224,6 +267,9 @@ def build_feed(master, db, companies, today):
     for x in master['deals']:
         add(x.get('date'), f"{x['kind']}: {x['buyer']} and {x['seller']} · {x['asset']}", x.get('source'), 'Deal', 'primary', 'Transaction announcement', x['buyer'], basis='Announcement date', extra='alzheimer')
     for t in load('clinical_trials.json')['trials']:
+        if not ad_trial(dict(t,status='')):
+            held['non-AD registry update']+=1
+            continue
         status = str(t.get('status') or '').replace('_', ' ').lower()
         add(t.get('last_update'), f"{t['nct_id']} updated · {status} · {t['title']}", t['source'], 'Clinical trial', 'registry', 'ClinicalTrials.gov', t.get('company'), trial_drugs.get(t['nct_id'], ()), 'Registry update date', str(t.get('conditions')))
     for r in load('fda.json', default={'records': []})['records']:
@@ -243,15 +289,24 @@ def build_feed(master, db, companies, today):
     for r in rows:
         r['id'] = 'E' + entities.hashlib.sha256((r['title'] + r['date']).encode()).hexdigest()[:12]
         r['drugs'] = r['drugs'][:8]
+    collisions=Counter(r['id'] for r in rows)
+    for r in rows:
+        if collisions[r['id']]>1:
+            r['id']='E'+entities.hashlib.sha256((r['title']+r['date']+r['kind']+clean_url(r['sources'][0]['url'])).encode()).hexdigest()[:16]
     rows.sort(key=lambda r: (r['date'], r['relevant'], -list(TIERS).index(r['tier'])), reverse=True)
-    trial_company = {t['nct_id']: companies.canonical(t.get('company')) for t in load('clinical_trials.json')['trials']}
+    trial_rows = {t['nct_id']: t for t in load('clinical_trials.json')['trials']}
+    trial_company = {n: companies.canonical(t.get('company')) for n,t in trial_rows.items()}
     horizon = str(today + timedelta(days=730))[:7]
     calendar = []
     for e in master['events']:
         if not https(e.get('source')) or e['date'][:7] > horizon:
             continue
+        if not ad_trial(trial_rows.get(e.get('id'))):
+            held['catalyst indication or status unresolved'] += 1
+            continue
         ids = sorted(trial_drugs.get(e.get('id'), ()))
         calendar.append(dict(month=e['date'][:7], day=e['date'] if len(e['date']) == 10 else '', trial=e.get('id') or '', title=tidy(e['name']), kind=e['kind'], company=trial_company.get(e.get('id')) or companies.canonical(e['company']), drugs=ids, phase=[str(p).replace('EARLY_PHASE1', 'Early Phase 1').replace('PHASE', 'Phase ') for p in e.get('phase') or [] if p != 'NA'], status=str(e.get('status') or '').replace('_', ' ').capitalize(), source=e['source'], confirmed=False))
+    calendar.sort(key=lambda x:(x['month'],x['day'] or x['month']+'-99',x['trial']))
     guidance = []
     said = set()
     for w in sorted(master['windows'], key=lambda w: w['date'], reverse=True):
@@ -262,7 +317,7 @@ def build_feed(master, db, companies, today):
             said.add((company, end))
             guidance.append(dict(window=w['window'], by=end, company=company, title=whole(tidy(w['title'])), date=w['date'], source=w['source']))
     guidance.sort(key=lambda w: w['by'])
-    return dict(schema=SCHEMA, updated=master['updated'], window_days=WINDOW, tiers=TIERS, kinds=KINDS, records=rows, calendar=calendar, guidance=guidance, counts=dict(collected=len(items), merged=len(items) - len(rows), published=len(rows), alzheimer=sum(r['relevant'] for r in rows), calendar=len(calendar), held=dict(held)))
+    return dict(schema=SCHEMA, updated=master['updated'], window_days=WINDOW, drug_names={d['id']: d['name'] for d in db['drugs']}, tiers=TIERS, kinds=KINDS, records=rows, calendar=calendar, guidance=guidance, counts=dict(collected=len(items), merged=len(items) - len(rows), published=len(rows), alzheimer=sum(r['relevant'] for r in rows), calendar=len(calendar), held=dict(held)))
 
 
 # ---------------------------------------------------------------- entities and evidence
@@ -443,6 +498,21 @@ def compare(curated, paths):
     return out
 
 
+def runway(cash, securities, use):
+    """Months of cash at the reported operating cash use. Short-term securities count when the same balance sheet reports them."""
+    if not use or not cash or not use.get('burn') or use['burn'] <= 0 or cash.get('end') != use.get('end') or cash.get('value',-1) < 0:
+        return None
+    included = bool(securities and securities['end'] == cash['end'] and securities.get('value',-1) >= 0 and (not cash.get('url') or not securities.get('url') or cash['url']==securities['url']))
+    total = cash['value'] + (securities['value'] if included else 0)
+    months=total/use['burn']
+    return dict(use, months=round(months, 1), band='Under 12' if months<12 else '12–24' if months<=24 else 'Over 24', liquidity=total, securities_included=included)
+
+
+def on_topic(title, conditions):
+    """Strict Alzheimer-specific indication screen; not a general dementia classifier."""
+    return ad_trial(dict(title=title, conditions=conditions or []))
+
+
 def snapshot(f, platform):
     """Reported figures only, each with its period and filing."""
     facts = f.get('reported_facts') or {}
@@ -453,12 +523,13 @@ def snapshot(f, platform):
             if v and v.get('unit') == 'USD':
                 return dict(value=v['val'], start=v.get('start'), end=v['end'], form=v.get('form'), url=v.get('filing_url') or f.get('source'), concept=n)
     p = platform.get(f['company'], {})
-    current = bool(p.get('current'))
+    current = bool(p.get('current')) and f.get('source_status') not in ('fetch_failed','not_revalidated')
     market = f.get('market') or {}
+    cash, securities = fact('CashAndCashEquivalentsAtCarryingValue'), fact('ShortTermInvestments')
     base = 'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=' + str(f['id']) + '&type=10-K'
-    return dict(issuer=f.get('issuer'), cik=f['id'], period=(f.get('latest_report') or {}).get('end'), current=current, cash=fact('CashAndCashEquivalentsAtCarryingValue'), securities=fact('ShortTermInvestments'),
-                revenue=fact('Revenues', 'RevenueFromContractWithCustomerExcludingAssessedTax'), rd=fact('ResearchAndDevelopmentExpense'), net=fact('NetIncomeLoss'), runway=p.get('cash') if current else None,
-                float=dict(market['public_float'], url=base) if market.get('public_float') else None, shares=dict(market['shares_outstanding'], url=base) if market.get('shares_outstanding') else None, status=f.get('review_status'))
+    return dict(issuer=f.get('issuer'), cik=f['id'], period=(f.get('latest_report') or {}).get('end'), current=current, cash=cash, securities=securities,
+                revenue=fact('Revenues', 'RevenueFromContractWithCustomerExcludingAssessedTax'), rd=fact('ResearchAndDevelopmentExpense'), net=fact('NetIncomeLoss'), runway=runway(cash, securities, p.get('cash')) if current else None,
+                float=dict(market['public_float'], value=market['public_float']['val'], url=base) if market.get('public_float') else None, shares=dict(market['shares_outstanding'], value=market['shares_outstanding']['val'], url=base) if market.get('shares_outstanding') else None, status=f.get('review_status'))
 
 
 def whole(text):
@@ -519,6 +590,9 @@ def check(db, feed):
     for r in feed['records']:
         need(r['sources'] and all(https(s['url']) for s in r['sources']) and r['tier'] in TIERS and r['kind'] in KINDS and set(r['drugs']) <= ids and r['date'] <= db['updated'][:10], 'Invalid feed record ' + r['title'])
     need(len({r['id'] for r in feed['records']}) == len(feed['records']), 'Repeated feed record')
+    trial_map={t['nct_id']:t for t in load('clinical_trials.json')['trials']}
+    need(all(ad_trial(trial_map.get(e['trial'])) for e in feed['calendar']), 'Non-AD or unverified catalyst')
+    need(all(r['company']=='Voyager Therapeutics' for r in feed['records'] if r.get('event_key')==['vy7523','development-setback','voyager']), 'Voyager attribution mismatch')
 
 
 if __name__ == '__main__':

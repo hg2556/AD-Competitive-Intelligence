@@ -11,7 +11,7 @@ HOST = 'neurodrugatlas.com'
 KEEP = 0.9  # refuse to publish if a core collection shrinks by more than 10% in one run
 # Addresses that people may have saved. They must keep working.
 PERMANENT = ['therapies/', 'evolution/', 'evolution/methods/', 'failures/M01/', 'comparisons/M01/', 'evidence/', 'scorecards/', 'readouts/',
-             'releases/', 'library/', 'lab/', 'lab/today.html', 'equity/', 'research/', 'intelligence/', 'health/', 'quality/', 'fite.html', 'methods.html',
+             'releases/', 'library/', 'lab/', 'lab/today.html', 'equity/', 'research/', 'intelligence/', 'health/', 'quality/', 'landscape/', 'watch/', 'design/', 'fite.html', 'methods.html',
              'about.html', 'founder.html', 'contact.html', 'privacy.html', 'terms.html', 'sitemap.xml', 'robots.txt', 'member.js',
              'data/briefing.json', 'data/master.json', 'data/evolution-audit.json', 'data/release-quality.json', 'data/company_profiles.html']
 

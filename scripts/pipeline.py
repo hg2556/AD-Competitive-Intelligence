@@ -272,6 +272,7 @@ def run_step(item, state):
                   fingerprint=past.get('fingerprint'))
     if error:
         result['error'] = error
+        result['rollback'] = 'snapshot restored' if not item['critical'] else 'publication blocked'
         print('::%s::%s failed: %s' % ('error' if item['critical'] else 'warning', item['name'], error))
     else:
         result.update(last_success=result['finished'], fingerprint=fingerprint(item))
@@ -330,6 +331,8 @@ def run_service(service, mode, only=None):
                 for done in list(shared['past'])[:-1]:
                     state['steps'][done] = dict(shared['past'][done])
                     skip(next(s for s in STEPS if s['name'] == done), state, 'Set aside because %s failed' % name)
+                    state['steps'][done]['rollback']='group snapshot restored'
+                state['steps'][name]['rollback']='group snapshot restored'
                 save(state)
         entry = state['steps'][name]
         lines.append('| %s | %s | %s |' % (
@@ -357,7 +360,7 @@ def alert():
     """GitHub emails the owner when a scheduled run fails, so a long outage ends in a failed run."""
     state = load()
     stale = [(s['name'], state['steps'].get(s['name'], {})) for s in STEPS if s['service'] == 'ingestion']
-    stale = [(n, p) for n, p in stale if p.get('status') == 'failed' and hours_since(p.get('last_success')) > ALERT_DAYS * 24]
+    stale = [(n, p) for n, p in stale if p and hours_since(p.get('last_success')) > ALERT_DAYS * 24]
     for name, past in stale:
         print('::error::%s has not updated since %s: %s' % (name, past.get('last_success') or 'records began', past.get('error')))
     return not stale

@@ -1,0 +1,31 @@
+/* Drug briefs, landscape, readouts and design check. Colours follow hub.css. */
+.brief{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:0 28px;margin:14px 0 18px}
+.brief>div{border-top:1px solid #cad5cb;padding:10px 0 12px;min-width:0;overflow-wrap:anywhere}
+.brief dt,.ndaProfile .brief dt{font-size:13px;font-weight:700;color:#425a54;margin:0 0 2px}
+.brief dd,.ndaProfile .brief dd{margin:0;padding:0;border:0}
+.ndaProfile .check{background:#edf5f1;padding:12px 14px;margin:16px 0}
+.ndaProfile main{max-width:980px}
+.ndaProfile .scroll{overflow-x:auto}.ndaProfile table{border-collapse:collapse;width:100%;font-size:15px}
+.ndaProfile :is(th,td){text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid #d8e0d8;overflow-wrap:break-word}
+.ndaProfile td:first-child{min-width:140px}.ndaProfile td small{color:#425a54}
+.ndaProfile .note{font-size:14px;color:#425a54}.ndaProfile details{border-top:1px solid #cad5cb;padding:12px 0}.ndaProfile summary{cursor:pointer;font-weight:600}
+.ndaProfile li{margin:0 0 9px}.ndaProfile li small{color:#425a54}
+.points{padding-left:20px;max-width:75ch}.points li{margin:0 0 6px}
+.hub h3{font:600 17px/1.4 Arial,sans-serif;margin:20px 0 6px}
+.hub .map{table-layout:fixed;min-width:760px}.hub .map th:first-child{width:200px}.hub .map th{font-size:14px}.hub .map tbody th{font-weight:600;font-size:15px;vertical-align:middle}
+.hub .map :is(td,thead th:not(:first-child)){text-align:center;padding:0}.hub .map thead th:not(:first-child){padding:8px 4px}
+.hub .map .cell{border:2px solid #faf9f4}.hub .map .cell :is(a,span){display:block;padding:12px 0;font-weight:600;text-decoration:none;color:inherit}
+.hub .map .none{color:#5a6d66;background:#f1f3ec}.hub .map td.s1:nth-child(n){background:#d9ebe4;color:#123c36}.hub .map td.s2:nth-child(n){background:#aed3c6;color:#123c36}.hub .map td.s3:nth-child(n){background:#7fb8a6;color:#0c2b26}.hub .map td.s4:nth-child(n){background:#2f7d6d;color:#fff}.hub .map td.s5:nth-child(n){background:#0f4f45;color:#fff}
+.hub .map .out{vertical-align:middle}.brief .wide{grid-column:1/-1}.brief ul{margin:4px 0;padding-left:18px}
+.hub .map .cell a:hover{text-decoration:underline}
+.hub section{scroll-margin-top:12px}.hub h3[id]{scroll-margin-top:12px}.hub :target{outline:2px solid #a34b2e;outline-offset:6px}
+.chips{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:6px 24px}.chips small{display:block}
+.hub article dl{display:grid;grid-template-columns:90px minmax(0,1fr);gap:4px 14px;margin:8px 0 0;font-size:15px}.hub article dt{color:#425a54;font-weight:600}.hub article dd{margin:0}.hub article ul{margin:0;padding-left:18px}
+.hub input[type=number]{font:16px Arial,sans-serif;color:#123c36;background:#fff;border:1px solid #9db4aa;border-radius:5px;padding:9px 11px;width:100%;box-sizing:border-box}
+@media(max-width:600px){
+ .hub .map thead{position:static;clip-path:none;height:auto}.hub .map tr{display:table-row}.hub .map{min-width:700px}.hub .map th:first-child{width:146px;position:sticky;left:0;background:#faf9f4;z-index:1}.hub .map tbody th{font-size:14px}
+ .hub article dl{grid-template-columns:1fr;gap:0}.hub article dt{margin-top:6px}
+ .ndaProfile thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;display:block;overflow:hidden}.ndaProfile tr{display:block;padding:10px 0;border-bottom:1px solid #d8e0d8}.ndaProfile td{display:block;border:0;padding:2px 0}.ndaProfile td:nth-child(n+2):before{content:attr(data-label) ": ";font-weight:600}
+ .ndaProfile,.ndaProfile main{overflow-wrap:anywhere;max-width:100%}
+}
+@media print{.ndaProfile .evBox,.ndaProfile aside,.ndaProfile [data-research-link],.ndaBar{display:none!important}.ndaProfile a:after{content:none!important}}

@@ -30,13 +30,15 @@ def extract(raw,bioc):
     return [' '.join(p.itertext()) for p in root.findall('.//body//p')]
 def full(pmc,names,match):
     errors=[]
-    for i,url in enumerate([EPMC+pmc+'/fullTextXML',PMC+pmc+'/unicode',EPMC+pmc+'/fullTextXML']):
+    for i,url in enumerate([EPMC+pmc+'/fullTextXML',PMC+pmc+'/unicode','https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?'+urllib.parse.urlencode({'db':'pmc','id':pmc[3:],'retmode':'xml','tool':'NeuroDrugAtlas','email':'contact@neurodrugatlas.com'})]):
         try:
             if i==2:time.sleep(1)
             paras=extract(fetch(url,22 if i==2 else 16),i==1)
             if not paras:raise ValueError('empty')
             text=' '.join(x for x in paras if any(match(n,x) for n in names))
-            return text,('BioC' if i==1 else 'Europe PMC') if text else 'No matching passage',errors
+            if not text:
+                errors.append('No matching passage');continue
+            return text,('BioC' if i==1 else 'NCBI PMC XML' if i==2 else 'Europe PMC') if text else 'No matching passage',errors
         except AbstractOnly:return '','Abstract only',errors
         except Exception as ex:
             msg=str(ex)

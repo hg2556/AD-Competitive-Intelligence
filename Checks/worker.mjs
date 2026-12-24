@@ -51,4 +51,11 @@ const sig=(await import('node:crypto')).createHmac('sha256','test-secret').updat
 const event=s=>worker.fetch(new Request(base+'/events',{method:'POST',headers:{'svix-id':id,'svix-timestamp':ts,'svix-signature':'v1,'+s},body:raw}),e);
 assert.equal((await event('YWJj')).status,401);assert.equal((await event(sig)).status,200);await event(sig);
 assert.equal((await call('me',b)).prefs.enabled,false);assert.equal(db.prepare('select count(*) n from events').get().n,1);
+// A distinct browser session for the same account must see the saved search and stored preferences.
+const device2=await account(a.email);
+assert.notEqual(device2.cookie,a.cookie);
+assert.equal((await call('me',device2)).searches[0].id,x.searches[0].id);
+assert.equal((await call('me',device2)).prefs.critical,true);
+await call('logout',device2);await call('me',device2,{},401);
+assert.equal((await call('me',a)).searches.length,1);
 await call('delete',a);assert.equal(db.prepare('select count(*) n from searches').get().n,0);await call('logout',b);await call('me',b,{},401);console.log('Worker tests passed');

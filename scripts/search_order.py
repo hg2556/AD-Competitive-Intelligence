@@ -31,3 +31,35 @@ function pfIndex(){"""),
         if h.count(a)!=1:raise ValueError('Global search changed, check integration point '+a[:55])
         h=h.replace(a,b)
     return h
+
+def canonical_search(h):
+    """Use the same published event IDs as the unified feed; retain unmatched legacy records."""
+    start=" const groups=new Map(),out=[],relations=new Map();"
+    if h.count(start)!=1:raise ValueError('Search integration changed')
+    h=h.replace(start,r""" const groups=new Map(),out=[],relations=new Map();
+ const events=new Map();
+ const eventRoutes={'Company':'Company news','Regulatory':'Regulatory intelligence','Financial':'Corporate filings','Deal':'Company news'};
+ for(const ev of (window.ndaCanonicalFeed?.records||[])){
+  for(const source of (ev.sources||[]))events.set(cimCanonical(source.url),ev);
+  // Published stories must be searchable even when absent from optional legacy indexes.
+  if(eventRoutes[ev.kind]&&ev.sources?.[0]?.url)add('Intelligence',ev.id,ev.title,ev.company||'',[ev.title,ev.company,(ev.companies||[]).join(' ')].join(' '),ev.sources[0].url,eventRoutes[ev.kind],null,ev.date);
+ }
+ // One event may be found under multiple source URLs, but legacy routes and source links remain members.
+ for(const r of list){
+  if(r.type!=='Intelligence')continue;
+  const ev=events.get(cimCanonical(r.url));
+  if(ev){
+    r.eventId=ev.id;r.event=ev;
+    r.text=[ev.title,ev.company,(ev.companies||[]).join(' '),r.title].join(' ');
+    r.sub=[r.route,ev.company||'Attribution unresolved',ev.date,ev.tier].join(' · ');
+  }else if(/news\.google\.com|syndicated search/i.test(r.url+' '+r.sub)){
+    r.sub=[r.route,'Attribution unresolved · syndicated lead',r.stamp||''].join(' · ');
+    r.text=r.title;
+  }
+ }""")
+    h=h.replace("const key=parent+'|'+(related?'linked-announcement':pfNorm(r.title));","const key=r.eventId||parent+'|'+(related?'linked-announcement':pfNorm(r.title));")
+    h=h.replace("const dated=best.when?best:[...members].sort((a,b)=>b.when-a.when)[0];","""const dated=best.when?best:[...members].sort((a,b)=>b.when-a.when)[0];
+  const ev=members.find(m=>m.event)?.event;
+  if(ev){best.title=ev.title;best.sub=[ev.company||'Attribution unresolved',ev.date,ev.tier].join(' · ');best.url=ev.sources?.[0]?.url||best.url;
+    for(const s of ev.sources||[])if(!members.some(m=>cimCanonical(m.url)===cimCanonical(s.url)))members.push({title:s.title||ev.title,url:s.url,route:'Company news',sub:s.label,text:'',id:ev.id});}""")
+    return h

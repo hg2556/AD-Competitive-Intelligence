@@ -29,7 +29,7 @@ def headlines(raw,company):
         try:dt=parsedate_to_datetime(item.findtext('pubDate')).date()
         except Exception:continue
         if dt>date.today():continue
-        yield dict(company=company,title=title,date=str(dt),source=link,channel='Syndicated search • verify attribution',checked=NOW[:10])
+        yield dict(company='',query_company=company,title=title,date=str(dt),source=link,channel='Syndicated search • verify attribution',checked=NOW[:10])
 def main():
     path=DATA/'master_feeds.json'
     old=json.loads(path.read_text()) if path.exists() else {}

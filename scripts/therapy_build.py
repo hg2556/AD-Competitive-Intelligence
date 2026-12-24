@@ -79,7 +79,7 @@ def integrated(site,text,data):
           terms=list(evolution_sync.TERMS[p['key']])+[['amyloid','Aβ','Abeta'],['tau','MAPT'],['neuroinflammation','microglial'],['APOE'],['synaptic'],['mitochondrial'],['lysosome'],['insulin'],['blood-brain barrier'],['neurodegeneration']][i],
           latest=str(last[0])+' · '+last[1]))
     info=dict(paths=cards,programs=sorted([{k:x[k] for k in ['id','asset','target','groups','company','modality','moa','marks','status','stage']} for x in data['programs']],key=lambda x:x['asset'].casefold()),
-       cases=[x for x in data['cases'] if not x.get('design') and re.fullmatch('M[0-9]+',x['id'])])
+       cases=[x for x in data['cases'] if not x.get('design') and re.fullmatch('[MS][0-9]+',x['id'])])
     info['signals']=signals(data['updated'])
     filings=Path('data/filing_evidence.json')
     info['forms']={}

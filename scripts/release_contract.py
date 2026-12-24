@@ -102,7 +102,7 @@ def recovery(site,out,m):
         else:state='Evidence packet available; requires scientific review'
         if r['baseline']:states[state]+=1
         rows[pid]=dict(asset=r['asset'],baseline=r['baseline'],company=r['company'],stage=r['stage'],status=r['status'],approval='No automated approval',triage=state,curated_source=r.get('source') if valid(r.get('source')) else None,exact_trial_links=exact,registry=links,publications=records,linked_protocols=len(links),open_text=sum(x['mode']=='Open text' for x in records),undated_publications=unresolved_dates,excluded_invalid_or_future=rejected,issues=issues)
-    summary=dict(programs=len(rows),baseline=len(baselines),baseline_with_open_text=sum(rows[k]['open_text']>0 for k in baselines),baseline_with_dated_lead=sum(any(v['date'] for v in rows[k]['publications']) for k in baselines),baseline_triage=dict(states),programs_with_open_text=sum(r['open_text']>0 for r in rows.values()),open_text_links=sum(r['open_text'] for r in rows.values()),failed_full_text_links=sum(v.get('provider')=='Unavailable' for r in rows.values() for v in r['publications']),undated_publication_links=sum(r['undated_publications'] for r in rows.values()),excluded_invalid_or_future=sum(r['excluded_invalid_or_future'] for r in rows.values()),new_approvals=0)
+    summary=dict(programs=len(rows),baseline=len(baselines),baseline_with_open_text=sum(rows[k]['open_text']>0 for k in baselines),baseline_with_dated_lead=sum(any(v['date'] for v in rows[k]['publications']) for k in baselines),baseline_triage=dict(states),programs_with_open_text=sum(r['open_text']>0 for r in rows.values()),open_text_links=sum(r['open_text'] for r in rows.values()),failed_full_text_links=sum(v.get('provider')=='Unavailable' for r in rows.values() for v in r['publications']),abstract_supplement_links=sum(str(v.get('title','')).lower().startswith('abstract supplement') and v.get('mode')!='Open text' for r in rows.values() for v in r['publications']),failed_supplement_links=sum(v.get('provider')=='Unavailable' and str(v.get('title','')).lower().startswith('abstract supplement') for r in rows.values() for v in r['publications']),undated_publication_links=sum(r['undated_publications'] for r in rows.values()),excluded_invalid_or_future=sum(r['excluded_invalid_or_future'] for r in rows.values()),new_approvals=0)
     # Separate unknown from observed zero; a single source domain may represent numerous directory labels.
     orgs=out['organizations'];coverage=unique(read(site/'data/source_coverage.json')['records'],'company')
     for o in orgs.values():
@@ -221,6 +221,15 @@ def build(site=Path('site')):
         day=x.get('date')
         if day and re.fullmatch(r'\d{4}-\d{2}-\d{2}',day) and day<=m['updated'][:10] and valid(x.get('source')):
             rows.append(dict(date=day,title=x['title'],source=x['source'],kind='Screening alert',channel=x.get('review_status') or 'Pending review',company=x.get('company'),extra=x.get('company') or '',alert=True,types=['Intelligence'],families=[],stages=[],states=[],listings=[]))
+    from unified_db import clean_url
+    canonical_feed=D('feed')
+    event_urls={clean_url(src['url']):ev for ev in canonical_feed['records'] if ev['kind'] in ('Company','Regulatory') for src in ev['sources']}
+    for x in rows:
+        event=event_urls.get(clean_url(x.get('source')))
+        if event and x.get('kind') in ('Company news','Syndicated headline','Screening alert'):
+            x.update(title=event['title'],company=event['company'],extra=event['company'],date=event['date'],links=[src['url'] for src in event['sources']])
+        elif 'news.google.com' in str(x.get('source')) and 'syndicated' in str(x.get('channel','')).lower():
+            x.update(company='',extra='Attribution unresolved')
     merged=feed(rows,alerts)
     if not merged:raise ValueError('Briefing empty')
     # No older date inferred from detection timestamp, no critical-alert ledger modifications.
