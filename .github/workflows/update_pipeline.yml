@@ -18,7 +18,6 @@ permissions:
   pages: write
   id-token: write
 
-
 jobs:
   update-and-deploy:
     if: >-
@@ -60,147 +59,49 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Quality control / Verify installation
-        run: python scripts/master_check.py
+      - name: Check installation and run tests
+        run: |
+          python scripts/master_check.py
+          python -m unittest discover -s tests
+          node Checks/worker.mjs
+          node Checks/model.cjs
+          python Checks/test_extras.py
 
-      - name: Quality control / Run regression checks
-        run: python -m unittest discover -s tests -v
-
-      - name: Evidence verification / Apply approved scientific updates
+      - name: Apply approved scientific updates
         env:
           AD_REVIEWER_IDS: ${{ vars.AD_REVIEWER_IDS }}
         run: |
           python scripts/apply_verified_updates.py --apply
           python scripts/review_center.py apply
 
-      - name: Ingestion / Update clinical trials
-        run: python scripts/update_clinical_trials.py
-        
-      - name: Entity resolution / Discover global AD companies
-        id: discovery
-        continue-on-error: true
-        run: python scripts/discover_companies.py
-    
-      - name: Ingestion / Update PubMed publications
-        id: pubmed
-        continue-on-error: true
+      - name: Choose what to collect
+        run: python scripts/pipeline.py plan
+
+      - name: 1 · Data ingestion
         env:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
-        run: python scripts/update_pubmed.py
-
-      - name: Ingestion / Update FDA regulatory data
-        id: fda
-        continue-on-error: true
-        run: python scripts/update_fda.py
-
-      - name: Ingestion / Update SEC company filings
-        id: sec
-        continue-on-error: true
-        env:
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
-        run: python scripts/update_sec.py
-     
-      - name: Entity resolution / Discover company websites and collection sources
-        run: python scripts/source_coverage.py prepare
+        run: python scripts/pipeline.py ingestion
 
-      - name: Ingestion / Update company announcements
-        run: python scripts/update_companies.py
-      
-      - name: Ingestion / Monitor configured company pipelines
-        run: python scripts/update_company_pipelines.py
+      - name: 2 · Entity resolution
+        run: python scripts/pipeline.py entities
 
-      - name: Quality control / Reconcile company source coverage
-        run: python scripts/source_coverage.py report
+      - name: 3 · Evidence verification
+        run: python scripts/pipeline.py verification
 
-      - name: Intelligence generation / Build unified cross-source intelligence
-        run: python scripts/build_unified_intelligence.py
+      - name: 4 · Intelligence generation
+        run: python scripts/pipeline.py intelligence
 
-      - name: Intelligence generation / Classify intelligence events
-        id: events
-        continue-on-error: true
-        run: python scripts/classify_intelligence.py
+      - name: 5 · Quality control
+        run: python scripts/pipeline.py quality
 
-      - name: Intelligence generation / Build advanced scientific intelligence
-        run: python scripts/build_intelligence.py
-         
-      - name: Ingestion / Update business development intelligence
-        id: deals
-        continue-on-error: true
-        env:
-          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
-        run: python scripts/update_deals.py
-
-      - name: Intelligence generation / Build FITE therapeutic evolution intelligence
-        run: python scripts/build_fite.py
-
-      - name: Intelligence generation / Build integrated drug and clinical intelligence
-        run: python scripts/build_integrated.py
-
-        
-      - name: Entity resolution / Normalize AD entities
-        run: python scripts/normalize_entities.py
-
-      - name: Evidence verification / Build pipeline verification queue
-        run: python scripts/revalidate_pipeline.py
-
-      - name: Evidence verification / Standardize clinical results
-        run: python scripts/extract_clinical_results.py
-
-      - name: Evidence verification / Prepare FITE scientific review packets
-        run: python scripts/analyze_moa.py
-
-      - name: Intelligence generation / Build target relationship network
-        run: python scripts/build_target_network.py
-
-      - name: Intelligence generation / Track historical pipeline changes
-        run: python scripts/build_history.py
-
-      - name: Intelligence generation / Build rolling weekly intelligence digest
-        run: python scripts/build_weekly_digest.py
-
-      - name: Ingestion / Update company financial intelligence
-        id: finance
-        continue-on-error: true
-        env:
-          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
-        run: python scripts/update_financials.py
-
-      - name: Evidence verification / Screen EDGAR reports as an independent evidence stream
-        env:
-          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
-        run: python scripts/filing_news.py
-
-      - name: Evidence verification / Check registered studies and reconcile trial links
-        run: python scripts/evidence_review.py
-
-      - name: Entity resolution / Check ownership, history and evidence coverage
-        run: python scripts/continuity.py
-
-      - name: Intelligence generation / Build organization profiles and evidence coverage
-        run: python scripts/build_company_profiles.py
-
-      - name: Quality control / Validate AD database before publication
-        run: python scripts/validate_database.py
-      
-      - name: Publication / Build and verify intelligence views
+      - name: 6 · Publication
         env:
           CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
           ATLAS_PUBLISH_FMP: ${{ vars.ATLAS_PUBLISH_FMP }}
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
-          AD_STEP_HEALTH: '{"discovery":"${{ steps.discovery.outcome }}","pubmed":"${{ steps.pubmed.outcome }}","fda":"${{ steps.fda.outcome }}","sec":"${{ steps.sec.outcome }}","events":"${{ steps.events.outcome }}","deals":"${{ steps.deals.outcome }}","finance":"${{ steps.finance.outcome }}"}'
         run: |
-          python scripts/master_sources.py
-          python scripts/build_platform.py
-          python scripts/master_build.py
-          python scripts/review_center.py build
-          python scripts/launch.py
-          python scripts/master_check.py --built
-          node --check scripts/platform.js
-          node --check scripts/evidence_center.js
-          python scripts/check_release.py
-          node --check scripts/edition.js
-          node Checks/model.cjs
-          node Checks/worker.mjs
+          python scripts/pipeline.py publication
           node lab/smoke.cjs
 
       - name: Check public files and record recovery checksum
@@ -221,7 +122,6 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-     
       - name: Upload website
         uses: actions/upload-pages-artifact@v5.0.0
         with:
@@ -244,3 +144,7 @@ jobs:
         env:
           SITE: ${{ steps.deployment.outputs.page_url }}
         run: python scripts/master_check.py --probe "$SITE"
+
+      - name: Report sources that stopped updating
+        if: github.event_name == 'schedule'
+        run: python scripts/pipeline.py alert
