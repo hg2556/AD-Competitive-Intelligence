@@ -20,6 +20,15 @@ def verify():
     check(actual==json.loads((site/'manifest.json').read_text()),'Backup integrity error')
     for n in ['index.html','data/master.json','mark.svg','sitemap.xml','share.png','privacy.html','contact.html']:
         check(n in actual,'Incomplete site '+n)
+    # Restore workflow must also accept previously checksummed releases.
+    if 'data/release-quality.json' in actual:
+        report=json.loads((site/'data/release-quality.json').read_text())
+        for ref in report['authoritative_inputs'].values():
+            check(actual.get(ref['file'])==ref['sha256'],'Source integrity mismatch '+ref['file'])
+        records=json.loads((site/'data/briefing.json').read_text())['records']
+        check(len({r['event_id'] for r in records})==len(records),'Duplicate intelligence events')
+        for n in ['equity-cache.json','atlas-literature-cache.json','lab-literature.json','marketcap-cache.json']:
+            check('data/'+n not in actual,'Internal cache in publication '+n)
     ET.parse(site/'sitemap.xml')
     for p in site.glob('*.html'):
         s=p.read_text()
@@ -108,7 +117,7 @@ def citation():
     try{await navigator.clipboard.writeText(text.textContent);msg.textContent="Copied"}
     catch{window.getSelection().selectAllChildren(text);msg.textContent="Press Ctrl+C or ⌘C to copy"}
     }</script>"""
-DOC_HEAD='<header id="mast"><div class="edWrap"><div class="edBar"><a class="edLogo" href="./#atlas/home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true" style="display:block;max-height:40px" fill="none"><path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/><g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g><path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/><g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g><g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g></svg>NeuroDrug <em>Atlas</em></a><div class="fpCredit"><a href="library/">Research library</a>\u3000 <a href="contact.html">Contact</a></div></div><nav aria-label="Atlas sections"><a href="./#atlas/home">Home</a><a href="./#atlas/evolution">Evolution</a><a href="./#atlas/programs">Pipeline</a><a href="./#atlas/developers">Companies</a><a href="./#atlas/brief">Intelligence</a><a href="library/">Library</a></nav></div></header>'
+DOC_HEAD='<header id="mast"><div class="edWrap"><div class="edBar"><a class="edLogo" href="./#atlas/home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true" style="display:block;max-height:40px" fill="none"><path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/><g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g><path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/><g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g><g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g></svg>NeuroDrug <em>Atlas</em></a><div class="fpCredit"><a href="library/">Research library</a>\u3000 <a href="contact.html">Contact</a></div></div><nav aria-label="Atlas sections"><a href="./#atlas/home">Home</a><a href="./#atlas/evolution">Therapeutic Atlas</a><a href="./#atlas/programs">Drug Pipeline</a><a href="./#atlas/developers">Companies</a><a href="./#atlas/brief">Intelligence</a><a href="research/">Research</a></nav></div></header>'
 DOC_STYLE="<style>\nbody.paper{margin:0;background:#faf9f4;color:#123c36;font:16px/1.65 Arial,sans-serif}\n.paper .ndaDoc{margin:44px auto 62px;background:none;border:0;border-radius:0;padding:0;width:min(90%,860px);max-width:none}\n.paper .ndaDoc :is(h1,h2,h3){font-family:Georgia,'Noto Serif',serif;font-weight:400;line-height:1.15;letter-spacing:-.7px;color:#123c36;margin:32px 0 14px}\n.paper .ndaDoc h2{font-size:38px}.paper .ndaDoc h3{font-size:28px}\n.paper .ndaDoc p{font-size:17px;color:#344e46;margin:12px 0 20px}\n.paper .fpCard{border:0;border-top:2px solid #123c36;border-bottom:1px solid #c4d1c7;background:none;color:#123c36;padding:26px 0 30px;border-radius:0;margin:0}\n.paper .fpCard small{color:#a34b2e;font:700 12px Arial;letter-spacing:1.8px}\n.paper .fpCard h1{font-size:clamp(32px,4.1vw,52px);letter-spacing:-1.7px;margin:14px 0 10px;text-wrap:balance}\n.paper .fpCard p{margin:0;color:#3d5d52}.paper .fpLinks{gap:10px;margin-top:22px}\n.paper .fpLinks a,.paper .fpAction{background:transparent;border:1px solid #afc3bb;color:#0a6055;border-radius:5px;font:600 14px Arial;padding:12px 15px;text-decoration:none}\n.paper .fpLinks a:last-child,.paper .fpLinks a:hover,.paper .fpAction{background:#123c36;color:white}\n.paper .fpNote,.paper .fpCitation{border:0;border-radius:0;border-left:3px solid #197663;background:#e6eee7;color:#123c36;padding:20px 24px;margin:28px 0}\n.paper .fpCitation{border-top:1px solid #bacdc2;border-left:0;background:transparent;padding:24px 0 0}.paper .fpCitation h3{margin:0}.paper .fpCitation p{font-size:15px}\n.paper .fpLinks a:focus-visible,.paper a:focus-visible{outline:3px solid #a34b2e;outline-offset:3px}\n.paper #mast .fpCredit{font-size:14px}\n@media(max-width:760px){.paper #mast{position:static}.paper #mast nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;padding-bottom:10px}.paper #mast nav a{padding:7px 0;font-size:14px}.paper #mast .fpCredit{display:none}.paper .ndaDoc{margin:20px auto 36px}.paper .fpLinks{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paper .fpLinks a{font-size:13px;text-align:center;padding:12px 4px}.paper .fpCard h1{letter-spacing:-1px}.paper .ndaDoc h3{font-size:24px}}\n</style>"
 
 def founder():
@@ -200,7 +209,7 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     (site/path).write_text(public.replace('</body>',f'<script defer src="edition.js?v={rev}"></script></body>',1))
     for p in Path('data').rglob('*'):
         check(not p.is_symlink() and (p.is_dir() or p.suffix in ['.json','.csv','.html']) and not p.name.startswith('.'),'Unexpected public file '+str(p))
-    shutil.copytree('data',site/'data')
+    shutil.copytree('data',site/'data',ignore=shutil.ignore_patterns('equity-cache.json','atlas-literature-cache.json','lab-literature.json','marketcap-cache.json'))
     shutil.copy('scripts/member.js',site/'member.js')
     check(s.count('src="member.js"')==1,'Account integration error')
     shutil.copy('scripts/reader.css',site/'reader.css')
@@ -237,6 +246,13 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     import runpy
     runpy.run_path('lab/build.py',run_name='__main__')
     runpy.run_path('equity/build.py',run_name='__main__')
+    runpy.run_path('scripts/release_contract.py',run_name='__main__')
+    check((site/'data/release-quality.json').is_file() and (site/'quality/index.html').is_file(),'Missing release contract')
+    for sub,anchor,label in [('research/index.html','/quality/','Evidence coverage & methods'),('therapies/index.html','/quality/','Comparison coverage & open evidence questions'),('research/index.html','/equity/','Company research & valuation'),('research/index.html','/lab/','Research Lab'),('research/index.html','/library/','Reference library')]:
+        dest=site/sub
+        if dest.exists():
+            content=dest.read_text()
+            if anchor not in content:dest.write_text(content.replace('</body>',f'<p style="text-align:center"><a href="{anchor}">{label}</a></p></body>',1))
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
 if __name__=='__main__':
     if '--verify' not in sys.argv:build()
