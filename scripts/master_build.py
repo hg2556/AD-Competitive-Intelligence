@@ -129,6 +129,15 @@ def financial(p):
 def amount(v):
     m=re.search(r'\$([\d.]+)([MB])\b',v or '',re.I)
     if m:return float(m[1])*(1000 if m[2].upper()=='B' else 1)
+def filing_news_row(r):
+    """Keep filing identity and searchable excerpt separate from its title."""
+    from corporate_events import classify
+    f=classify(r,r,r['company'])
+    return dict(company=r['company'],title=f['title'],date=r['date'],
+                source=r.get('link') or r['source'],channel='SEC • filing date',
+                accession=f['accession'],form=f['form'],summary=f['summary'],
+                screening_excerpt=r.get('excerpt',''))
+
 def main():
     e=load('evidence_center');p=load('platform');trials=load('clinical_trials')['trials']
     unique(trials,lambda r:r['nct_id'])
@@ -140,26 +149,26 @@ def main():
     events=catalysts([],cfg('master_events'),TODAY)+p['events']
     events=sorted({(r['date'],r['name'],r['source']):r for r in events}.values(),key=lambda x:x['date'])
     news={}
-    for a in [dict(company=r['company'],title=r['title'],date=r['date'],source=s,channel='Newsroom') for r in p['articles'] for s in r['sources']]+feeds['news']+[dict(company=r['company'],title=r['excerpt'] or r['form'],date=r['date'],source=r['link'] or r['source'],channel='SEC • filing date') for r in e['filings'] if r['match']]:
+    for a in [dict(company=r['company'],title=r['title'],date=r['date'],source=s,channel='Newsroom') for r in p['articles'] for s in r['sources']]+feeds['news']+[filing_news_row(r) for r in e['filings'] if r['match']]:
         if str(a.get('channel','')).startswith('Syndicated') or 'news.google.com' in str(a.get('source','')):
             from unified_db import event_signature
             sig=event_signature(a['title'])
             a=dict(a, company=({'vy7523':'Voyager Therapeutics','donanemab':'Eli Lilly'}.get(sig[0],'') if sig else ''), query_company=a.get('query_company') or a.get('company',''))
-        k=(norm(re.split(' - ',a['title'])[0]),a['date'])
+        k=('SEC:'+a['accession'],a['date']) if a.get('accession') else (norm(re.split(' - ',a['title'])[0]),a['date'])
         news.setdefault(k,dict(a,links=[]))['links'].append(a['source'])
     windows=[]
     window=re.compile(r'\b(?:(?:[1-4]Q|Q[1-4]|[12]H|H[12]|(?:first|second|third|fourth) (?:quarter|half)|early|mid|late)[ -]*(?:of )?20\d{2})\b',re.I)
     for item in news.values():
-        title=item['title']
+        title=item.get('screening_excerpt') or item['title']
         for match in window.finditer(title):
             excerpt=title[max(0,match.start()-105):match.end()+110]
             if int(match[0][-4:])<TODAY.year or not re.search('expect|anticipat|plan|readout|top.?line|target|guidance|forecast',excerpt,re.I):continue
             windows.append(dict(title=excerpt,company=item['company'],window=match[0],source=item['source'],date=item['date'],channel=item['channel']))
     for r in science:
         pat=pattern(r['asset'])
-        hits=sorted([a for a in news.values() if pat.search(a['title'])],key=lambda x:x['date'] or '',reverse=True)
+        hits=sorted([a for a in news.values() if pat.search(a['title']+' '+a.get('screening_excerpt',''))],key=lambda x:x['date'] or '',reverse=True)
         r['asset_mentions']=[dict(title=h['title'][:260],date=h['date'],source=h['source']) for h in hits[:5]]
-        if any(re.search(r'failed to meet|discontinu|terminat|clinical hold|missed .*endpoint',h['title'],re.I) for h in hits):
+        if any(re.search(r'failed to meet|discontinu|terminat|clinical hold|missed .*endpoint',h['title']+' '+h.get('screening_excerpt',''),re.I) for h in hits):
             r['issues'].append('Potential interruption in source text • verify asset, timeline and indication')
             r['evidence']='Investigate'
     for r in e['deals']:r['stated_millions']=amount(r['total'])

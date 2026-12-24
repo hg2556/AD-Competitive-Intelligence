@@ -295,9 +295,35 @@ function company(x){
  chart+'<details><summary>Transactions ('+deals.length+')</summary>'+deals.map(y=>'<p>'+E([y.kind,y.date,y.asset,y.total].join(' · '))+' '+ref(y.source)+'</p>').join('')+'</details><h3>Latest coverage</h3>'+(stories.map(newsRow).join('')||'No exact matches.'))
 }
 let params,orgs;
+const capBands=[['Nano','Nano · under $50m'],['Micro','Micro · $50m–under $250m'],['Small','Small · $250m–under $2bn'],['Mid','Mid · $2bn–under $10bn'],['Large','Large · $10bn–under $200bn'],['Mega','Mega · $200bn and above'],['Unknown','Unknown / not reported']];
+const validCap=c=>Number.isFinite(c?.cap)&&c.cap>0&&/^\d{4}-\d{2}-\d{2}$/.test(c.date||'');
+const capBand=c=>!validCap(c)?'Unknown':c.cap<50?'Nano':c.cap<250?'Micro':c.cap<2000?'Small':c.cap<10000?'Mid':c.cap<200000?'Large':'Mega';
+let capState='idle',capByName=new Map();
+const capFor=x=>capByName.get(x.company);
+function capControls(){
+ const disabled=capState==='ready'?'':' disabled';
+ const select=(id,label,key,options)=>'<select id="'+id+'" aria-label="'+label+'"'+disabled+'><option value="">'+label+'</option>'+options.map(([v,n])=>'<option value="'+E(v)+'" '+(params.get(key)===v?'selected':'')+'>'+E(n)+'</option>').join('')+'</select>';
+ return select('edCap','All market caps','cap',capBands)+select('edCapSort','Default order','capSort',[['desc','Largest market cap first'],['asc','Smallest market cap first']]);
+}
+function loadCaps(){
+ if(capState!=='idle')return;
+ capState='loading';
+ fetch('data/release-quality.json',{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{
+ if(!d.organizations||typeof d.organizations!=='object')throw Error();
+ capByName=new Map(Object.values(d.organizations).filter(x=>x.name&&validCap(x.cap)).map(x=>[x.name,x.cap]));
+ capState='ready';
+ }).catch(()=>{capState='error'}).finally(()=>{if(mode===2)catalogPage()});
+}
+function capLabel(x){
+ if(capState!=='ready')return '';
+ const c=capFor(x);if(!validCap(c))return '<br><small>Cap: not reported</small>';
+ const value=c.cap>=1000?'$'+(c.cap/1000).toLocaleString('en-US',{maximumFractionDigits:2})+'bn':'$'+c.cap.toLocaleString('en-US',{maximumFractionDigits:1})+'m';
+ return '<br><small>'+E(capBand(c)+' · '+value+' · '+c.date)+'</small>';
+}
 function put(key,v){if(v)params.set(key,v);else params.delete(key);last='#atlas/'+sections[mode]+(params.size?'?'+params:'');history.replaceState(null,'',last);pageSize=32}
 function catalogPage(){
  const i=mode,g=params.get('group')||'',ph=params.get('phase')||'';
+ if(i===2)loadCaps();
  const configs={
  1:['Drug pipeline','Explore candidates across development stages, including historical programs.',[...new Set(data.science.map(x=>x.family))].sort(),'All mechanisms','<a href="evidence/">Evidence directory</a><a href="readouts/">Readout ledger</a>'+tool('Trial monitor')+tool('Outcome plots')+tool('World map')+tool('Preclinical','Preclinical watch')+action('fulltable','Advanced table & saving')],
  2:['Companies','Explore organizations and their linked programs. Open Company research for the full analyst page, or use Quick overview for a compact summary.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries','<a href="equity/">Company research →</a><a href="research/">Valuation worksheet</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')]
@@ -305,8 +331,8 @@ function catalogPage(){
  const [name,note,choices,label,links]=configs[i];
  const orgFilters=i===2?opt('All organization roles',[...new Set(orgs.map(x=>x.classification))].sort(),params.get('role')).replace('edGroup','edRole')+opt('All source coverage',['Linked programs','Collected newsroom','Matched filing','Official pipeline'],params.get('coverage')).replace('edGroup','edCoverage'):'';
  const grades=i===1?'<select id="evGrade" aria-label="Evidence status"><option value="">All evidence states</option>'+[...new Set(Object.values(data.evidenceMarks).map(x=>x.label))].sort().map(t=>'<option '+(params.get('grade')===t?'selected':'')+'>'+t+'</option>').join('')+'</select>':'';
- site.innerHTML='<div class="edIntro"><small>NEURODRUG ATLAS &nbsp; / &nbsp; '+name.toUpperCase()+'</small><h1>'+name+'</h1><p>'+note+'</p><div class="edLine">'+links+'</div></div><div class="edFilters">'+field(['','Drug, developer or target','Name, ticker or drug'][i],params.get('q')||'')+opt(label,choices,g)+(i===1?opt('All stages',[...new Set(data.science.map(x=>x.stage))].sort((a,b)=>stageRank(a)-stageRank(b)),ph).replace('edGroup','edPhase')+opt('All statuses',[...new Set(data.science.map(x=>x.status))].sort(),params.get('status')).replace('edGroup','edStatus'):'')+grades+orgFilters+action('reset','Clear')+'</div><div id="edResult"></div>';
- for(const [id,k] of [['evGrade','grade'],['edQuery','q'],['edGroup','group'],['edPhase','phase'],['edStatus','status'],['edRole','role'],['edCoverage','coverage']])if(by(id))by(id).oninput=e=>{put(k,e.target.value);results()};
+ site.innerHTML='<div class="edIntro"><small>NEURODRUG ATLAS &nbsp; / &nbsp; '+name.toUpperCase()+'</small><h1>'+name+'</h1><p>'+note+'</p><div class="edLine">'+links+'</div></div><div class="edFilters">'+field(['','Drug, developer or target','Name, ticker or drug'][i],params.get('q')||'')+opt(label,choices,g)+(i===1?opt('All stages',[...new Set(data.science.map(x=>x.stage))].sort((a,b)=>stageRank(a)-stageRank(b)),ph).replace('edGroup','edPhase')+opt('All statuses',[...new Set(data.science.map(x=>x.status))].sort(),params.get('status')).replace('edGroup','edStatus'):'')+grades+orgFilters+(i===2?capControls():'')+action('reset','Clear')+'</div>'+(i===2?'<p class="edCapNote">'+(capState==='ready'?'Market caps are dated USD estimates or authorized quotes, not live prices. Unknown values are never treated as zero. '+orgs.filter(x=>validCap(capFor(x))).length+' of '+orgs.length+' directory organizations have a dated cap.':capState==='error'?'Market-cap data unavailable; reload to retry. Other filters remain available.':'Loading dated market-cap data…')+'</p>':'')+'<div id="edResult"></div>';
+ for(const [id,k] of [['evGrade','grade'],['edQuery','q'],['edGroup','group'],['edPhase','phase'],['edStatus','status'],['edRole','role'],['edCoverage','coverage'],['edCap','cap'],['edCapSort','capSort']])if(by(id))by(id).oninput=e=>{put(k,e.target.value);results()};
  results()
 }
 function results(){
@@ -317,6 +343,7 @@ function results(){
  if(i===1&&params.get("grade")&&data.evidenceMarks?.[x.id]?.label!==params.get("grade"))return false;
  if(i===1&&(f&&x.stage!==f||s&&s!==x.status))return false;
  if(i===2){
+  if(capState==='ready'&&params.get('cap')&&capBand(capFor(x))!==params.get('cap'))return false;
   if(params.get('role')&&x.classification!==params.get('role'))return false;
   const key=params.get('coverage');
   if(key&&!({'Linked programs':x.drugs.length,'Collected newsroom':x.sources.news,'Matched filing':x.sources.filings,'Official pipeline':x.sources.pipeline})[key])return false;
@@ -324,10 +351,14 @@ function results(){
  const text=clean(i===1?[x.asset,x.company,x.target,x.moa,x.family,x.id].join(' '):[x.company,x.ticker,x.country,...x.drugs.map(y=>y.asset)].join(' '));
  return q.every(w=>text.includes(w))
  });
+ if(i===2&&capState==='ready'&&['asc','desc'].includes(params.get('capSort'))){
+ const direction=params.get('capSort')==='asc'?1:-1;
+ filtered.sort((a,b)=>{const x=capFor(a),y=capFor(b);return Number(validCap(y))-Number(validCap(x))||(validCap(x)&&validCap(y)?direction*(x.cap-y.cap):0)||a.company.localeCompare(b.company)});
+ }
  const n=filtered.length,chart=params.get('chart');
  by('edResult').innerHTML='<div class="edLine edCount"><b role="status">'+num(n)+' '+['','programs','organizations'][i]+'</b>'+(i===1?action('chart',chart?'List view':'Chart by stage')+action('compare','Compare ('+selected.size+'/4)'):'')+action('share','Copy link')+'</div>'+
  (!n?'<p>No records match these filters. Try clearing one.</p>':chart&&i===1?bars(filtered,'stage'):filtered.slice(0,pageSize).map((x,j)=>{
- if(i===2)return '<div class="edRecord">'+'<div><a class="edTitle" href="equity/?company='+encodeURIComponent(x.company)+'">'+E(x.company)+'</a><br>'+action('org:'+j,'Quick overview')+'</div>'+'<span>'+E(x.country||'Country unreported')+'</span><span>'+E(x.listing||'Listing unverified')+'<br><small>'+E(x.classification)+'</small></span><span>'+x.drugs.length+' linked program'+(x.drugs.length===1?'':'s')+'</span></div>';
+ if(i===2)return '<div class="edRecord">'+'<div><a class="edTitle" href="equity/?company='+encodeURIComponent(x.company)+'">'+E(x.company)+'</a><br>'+action('org:'+j,'Quick overview')+'</div>'+'<span>'+E(x.country||'Country unreported')+'</span><span>'+E(x.listing||'Listing unverified')+'<br><small>'+E(x.classification)+'</small>'+capLabel(x)+'</span><span>'+x.drugs.length+' linked program'+(x.drugs.length===1?'':'s')+'</span></div>';
  return '<div class="edRecord"><div>'+action('drug:'+x.id,x.asset,'edTitle')+'<br>'+E(x.company)+'<br><a href="drugs/'+encodeURIComponent(x.id)+'/">Assessment ↗</a> · '+E(data.evidenceMarks?.[x.id]?.label||'Unverified')+' '+(data.evidenceMarks?.[x.id]?.date?'· checked '+E(data.evidenceMarks[x.id].date):'')+'</div><span>'+E(x.family)+'</span><span>'+E(x.stage)+'<br><small>'+E(x.status)+'</small></span><label><input type="checkbox" data-pick="'+E(x.id)+'" '+(selected.has(x.id)?'checked':'')+'> Compare</label></div>'
  }).join('')+(pageSize<n?action('more','Show more ↓'):''))
 }

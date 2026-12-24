@@ -1,9 +1,44 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Company research · NeuroDrug Atlas</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#183438;font:15px/1.55 system-ui}header{background:#103339;color:white;padding:24px max(5%,(100% - 1160px)/2)}header a{color:#a3e6d2}main{width:90%;max-width:1160px;margin:22px auto}h1,h2{font:normal clamp(26px,4vw,42px)/1.1 Georgia;margin:14px 0}h2{font-size:25px}h3{margin:12px 0 6px}a{color:#07675c}small,.note{color:#52676a;font-size:13px}.bar,.metrics{display:flex;gap:12px;flex-wrap:wrap}.bar>*{min-width:0;flex:1 1 180px}input,select,button{font:inherit;background:white;color:inherit;border:1px solid #acbfba;padding:10px;border-radius:7px;max-width:100%}label input,label select{display:block;width:100%}button{cursor:pointer;background:#11685d;color:white;border:none}section,details{background:white;border:1px solid #dae2db;padding:18px;margin:16px 0;border-radius:12px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:650;font-size:17px}.metrics div{background:#edf5ef;padding:14px;flex:1 1 130px;border-radius:8px}.metrics strong{font:28px Georgia;display:block}.scroll{overflow:auto;max-height:490px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:10px;vertical-align:top;border-bottom:1px solid #e2e9e4;min-width:110px}th{position:sticky;top:0;background:#edf3ee}td:first-child{min-width:175px}nav a{margin-right:16px;display:inline-block;padding:7px 0}b{color:#166858}progress{display:block;accent-color:#147a70;width:100%}p{margin:8px 0}#compare:empty{display:none}@media(max-width:560px){main{width:94%}section,details{padding:12px}.bar>*{flex-basis:100%}td,th{font-size:13px;padding:7px}.metrics div{flex-basis:40%}}
+#company-timeline .tl-controls label,#company-timeline .tl-metric label{font-size:13px;font-weight:600}
+#company-timeline .tl-filters{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+#company-timeline .tl-filters button{padding:7px 10px;background:#f0f5f1;color:#173d37;border:1px solid #d2dfd8;border-radius:6px;font-size:13px}
+#company-timeline .tl-filters button[aria-pressed=true]{background:#175e53;color:white}#company-timeline .tl-filters button[aria-pressed=true] small{color:white}
+#company-timeline .tl-list{padding:0;list-style:none;margin:14px 0;display:grid;gap:0}
+#company-timeline .tl-list li{position:relative;display:grid;grid-template-columns:138px minmax(0,1fr);gap:16px;border-left:2px solid #d5e2db;padding:0 0 18px 20px;margin-left:7px}
+#company-timeline .tl-list li:before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:#277e72;border:1px solid white}
+#company-timeline .tl-date{font-weight:650;font-size:14px}#company-timeline .tl-date small{display:block;font-weight:400}
+#company-timeline .tl-tags{font-size:12px;color:#326d62;font-weight:650}#company-timeline .tl-list h3{font-size:17px;margin:4px 0}#company-timeline .tl-list p{margin:5px 0;overflow-wrap:anywhere}
+#company-timeline .tl-list details{border:0;padding:0;margin:7px 0;background:transparent}#company-timeline .tl-list summary{font-size:13px;color:#07675c}
+#company-timeline .tl-metric{border-top:1px solid #d8e4dd;margin-top:20px;padding-top:12px}
+#company-timeline .tl-bar{display:grid;grid-template-columns:minmax(90px,1fr) minmax(50px,2fr) minmax(90px,auto) minmax(45px,auto);gap:9px;align-items:center;padding:7px 0;border-bottom:1px solid #e5ece7;font-size:13px}
+#company-timeline .tl-bar small{display:block;overflow-wrap:anywhere}#company-timeline .tl-track{background:#e6eee9;height:10px;border-radius:3px;display:block;overflow:hidden}#company-timeline .tl-track i{display:block;height:100%;min-width:0}
+@media(max-width:560px){#company-timeline .tl-list li{grid-template-columns:1fr;gap:4px;padding-left:15px}#company-timeline .tl-bar{grid-template-columns:minmax(80px,1fr) minmax(40px,1fr) auto}#company-timeline .tl-bar>small{grid-column:1/-1}}
+
+[hidden]{display:none!important}.research-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:16px 0}
+.primary-link{display:inline-block;background:#17695d;color:white!important;padding:10px 14px;border-radius:6px;text-decoration:none;font-weight:650}
+.research-action{align-self:end}.company-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px}
+.company-results>div{border:1px solid #d6e0db;border-radius:8px;padding:12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.company-name{font-weight:650;flex-basis:100%;font-size:16px}.text-link{margin-left:auto;font-size:13px}
+#cmp-query{width:100%}.cmp-search-list{display:grid;gap:4px;margin-top:8px;max-height:300px;overflow:auto}
+.cmp-search-list button{display:flex;justify-content:space-between;text-align:left;background:#f0f5f2;color:#183438;border:1px solid #d6e0db}
+#cmp-selected{display:flex;flex-wrap:wrap;gap:8px}.cmp-chip{background:#e3efe9;border:1px solid #c9dcd2;border-radius:20px;padding:5px 10px;display:inline-flex;gap:8px;align-items:center;font-size:13px}
+.cmp-chip button{border:0;background:transparent;color:#103c32;padding:2px 5px;font-size:18px;line-height:1}
+.cmp-row{display:grid;grid-template-columns:minmax(125px,1.2fr) minmax(60px,2fr) minmax(100px,auto) minmax(45px,auto);gap:12px;align-items:center;border-bottom:1px solid #e2eae5;padding:12px 0}
+.cmp-row small{display:block;overflow-wrap:anywhere}.cmp-name a{font-weight:650;overflow-wrap:anywhere}.cmp-track{position:relative;background:#e8efea;height:20px;border-radius:4px;overflow:hidden}
+.cmp-track i{position:absolute;top:0;height:100%}.cmp-zero{position:absolute;left:50%;width:1px;height:100%;background:#60766c;z-index:2}
+.cmp-value{font-weight:650;font-variant-numeric:tabular-nums;text-align:right}.cmp-note{grid-column:1/-1}.cmp-event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}.cmp-event-grid>div{border:1px solid #d6e0db;border-radius:8px;padding:12px;overflow-wrap:anywhere}.cmp-chart{margin:12px 0}
+@media(max-width:600px){.cmp-row{grid-template-columns:minmax(0,1fr) minmax(80px,auto);gap:5px}.cmp-name{grid-column:1/-1}.cmp-track{grid-column:1}.cmp-source{grid-column:1/-1}.research-action{flex:1 1 100%}}
+#ph-chart svg{display:block;min-height:135px;width:100%;height:auto;background:#fbfdfb;border:1px solid #d8e4dc;border-radius:8px}#ph-chart svg g:focus{outline:none}#ph-chart svg g:focus circle{stroke:#172d28;stroke-width:3} 
+.ph-event-list{display:grid;gap:6px;max-height:330px;overflow:auto}.ph-event-list button{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid #d7e3da;background:#f2f6f2;color:#183438;padding:9px;white-space:normal}
+.ph-event-list button[aria-pressed=true]{border-color:#17695d;background:#dfede6}.ph-event-list small{display:block}.ph-event-number{min-width:26px;height:26px;display:grid;place-items:center;background:#17695d;color:white;border-radius:50%;font-size:12px}
+#ph-reaction{margin:12px 0}#ph-reaction .metrics strong{font-size:18px;font-family:inherit}#ph-reaction .metrics>div{flex:1 1 155px}#stock-history input[type=checkbox]{width:auto}#stock-history input[type=file]{max-width:100%}
 </style>
 <header><a href="https://neurodrugatlas.com/">← NeuroDrug Atlas</a><h1>Company research</h1>Reported earnings, commercial markets and clinical development · Built ASOF UTC</header>
-<main><div class="bar"><label>Find an organization<input type="search" id="query" placeholder="Type a company name"></label><label>Company or institution<select id="pick"></select></label><label>Compare with<select id="peer"></select></label></div><div id="status" role="status"></div><section id="compare"></section><article id="profile"></article></main>
+<main><div id="status" role="status"></div><section id="directory" hidden><h2>Find a company</h2><div class="bar"><label>Search companies or tickers<input type="search" id="directory-query" placeholder="Search name, ticker or alias" autocomplete="off"></label><div class="research-action"><a class="primary-link" href="?mode=compare">Compare companies →</a></div></div><div id="directory-results"></div></section>
+<nav id="profile-nav" class="research-nav" hidden><a href="?">← Company directory</a><a id="profile-compare" class="primary-link" href="?mode=compare">Compare this company →</a></nav>
+<div id="comparison-workspace" hidden><nav class="research-nav"><a href="?">← Company directory</a></nav><section><h2>Compare companies</h2><p class="note">Search and add 2–6 organizations. The comparison URL is shareable.</p><label>Search companies or tickers<input type="search" id="cmp-query" placeholder="Type a company, ticker or alias" autocomplete="off"></label><div id="cmp-matches"></div><p id="cmp-selection-count" role="status" class="note"></p><div id="cmp-selected"></div></section><div id="cmp-output"></div></div><article id="profile"></article></main>
 <script>
 const all=/*DATA*/null, $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'), list=v=>Array.isArray(v)?v.join(', '):v||'',fmt=v=>typeof v==='number'?v.toLocaleString('en-US',{maximumFractionDigits:4}):'—',pretty=s=>String(s).replace(/(Member|Axis)$/,'').replace(/([a-z])([A-Z])/g,'$1 $2').replaceAll('_',' '),link=(u,s)=>/^https?:\/\//i.test(u)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(s)+' ↗</a>':'',table=(headers,rows)=>rows.length?'<div class="scroll"><table><thead><tr>'+headers.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(a=>'<tr>'+a.map(x=>'<td>'+(x||'—')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'<p class="note">No matching records in this snapshot.</p>',opts=a=>a.map(n=>'<option>'+esc(n)+'</option>').join(''),docs=x=>Object.values(x.docs||{}),studies=x=>Object.entries(x.rows),count=(t,k)=>{let m=new Map;for(let [,r] of t)for(let v of new Set(r[k]||[]))m.set(v,(m.get(v)||0)+1);return [...m].sort((a,b)=>b[1]-a[1])},facts=x=>docs(x).flatMap(d=>d.rows.map(r=>[...r,d.form,d.url])),dateSort=(a,b)=>String(b.date||'').localeCompare(String(a.date||''))
 function csv(name,rows){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/^[\s]*[=+@-]/,m=>typeof v==='number'?m:"'"+m).replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv'}));a.download=name+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
@@ -100,11 +135,189 @@ function valuation(n,x){
  fill();draw()
 }
 
+// One company chronology, projected from the existing profile payload (no new data collection).
+const tlCategories=['Clinical','Financial','Stock & valuation','Corporate','Transactions','Competitive','Catalysts','Other'];
+function tlTags(v){
+ const category=v.category||'',title=v.title||'',kind=v.kind||'',tags=new Set;
+ if(kind==='Clinical trial'||kind==='Regulatory'||/Clinical outcome|Clinical development|Regulatory/i.test(category)||/\b(trial|clinical|phase [123]|primary endpoint|FDA|EMA)\b/i.test(title))tags.add('Clinical');
+ if(kind==='Financial'||/Financial results|Quarterly report|Annual report|Financial obligation|Exit or disposal|Debt acceleration/i.test(category)||/\b(earnings|financial results|cash runway|debt|financing)\b/i.test(title))tags.add('Financial');
+ if(/Listing compliance|Unregistered equity sales/i.test(category)||/\b(stock split|share offering|public offering|listing compliance)\b/i.test(title))tags.add('Stock & valuation');
+ if(/Corporate restructuring|Leadership|Listing compliance|Regulation FD|Exit or disposal|Management|Other events/i.test(category)||/\b(restructur|workforce|management|board|strategic review)/i.test(title))tags.add('Corporate');
+ if(kind==='Deal'||/Material agreement|Agreement termination|Acquisition or disposition/i.test(category)||/\b(licensing|partnership|acquisition|merger|collaboration)\b/i.test(title))tags.add('Transactions');
+ if(!tags.size)tags.add('Other');
+ return [...tags];
+}
+const tlDate=d=>/^\d{4}-\d{2}(?:-\d{2})?$/.test(String(d||''))?String(d):'';
+function tlCollect(x){
+ const rows=[],seen=new Set,acc=new Set,urls=new Set;
+ const put=v=>{if(!tlDate(v.date)||!v.title||seen.has(v.key))return;seen.add(v.key);rows.push(v)};
+ const sources=v=>(v.sources||[]).filter(s=>s.url).map(s=>({url:s.url,label:s.label||'Source'}));
+ for(const v of x.events||[]){
+  const s=sources(v);s.forEach(z=>urls.add(z.url));(v.filings||[]).forEach(f=>{if(f.accession)acc.add(f.accession)});
+  const eventDay=(v.filings||[]).map(f=>f.event_day).find(d=>tlDate(d)&&d!==v.date);
+  put({key:'event:'+v.id,date:v.date,title:v.title,tags:tlTags(v),summary:v.summary,implication:v.implication,state:v.evidence_state||v.tier||'Source record',sources:s,eventDay, basis:v.basis||'Publication date',detail:v.status_signal,metadata:/Item metadata only|Headline and item metadata/i.test(v.evidence_state||'')});
+ }
+ for(const f of x.filing_register||[]){
+  if(acc.has(f.accession)||f.event_id||urls.has(f.source)||urls.has(f.detail_source))continue;
+  put({key:'filing:'+f.accession,date:f.date,title:f.title,tags:tlTags(f),summary:f.summary,implication:f.implication,state:f.evidence_state||'Filing metadata',basis:'SEC filing date',sources:[{url:f.source,label:f.form||'SEC filing'}],metadata:true});
+ }
+ // Existing transaction leads; do not count a primary document twice.
+ for(const d of x.deals||[]){
+  if(urls.has(d.source))continue;
+  let tag=/IPO|offering|financing/i.test(d.kind||'')?['Transactions','Financial','Stock & valuation']:['Transactions'];
+  put({key:'deal:'+d.source+'|'+d.date,date:d.date,title:[d.kind,d.asset].filter(Boolean).join(' · '),tags:tag,summary:[d.buyer,d.seller,d.total&&'Reported potential total: '+d.total].filter(Boolean).join(' · '),state:'Historical deal record; verify terms',basis:'Recorded transaction date',sources:[{url:d.source,label:'Source'}]});
+ }
+ for(const c of x.calendar||[]){
+  put({key:'catalyst:'+c.source+'|'+(c.day||c.month)+'|'+c.title,date:c.day||c.month,title:c.title,tags:['Catalysts'],state:c.confirmed?'Company guidance; future timing may change':'Registry estimate; not confirmed',basis:'Expected date',sources:[{url:c.source,label:'Source'}],future:true});
+ }
+ // No registry update is presented as evidence of a clinical outcome.
+ for(const [id,r] of studies(x)){
+  put({key:'registry:'+id+'|'+r[7],date:r[7],title:id+' · '+(r[2]||'Trial registry update'),tags:['Clinical'],summary:[r[0],list(r[4]),pretty(r[5]||'')].filter(Boolean).join(' · '),state:'Registry record; not a trial result',basis:'Registry last update',sources:[{url:'https://clinicaltrials.gov/study/'+id,label:'Trial record'}],registry:true});
+ }
+ const cap=x.cap;if(Number.isFinite(cap?.cap)&&cap.cap>0&&tlDate(cap.date))put({key:'cap:'+cap.date,date:cap.date,title:'Dated market capitalization estimate · $'+fmt(cap.cap)+'m',tags:['Stock & valuation'],summary:'Historical observation, not a current quote or a price trend.',state:'Market-cap evidence',basis:'Observation date',sources:[],cap:true});
+ return rows;
+}
+const tlMetrics={securities:['Short-term marketable securities','ShortTermInvestments','instant'],net:['Net income / loss','NetIncomeLoss|ProfitLoss','flow'],cash:['Cash','CashAndCashEquivalentsAtCarryingValue','instant'],rd:['R&D expense','ResearchAndDevelopmentExpense','flow'],revenue:['Revenue','RevenueFromContractWithCustomerExcludingAssessedTax|Revenues|SalesRevenueNet','flow'],operating:['Operating cash flow','NetCashProvidedByUsedInOperatingActivities','flow'],debt:['Long-term debt (noncurrent)','LongTermDebtNoncurrent','instant'],shares:['Shares outstanding','EntityCommonStockSharesOutstanding','instant'],cap:['Market cap','','cap'],price:['Share price','','cap']};
+function tlSeries(x,metric,period){
+ const m=tlMetrics[metric];if(!m)return [];
+ if(m[2]==='cap'){
+  const c=x.cap,value=metric==='cap'?c?.cap:c?.price;
+  return Number.isFinite(value)&&value>0&&tlDate(c.date)?[{date:c.date,value,unit:metric==='cap'?'USD m':'USD/share',cap:true}]:[];
+ }
+ const map=new Map,concepts=m[1].split('|'),expected=metric==='shares'?'shares':'USD';
+ const add=(concept,start,end,value,unit,url,form)=>{
+  if(!concepts.includes(concept)||!tlDate(end)||!Number.isFinite(value)||typeof unit!=='string'||unit.toLowerCase()!==expected.toLowerCase())return;
+  if(m[2]==='instant'){if(start)return}
+  else{if(!tlDate(start))return;const days=(Date.parse(end)-Date.parse(start))/86400000+1;
+   if(period==='annual'?(days<330||days>380):(days<75||days>105))return}
+  const k=end+'|'+unit;
+  const old=map.get(k);if(!old||concepts.indexOf(concept)<concepts.indexOf(old.concept))map.set(k,{date:end,start,value,unit,source:url,form,concept});
+ };
+ for(const r of facts(x)){
+  if(r[2]?.length||r[0]!=='Consolidated')continue;
+  add(r[1],r[4],r[5],r[6],r[3],r[9],r[8]);
+  if(r[7])add(r[1],r[7][0],r[7][1],r[7][2],r[3],r[9],r[8]);
+ }
+ for(const [k,v] of Object.entries(x.facts||{}))add(k,v.start,v.end,v.val,v.unit||'',v.filing_url,v.form);
+ return [...map.values()].sort((a,b)=>a.date.localeCompare(b.date));
+}
+function mountTimeline(n,x){
+ const root=$('company-timeline');if(!root)return;
+ let rows=tlCollect(x),category='',count=12,peerRows=[],peerName='',peerLoaded=false;
+ root.innerHTML=`<h2>Company intelligence timeline</h2><p class="note">Trace events alongside reported financial indicators. Select a category or expand a source note; registry updates and filing metadata are not confirmed outcomes.</p>
+ <div class="bar tl-controls"><label>Time window<select id="tl-window"><option value="90">Last 90 days</option><option value="365">Last 12 months</option><option value="0">All dates</option></select></label><label>Order<select id="tl-order"><option value="desc">Newest first</option><option value="asc">Oldest first</option></select></label><label>Evidence density<select id="tl-density"><option value="focus">Key events</option><option value="all">Include registry &amp; filing metadata</option></select></label></div>
+ <div id="tl-filters" class="tl-filters" role="group" aria-label="Event indicators"></div>
+ <p id="tl-count" class="note" role="status"></p><div id="tl-events"></div><button id="tl-more" type="button" hidden>Show more events</button>
+ <div class="tl-metric"><h3>Financial indicator history</h3><div class="bar"><label>Indicator<select id="tl-metric">${Object.entries(tlMetrics).map(([k,v])=>'<option value="'+k+'">'+esc(v[0])+'</option>').join('')}</select></label><label>Reporting basis<select id="tl-period"><option value="quarter">Quarterly</option><option value="annual">Annual</option></select></label></div><div id="tl-chart"></div></div>`;
+ const buttons=$('tl-filters'),draw=()=>{
+  const period=Number($('tl-window').value),dense=$('tl-density').value==='all',now=new Date(Date.parse('ASOF'+'T23:59:59Z')),from=new Date(now.getTime()-period*86400000).toISOString().slice(0,10);
+  const base=[...rows,...peerRows].filter(r=>(dense||(!r.registry&&!r.metadata))&&(!period||r.date>=from)&&(!r.future||r.date.slice(0,10)>=now.toISOString().slice(0,10)));
+  buttons.innerHTML=['',...tlCategories].map(k=>'<button type="button" data-tl-cat="'+esc(k)+'" aria-pressed="'+(k===category)+'">'+esc(k||'All events')+' <small>'+base.filter(r=>!k||r.tags.includes(k)).length+'</small></button>').join('');
+  const filtered=base.filter(r=>category?r.tags.includes(category):!r.tags.includes('Competitive')).sort((a,b)=>($('tl-order').value==='asc'?1:-1)*a.date.localeCompare(b.date));
+  $('tl-count').textContent=filtered.length+' matching events · '+(category||'company history')+(category==='Competitive'?(peerName?' · comparison: '+peerName+(peerLoaded?'':' (loading or unavailable)'):' · open the comparison workspace to select a peer'):'');
+  $('tl-events').innerHTML=filtered.length?'<ol class="tl-list">'+filtered.slice(0,count).map(r=>'<li><div class="tl-date">'+esc(r.date)+' <small>'+esc(r.basis)+(r.eventDay?' · underlying event '+esc(r.eventDay):'')+'</small></div><div><span class="tl-tags">'+esc(r.tags.join(' · '))+'</span><h3>'+esc(r.title)+'</h3>'+(r.summary?'<p>'+esc(r.summary)+'</p>':'')+'<small>'+esc(r.state)+'</small><details><summary>Evidence &amp; analyst context</summary>'+(r.implication?'<p>'+esc(r.implication)+'</p>':'')+(r.detail?'<p>'+esc(r.detail)+'</p>':'')+(r.cap?'<a href="#market-cap-evidence">View market-cap evidence</a>':r.sources.map(s=>link(s.url,s.label)).join(' · ')||'Source not supplied')+'</details></div></li>').join('')+'</ol>':'<p class="note">No matching dated events in this snapshot. Try a longer time window or include metadata.</p>';
+  $('tl-more').hidden=count>=filtered.length;
+ };
+ const chart=()=>{
+  const metric=$('tl-metric').value,mode=tlMetrics[metric][2],series=tlSeries(x,metric,$('tl-period').value);$('tl-period').disabled=mode!=='flow';
+  const max=Math.max(1,...series.map(v=>Math.abs(v.value)));
+  const val=v=>v.unit==='USD'?'$'+fmt(v.value/1e6)+'m':v.unit==='USD m'?'$'+fmt(v.value)+'m':v.unit==='USD/share'?'$'+fmt(v.value):fmt(v.value)+' shares';
+  $('tl-chart').innerHTML='<p class="note">'+(mode==='flow'?'Comparable period lengths only; no mixing annual and quarterly amounts.':mode==='cap'?'Dated observations; not a live price or return history.':'Balance or share count as of the indicated date.')+'</p>'+(series.length?series.map(v=>'<div class="tl-bar"><span>'+esc(v.date)+(v.start?'<small>'+esc(v.start)+' → '+esc(v.date)+'</small>':'')+'</span><span class="tl-track"><i style="width:'+100*Math.abs(v.value)/max+'%;background:'+(v.value<0?'#ad594b':'#287e72')+'"></i></span><strong>'+esc(val(v))+'</strong><small>'+(v.cap?'<a href="#market-cap-evidence">Evidence</a>':link(v.source,v.form||'Filing'))+'</small></div>').join('')+(series.length===1?'<p class="note">Only one eligible observation; no trend inferred.</p>':''):'<p class="note">No comparable sourced observations available. Missing values are not zero.</p>');
+ };
+ buttons.onclick=e=>{const b=e.target.closest('[data-tl-cat]');if(!b)return;category=b.dataset.tlCat;count=12;draw();buttons.querySelector('[aria-pressed=true]')?.focus()};
+ for(const id of ['tl-window','tl-order','tl-density'])$(id).onchange=()=>{count=12;draw()};
+ $('tl-more').onclick=()=>{count+=12;draw()};$('tl-metric').onchange=$('tl-period').onchange=chart;
+ root.setPeer=(name,y)=>{peerName=name||'';peerLoaded=!!y;peerRows=y?tlCollect(y).filter(r=>!r.future&&!r.cap&&!r.metadata&&!r.registry).map(r=>({...r,key:'peer:'+name+':'+r.key,title:name+' · '+r.title,tags:['Competitive'],state:'Selected peer · '+r.state})):[];draw()};
+ draw();chart();
+}
+
+// Historical stock chart: only provider-published observations or visitor-authorized local CSV.
+const phDay=d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(Date.parse(d))&&new Date(Date.parse(d)).toISOString().slice(0,10)===d;
+const phDays=(a,b)=>(Date.parse(b)-Date.parse(a))/86400000;
+function phValidate(points){
+ const dates=new Map;
+ if(!Array.isArray(points)||points.length>3000)throw Error('History must contain at most 3000 rows.');
+ for(const r of points){
+  if(!Array.isArray(r)||r.length!==2||!phDay(r[0])||!Number.isFinite(r[1])||r[1]<=0||r[1]>=1e9||r[0]>'ASOF')throw Error('Invalid or future daily close.');
+  if(dates.has(r[0])&&dates.get(r[0])!==r[1])throw Error('Conflicting prices on the same date.');
+  dates.set(r[0],r[1]);
+ }
+ if(dates.size<2)throw Error('At least two dated closes are required.');
+ return [...dates].sort((a,b)=>a[0].localeCompare(b[0]));
+}
+function phCSV(text,symbol){
+ // Explicit simple CSV schema: symbol,date,close. No guessing ticker, currency, or adjusted basis.
+ const lines=text.replace(/^\ufeff/,'').trim().split(/\r?\n/);
+ if(lines.shift()?.split(',').map(s=>s.trim().toLowerCase()).join(',')!=='symbol,date,close')throw Error('Expected CSV header: symbol,date,close');
+ return phValidate(lines.filter(s=>s.trim()).map(line=>{
+  const p=line.split(',').map(s=>s.trim().replace(/^"([^"]*)"$/,'$1'));
+  if(p.length!==3||p[0].toUpperCase()!==symbol||!/^\d+(?:\.\d+)?$/.test(p[2]))throw Error('Every row must match '+symbol+' and contain a positive numeric close.');
+  return [p[1],Number(p[2])];
+ }));
+}
+function phReaction(points,date){
+ // Date-only events: exclude same-day trading, no inference about release time or causal impact.
+ const before=points.filter(p=>p[0]<date).at(-1),after=points.filter(p=>p[0]>date);
+ if(!before||!after.length||phDays(before[0],date)>7||phDays(date,after[0][0])>7)return null;
+ const fifth=after[4]&&phDays(date,after[4][0])<=15&&after.slice(0,5).every((p,i)=>!i||phDays(after[i-1][0],p[0])<=7)?after[4]:null;
+ const ret=p=>100*(p[1]/before[1]-1);
+ return {before,first:after[0],firstChange:ret(after[0]),fifth,fifthChange:fifth?ret(fifth):null};
+}
+function mountPriceHistory(n,x){
+ const root=$('stock-history');if(!root)return;
+ const symbol=String(x.ticker||'').toUpperCase(),record=x.price_history,events=tlCollect(x).filter(r=>!r.future&&!r.cap&&!r.registry&&!r.metadata&&phDay(r.date)&&r.tags.some(t=>['Clinical','Corporate','Financial','Transactions','Stock & valuation'].includes(t))).sort((a,b)=>b.date.localeCompare(a.date));
+ let series=[],local=false,chosen=null,visibleEvents=[],dataState='';
+ if(record&&record.symbol===symbol&&record.currency==='USD'&&record.provider==='Financial Modeling Prep'&&record.cik===String(x.firm?.finance?.cik||'').replace(/^0+/,'')){
+  try{series=phValidate(record.points);dataState='Historical provider series'}catch(e){dataState='Provider series did not pass validation'}
+ }
+ root.innerHTML='<h2>Stock price &amp; company events</h2><p class="note">Daily USD closing prices, split-adjusted but not dividend-adjusted. Event markers use published announcement or filing dates; observed changes do not establish causation.</p><div class="bar"><label>Price history range<select id="ph-window"><option value="90">3 months</option><option value="180">6 months</option><option value="365" selected>1 year</option><option value="730">2 years</option><option value="0">All available</option></select></label><label>Event type<select id="ph-type"><option value="">All clinical &amp; corporate events</option>'+['Clinical','Corporate','Financial','Transactions','Stock & valuation'].map(t=>'<option>'+esc(t)+'</option>').join('')+'</select></label></div><p id="ph-source" class="note" role="status"></p><div id="ph-chart" aria-label="Historical closing price chart"></div><div id="ph-events"></div><div id="ph-reaction" aria-live="polite"></div>'+
+ (symbol?'<details><summary>Use your own authorized historical prices</summary><p>Local CSV only. No file or data is uploaded or stored. Supply daily split-adjusted USD closing prices for '+esc(symbol)+' in the exact format <code>symbol,date,close</code>. Do not mix adjusted and unadjusted prices.</p><label><input type="checkbox" id="ph-authorized"> I confirm I have permission to use these prices and they are split-adjusted USD closes.</label><label>CSV file<input type="file" id="ph-file" accept=".csv,text/csv" disabled></label><p id="ph-import-status" role="status"></p><button type="button" id="ph-reset">Restore published series</button></details>':'<p class="note">No matched listed ticker is available for this organization.</p>');
+ const base=[...series],sourceLabel=()=>{
+  if(!series.length){$('ph-source').textContent=(dataState?dataState+'. ':'')+'No historical price series published for '+(symbol||'this organization')+'. The event chronology below remains available. Use an authorized local CSV if available.';return}
+  $('ph-source').innerHTML=esc((local?'Local CSV · visitor supplied; not independently verified':'Financial Modeling Prep · retrieved '+record.retrieved)+' · '+symbol+' · '+series.length+' daily observations · '+series[0][0]+' to '+series.at(-1)[0])+(local?'':' · '+link(record.source,'Provider source'))+'.';
+ };
+ function renderReaction(ev){
+  chosen=ev||null;if(!ev){$('ph-reaction').innerHTML='';return}
+  const r=phReaction(series,ev.date),pct=v=>(v>0?'+':'')+fmt(v)+'%';
+  $('ph-reaction').innerHTML='<h3>'+esc(ev.title)+'</h3><p>'+esc(ev.date)+' · '+esc(ev.basis)+(ev.eventDay?' · underlying event '+esc(ev.eventDay):'')+'</p><p>'+esc(ev.summary||'Read the source for details.')+'</p>'+ev.sources.map(s=>link(s.url,s.label)).join(' · ')+(r?'<div class="metrics"><div><small>Last close before event · '+esc(r.before[0])+'</small><strong>$'+fmt(r.before[1])+'</strong></div><div><small>First later close · '+esc(r.first[0])+'</small><strong>'+pct(r.firstChange)+'</strong>$'+fmt(r.first[1])+'</div><div><small>Fifth later observation'+(r.fifth?' · '+esc(r.fifth[0]):'')+'</small><strong>'+(r.fifth?pct(r.fifthChange):'Unavailable')+'</strong>'+(r.fifth?'$'+fmt(r.fifth[1]):'')+'</div></div><p class="note">Both changes use the last close before the publication date. Same-day returns are excluded because announcement times are unknown. Not benchmark-adjusted; missing sessions may limit interpretation.</p>':'<p class="note">Insufficient nearby price observations for a reliable date-only comparison.</p>');
+ }
+ function draw(){
+  sourceLabel();const days=Number($('ph-window').value),type=$('ph-type').value;
+  const latest=series.length?series.at(-1)[0]:'ASOF',cutoff=days?new Date(Date.parse(latest)-days*86400000).toISOString().slice(0,10):'0000-01-01';
+  const points=series.filter(r=>r[0]>=cutoff),minDate=points[0]?.[0]||cutoff,maxDate=points.at(-1)?.[0]||latest;
+  // Events after latest close remain in the chronology, but not inside the price chart.
+  visibleEvents=events.filter(e=>(!type||e.tags.includes(type))&&e.date>=cutoff);
+  const plotted=visibleEvents.filter(e=>e.date>=minDate&&e.date<=maxDate).slice(0,24);
+  if(points.length<2)$('ph-chart').innerHTML='<p class="note">No price chart available for the selected range.</p>';
+  else{
+   const W=900,H=320,L=72,R=22,T=25,B=40,min=Math.min(...points.map(p=>p[1])),max=Math.max(...points.map(p=>p[1])),pad=Math.max((max-min)*.08,max*.015,.001),low=Math.max(0,min-pad),high=max+pad;
+   const xp=d=>L+(W-L-R)*phDays(minDate,d)/Math.max(1,phDays(minDate,maxDate)),yp=v=>T+(H-T-B)*(high-v)/(high-low);
+   let segments=[],segment=[];points.forEach((p,i)=>{if(i&&phDays(points[i-1][0],p[0])>7){segments.push(segment);segment=[]}segment.push(p)});segments.push(segment);
+   const grid=Array.from({length:5},(_,i)=>{let v=low+(high-low)*i/4,y=yp(v);return '<line x1="'+L+'" y1="'+y+'" x2="'+(W-R)+'" y2="'+y+'" stroke="#dbe5df"/><text x="'+(L-8)+'" y="'+(y+4)+'" text-anchor="end" font-size="12" fill="currentColor">$'+esc(fmt(v))+'</text>'}).join('');
+   const marks=plotted.map((e,i)=>{let j=visibleEvents.indexOf(e),pos=xp(e.date),c=e.tags.includes('Clinical')?'#b25043':e.tags.includes('Corporate')?'#b18430':'#306e80';return '<g role="button" tabindex="0" data-ph-event="'+j+'" aria-label="'+esc(e.date+' '+e.title)+'" style="cursor:pointer"><line x1="'+pos+'" y1="'+T+'" x2="'+pos+'" y2="'+(H-B)+'" stroke="'+c+'" stroke-dasharray="4 4" opacity=".8"/><circle cx="'+pos+'" cy="'+(T+8+(i%3)*18)+'" r="8" fill="'+c+'"/><text x="'+pos+'" y="'+(T+11+(i%3)*18)+'" text-anchor="middle" font-size="9" fill="white">'+(j+1)+'</text><title>'+esc(e.date+' · '+e.title)+'</title></g>'}).join('');
+   $('ph-chart').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="USD closing prices with dated event markers; use numbered event buttons below">'+grid+segments.map(s=>s.length===1?'<circle r="2" cx="'+xp(s[0][0])+'" cy="'+yp(s[0][1])+'" fill="#087667"/>':'<polyline points="'+s.map(p=>xp(p[0])+','+yp(p[1])).join(' ')+'" fill="none" stroke="#087667" stroke-width="2.5" stroke-linejoin="round"/>').join('')+marks+'<text x="'+L+'" y="'+(H-12)+'" font-size="12" fill="currentColor">'+esc(minDate)+'</text><text x="'+(W-R)+'" y="'+(H-12)+'" text-anchor="end" font-size="12" fill="currentColor">'+esc(maxDate)+'</text></svg><p class="note">Calendar-time axis; gaps longer than seven days are not joined. '+plotted.length+' latest matching markers within price coverage; all matching dated events are listed below.</p>';
+  }
+  $('ph-events').innerHTML='<h3>Clinical &amp; corporate events ('+visibleEvents.length+')</h3>'+(visibleEvents.length?'<div class="ph-event-list">'+visibleEvents.map((ev,i)=>'<button type="button" data-ph-event="'+i+'" aria-pressed="'+(chosen===ev)+'"><span class="ph-event-number">'+(i+1)+'</span><span><small>'+esc(ev.date+' · '+ev.tags.join(' / '))+'</small>'+esc(ev.title)+'</span></button>').join('')+'</div>':'<p class="note">No matching dated source events in this window.</p>');
+  if(!visibleEvents.includes(chosen))chosen=null;renderReaction(chosen);
+ }
+ root.onclick=e=>{const target=e.target.closest('[data-ph-event]');if(!target)return;const ev=visibleEvents[Number(target.dataset.phEvent)];if(!ev)return;renderReaction(ev);root.querySelectorAll('button[data-ph-event]').forEach(b=>b.setAttribute('aria-pressed',String(visibleEvents[Number(b.dataset.phEvent)]===ev)));$('ph-reaction').scrollIntoView({block:'nearest'})};
+ root.onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('g[data-ph-event]')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}};
+ $('ph-window').onchange=$('ph-type').onchange=draw;
+ if(symbol){
+  $('ph-authorized').onchange=()=>{$('ph-file').disabled=!$('ph-authorized').checked};
+  $('ph-file').onchange=async()=>{try{const file=$('ph-file').files[0];if(!$('ph-authorized').checked||!file||file.size>500000)throw Error('Select an authorized CSV under 500 KB.');series=phCSV(await file.text(),symbol);local=true;$('ph-import-status').textContent='Local series loaded in this browser only.';chosen=null;draw()}catch(e){$('ph-import-status').textContent=e.message}finally{$('ph-file').value=''}};
+  $('ph-reset').onclick=()=>{series=[...base];local=false;chosen=null;$('ph-authorized').checked=false;$('ph-file').disabled=true;$('ph-import-status').textContent='Published series restored.';draw()};
+ }
+ draw();
+}
+
 function show(n,x){
  const t=studies(x),f=facts(x),conditions=count(t,3),countries=count(t,8),reg='https://clinicaltrials.gov/search?spons='+encodeURIComponent(n),trurl=i=>'https://clinicaltrials.gov/study/'+i
  const recent=new Set((x.events||[]).flatMap(v=>v.sources.map(s=>s.url)));const events=[...x.windows,...x.deals,...x.news.filter(v=>!recent.has(v.source||v.links?.[0]))].sort(dateSort),seen=new Set()
- $('profile').innerHTML=`<section><small>ORGANIZATION PROFILE</small><h1>${esc(n)}</h1>${esc([x.ticker,x.issuer,x.country,x.classification,x.parent_company&&'Parent · '+x.parent_company].filter(Boolean).join('  ·  '))}<p>${link(x.official_source,'Corporate source')} ${link(x.pipeline_url,'Pipeline')} ${link(reg,'Full registry search')} ${link('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(n),'EDGAR search')}</p><nav><a href="#snapshot">At a glance</a><a href="#valuation">Valuation &amp; forecasts</a><a href="#sales">Revenue & markets</a><a href="#clinical">Disease areas & trials</a><a href="#events">Deals & developments</a></nav><div class="metrics">${[[docs(x).length,'Parsed filings'],[t.length,'Linked studies'],[conditions.length,'Condition labels'],[countries.length,'Trial countries']].map(([v,s])=>'<div><strong>'+v+'</strong>'+s+'</div>').join('')}</div><p class="note">Missing figures are unknown. Directory classifications and sponsor matches require confirmation. Subsidiary and parent results are kept separate.</p></section>
+ $('profile').innerHTML=`<section><small>ORGANIZATION PROFILE</small><h1>${esc(n)}</h1>${esc([x.ticker,x.issuer,x.country,x.classification,x.parent_company&&'Parent · '+x.parent_company].filter(Boolean).join('  ·  '))}<p>${link(x.official_source,'Corporate source')} ${link(x.pipeline_url,'Pipeline')} ${link(reg,'Full registry search')} ${link('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(n),'EDGAR search')}</p><nav><a href="#snapshot">At a glance</a><a href="#company-timeline">Timeline</a><a href="#stock-history">Stock &amp; events</a><a href="#valuation">Valuation &amp; forecasts</a><a href="#sales">Revenue & markets</a><a href="#clinical">Disease areas & trials</a><a href="#events">Deals & developments</a></nav><div class="metrics">${[[docs(x).length,'Parsed filings'],[t.length,'Linked studies'],[conditions.length,'Condition labels'],[countries.length,'Trial countries']].map(([v,s])=>'<div><strong>'+v+'</strong>'+s+'</div>').join('')}</div><p class="note">Missing figures are unknown. Directory classifications and sponsor matches require confirmation. Subsidiary and parent results are kept separate.</p></section>
  ${snapshot(x)}
+ <section id="company-timeline" aria-label="Company intelligence timeline"></section>
+ <section id="stock-history" aria-label="Historical stock prices and events"></section>
  <details id="valuation"><summary>Equity valuation &amp; commercial forecasts</summary></details>
  <section id="sales"><h2>Where revenue comes from</h2><p>${f.length?'Select a filing and disclosure group. Values are in original currency units. Market rows include geographic breakdowns by product when filed.':'No eligible tagged breakdown found. Check annual reports and company disclosures before drawing conclusions.'}</p><div class="bar"><select aria-label="Filing" id="period">${opts(docs(x).map(d=>d.form+' · '+d.end))}</select><select aria-label="Disclosure" id="group">${opts(['All disclosures',...new Set(f.map(r=>r[0]))])}</select><input id="term" aria-label="Filter revenue" placeholder="Product, royalty, country…"><button id="finCSV">Export disclosures</button></div><p class="note">Rows can overlap. Never sum across dimensions. Growth requires a positive comparable prior value. Figures are machine-extracted and may include restatements.</p><div id="reported"></div></section>
  <details><summary>Balance sheet, cash flow & other reported facts · ${Object.keys(x.facts).length}</summary>${table(['Concept','Value','Start','End','Filing'],Object.entries(x.facts).map(([k,v])=>[esc(pretty(k)),esc(v.unit)+' '+fmt(v.val),esc(v.start),esc(v.end),link(v.filing_url,v.form)]))}<p>Check period lengths before comparing quarterly, year-to-date and annual figures.</p>${x.filings.map(v=>link(v.url,v.form+' · '+v.filed)).join(' · ')}</details>
@@ -120,26 +333,150 @@ function show(n,x){
  $('export').onclick=()=>csv(n+' trials',[['Company','NCT','Role','Lead','Title','Conditions','Phase','Status','Primary completion','Updated','Countries','Interventions','Source'],...a.map(([i,r])=>[n,i,...r.map(list),trurl(i)])])}
  for(let id of ['period','group','term'])$(id).oninput=finance
  for(let id of ['condition','phase','search'])$(id).oninput=clinical
- finance();clinical()
+ finance();clinical();mountTimeline(n,x);mountPriceHistory(n,x)
+ const capButton=$('cap-evidence-button');if(capButton)capButton.onclick=()=>{const e=$('market-cap-evidence');if(e){e.open=true;e.scrollIntoView({block:'nearest',behavior:'smooth'});e.querySelector('summary')?.focus({preventScroll:true})}}
  valuation(n,x)
  document.querySelector('a[href="#valuation"]').onclick=e=>{e.preventDefault();$('valuation').open=true;$('valuation').scrollIntoView()}
 }
 // The first screen of every company page: same fields, same order, and a stated gap where data are missing.
 const usd=f=>f?'$'+fmt(Math.round(f.value/1e5)/10)+'m':'Not available',gap='Not collected',cite=f=>f?link(f.url,f.form+' · '+f.end):''
+// Display readable provenance without changing historical values or disguising provider data as a live quote.
+function marketCapEvidence(x){
+ const cap=x.cap;if(!cap)return '';
+ const isHistorical=Number.isFinite(cap.price)&&Number.isFinite(cap.shares)&&cap.shares>0;
+ const source=typeof cap.source==='string'?cap.source:'';
+ const doc=source.match(/^https:\/\/www\.sec\.gov\/Archives\/edgar\/data\/(\d+)\/(\d{18})\/[^/?#]+$/);
+ const index=doc?'https://www.sec.gov/Archives/edgar/data/'+doc[1]+'/'+doc[2]+'/'+doc[2].slice(0,10)+'-'+doc[2].slice(10,12)+'-'+doc[2].slice(12)+'-index.htm':'';
+ const sharesRaw=typeof cap.sharesURL==='string'?cap.sharesURL:'';
+ const cik=sharesRaw.match(/^https:\/\/data\.sec\.gov\/api\/xbrl\/companyfacts\/CIK(\d{10})\.json$/)?.[1];
+ const secCompany=cik?'https://www.sec.gov/edgar/browse/?CIK='+String(Number(cik)):'';
+ const latest=x.firm?.finance?.shares;
+ const exactLatest=latest&&latest.end===cap.shareDate&&latest.value===cap.shares&&x.filings?.find(f=>f.accn===latest.accn&&/^https:\/\/www\.sec\.gov\/Archives\/edgar\/data\/\d+\/\d+\/[\w.-]+\.htm[l]?$/.test(f.url));
+ const verified=typeof cap.sharesFiling==='string'&&/^https:\/\/www\.sec\.gov\/Archives\/edgar\/data\/\d+\/\d+\/[\w.-]+\.htm[l]?$/.test(cap.sharesFiling)?cap.sharesFiling:exactLatest?.url;
+ const provider=source.startsWith('https://financialmodelingprep.com/')?'https://financialmodelingprep.com/':'';
+ const raw=(u,label)=>link(u,label);
+ return '<details id="market-cap-evidence" style="margin:12px 0"><summary>Market capitalization: calculation &amp; sources</summary>'+
+ (isHistorical?'<p><strong>Historical calculation:</strong> '+esc('$'+fmt(cap.price))+' per share × '+esc(fmt(cap.shares))+' shares = '+esc('$'+fmt(Math.round(cap.cap*100)/100)+' million')+'. The quote date and share-count date differ. This is not a current market cap.</p>'+
+ '<p><b>Price evidence · '+esc(cap.date)+'</b><br>'+esc('$'+fmt(cap.price))+' per share, inferred from a reported portfolio position rather than a live exchange quote. '+(index?link(index,'SEC portfolio filing (readable)'):provider?link(provider,'Data provider'):source?'Original data is available under Technical source files.':'Source link unavailable.')+'</p>'+
+ '<p><b>Share-count evidence · '+esc(cap.shareDate)+'</b><br>'+esc(fmt(cap.shares))+' shares used in this estimate. '+(verified?link(verified,'Exact historical SEC filing'):secCompany?link(secCompany,'Browse issuer SEC filings')+' <small>Exact historical filing not confirmed.</small>':'Exact historical filing not confirmed.')+'</p>':
+ '<p><strong>Provider-reported market capitalization:</strong> '+esc('$'+fmt(Math.round(cap.cap*100)/100)+' million')+' as of '+esc(cap.date)+'. No price/share-count calculation supplied. '+(provider?link(provider,'Data provider'):index?link(index,'SEC filing details'):'')+'</p>')+
+ ((source||sharesRaw)?'<details><summary>Technical source files (machine-readable)</summary><p>'+raw(source,provider?'Provider API record':'Original price XML / data')+' '+raw(sharesRaw,'SEC Company Facts JSON')+'</p></details>':'')+'</details>';
+}
 function snapshot(x){
  const c=x.firm,m=c.finance||{},s=c.source,yes=(v,a,b)=>v?a:b
  const tiles=[['Revenue',usd(m.revenue),m.revenue?(m.revenue.start+' to '+m.revenue.end):'',cite(m.revenue)],['R&D expense',usd(m.rd),m.rd?m.rd.start+' to '+m.rd.end:'',cite(m.rd)],['Cash',usd(m.cash),m.cash?'As of '+m.cash.end:'',cite(m.cash)],['Marketable securities',usd(m.securities),m.securities?'As of '+m.securities.end:'',cite(m.securities)],
- ['Cash runway',m.runway?(m.runway.months>36?'Over 36 months':m.runway.months+' months'):'Not calculated',m.runway?(m.runway.securities_included?'Cash and short-term securities':'Cash only, no short-term securities reported')+' ÷ average monthly operating cash use, '+m.runway.start+' to '+m.runway.end+'. Long-term securities are not counted.':'Needs matching cash and operating cash flow',''],['Shares outstanding',m.shares?fmt(m.shares.value):gap,m.shares?'As of '+m.shares.end:'',cite(m.shares)],['Market cap estimate',x.cap?'$'+fmt(Math.round(x.cap.cap))+'m':gap,x.cap?'Price on '+x.cap.date+(x.cap.shareDate?' × shares on '+x.cap.shareDate:''):'',x.cap?link(x.cap.source,'Price')+' '+link(x.cap.sharesURL,'Shares'):''],['Public float',m.float?usd(m.float):gap,m.float?'Value held by non-affiliates on '+m.float.end+'. Not today’s market cap':'Live market cap needs a licensed price feed',cite(m.float)]]
+ ['Cash runway',m.runway?(m.runway.months>36?'Over 36 months':m.runway.months+' months'):'Not calculated',m.runway?(m.runway.securities_included?'Cash and short-term securities':'Cash only, no short-term securities reported')+' ÷ average monthly operating cash use, '+m.runway.start+' to '+m.runway.end+'. Long-term securities are not counted.':'Needs matching cash and operating cash flow',''],['Shares outstanding',m.shares?fmt(m.shares.value):gap,m.shares?'As of '+m.shares.end:'',cite(m.shares)],['Market cap estimate',x.cap?'$'+fmt(Math.round(x.cap.cap))+'m':gap,x.cap?(Number.isFinite(x.cap.price)&&Number.isFinite(x.cap.shares)?'Historical estimate · price '+x.cap.date+' · shares '+x.cap.shareDate:'Provider-reported · '+x.cap.date):'',x.cap?'<button type="button" id="cap-evidence-button" style="padding:5px 9px;margin-top:8px;font-size:13px">View price &amp; share evidence</button>':''],['Public float',m.float?usd(m.float):gap,m.float?'Value held by non-affiliates on '+m.float.end+'. Not today’s market cap':'Live market cap needs a licensed price feed',cite(m.float)]]
  return '<style>#snapshot .metrics strong{font-size:18px;font-family:inherit}#snapshot .metrics>div{flex:1 1 150px}</style><section id="snapshot"><h2>At a glance</h2>'+(c.members.length?'<details><summary>Includes '+c.members.length+' related name'+(c.members.length>1?'s':'')+'</summary><p>'+c.members.map(v=>esc(v.name)+' <small>'+esc(v.relationship)+' · '+esc(v.basis)+'</small>').join('<br>')+'</p></details>':'')+
  (c.former.length?'<p>Formerly '+c.former.map(v=>esc(v.former)+(v.date?' until '+esc(v.date):'')+' '+link(v.source,'Source')).join(', ')+'</p>':'')+[...c.acquired.map(v=>['Acquired by '+v.buyerName,v]),...c.acquisitions.map(v=>['Acquired '+v.sellerName,v])].map(([t,v])=>'<p>'+esc(t)+(v.date?' · '+esc(v.date):'')+' '+link(v.source,'Source')+'</p>').join('')+
- '<div class="metrics">'+tiles.map(([k,v,d,u])=>'<div><small>'+k+'</small><strong>'+esc(v)+'</strong><small>'+esc(d)+'</small> '+u+'</div>').join('')+'</div>'+(m.period&&!m.current?'<p class="note">The latest filing in the database ended '+esc(m.period)+'. Check for a newer one.</p>':'')+
+ '<div class="metrics">'+tiles.map(([k,v,d,u])=>'<div><small>'+k+'</small><strong>'+esc(v)+'</strong><small>'+esc(d)+'</small> '+u+'</div>').join('')+'</div>'+marketCapEvidence(x)+(m.period&&!m.current?'<p class="note">The latest filing in the database ended '+esc(m.period)+'. Check for a newer one.</p>':'')+
  '<h3>Alzheimer’s programs</h3>'+table(['Drug','Recorded stage','Mechanism','Verification','Evidence'],x.programs.map(v=>['<a href="/drugs/'+esc(v.id)+'/">'+esc(v.name)+'</a>',esc(v.stage),esc(v.mechanism),'<b>'+esc(v.verification.label)+'</b><br><small>'+esc(v.verification.reason)+'</small>',link(v.verification.evidence||v.source,'Source')]))+
  '<h3>Upcoming catalysts</h3>'+table(['When','Event','Basis'],x.calendar.map(v=>[esc(v.day||v.month),esc(v.title),link(v.source,v.confirmed?'Company guidance':'Registry estimate')]))+
  '<p class="note">Source coverage · Newsroom: '+yes(s.news,'collected','not collected')+' · Official page: '+yes(s.pipeline,'checked','not checked')+' · SEC filings: '+yes(s.filings,'collected','none matched')+' · Trial registry: '+yes(s.registry,'matched','no match')+'</p></section>'
 }
 async function get(p){let r=await fetch(p);if(!r.ok)throw Error();return r.json()}
-let names,paths,seq=0,former={}
-async function render(){let id=++seq,n=$('pick').value,p=$('peer').value;let keep=n&&$('profile').dataset.company===n;$('compare').innerHTML='';if(!keep){$('profile').innerHTML='';delete $('profile').dataset.company}$('status').textContent=n?'Loading…':'No matching organization';if(!n)return
- try{let read=k=>all?all[k]:get(paths[k]+'.json'),x=await read(n);if(id!==seq)return;if(!keep){show(n,x);$('profile').dataset.company=n}$('status').textContent='';if(!all)history.replaceState(null,'','?company='+encodeURIComponent(n));if(p&&n!==p){let y=await read(p);if(id!==seq)return;let a=summary(x),b=summary(y);$('compare').innerHTML='<h2>Side by side</h2>'+table(['Annual disclosures & activity',n,p],['Issuer or type','Revenue tags','R&D','Net income','Linked studies','Direct lead matches','Top conditions','Trial locations'].map((s,i)=>[s,a[i],b[i]]))+'<small>Check currencies, fiscal dates, reporting scope and sample limits before comparing.</small>'}}catch(e){$('status').textContent='Profile unavailable. Reload to retry.';console.error(e)}}
-;(async()=>{const index=all?{companies:all,aliases:{}}:await get('directory.json');paths=index.companies;for(const [a,c] of Object.entries(index.aliases))(former[c]??=[]).push(a);names=Object.keys(paths).sort();const wanted=new URLSearchParams(location.search).get('company');$('pick').innerHTML=opts(names);$('peer').innerHTML='<option value="">Choose peer</option>'+opts(names);let n=index.aliases[wanted]||wanted;$('pick').value=names.includes(n)?n:'Biogen';$('pick').onchange=$('peer').onchange=render;$('query').oninput=()=>{$('pick').innerHTML=opts(names.filter(s=>[s,...(former[s]||[])].join(' ').toLowerCase().includes($('query').value.toLowerCase())));render()};render()})().catch(()=>$('status').textContent='Directory unavailable. Reload to retry.')
+// Bookmarkable company research and explicit comparison workspace. No default company.
+let names=[],paths={},aliases={},tickers={},former={},selected=[],comparisonSeq=0,profiles=new Map;
+const researchParams=new URLSearchParams(location.search),compareMode=researchParams.get('mode')==='compare';
+const companyURL=(name,peer='')=>'?'+new URLSearchParams({company:name,...(peer?{timelinePeer:peer}:{})});
+function comparisonURL(companies){const p=new URLSearchParams({mode:'compare'});companies.forEach(n=>p.append('company',n));return '?'+p}
+const matchName=(n,q)=>[n,tickers[n],...(former[n]||[])].join(' ').toLowerCase().includes(q.toLowerCase().trim());
+function readProfile(n){
+ if(!profiles.has(n)){const p=all?Promise.resolve(all[n]):get(paths[n]+'.json');profiles.set(n,p);p.catch(()=>profiles.delete(n))}
+ return profiles.get(n);
+}
+function directory(){
+ $('directory').hidden=false;$('directory-query').oninput=drawDirectory;
+ drawDirectory();
+}
+function drawDirectory(){
+ const q=$('directory-query').value.trim(),matches=names.filter(n=>matchName(n,q)),limit=q?60:24;
+ $('directory-results').innerHTML='<p class="note">'+matches.length+' matching organizations'+(matches.length>limit?' · showing '+limit+'; narrow your search or use the screener':'')+'</p>'+(!matches.length?'<p>No matching organizations.</p>':'<div class="company-results">'+matches.slice(0,limit).map(n=>'<div><a class="company-name" href="'+esc(companyURL(n))+'">'+esc(n)+'</a>'+(tickers[n]?'<small>'+esc(tickers[n])+'</small>':'')+' <a class="text-link" href="'+esc(comparisonURL([n]))+'">Compare</a></div>').join('')+'</div>');
+}
+const cmpMetrics={
+ revenue:['Revenue','flow','USD m'],rd:['R&D expense','flow','USD m'],net:['Net income / loss','flow','USD m'],operating:['Operating cash flow','flow','USD m'],cash:['Cash balance','instant','USD m'],securities:['Short-term marketable securities','instant','USD m'],debt:['Long-term debt (noncurrent)','instant','USD m'],cap:['Market cap estimate','instant','USD m'],price:['Historical share price','instant','USD/share'],shares:['Shares outstanding','instant','shares'],runway:['Estimated cash runway','instant','months'],trials:['Linked trial records','count','records'],lead:['Direct lead trial matches','count','records'],programs:['Recorded AD programs','count','programs'],conditions:['Registry condition labels','count','labels'],countries:['Trial countries','count','countries']
+};
+function cmpSeries(x,key,period){
+ if(!x)return [];
+ const unit=cmpMetrics[key]?.[2],basis=cmpMetrics[key]?.[1],m=x.firm?.finance||{};
+ if(basis==='count'){
+  const t=studies(x), v={trials:t.length,lead:t.filter(([,r])=>r[0]==='Lead').length,programs:(x.programs||[]).length,conditions:count(t,3).length,countries:count(t,8).length}[key];
+  return [{value:v,date:x.date||'',unit,description:'Records in this snapshot; coverage differs'}];
+ }
+ if(key==='runway'){
+  const v=m.runway;if(!v||!Number.isFinite(v.months)||!tlDate(v.end))return [];
+  return [{value:v.months,date:v.end,start:v.start,unit,source:m.cash?.url,description:'Estimated liquidity / monthly operating cash use; '+(v.securities_included?'includes short-term securities':'cash only')+'; basis '+(v.period||'reported')}];
+ }
+ if(key==='securities'||key==='net'){
+  // The same dimensional, currency and duration guards used by timeline history.
+  return tlSeries(x,key,period).map(v=>({...v,value:v.value/1e6,unit}));
+ }
+ const series=tlSeries(x,key,period).map(v=>({...v,value:v.unit==='USD'?v.value/1e6:v.value,unit}));
+ // Issuer snapshot shares are an explicitly reported point (not a price-derived estimate).
+ if(key==='shares'&&Number.isFinite(m.shares?.value)&&tlDate(m.shares.end)&&!series.some(v=>v.date===m.shares.end))series.push({value:m.shares.value,date:m.shares.end,unit,source:m.shares.url,form:m.shares.form});
+ return series.sort((a,b)=>a.date.localeCompare(b.date));
+}
+function cmpBars(values,unit){
+ const finite=values.filter(r=>Number.isFinite(r.point?.value)),negative=finite.some(r=>r.point.value<0),positive=finite.some(r=>r.point.value>0);
+ const max=Math.max(1e-12,...finite.map(r=>Math.abs(r.point.value))),both=negative&&positive;
+ const valueLabel=v=>unit==='USD m'?'$'+fmt(v)+'m':unit==='USD/share'?'$'+fmt(v):fmt(v)+' '+unit;
+ return values.map(({name,point})=>{
+  const value=point?.value,valid=Number.isFinite(value),part=valid?Math.abs(value)/max*100*(both?0.5:1):0;
+  const left=both?(value<0?50-part:50):(negative&&!positive?100-part:0),color=value<0?'#ad594b':'#287e72';
+  return '<div class="cmp-row"><div class="cmp-name"><a href="'+esc(companyURL(name))+'">'+esc(name)+'</a><small>'+esc(point?.start?point.start+' → '+point.date:point?.date||'Date not reported')+'</small></div><div class="cmp-track" aria-hidden="true">'+(both?'<span class="cmp-zero"></span>':'')+(valid?'<i style="left:'+left+'%;width:'+part+'%;background:'+color+'"></i>':'')+'</div><div class="cmp-value">'+(valid?esc(valueLabel(value)):'Not available')+'</div><small class="cmp-source">'+(point?.cap?'<a href="'+esc(companyURL(name)+'#market-cap-evidence')+'">Market-cap evidence</a>':link(point?.source,point?.form||'Source'))+'</small>'+(point?.description?'<small class="cmp-note">'+esc(point.description)+'</small>':'')+'</div>';
+ }).join('');
+}
+function updateComparison(){
+ const id=++comparisonSeq,chosen=[...selected];
+ $('cmp-selected').innerHTML=chosen.map(n=>'<span class="cmp-chip">'+esc(n)+' <button type="button" data-remove-company="'+esc(n)+'" aria-label="Remove '+esc(n)+'">×</button></span>').join('')||'<p class="note">Search for companies to add.</p>';
+ $('cmp-selection-count').textContent=chosen.length+' of 6 selected';
+ history.replaceState(null,'',comparisonURL(chosen));
+ drawPeerResults();
+ $('cmp-output').innerHTML=chosen.length<2?'<p class="note">Select at least two companies to compare.</p>':'<p role="status">Loading company profiles…</p>';
+ if(chosen.length<2)return;
+ Promise.allSettled(chosen.map(readProfile)).then(results=>{
+  if(id!==comparisonSeq)return;
+  const data=chosen.map((name,i)=>({name,x:results[i].status==='fulfilled'?results[i].value:null}));
+  $('cmp-output').innerHTML='<section><h2>Interactive comparison</h2><div class="bar"><label>Indicator<select id="cmp-metric">'+Object.entries(cmpMetrics).map(([k,v])=>'<option value="'+k+'">'+esc(v[0])+'</option>').join('')+'</select></label><label>Reporting period<select id="cmp-period"><option value="annual">Annual</option><option value="quarter">Quarterly</option></select></label><label>Observation date<select id="cmp-date"></select></label></div><div id="cmp-chart" class="cmp-chart" role="region" aria-label="Company comparison bar chart"></div><button id="cmp-csv" type="button">Export displayed comparison CSV</button></section><section><h2>Side-by-side research</h2><p class="note">Reported values, fiscal dates, currencies and registry coverage differ. Counts represent linked records, not clinical success.</p>'+table(['Annual disclosures & activity',...chosen],['Issuer or type','Revenue tags','R&D','Net income','Linked studies','Direct lead matches','Top conditions','Trial locations'].map((s,i)=>[s,...data.map(d=>d.x?summary(d.x)[i]:'Profile unavailable')]))+'</section><section><h2>Recent company developments</h2><div class="cmp-event-grid">'+data.map(d=>'<div><h3><a href="'+esc(companyURL(d.name))+'">'+esc(d.name)+'</a></h3>'+(d.x?tlCollect(d.x).filter(v=>!v.future&&!v.cap&&!v.metadata&&!v.registry).sort(dateSort).slice(0,4).map(v=>'<p><small>'+esc(v.date)+'</small><br>'+esc(v.title)+'</p>').join(''):'<p>Profile unavailable.</p>')+'<p><a href="'+esc(companyURL(d.name,chosen.find(n=>n!==d.name))+'#company-timeline')+'">Open timeline with selected peer</a></p></div>').join('')+'</div></section>';
+  let displayed=[];
+  const draw=(reset=false)=>{
+   const key=$('cmp-metric').value,period=$('cmp-period').value,[label,basis,unit]=cmpMetrics[key],series=data.map(d=>({name:d.name,s:cmpSeries(d.x,key,period)}));
+   $('cmp-period').disabled=basis!=='flow';
+   const dates=[...new Set(series.flatMap(d=>d.s.map(v=>v.date).filter(Boolean)))].sort().reverse();
+   const previously=$('cmp-date').value;$('cmp-date').innerHTML='<option value="">Latest eligible per company</option>'+dates.map(d=>'<option>'+esc(d)+'</option>').join('');
+   if(!reset&&dates.includes(previously))$('cmp-date').value=previously;
+   $('cmp-date').disabled=basis==='count';
+   const date=$('cmp-date').value;
+   displayed=series.map(d=>({name:d.name,point:date?d.s.find(v=>v.date===date):d.s.at(-1)}));
+   const num=displayed.filter(r=>Number.isFinite(r.point?.value)).length;
+   $('cmp-chart').innerHTML='<h3>'+esc(label)+' · '+esc(unit)+'</h3><p class="note">'+num+' of '+data.length+' companies have eligible observations. '+(basis==='flow'?'Only '+period+' periods; no mixing annual, quarterly or year-to-date values. ':basis==='count'?'Counts reflect current stored records and coverage, not total activity. ':'Dated observations; not live stock quotes. ')+(!date&&basis!=='count'?'Dates may differ. Select an exact period end for date-aligned comparisons. ':'')+'Missing values are not zero.</p>'+cmpBars(displayed,unit);
+   $('cmp-csv').onclick=()=>csv('Company comparison '+label,[['Company','Indicator','Value','Unit','Period start','Observation date','Source','Context'],...displayed.map(d=>[d.name,label,d.point?.value??'',unit,d.point?.start||'',d.point?.date||'',d.point?.source||'',d.point?.description||''])]);
+  };
+  $('cmp-metric').onchange=$('cmp-period').onchange=()=>draw(true);$('cmp-date').onchange=()=>draw();draw(true);
+ });
+}
+function drawPeerResults(){
+ const q=$('cmp-query').value.trim(),matches=q?names.filter(n=>!selected.includes(n)&&matchName(n,q)):[],out=$('cmp-matches');
+ out.innerHTML=!q?'<p class="note">Type a company name, ticker or known alias.</p>':!matches.length?'<p class="note">No additional matches.</p>':'<div class="cmp-search-list">'+matches.slice(0,12).map(n=>'<button type="button" data-add-company="'+esc(n)+'" '+(selected.length>=6?'disabled':'')+'>'+esc(n)+(tickers[n]?' · '+esc(tickers[n]):'')+' <span aria-hidden="true">+</span></button>').join('')+'</div>'+(matches.length>12?'<p class="note">Refine your search for more matches.</p>':'');
+}
+function startComparison(){
+ $('comparison-workspace').hidden=false;
+ selected=[...new Set(researchParams.getAll('company').map(n=>aliases[n]||n).filter(n=>Object.hasOwn(paths,n)))].slice(0,6);
+ $('cmp-query').oninput=drawPeerResults;
+ $('cmp-matches').onclick=e=>{const b=e.target.closest('[data-add-company]');if(!b||selected.length>=6)return;const n=b.dataset.addCompany;if(!selected.includes(n)){selected.push(n);$('cmp-query').value='';updateComparison();$('cmp-query').focus()}};
+ $('cmp-selected').onclick=e=>{const b=e.target.closest('[data-remove-company]');if(!b)return;selected=selected.filter(n=>n!==b.dataset.removeCompany);updateComparison()};
+ updateComparison();
+}
+async function showProfile(n){
+ $('profile-nav').hidden=false;$('profile-compare').href=comparisonURL([n]);$('status').textContent='Loading company profile…';
+ try{const x=await readProfile(n);show(n,x);$('profile').dataset.company=n;$('status').textContent='';document.title=n+' · Company research · NeuroDrug Atlas';
+  const peer=aliases[researchParams.get('timelinePeer')]||researchParams.get('timelinePeer');
+  if(peer&&peer!==n&&Object.hasOwn(paths,peer)){try{$('company-timeline')?.setPeer?.(peer,await readProfile(peer));$('company-timeline')?.querySelector('[data-tl-cat="Competitive"]')?.click()}catch(e){$('company-timeline')?.setPeer?.(peer,null)}}
+  if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){if(target.tagName==='DETAILS')target.open=true;target.scrollIntoView()}}
+ }catch(e){$('status').textContent='Profile unavailable. Reload to retry.';console.error(e)}
+}
+;(async()=>{const index=all?{companies:all,aliases:{},tickers:Object.fromEntries(Object.entries(all).map(([n,x])=>[n,x.ticker||'']))}:await get('directory.json');paths=index.companies;aliases=index.aliases||{};tickers=index.tickers||{};for(const [a,c] of Object.entries(aliases))(former[c]??=[]).push(a);names=Object.keys(paths).sort();
+ const wanted=researchParams.get('company'),n=aliases[wanted]||wanted;
+ if(compareMode)startComparison();else if(wanted&&Object.hasOwn(paths,n))showProfile(n);else{if(wanted)$('status').textContent='Company not found. Search the directory.';directory()}
+})().catch(e=>{$('status').textContent='Directory unavailable. Reload to retry.';console.error(e)})
+
 </script></html>

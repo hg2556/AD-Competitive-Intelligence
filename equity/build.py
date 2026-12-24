@@ -185,7 +185,7 @@ def build():
     target.mkdir(exist_ok=True)
     template=(here/'view.html').read_text().replace('ASOF',today)
     (target/'index.html').write_text(template.replace('/*DATA*/null','null'))
-    (target/'directory.json').write_text(dump(dict(companies={n:slug(n) for n in sorted(out)},aliases=aliases)))
+    (target/'directory.json').write_text(dump(dict(companies={n:slug(n) for n in sorted(out)},aliases=aliases,tickers={n:x.get('ticker') for n,x in out.items() if x.get('ticker')})))
     for n,x in out.items():(target/(slug(n)+'.json')).write_text(dump(x))
     if pack:Path('Company_Research.html').write_text(template.replace('/*DATA*/null',dump(out).replace('<','\\u003c')))
     print('Company profiles',len(out),'issuer matches',sum(bool(x['issuer']) for x in out.values()))
