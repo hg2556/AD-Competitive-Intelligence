@@ -99,6 +99,8 @@ jobs:
         env:
           CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
           ATLAS_PUBLISH_FMP: ${{ vars.ATLAS_PUBLISH_FMP }}
+          ATLAS_PUBLISH_FMP_HISTORY: ${{ vars.ATLAS_PUBLISH_FMP_HISTORY }}
+          ATLAS_FMP_HISTORY_ISSUERS: ${{ vars.ATLAS_FMP_HISTORY_ISSUERS }}
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
         run: |
           python scripts/pipeline.py publication
