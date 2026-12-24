@@ -37,10 +37,12 @@ def canonical_search(h):
     start=" const groups=new Map(),out=[],relations=new Map();"
     if h.count(start)!=1:raise ValueError('Search integration changed')
     h=h.replace(start,r""" const groups=new Map(),out=[],relations=new Map();
- const events=new Map(), filings=new Map();
- for(const f of (window.ndaCanonicalFeed?.filings||[])){filings.set(cimCanonical(f.source),f);filings.set(cimCanonical(f.detail_source),f);}
+ const events=new Map(), filings=new Map(), byAccession=new Map(), eventById=new Map();
+ const secAccession=url=>{const m=String(url||'').match(/\/edgar\/data\/\d+\/(\d{18})(?:\/|$)/i);return m?m[1].slice(0,10)+'-'+m[1].slice(10,12)+'-'+m[1].slice(12):'';};
+ for(const f of (window.ndaCanonicalFeed?.filings||[])){filings.set(cimCanonical(f.source),f);filings.set(cimCanonical(f.detail_source),f);if(f.accession)byAccession.set(f.accession,f);}
  const eventRoutes={'Company':'Company news','Regulatory':'Regulatory intelligence','Financial':'Corporate filings','Deal':'Company news'};
  for(const ev of (window.ndaCanonicalFeed?.records||[])){
+  eventById.set(ev.id,ev);
   for(const source of (ev.sources||[]))events.set(cimCanonical(source.url),ev);
   // Published stories must be searchable even when absent from optional legacy indexes.
   if(eventRoutes[ev.kind]&&ev.sources?.[0]?.url)add('Intelligence',ev.id,ev.title,ev.company||'',[ev.title,ev.company,(ev.companies||[]).join(' ')].join(' '),ev.sources[0].url,eventRoutes[ev.kind],null,ev.date);
@@ -48,9 +50,9 @@ def canonical_search(h):
  // One event may be found under multiple source URLs, but legacy routes and source links remain members.
  for(const r of list){
   if(r.type!=='Intelligence')continue;
-  const f=filings.get(cimCanonical(r.url));
-  if(f){r.title=f.title;r.text=[f.title,f.summary,f.implication,f.accession,f.company].join(' ');r.sub=[f.company,f.form,f.date,f.accession,f.evidence_state].join(' · ');r.filing=f;}
-  const ev=events.get(cimCanonical(r.url));
+  const f=filings.get(cimCanonical(r.url))||byAccession.get(secAccession(r.url));
+  if(f){r.title=f.title;r.text=[f.title,f.summary,f.implication,f.accession,f.company,r.text].join(' ');r.sub=[f.company,f.form,f.date,f.accession,f.evidence_state].join(' · ');r.filing=f;}
+  const ev=events.get(cimCanonical(r.url))||eventById.get(f?.event_id);
   if(ev){
     r.eventId=ev.id;r.event=ev;
     r.text=[ev.title,ev.company,(ev.companies||[]).join(' '),r.title,ev.summary,ev.implication,ev.status_signal].join(' ');

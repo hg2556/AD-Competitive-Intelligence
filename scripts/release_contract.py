@@ -2,7 +2,7 @@
 import hashlib, html, json, os, re, time, urllib.parse as url, urllib.request
 from collections import defaultdict, Counter
 from pathlib import Path
-from datetime import date
+from datetime import date, timedelta
 
 def read(path):return json.loads(Path(path).read_text())
 def write(path,obj):
@@ -126,6 +126,71 @@ def verify_recovery(report):
             if not valid(v['source']) or key in seen or (v['date'] and not evidence_day(v['date'],rec['snapshot'])):raise ValueError('Invalid/duplicate/future evidence reference')
             seen.add(key)
 
+def price_history_rows(payload,ticker,start,end):
+    """Accept exact-symbol daily split-adjusted closes only; no interpolation or mixed series."""
+    if not isinstance(payload,list):raise ValueError('History response is not a list')
+    values={}
+    for row in payload:
+        if not isinstance(row,dict) or row.get('symbol')!=ticker:raise ValueError('History symbol mismatch')
+        day=row.get('date')
+        try:parsed=date.fromisoformat(day)
+        except (ValueError,TypeError):raise ValueError('Invalid history date')
+        if day!=str(parsed) or not start<=parsed<=end:continue
+        close=row.get('close')
+        if isinstance(close,bool) or not isinstance(close,(int,float)) or not 0<close<1e9:raise ValueError('Invalid close')
+        if day in values and values[day]!=close:raise ValueError('Conflicting daily closes')
+        values[day]=close
+    return [[day,values[day]] for day in sorted(values)]
+
+def price_history_selection(raw):
+    """Explicit ticker:CIK allowlist, owner confirms listed USD share identity and rights."""
+    result={}
+    for item in raw.split(','):
+        item=item.strip()
+        if not item:continue
+        m=re.fullmatch(r'([A-Z]{1,5}):(\d{1,10})',item)
+        if not m or m[1] in result:raise ValueError('Invalid or duplicate historical price issuer')
+        result[m[1]]=str(int(m[2]))
+    if len(result)>40:raise ValueError('Maximum 40 authorized historical price issuers per build')
+    return result
+
+def publish_price_history(equity,ep):
+    """Existing publication service, explicitly opted in. Never write API responses to Git data/."""
+    enabled=os.getenv('ATLAS_PUBLISH_FMP_HISTORY','').lower() in ('1','true','yes') and os.getenv('FMP_API_KEY') and os.getenv('ATLAS_OFFLINE')!='1'
+    if not enabled:return
+    try:allowed=price_history_selection(os.getenv('ATLAS_FMP_HISTORY_ISSUERS',''))
+    except ValueError:print('Historical price collection skipped: invalid issuer allowlist');return
+    if not allowed:return
+    # No today's intraday prices. Re-fetch the bounded window so split corrections replace the old series.
+    end=date.today()-timedelta(days=1);start=end-timedelta(days=730)
+    deadline=time.monotonic()+150
+    eligible=defaultdict(list)
+    for name,slug in ep.items():
+        x=read(equity/(slug+'.json'))
+        symbol=x.get('ticker');firm=x.get('firm') or {};m=firm.get('finance') or {}
+        cik=str(m.get('cik') or '').lstrip('0')
+        if symbol in allowed and allowed[symbol]==cik and firm.get('ticker')==symbol and m.get('issuer'):
+            eligible[symbol].append((slug,x,cik))
+    for ticker,items in sorted(eligible.items()):
+        if len(items)!=1:print('History identity ambiguous',ticker);continue
+        if time.monotonic()>=deadline:print('History budget reached');break
+        slug,x,cik=items[0]
+        try:
+            query=dict(symbol=ticker,**{'from':str(start),'to':str(end)})
+            public_source='https://financialmodelingprep.com/stable/historical-price-eod/full?'+url.urlencode(query)
+            request=public_source+'&'+url.urlencode({'apikey':os.environ['FMP_API_KEY']})
+            with urllib.request.urlopen(request,timeout=5) as response:raw=json.loads(response.read(3_000_001))
+            rows=price_history_rows(raw,ticker,start,end)
+            if len(rows)<2:raise ValueError('Insufficient history')
+            x['price_history']=dict(symbol=ticker,cik=cik,currency='USD',basis='Split-adjusted daily close; not dividend adjusted',provider='Financial Modeling Prep',source=public_source,retrieved=str(date.today()),points=rows)
+            write(equity/(slug+'.json'),x)
+            print('Historical closes',ticker,len(rows))
+        except Exception:
+            # Never include exception URLs (which may include the API key).
+            print('Historical price unavailable',ticker)
+        time.sleep(.35)
+
+
 def build(site=Path('site')):
     data=site/'data';D=lambda n:read(data/(n+'.json'))
     m=D('master');u=unique(D('company_universe')['records'],'company');p=unique(m['science'],'id');t=unique(D('clinical_trials')['trials'],'nct_id');n=unique(D('normalized_entities')['records'],'id')
@@ -180,6 +245,7 @@ def build(site=Path('site')):
         o['sales_date']=annual.get('end')
         o['sales_source']=annual.get('url')
     if enabled:write(cache,quotes)
+    publish_price_history(equity,ep)
     ownership=[x for x in read('config/ownership_evidence.json') if valid(x.get('source'))]
     programs={};baseline=[]
     for pid,x in p.items():

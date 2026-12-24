@@ -31,6 +31,16 @@ def get(url):
         if len(b)>4000000:raise ValueError('Large filing')
         return b
 
+def screening_excerpt(body,pos,before=100,after=240):
+    """Context only, not a headline. Never split a word at either edge."""
+    if pos<0:return ''
+    start=max(0,pos-before);end=min(len(body),pos+after)
+    if start and not body[start-1].isspace() and not body[start].isspace():
+        while start<pos and not body[start].isspace():start+=1
+    if end<len(body) and not body[end].isspace() and not body[end-1].isspace():
+        while end>pos and not body[end-1].isspace():end-=1
+    return ('… ' if start else '')+body[start:end].strip()+(' …' if end<len(body) else '')
+
 def main(reader=get):
     old=read('filing_evidence.json');cached={r['accession']:r for r in old}
     news=json.loads((DATA/'company_news.json').read_text())
@@ -45,7 +55,7 @@ def main(reader=get):
     for _,_,_,name,f in sorted(eligible,key=lambda x:(x[0],x[1],-int(x[2].replace('-','')))):
         if budget<=0 or time.monotonic()-start>300:break
         acc=f['accession']
-        if acc in cached and cached[acc].get('extraction_version')==2:continue
+        if acc in cached and cached[acc].get('extraction_version') in (2,3):continue
         try:
             budget-=1
             doc=Text(reader(f['source']));link=exhibit(doc,f['source']);source=f['source']
@@ -57,7 +67,7 @@ def main(reader=get):
             hit=next((k for k in keys if mentions(body,k)),None)
             pos=body.lower().find(hit.lower()) if hit else 0
             headline=next((b for b in doc.blocks[:60] if 40<=len(b)<=240 and re.search(r'announces|reports|provides|release|results|agreement|initiates|completes',b,re.I) and not re.search(r'forward.looking|press release dated|exhibit 99',b,re.I)), '') if source!=f['source'] else ''
-            cached[acc]=dict(f,extraction_version=2,headline=headline,company=name,link=source,match=hit,excerpt=body[max(0,pos-100):pos+240] if hit else '',checked=NOW,kind='Exhibit 99.1' if link and source==link else 'Filing text',date_basis='SEC filing date',review_status='Screening only')
+            cached[acc]=dict(f,extraction_version=3,headline=headline,company=name,link=source,match=hit,excerpt=screening_excerpt(body,pos) if hit else '',checked=NOW,kind='Exhibit 99.1' if link and source==link else 'Filing text',date_basis='SEC filing date',review_status='Screening only')
         except Exception as e:
             fail.append(dict(company=name,accession=acc,error=str(e)[:130]))
             if getattr(e,'code',0) in (403,429):break
