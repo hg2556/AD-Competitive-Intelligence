@@ -1,0 +1,346 @@
+{
+ "steps": {
+  "trials": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:21:22+00:00",
+   "seconds": 27.9,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:21:22+00:00",
+   "fingerprint": "9067108d9d2fd3ad"
+  },
+  "discovery": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:21:39+00:00",
+   "seconds": 16.8,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:21:39+00:00",
+   "fingerprint": "1ffca3e735391817"
+  },
+  "pubmed": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:21:48+00:00",
+   "seconds": 8.3,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:21:48+00:00",
+   "fingerprint": "6331343a92b112d7"
+  },
+  "fda": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:21:55+00:00",
+   "seconds": 7.7,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:21:55+00:00",
+   "fingerprint": "37af528593dac278"
+  },
+  "sec": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:22:00+00:00",
+   "seconds": 5.2,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:22:00+00:00",
+   "fingerprint": "47f5623de1538443"
+  },
+  "source discovery": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:22:26+00:00",
+   "seconds": 25.8,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:22:26+00:00",
+   "fingerprint": "4a970793488d0df6"
+  },
+  "announcements": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:26:27+00:00",
+   "seconds": 240.6,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:26:27+00:00",
+   "fingerprint": "d9d8e9c1d8cf6dbd"
+  },
+  "company pages": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:27:52+00:00",
+   "seconds": 85.4,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:27:52+00:00",
+   "fingerprint": "a59675757a3dd0a1"
+  },
+  "source coverage": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:27:53+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:27:53+00:00",
+   "fingerprint": "4a970793488d0df6"
+  },
+  "deals": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:27:53+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:27:53+00:00",
+   "fingerprint": "0b23fe621890d61b"
+  },
+  "finance": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:28:39+00:00",
+   "seconds": 46.7,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:28:39+00:00",
+   "fingerprint": "50c6d45f00dc78a7"
+  },
+  "filing evidence": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:28:40+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:28:40+00:00",
+   "fingerprint": "2cae1212d6b4c34e"
+  },
+  "secondary feeds": {
+   "service": "ingestion",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:39+00:00",
+   "seconds": 59.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:39+00:00",
+   "fingerprint": "9e8faf68c9848990"
+  },
+  "cross-source records": {
+   "service": "entities",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:42+00:00",
+   "seconds": 3.0,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:42+00:00",
+   "fingerprint": "2a167a3690800960"
+  },
+  "normalized entities": {
+   "service": "entities",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:42+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:42+00:00",
+   "fingerprint": "ce72f90563f5f887"
+  },
+  "program review queue": {
+   "service": "verification",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:43+00:00",
+   "seconds": 0.6,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:43+00:00",
+   "fingerprint": "2c6b77b862fd1df4"
+  },
+  "registry reconciliation": {
+   "service": "verification",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:44+00:00",
+   "seconds": 1.5,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:44+00:00",
+   "fingerprint": "0123d32c69826974"
+  },
+  "events": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:44+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:44+00:00",
+   "fingerprint": "d07a0ca8d08a2287"
+  },
+  "scientific signals": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:51+00:00",
+   "seconds": 6.5,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:51+00:00",
+   "fingerprint": "a0d49f0c3e3c5144"
+  },
+  "therapeutic evolution": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:51+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:51+00:00",
+   "fingerprint": "e07596d3b03c3486"
+  },
+  "drug and trial profiles": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:53+00:00",
+   "seconds": 1.9,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:53+00:00",
+   "fingerprint": "67102174ec8f1eec"
+  },
+  "clinical results": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:53+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:53+00:00",
+   "fingerprint": "d2e64e36d6be61e0"
+  },
+  "mechanism review packets": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:53+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:53+00:00",
+   "fingerprint": "0b03ed158caf5c92"
+  },
+  "target network": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:53+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:53+00:00",
+   "fingerprint": "78b2113ca0b5de9e"
+  },
+  "pipeline history": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:53+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:53+00:00",
+   "fingerprint": "2f614bd85c8e3763"
+  },
+  "weekly digest": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:53+00:00",
+   "seconds": 0.1,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:53+00:00",
+   "fingerprint": "4026e99d8cc115ad"
+  },
+  "ownership and evidence history": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:53+00:00",
+   "seconds": 0.3,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:53+00:00",
+   "fingerprint": "d6a15199e85514d2"
+  },
+  "company evidence": {
+   "service": "intelligence",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:54+00:00",
+   "seconds": 0.4,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:54+00:00",
+   "fingerprint": "83849479f804bd02"
+  },
+  "dataset validation": {
+   "service": "quality",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:54+00:00",
+   "seconds": 0.6,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:54+00:00",
+   "fingerprint": "8883333e72558f3f"
+  },
+  "coverage snapshot": {
+   "service": "quality",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:55+00:00",
+   "seconds": 0.2,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:55+00:00",
+   "fingerprint": "0c978a6760b0f20b"
+  },
+  "public dataset": {
+   "service": "quality",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:56+00:00",
+   "seconds": 1.4,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:56+00:00",
+   "fingerprint": "26f3f5bbb54c05b1"
+  },
+  "unified database": {
+   "service": "quality",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:57+00:00",
+   "seconds": 1.5,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:57+00:00",
+   "fingerprint": "b3f79859a6a76a45"
+  },
+  "review desk": {
+   "service": "quality",
+   "status": "ok",
+   "finished": "2026-12-24T16:29:58+00:00",
+   "seconds": 0.2,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:29:58+00:00",
+   "fingerprint": "f223a0873286993c"
+  },
+  "website": {
+   "service": "publication",
+   "status": "ok",
+   "finished": "2026-12-24T16:30:53+00:00",
+   "seconds": 54.8,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:30:53+00:00",
+   "fingerprint": "73b80138bcc1b8a8"
+  },
+  "installed files": {
+   "service": "publication",
+   "status": "ok",
+   "finished": "2026-12-24T16:30:53+00:00",
+   "seconds": 0.5,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:30:53+00:00",
+   "fingerprint": "45bb55f3d0823a96"
+  },
+  "release contents": {
+   "service": "publication",
+   "status": "ok",
+   "finished": "2026-12-24T16:30:53+00:00",
+   "seconds": 0.2,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:30:53+00:00",
+   "fingerprint": "a58f91320df46069"
+  },
+  "links and evidence": {
+   "service": "publication",
+   "status": "ok",
+   "finished": "2026-12-24T16:30:54+00:00",
+   "seconds": 1.2,
+   "attempts": 1,
+   "last_success": "2026-12-24T16:30:54+00:00",
+   "fingerprint": "264434b3477f7774"
+  }
+ },
+ "runs": [
+  {
+   "id": "51623591015",
+   "event": "push",
+   "mode": "rebuild",
+   "started": "2026-12-24T16:20:54+00:00"
+  }
+ ],
+ "updated": "2026-12-24T16:20:54+00:00"
+}

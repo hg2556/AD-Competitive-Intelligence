@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-24T04:58:43.390485+00:00",
+  "last_updated": "2026-12-24T16:27:53.273619+00:00",
   "records": [
     {
       "id": "875045",
       "company": "Biogen",
       "ticker": "BIIB",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -319,6 +319,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 18378285308,
+          "end": "2025-06-30",
+          "filed": "2026-02-06",
+          "form": "10-K",
+          "accn": "0000875045-26-000013"
+        },
+        "shares_outstanding": {
+          "val": 147820223,
+          "end": "2026-10-26",
+          "filed": "2026-10-28",
+          "form": "10-Q",
+          "accn": "0000875045-26-000096"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -2743,7 +2759,7 @@
       "id": "59478",
       "company": "Eli Lilly",
       "ticker": "LLY",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -3072,6 +3088,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 807887000000,
+          "end": "2025-06-30",
+          "filed": "2026-02-12",
+          "form": "10-K",
+          "accn": "0000059478-26-000013"
+        },
+        "shares_outstanding": {
+          "val": 940745031,
+          "end": "2026-10-26",
+          "filed": "2026-10-29",
+          "form": "10-Q",
+          "accn": "0000059478-26-000108"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -5602,7 +5634,7 @@
       "id": "1114448",
       "company": "Novartis",
       "ticker": "NVS",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001114448.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001114448.json",
@@ -6126,7 +6158,7 @@
       "id": "1653087",
       "company": "Alector",
       "ticker": "ALEC",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -6584,6 +6616,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 115400000,
+          "end": "2025-06-30",
+          "filed": "2026-02-25",
+          "form": "10-K",
+          "accn": "0001193125-26-071593"
+        },
+        "shares_outstanding": {
+          "val": 148877074,
+          "end": "2026-10-30",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "accn": "0001193125-26-449871"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -10497,7 +10545,7 @@
       "id": "1576885",
       "company": "Acumen Pharmaceuticals",
       "ticker": "ABOS",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -10916,6 +10964,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 45300000,
+          "end": "2025-06-30",
+          "filed": "2026-03-26",
+          "form": "10-K",
+          "accn": "0001628280-26-021413"
+        },
+        "shares_outstanding": {
+          "val": 72327320,
+          "end": "2026-10-21",
+          "filed": "2026-10-26",
+          "form": "10-Q",
+          "accn": "0001628280-26-067276"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -14254,7 +14318,7 @@
       "id": "1559053",
       "company": "Prothena",
       "ticker": "PRTA",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -14639,6 +14703,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 326600000,
+          "end": "2025-06-30",
+          "filed": "2026-02-27",
+          "form": "10-K",
+          "accn": "0001559053-26-000008"
+        },
+        "shares_outstanding": {
+          "val": 51349796,
+          "end": "2026-10-29",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "accn": "0001559053-26-000031"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -18016,7 +18096,7 @@
       "id": "874015",
       "company": "Ionis Pharmaceuticals",
       "ticker": "IONS",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -18447,6 +18527,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 5275488712,
+          "end": "2025-06-30",
+          "filed": "2026-02-26",
+          "form": "10-K",
+          "accn": "0000874015-26-000115"
+        },
+        "shares_outstanding": {
+          "val": 166545100,
+          "end": "2026-11-03",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "accn": "0000874015-26-000271"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -21645,7 +21741,7 @@
       "id": "1455365",
       "company": "Cognition Therapeutics",
       "ticker": "CGTX",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -22028,6 +22124,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 18162457,
+          "end": "2025-06-30",
+          "filed": "2026-03-26",
+          "form": "10-K",
+          "accn": "0001104659-26-034880"
+        },
+        "shares_outstanding": {
+          "val": 95100822,
+          "end": "2026-11-02",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "accn": "0001104659-26-122988"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -25054,7 +25166,7 @@
       "id": "1314052",
       "company": "Anavex Life Sciences",
       "ticker": "AVXL",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-06-30",
@@ -25425,6 +25537,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 708000000,
+          "end": "2025-03-31",
+          "filed": "2026-08-28",
+          "form": "10-K/A",
+          "accn": "0001731122-26-001164"
+        },
+        "shares_outstanding": {
+          "val": 92696842,
+          "end": "2026-08-28",
+          "filed": "2026-08-28",
+          "form": "10-Q",
+          "accn": "0001731122-26-001166"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-06-30",
@@ -28179,7 +28307,7 @@
       "id": "1121404",
       "company": "Sanofi",
       "ticker": "SNY",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001121404.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001121404.json",
@@ -28702,7 +28830,7 @@
       "id": "1651625",
       "company": "AC Immune",
       "ticker": "ACIU",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001651625.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001651625.json",
@@ -29291,7 +29419,7 @@
       "id": "1551152",
       "company": "AbbVie",
       "ticker": "ABBV",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -29678,6 +29806,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 325061294916,
+          "end": "2025-06-30",
+          "filed": "2026-02-20",
+          "form": "10-K",
+          "accn": "0001551152-26-000008"
+        },
+        "shares_outstanding": {
+          "val": 1767616306,
+          "end": "2026-10-26",
+          "filed": "2026-11-03",
+          "form": "10-Q",
+          "accn": "0001551152-26-000037"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -32568,7 +32712,7 @@
       "id": "1070494",
       "company": "Acadia Pharmaceuticals",
       "ticker": "ACAD",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -32958,6 +33102,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 2300000000,
+          "end": "2025-06-30",
+          "filed": "2026-02-26",
+          "form": "10-K",
+          "accn": "0001193125-26-072519"
+        },
+        "shares_outstanding": {
+          "val": 172828972,
+          "end": "2026-10-28",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "accn": "0001193125-26-447794"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -36159,7 +36319,7 @@
       "id": "1178670",
       "company": "Alnylam Pharmaceuticals",
       "ticker": "ALNY",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -36542,6 +36702,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 42630000000,
+          "end": "2025-06-30",
+          "filed": "2026-02-12",
+          "form": "10-K",
+          "accn": "0001628280-26-007497"
+        },
+        "shares_outstanding": {
+          "val": 133937576,
+          "end": "2026-10-23",
+          "filed": "2026-10-29",
+          "form": "10-Q",
+          "accn": "0001178670-26-000076"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -39348,7 +39524,7 @@
       "id": "1655923",
       "company": "Alpha Cognition",
       "ticker": "ACOG",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -39712,6 +39888,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 149495700,
+          "end": "2025-06-30",
+          "filed": "2026-03-31",
+          "form": "10-K",
+          "accn": "0001213900-26-037614"
+        },
+        "shares_outstanding": {
+          "val": 22041337,
+          "end": "2026-11-11",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "accn": "0001213900-26-118702"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -43091,7 +43283,7 @@
       "id": "1477845",
       "company": "Annovis Bio",
       "ticker": "ANVS",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -43479,6 +43671,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 36076450,
+          "end": "2025-06-30",
+          "filed": "2026-03-13",
+          "form": "10-K",
+          "accn": "0001104659-26-027751"
+        },
+        "shares_outstanding": {
+          "val": 62022520,
+          "end": "2026-11-13",
+          "filed": "2026-11-13",
+          "form": "10-Q",
+          "accn": "0001104659-26-127105"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -46420,7 +46628,7 @@
       "id": "879407",
       "company": "Arrowhead Pharmaceuticals",
       "ticker": "ARWR",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -46801,6 +47009,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 7400000000,
+          "end": "2026-03-31",
+          "filed": "2026-11-12",
+          "form": "10-K",
+          "accn": "0000879407-26-000078"
+        },
+        "shares_outstanding": {
+          "val": 141368004,
+          "end": "2026-11-05",
+          "filed": "2026-11-12",
+          "form": "10-K",
+          "accn": "0000879407-26-000078"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -49722,7 +49946,7 @@
       "id": "1579428",
       "company": "Axsome Therapeutics",
       "ticker": "AXSM",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -50152,6 +50376,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 4400000000,
+          "end": "2025-06-30",
+          "filed": "2026-02-23",
+          "form": "10-K",
+          "accn": "0001193125-26-064267"
+        },
+        "shares_outstanding": {
+          "val": 52599985,
+          "end": "2026-10-26",
+          "filed": "2026-11-02",
+          "form": "10-Q",
+          "accn": "0001193125-26-443752"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -53914,7 +54154,7 @@
       "id": "1580149",
       "company": "BioVie",
       "ticker": "BIVI",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -54277,6 +54517,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 8454444,
+          "end": "2025-12-31",
+          "filed": "2026-08-13",
+          "form": "10-K",
+          "accn": "0001520138-26-000332"
+        },
+        "shares_outstanding": {
+          "val": 10724724,
+          "end": "2026-11-05",
+          "filed": "2026-11-06",
+          "form": "10-Q",
+          "accn": "0001520138-26-000461"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -57212,7 +57468,7 @@
       "id": "14272",
       "company": "Bristol Myers Squibb",
       "ticker": "BMY",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -57624,6 +57880,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 94188864457,
+          "end": "2025-06-30",
+          "filed": "2026-02-11",
+          "form": "10-K",
+          "accn": "0000014272-26-000004"
+        },
+        "shares_outstanding": {
+          "val": 2044085831,
+          "end": "2026-10-21",
+          "filed": "2026-10-29",
+          "form": "10-Q",
+          "accn": "0000014272-26-000024"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -60880,7 +61152,7 @@
       "id": "1714899",
       "company": "Denali Therapeutics",
       "ticker": "DNLI",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -61293,6 +61565,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 1100000000,
+          "end": "2025-06-30",
+          "filed": "2026-02-26",
+          "form": "10-K",
+          "accn": "0001714899-26-000021"
+        },
+        "shares_outstanding": {
+          "val": 160290546,
+          "end": "2026-10-28",
+          "filed": "2026-11-03",
+          "form": "10-Q",
+          "accn": "0001714899-26-000109"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -64861,7 +65149,7 @@
       "id": "1650664",
       "company": "Editas Medicine",
       "ticker": "EDIT",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -65305,6 +65593,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 191377146,
+          "end": "2025-06-30",
+          "filed": "2026-03-09",
+          "form": "10-K",
+          "accn": "0001650664-26-000017"
+        },
+        "shares_outstanding": {
+          "val": 154339748,
+          "end": "2026-11-06",
+          "filed": "2026-11-09",
+          "form": "10-Q",
+          "accn": "0001650664-26-000103"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -69142,7 +69446,7 @@
       "id": "1438569",
       "company": "Grifols",
       "ticker": "GRFS",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001438569.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001438569.json",
@@ -69631,7 +69935,7 @@
       "id": "1326205",
       "company": "IGC Pharma",
       "ticker": "IGC",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -70043,6 +70347,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 18462163,
+          "end": "2025-06-30",
+          "filed": "2026-03-18",
+          "form": "10-KT",
+          "accn": "0001185185-26-000941"
+        },
+        "shares_outstanding": {
+          "val": 116687169,
+          "end": "2026-11-03",
+          "filed": "2026-11-06",
+          "form": "10-Q",
+          "accn": "0001185185-26-005237"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -73409,7 +73729,7 @@
       "id": "1711754",
       "company": "INmune Bio",
       "ticker": "INMB",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "Assets": {
           "end": "2026-09-30",
@@ -73745,6 +74065,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 51000000,
+          "end": "2025-06-30",
+          "filed": "2026-03-30",
+          "form": "10-K",
+          "accn": "0001213900-26-036370"
+        },
+        "shares_outstanding": {
+          "val": 30959079,
+          "end": "2026-11-05",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "accn": "0001213900-26-116359"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -76598,7 +76934,7 @@
       "id": "200406",
       "company": "Johnson & Johnson",
       "ticker": "JNJ",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-27",
@@ -77022,6 +77358,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 367000000000,
+          "end": "2025-06-29",
+          "filed": "2026-02-11",
+          "form": "10-K",
+          "accn": "0000200406-26-000016"
+        },
+        "shares_outstanding": {
+          "val": 2407310266,
+          "end": "2026-10-15",
+          "filed": "2026-10-21",
+          "form": "10-Q",
+          "accn": "0000200406-26-000197"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-27",
@@ -80080,7 +80432,7 @@
       "id": "1755237",
       "company": "Korsana Biosciences",
       "ticker": "KRSA",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -80477,6 +80829,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 5700000,
+          "end": "2025-06-30",
+          "filed": "2026-03-30",
+          "form": "10-K",
+          "accn": "0001193125-26-132193"
+        },
+        "shares_outstanding": {
+          "val": 45541358,
+          "end": "2026-11-02",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "accn": "0001193125-26-448636"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -83542,7 +83910,7 @@
       "id": "1907108",
       "company": "Lexeo Therapeutics",
       "ticker": "LXEO",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -83932,6 +84300,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 216500000,
+          "end": "2025-06-30",
+          "filed": "2026-03-30",
+          "form": "10-K",
+          "accn": "0001193125-26-132085"
+        },
+        "shares_outstanding": {
+          "val": 82788599,
+          "end": "2026-11-12",
+          "filed": "2026-11-16",
+          "form": "10-Q",
+          "accn": "0001193125-26-462020"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -87160,7 +87544,7 @@
       "id": "1806540",
       "company": "Lycia Therapeutics",
       "ticker": "LYCA",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -87498,6 +87882,15 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "shares_outstanding": {
+          "val": 57703731,
+          "end": "2026-11-23",
+          "filed": "2026-12-02",
+          "form": "10-Q",
+          "accn": "0001628280-26-076820"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -88341,7 +88734,7 @@
       "id": "1770069",
       "company": "MapLight Therapeutics",
       "ticker": "MPLT",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -88690,6 +89083,15 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "shares_outstanding": {
+          "val": 42436326,
+          "end": "2026-03-19",
+          "filed": "2026-03-26",
+          "form": "10-K",
+          "accn": "0001193125-26-125072"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -91016,7 +91418,7 @@
       "id": "310158",
       "company": "Merck",
       "ticker": "MRK",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -91420,6 +91822,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 198051000000,
+          "end": "2025-06-30",
+          "filed": "2026-02-24",
+          "form": "10-K",
+          "accn": "0000310158-26-000063"
+        },
+        "shares_outstanding": {
+          "val": 2465245688,
+          "end": "2026-10-31",
+          "filed": "2026-11-04",
+          "form": "10-Q",
+          "accn": "0000310158-26-000248"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -94578,7 +94996,7 @@
       "id": "1875091",
       "company": "NeuroSense Therapeutics",
       "ticker": "NRSN",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875091.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0001875091.json",
@@ -94948,7 +95366,7 @@
       "id": "1936258",
       "company": "NewAmsterdam Pharma",
       "ticker": "NAMS",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -95406,6 +95824,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 1345893076,
+          "end": "2025-06-30",
+          "filed": "2026-02-18",
+          "form": "10-K",
+          "accn": "0001193125-26-056029"
+        },
+        "shares_outstanding": {
+          "val": 119929998,
+          "end": "2026-11-02",
+          "filed": "2026-11-04",
+          "form": "10-Q",
+          "accn": "0001193125-26-446228"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -99168,7 +99602,7 @@
       "id": "353278",
       "company": "Novo Nordisk",
       "ticker": "NVO",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {},
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000353278.json",
       "submissions_source": "https://data.sec.gov/submissions/CIK0000353278.json",
@@ -99640,7 +100074,7 @@
       "id": "1374339",
       "company": "ProMIS Neurosciences",
       "ticker": "PMN",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -100008,6 +100442,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 29700000,
+          "end": "2025-06-30",
+          "filed": "2026-03-25",
+          "form": "10-K",
+          "accn": "0001104659-26-034554"
+        },
+        "shares_outstanding": {
+          "val": 8996862,
+          "end": "2026-11-12",
+          "filed": "2026-11-12",
+          "form": "10-Q",
+          "accn": "0001104659-26-126263"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -103026,7 +103476,7 @@
       "id": "1640266",
       "company": "Voyager Therapeutics",
       "ticker": "VYGR",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -103469,6 +103919,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 144200000,
+          "end": "2025-06-30",
+          "filed": "2026-03-09",
+          "form": "10-K",
+          "accn": "0001104659-26-025197"
+        },
+        "shares_outstanding": {
+          "val": 62229182,
+          "end": "2026-10-30",
+          "filed": "2026-11-05",
+          "form": "10-Q",
+          "accn": "0001193125-26-449719"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",
@@ -107186,7 +107652,7 @@
       "id": "1590560",
       "company": "uniQure",
       "ticker": "QURE",
-      "checked_at": "2026-12-24T04:58:43.390485+00:00",
+      "checked_at": "2026-12-24T16:27:53.273619+00:00",
       "reported_facts": {
         "CashAndCashEquivalentsAtCarryingValue": {
           "end": "2026-09-30",
@@ -107591,6 +108057,22 @@
         }
       ],
       "source_status": "retrieved",
+      "market": {
+        "public_float": {
+          "val": 764800000,
+          "end": "2025-06-30",
+          "filed": "2026-03-02",
+          "form": "10-K",
+          "accn": "0001104659-26-021898"
+        },
+        "shares_outstanding": {
+          "val": 70138860,
+          "end": "2026-11-02",
+          "filed": "2026-11-04",
+          "form": "10-Q",
+          "accn": "0001104659-26-122367"
+        }
+      },
       "period_groups": {
         "balance_sheet": {
           "end": "2026-09-30",

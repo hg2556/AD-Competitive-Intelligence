@@ -16,7 +16,7 @@
     "Unverified": 484,
     "Curated — revalidation required": 14
   },
-  "last_updated": "2026-12-24T04:50:55.387157+00:00",
+  "last_updated": "2026-12-24T16:21:22.956686+00:00",
   "total_records": 501,
   "registry_pages": 44,
   "qualifying_trials": 1745,
@@ -32304,6 +32304,11 @@
       "rss": null,
       "country": "Not verified",
       "configured": true,
+      "pipeline_url": "https://www.sprind.org/en/projects/prinnovation",
+      "evidence_urls": [
+        "https://www.sprind.org/en/projects/prinnovation"
+      ],
+      "verification_date": "2026-12-24",
       "configured_names": [
         "PRInnovation"
       ],
@@ -32330,13 +32335,15 @@
       "classification": "Curated developer / partner — status unverified",
       "classification_basis": "Curated asset attribution; current status requires review",
       "classification_status": "Unverified",
-      "pipeline_url": null,
       "parent_company": null,
       "classification_evidence": [
         {
           "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
           "date": "2026-01-01",
           "asset": "Contraloid acetate"
+        },
+        {
+          "source": "https://www.sprind.org/en/projects/prinnovation"
         }
       ]
     },

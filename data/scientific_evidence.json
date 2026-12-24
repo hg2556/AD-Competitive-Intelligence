@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T04:58:22.898156+00:00",
-  "total_records": 234,
+  "last_updated": "2026-12-24T16:29:44.739986+00:00",
+  "total_records": 235,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -4183,6 +4183,25 @@
       "related_primary_source": null
     },
     {
+      "id": "fbac42ecac72afa20ce7",
+      "title": "PRInnovation — pipeline-page signal",
+      "source": "https://www.sprind.org/en/projects/prinnovation",
+      "source_type": "Company pipeline page",
+      "company": "PRInnovation",
+      "date": null,
+      "first_detected": "2026-12-24T16:29:39.320201+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "e498b5b24a951e3fb65dae84"
+      ],
+      "related_primary_source": null
+    },
+    {
       "id": "021f9f4b587ccd2c4bfc",
       "title": "T3D Therapeutics — pipeline-page signal",
       "source": "https://www.t3dtherapeutics.com/product-portfolio/",
@@ -4246,39 +4265,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:50:55.213999+00:00"
+      "timestamp": "2026-12-24T16:21:22.755459+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:51:52.524292+00:00"
+      "timestamp": "2026-12-24T16:22:26.876058+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:51:19.252114+00:00"
+      "timestamp": "2026-12-24T16:21:47.976133+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:58:20.181222+00:00"
+      "timestamp": "2026-12-24T16:29:39.320201+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:26:06.935655+00:00"
+      "timestamp": "2026-12-24T04:58:22.898156+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:26:06.935655+00:00"
+      "timestamp": "2026-12-24T04:58:22.898156+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:51:22.494990+00:00"
+      "timestamp": "2026-12-24T16:21:55.753978+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:51:27.612040+00:00"
+      "timestamp": "2026-12-24T16:22:00.930902+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-24T04:58:22.845659+00:00"
+      "timestamp": "2026-12-24T16:29:44.694648+00:00"
     }
   }
 }

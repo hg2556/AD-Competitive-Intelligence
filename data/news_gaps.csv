@@ -44,7 +44,7 @@ Luye Pharma,No article/feed retrieval confirmed,,{'HTTP Error 404': 1},https://w
 Lycia Therapeutics,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 4}",https://ir.lyciatx.com/news-events/press-releases,False
 MapLight Therapeutics,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 2}",https://ir.maplightrx.com/news-events/news-releases,False
 NSC Therapeutics,No article/feed retrieval confirmed,,{'duplicate attribute': 3},https://www.nsctherapeutics.com/,False
-NeuroBiogen,No article/feed retrieval confirmed,,"{'robots.txt unavailable': 1, 'Origin paused after robots access failure': 2}",https://neurobiogen.com/eng/communication/news.php,False
+NeuroBiogen,No article/feed retrieval confirmed,,"{'HTTP Error 404': 1, '<urlopen error timed out>': 3}",https://neurobiogen.com/eng/communication/news.php,False
 NeuroPro Therapeutics,No article/feed retrieval confirmed,,{},https://neuropro.io/news/,False
 NeuroSense Therapeutics,No article/feed retrieval confirmed,,"{'HTTP Error 403': 1, 'HTTP Error 404': 1}",https://neurosense.investorroom.com/,False
 NeuroTherapia,No article/feed retrieval confirmed,,{},https://www.neurotherapia.com/press-releases,False
@@ -54,7 +54,7 @@ Novartis,No article/feed retrieval confirmed,,{'HTTP Error 403': 21},https://www
 Novo Nordisk,No article/feed retrieval confirmed,,{'Article identity/date not established': 8},https://www.novonordisk.com/investors.html,False
 Nuravax,No article/feed retrieval confirmed,,"{'Response exceeds size limit': 1, 'HTTP Error 404': 1}",https://nuravax.com/,False
 Oligomerix,No article/feed retrieval confirmed,,{'robots.txt disallows retrieval': 9},https://oligomerix.com/news-category/news/,False
-PRInnovation,Manual review required,,{},,False
+PRInnovation,No article/feed retrieval confirmed,,{},https://www.sprind.org/en/projects/prinnovation,False
 Perha Pharmaceuticals,No article/feed retrieval confirmed,,{'robots.txt disallows retrieval': 2},https://www.perha-pharma.com/,False
 Pharmacobio,Manual review required,,{},,False
 Protgen,No article/feed retrieval confirmed,,"{'HTTP Error 403': 2, 'Article identity/date not established': 9}",https://www.protgen.com/news_list.html,False

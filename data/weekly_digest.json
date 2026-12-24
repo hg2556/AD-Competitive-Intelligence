@@ -1,6 +1,89 @@
 {
-  "last_updated": "2026-12-24T04:58:43.271005+00:00",
+  "last_updated": "2026-12-24T16:29:53.536664+00:00",
   "records": [
+    {
+      "id": "b6150d568a3521abbc412656",
+      "category": "Screened alert",
+      "date": "2026-12-24T16:29:39.320201+00:00",
+      "title": "[Undated source lead] NeuroTherapia — pipeline-page signal",
+      "source": "https://www.neurotherapia.com/press-releases",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "d3702ea1bb67373ab729",
+        "title": "NeuroTherapia — pipeline-page signal",
+        "source": "https://www.neurotherapia.com/press-releases",
+        "source_type": "Company pipeline page",
+        "company": "NeuroTherapia",
+        "date": null,
+        "first_detected": "2026-12-24T16:29:39.320201+00:00",
+        "categories": [
+          "Potential clinical failure"
+        ],
+        "possible_program_ids": [],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "031e7c309aafd684faba3a26"
+        ],
+        "related_primary_source": null,
+        "screened_program_ids": [
+          "AD-0087"
+        ],
+        "failure_signal_types": [
+          "Safety signal"
+        ],
+        "possible_same_target_programs": [],
+        "observed_failure": null,
+        "failure_explanation": null,
+        "differentiation": null,
+        "screening_excerpt": "CLEVELAND, Dec. 1, 2020 /PRNewswire/ -- NeuroTherapia, Inc., a clinical-stage company focused on developing therapies for neurodegenerative diseases, announced today the completion of its first-in-human study of NTRX-07. This study was a single ascending dose clinical trial carried out in healthy volunteers. \"The lack of dose-limiting toxicity gives us great confidence that this product will be sa",
+        "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Undated source lead",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": null,
+      "first_detected": "2026-12-24T16:29:39.320201+00:00",
+      "source_type": "company pipeline page"
+    },
+    {
+      "id": "4ca9f834d3364a681c560b9d",
+      "category": "Screened alert",
+      "date": "2026-12-24T16:29:39.320201+00:00",
+      "title": "[Undated source lead] Nuravax — pipeline-page signal",
+      "source": "https://nuravax.com/",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "779b67ad1155d763f9c2",
+        "title": "Nuravax — pipeline-page signal",
+        "source": "https://nuravax.com/",
+        "source_type": "Company pipeline page",
+        "company": "Nuravax",
+        "date": null,
+        "first_detected": "2026-12-24T16:29:39.320201+00:00",
+        "categories": [
+          "Potential regulatory event"
+        ],
+        "possible_program_ids": [
+          "AD-0143"
+        ],
+        "review_status": "Pending scientific review",
+        "method": "Unified cross-source screening; not a verified outcome",
+        "unified_event_ids": [
+          "d980d6a42566e440e6b64a63",
+          "ddaee111eb3c6b3980c9ef6b"
+        ],
+        "related_primary_source": null,
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Undated source lead",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": null,
+      "first_detected": "2026-12-24T16:29:39.320201+00:00",
+      "source_type": "company pipeline page"
+    },
     {
       "id": "ef0123107f9f7e69984194ff",
       "category": "Company announcement",
@@ -13855,34 +13938,34 @@
     "weekly_digest.json": {
       "status": "available",
       "count": 387,
-      "source_date": "2026-12-24T04:26:28.503140+00:00"
+      "source_date": "2026-12-24T04:58:43.271005+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 464,
-      "source_date": "2026-12-24T04:51:52.524292+00:00"
+      "source_date": "2026-12-24T16:22:26.876058+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "source_date": "2026-12-24T04:58:29.350888+00:00"
+      "source_date": "2026-12-24T16:27:53.104869+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-24T04:58:43.191725+00:00"
+      "source_date": "2026-12-24T16:29:53.468785+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 326,
-      "source_date": "2026-12-24T04:58:22.898156+00:00"
+      "count": 328,
+      "source_date": "2026-12-24T16:29:44.739986+00:00"
     }
   },
-  "window_start": "2026-12-17T04:58:43.271031+00:00",
-  "window_end": "2026-12-24T04:58:43.271031+00:00",
+  "window_start": "2026-12-17T16:29:53.536690+00:00",
+  "window_end": "2026-12-24T16:29:53.536690+00:00",
   "classification_counts": {
+    "Undated source lead": 11,
     "Newly discovered historical source": 374,
-    "Undated source lead": 9,
     "Recent publication": 1,
     "Undated transaction lead": 3
   },
@@ -14682,7 +14765,9 @@
     "ec5ae56df2b2a57c7cc11852": "2026-12-24T04:19:16.979720+00:00",
     "3e60c0b452ba04b091780569": "2026-12-24T04:19:16.979720+00:00",
     "23f397af42ea4b0fa03bc72e": "2026-12-24T04:19:16.979720+00:00",
-    "2bff88b8dfe23a8bebdc1350": "2026-12-24T04:19:16.979720+00:00"
+    "2bff88b8dfe23a8bebdc1350": "2026-12-24T04:19:16.979720+00:00",
+    "b6150d568a3521abbc412656": "2026-12-24T16:29:39.320201+00:00",
+    "4ca9f834d3364a681c560b9d": "2026-12-24T16:29:39.320201+00:00"
   },
   "note": "Rolling seven days. Publication, explicit event and detection dates are distinct. Deal leads remain unverified; missing transaction dates never inferred from SEC filing dates. No notification delivery."
 }

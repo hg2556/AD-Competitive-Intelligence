@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T04:58:22.898156+00:00",
-  "total_records": 326,
+  "last_updated": "2026-12-24T16:29:44.739986+00:00",
+  "total_records": 328,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -9330,6 +9330,61 @@
       "method": "Unified cross-source screening; not a verified outcome",
       "unified_event_ids": [
         "becb3bd9207e0fc02fc403f7"
+      ],
+      "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "d3702ea1bb67373ab729",
+      "title": "NeuroTherapia — pipeline-page signal",
+      "source": "https://www.neurotherapia.com/press-releases",
+      "source_type": "Company pipeline page",
+      "company": "NeuroTherapia",
+      "date": null,
+      "first_detected": "2026-12-24T16:29:39.320201+00:00",
+      "categories": [
+        "Potential clinical failure"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "031e7c309aafd684faba3a26"
+      ],
+      "related_primary_source": null,
+      "screened_program_ids": [
+        "AD-0087"
+      ],
+      "failure_signal_types": [
+        "Safety signal"
+      ],
+      "possible_same_target_programs": [],
+      "observed_failure": null,
+      "failure_explanation": null,
+      "differentiation": null,
+      "screening_excerpt": "CLEVELAND, Dec. 1, 2020 /PRNewswire/ -- NeuroTherapia, Inc., a clinical-stage company focused on developing therapies for neurodegenerative diseases, announced today the completion of its first-in-human study of NTRX-07. This study was a single ascending dose clinical trial carried out in healthy volunteers. \"The lack of dose-limiting toxicity gives us great confidence that this product will be sa",
+      "attribution_status": "Unresolved unified signal; no automatic candidate pairing",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "779b67ad1155d763f9c2",
+      "title": "Nuravax — pipeline-page signal",
+      "source": "https://nuravax.com/",
+      "source_type": "Company pipeline page",
+      "company": "Nuravax",
+      "date": null,
+      "first_detected": "2026-12-24T16:29:39.320201+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0143"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "d980d6a42566e440e6b64a63",
+        "ddaee111eb3c6b3980c9ef6b"
       ],
       "related_primary_source": null,
       "priority": "Review promptly; not confirmed"

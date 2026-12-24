@@ -1513,7 +1513,7 @@ function mount(data){
  }
  save();
  const stale=k=>!!(batch[k]||draft[k])&&(batch[k]||draft[k]).version!==index.get(k)?.version;
- const groupsList=['FITE proposals','Programs','FITE shortlist','Trial links','Discovery'];
+ const groupsList=['FITE proposals','Programs','FITE shortlist','Atlas comparisons','Trial links','Discovery'];
  const title=r=>r.title+' '+r.company;
  const active=r=>['pending','deferred'].includes(r.state)&&!r.archived;
  const linked=r=>new Set((r.links||[]).filter(x=>/^https:\/\//i.test(x))).size;
@@ -1721,4 +1721,4 @@ function atlasHome(h,d){
 /* AD-UPGRADE-END */
 // Restore deep links before loading the live databases. Existing loaders remain unchanged.
 
-render();pfInit();cimLoad();Promise.allSettled([loadHosted(),v5load(),v51load(),dhLoadHome()]).then(()=>{if(pfMode==='profile'&&pfProfile)pfRenderProfile();if(pfMode==='search')pfSearchDraw()});</script><!--atlas-foot--><footer class="ndaFoot"><div><a href="about.html">About</a><a href="methods.html">Methods</a><a href="fite.html">FITE method</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms and disclosures</a><a href="founder.html">Founder</a><a href="./#atlas/guide">User guide</a><a href="./releases/">Datasets</a></div><div>© 2026 NeuroDrug Atlas · Independent research resource · No medical or investment advice</div></footer><script src="member.js" defer></script><!--/atlas-foot--></body></html>
+render();pfInit();cimLoad();Promise.allSettled([loadHosted(),v5load(),v51load(),dhLoadHome()]).then(()=>{if(pfMode==='profile'&&pfProfile)pfRenderProfile();if(pfMode==='search')pfSearchDraw()});</script><!--atlas-foot--><footer class="ndaFoot"><div><a href="about.html">About</a><a href="methods.html">Methods</a><a href="fite.html">FITE method</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms and disclosures</a><a href="founder.html">Founder</a><a href="./#atlas/guide">User guide</a><a href="./releases/">Datasets</a><a href="./health/">Platform status</a></div><div>© 2026 NeuroDrug Atlas · Independent research resource · No medical or investment advice</div></footer><script src="member.js" defer></script><!--/atlas-foot--></body></html>
