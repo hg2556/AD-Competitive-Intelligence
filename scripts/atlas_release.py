@@ -96,9 +96,15 @@ def build(site,s,beacon):
         flags=list(dict.fromkeys(str(i) for i in flags if i))
         if flags:report.append(dict(id=x['id'],asset=x['asset'],stage=x['stage'],flags=flags,source=x['source'],registry=evidence))
         page('drugs',x['id'],x['asset'],[('Developer',x['company']),('Documented stage',x['stage']),('Program status',x['status']),('Target',x['target']),('Mechanism',x['moa']),('Modality',x['modality']),('Registry assessment',x['assessment']),('Review notes',' · '.join(flags) or 'No automated flags')],[x['source']]+evidence,not flags and x['evidence']!='Investigate' and bool(ids),'<h2>Registry evidence</h2>'+(''.join(trail) or 'No linked registry record'),x['family'])
-    for c in d['companies']:
-        name=c['company'];a=orgs[name.casefold()]
-        page('companies',slug(name),name,[('Directory country',c['country']),('Exact developer matches',str(len(a))),('Scope','Exact names only. Aliases and subsidiaries may be missing.')],[c['source']]+[x['source'] for x in a],len(a)>=2 and safe(c['source']),bars([x['stage'] for x in a])+related(a))
+    # One page per company. Other names of the same company forward to it.
+    firms=read('atlas_db')['companies'];known={x['id']:x for x in drug};label={c['company']:c for c in d['companies']}
+    from credibility import moved as redirect
+    for c in firms:
+        a=[known[i] for i in c['drugs'] if i in known];others=[m['name'] for m in c['members']]
+        links=[label[n]['source'] for n in [c['name'],*others] if n in label]+[x['source'] for x in a]
+        page('companies',slug(c['name']),c['name'],[('Country',c['country']),('Also listed as',', '.join(others) or 'No other names on record'),('Formerly',', '.join(r['former'] for r in c['former'])),('Alzheimer’s programs',str(len(a))),('Registered Alzheimer’s trials',str(c['trial_count']))],links,len(a)>=2 and any(map(safe,links)),bars([x['stage'] for x in a])+related(a))
+        for other in others:
+            if other in label and slug(other)!=slug(c['name']):redirect(site,'companies/'+slug(other)+'/','/companies/'+slug(c['name'])+'/',c['name'])
     for name,a in mechs.items():
         page('mechanisms',slug(name),name,[('Programs including historical',len(a)),('Status','A shared mechanism does not imply a class effect.')],[x['source'] for x in a],len(a)>2 and name!='Unclassified',bars([x['stage'] for x in a])+related(a))
     for n,t in trials.items():
@@ -113,12 +119,16 @@ def build(site,s,beacon):
         event(item.get('date'),item['title'],'Filing' if c.startswith('SEC') else 'Syndicated headline' if c.startswith('Syndicated') else 'Publication' if c.startswith('Publication') else 'Company news',item['source'],item.get('company') if not c.startswith('Syndicated') else '')
     for x in d['deals']:event(x['date'],' · '.join(str(x.get(k) or '') for k in ('kind','buyer','seller','asset')),'Deal',x.get('source'),stage=x.get('stage'),dealType=x.get('kind'),scope=x.get('scope'))
     f=json.loads(s.split('id="dataset" type="application/json">',1)[1].split('</script>',1)[0])['MOA Failure Comparisons']['rows']
+    moved=[]
     for r in f:
-        page('comparisons',r[0],r[3]+' → '+r[8],[('Pathway',r[1]),('Historical developer',r[2]),('Observed setback',r[5]),('Hypothesis only',r[6]),('Alternative developer',r[7]),('Documented stage',r[9]),('Design difference',r[10]),('Residual risk',r[12]),('Evidence',r[17])],r[13:16],safe(r[13]) and safe(r[14]),'<p>Comparison does not establish succession, causality or efficacy.</p>')
+        moved.append((r[0],r[0],r[3]+' → '+r[8],str(r[1])+' · '+str(r[5])))
         event(r[16],r[3]+' → '+r[8],'FITE review',r[14],r[1],grade=r[17],stage=r[9],families=[r[1]])
     for r in read('evidence_center')['fite']:
         if r['decision']=='approved':
-            page('comparisons',slug(r['id']),r['from']+' → '+r['to'],[('Difference',r['difference']),('Uncertainty',r['uncertainty']),('Trial',r['trial'])],[r['evidence']],False)
+            moved.append((slug(r['id']),r['id'],r['from']+' → '+r['to'],str(r['difference'])))
+    for old,ident,title,summary in moved:
+        redirect(site,'comparisons/'+old+'/','/failures/'+ident+'/',title)
+        catalog.append(dict(group='comparisons',name=title,path='failures/'+ident+'/',summary=summary[:195],tags='',indexed=True))
     # Additional hypotheses never promoted to reviewed comparisons.
     candidates=[];seen=set()
     for x in d['pairs']:
@@ -129,6 +139,9 @@ def build(site,s,beacon):
     def dump(n,v):(site/'data'/n).write_text(json.dumps(v,ensure_ascii=False))
     dump('catalog.json',catalog)
     dump('audit.json',dict(programs=[dict(id=x["id"],family=x["family"],stage=x["stage"],status=group(x["status"]),asset=x["asset"]) for x in drug],flags=sorted(report,key=lambda r:-len(r['flags'])),pairs=candidates,coverage=d['coverage'],feeds=d['feeds'],warnings=read('platform')['health']['warnings'],updated=d['updated'],gaps=read('evidence_center')['gaps']))
+    # Account emails read briefing.json. They use the same deduplicated items as the Intelligence page.
+    feed=read('feed');first=min(r['date'] for r in feed['records']);listed={u['url'] for r in feed['records'] for u in r['sources'][:1]}
+    rows[:]=[r for r in rows if r['kind'] not in ('Filing','Syndicated headline','Company news','Deal') or r['date']<first or r['source'] in listed]
     dump('briefing.json',dict(updated=d['updated'],records=sorted(rows,key=lambda r:r['date'],reverse=True)))
     folder=site/'library';folder.mkdir()
     links=[]
@@ -138,5 +151,5 @@ def build(site,s,beacon):
     (folder/'index.html').write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research library | NeuroDrug Atlas</title><link rel="canonical" href="'+ROOT+'library/"><link rel="stylesheet" href="/reader.css">'+beacon+'</head><body class="ndaProfile"><header><a href="/">NeuroDrug Atlas</a></header><main><h1>Research library</h1><a href="/#library">Search all profiles, including provisional records →</a><p>Selected linked records. Each page includes a source and a print option. Confirm current status independently.</p>'+''.join(links)+'</main></body></html>')
     indexed.append('library/')
     xml=site/'sitemap.xml';xml.write_text(xml.read_text().replace('</urlset>',''.join('<url><loc>'+ROOT+p+'</loc></url>' for p in indexed)+'</urlset>'));ET.parse(xml)
-    assert len(paths)==len(catalog) and len(catalog)>len(trials) and len(rows)>0
+    assert len(paths)==sum(x['group']!='comparisons' for x in catalog) and len(catalog)>len(trials) and len(rows)>0
     print('Reader pages',len(paths),'eligible',len(indexed),'programs flagged',len(report),'hypotheses',len(candidates))

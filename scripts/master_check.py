@@ -18,8 +18,17 @@ def preflight():
     for f in (R/'config').glob('*.json'):json.loads(f.read_text())
     for f in (R/'scripts').glob('*.py'):compile(f.read_text(),str(f),'exec')
     for f in (R/'scripts').glob('*.js'):subprocess.run(['node','--check',str(f)],check=True)
-    order=['master_check.py','update_companies.py','evidence_review.py','continuity.py','master_sources.py','build_platform.py','master_build.py','master_check.py --built','check_release.py','publish_checked.sh','deploy-pages@']
+    import pipeline
+    missing=[x['command'][0] for x in pipeline.STEPS if not (R/x['command'][0]).is_file()]
+    missing+=[n for x in pipeline.STEPS for n in x['inputs'] if n.startswith('config/') and not (R/n).is_file() and n!='config/financial_overrides.json']
+    check(not missing,'Pipeline files missing: '+str(missing))
+    names=[x['name'] for x in pipeline.STEPS];check(len(names)==len(set(names)),'Duplicate pipeline step')
+    services=[x['service'] for x in pipeline.STEPS]
+    check(list(dict.fromkeys(services))==list(pipeline.SERVICES) and services==sorted(services,key=list(pipeline.SERVICES).index),'Services out of order')
+    order=['master_check.py','pipeline.py plan',*('pipeline.py '+s for s in pipeline.SERVICES),'publish_checked.sh','deploy-pages@','master_check.py --probe','pipeline.py alert']
     pos=[w.index(x) for x in order];check(pos==sorted(pos),'Workflow order changed')
+    for name in ['master_build.py','unified_db.py','launch.py','check_release.py','check_site.py']:
+        check(any(name in ' '.join(x['command']) for x in pipeline.STEPS),'Pipeline step removed: '+name)
     check(isinstance(read('config/master_registry.json'),list) and isinstance(read('config/master_events.json'),list),'Expected lists for optional imports')
     print('Installation checks passed')
 def built():

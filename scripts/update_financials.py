@@ -54,6 +54,19 @@ def choose(rows,kind):
     if len({(x['val'],x.get('start'),x['end']) for x in valid})>1:return None
     return valid[0]
 
+def cover(facts):
+    """Dated cover-page values from the issuer's own filing. Not a live market quote."""
+    out={}
+    for key,tag,unit in [('public_float','EntityPublicFloat','USD'),('shares_outstanding','EntityCommonStockSharesOutstanding','shares')]:
+        rows=[r for r in facts.get(tag,{}).get('units',{}).get(unit,[]) if day(r.get('end')) and day(r.get('filed')) and day(r['filed'])<=TODAY and isinstance(r.get('val'),(int,float)) and not isinstance(r['val'],bool) and r['val']>0]
+        if not rows:continue
+        latest=max((r['end'],r['filed']) for r in rows)
+        rows=[r for r in rows if (r['end'],r['filed'])==latest]
+        # Share classes are reported separately. Do not guess a total.
+        if len({r['val'] for r in rows})==1:
+            out[key]={k:rows[0].get(k) for k in ('val','end','filed','form','accn')}
+    return out
+
 def aligned(facts,filings):
     if not filings:return {},{},None,['No supported periodic filing']
     anchor=filings[0]; end=anchor['end']; warnings=[]; flat={}; groups={}
@@ -220,6 +233,7 @@ def collect(p,get,old):
         else:
             data=get(url)
             if int(data['cik'])!=int(i):raise ValueError('SEC facts identity mismatch')
+            row['market']=cover(data['facts'].get('dei',{}))
             flat,groups,anchor,warnings=aligned(data['facts'].get('us-gaap',{}),periodic)
             row.update(reported_facts=flat,period_groups=groups,latest_report=anchor,warnings=warnings,
                        review_status='Period aligned' if flat else 'No current supported financial facts')

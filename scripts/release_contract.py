@@ -146,15 +146,16 @@ def build(site=Path('site')):
     for name,x in u.items():
         row=sc.get(name,{})
         orgs[orgids[name]]=dict(name=name,source=x.get('official_source'),classification=x.get('classification'),classification_status=x.get('classification_status'),parent=x.get('parent_company'),financial_ref=name if name in finance else None,source_ref=name if name in sc else None,alias_candidates=[other for other in orgkeys[norm(name)] if other!=name])
-    # Existing equity profiles are compatibility views; market data attaches to canonical org IDs.
+    # Market data attaches to the company's own directory entry, under its unified name.
     equity=site/'equity';caps=read('config/marketcap_reference.json')
-    ep=read(equity/'directory.json');cache=Path('data/marketcap-cache.json')
+    ep=read(equity/'directory.json')['companies'];members={c['name']:[m['name'] for m in c['members']] for c in D('atlas_db')['companies']};cache=Path('data/marketcap-cache.json')
     quotes=read(cache) if cache.exists() else {}
     enabled=os.getenv('ATLAS_PUBLISH_FMP','').lower() in ('1','true','yes') and os.getenv('FMP_API_KEY') and os.getenv('ATLAS_OFFLINE')!='1'
     deadline=time.monotonic()+45;attempted=set()
     for name,slug in ep.items():
-        if name not in orgids:continue
-        x=read(equity/(slug+'.json'));o=orgs[orgids[name]]
+        label=next((n for n in [name,*members.get(name,[])] if n in orgids),None)
+        if not label:continue
+        x=read(equity/(slug+'.json'));o=orgs[orgids[label]]
         docs=list(x.get('docs',{}).values())
         cik=next((match[1] for d in docs if (match:=re.search(r'/data/(\d+)/',d['url']))),None)
         ticker=x.get('ticker') or ''
@@ -170,7 +171,8 @@ def build(site=Path('site')):
         quote=quotes.get(cik,{}) if enabled else {}
         if quote and not 0<=(date.today()-date.fromisoformat(quote['date'])).days<=7:quote={}
         if quote.get('symbol')!=ticker:quote={}
-        o.update(ticker=ticker,cik=cik,equity_ref=slug,cap=quote or caps.get(cik),trials=len(x['rows']),conditions=len({c for r in x['rows'].values() for c in (r[3] or [])}),programs=len(x['programs']),families=sorted({r['family'] for r in x['programs'] if r.get('family')}),stages=sorted({r['stage'] for r in x['programs'] if r.get('stage')}))
+        o.update(name=name,ticker=ticker,cik=cik,equity_ref=slug,cap=quote or caps.get(cik),trials=len(x['rows']),conditions=len({c for r in x['rows'].values() for c in (r[3] or [])}),programs=len(x['programs']),families=sorted({p[r['id']]['family'] for r in x['programs'] if p[r['id']].get('family')}),stages=sorted({r['stage'] for r in x['programs'] if r.get('stage')}))
+        if o['cap']:write(equity/(slug+'.json'),dict(x,cap=o['cap']))
         annual=x.get('docs',{}).get('10-K',{})
         revs=[r for r in annual.get('rows',[]) if not r[2] and r[3]=='USD' and r[1] in ['Revenues','Revenue','RevenueFromContractWithCustomerExcludingAssessedTax','SalesRevenueNet']]
         o['sales']=revs[0][6]/1e6 if revs else None
@@ -234,15 +236,19 @@ def build(site=Path('site')):
         curated=[x['comparison_id'] for x in f['curated_profiles'] if key in groups(x['curated_comparison']['Pathway'])]
         pairs=[dict(index=i,earlier=x['asset'],later=x['alternative'],difference=x['mechanisms'],reason=x['reason'],source=x['source'],links=x['studyLinks'],uncertainty='Check stop reason, exact intervention, comparator, population, dose and endpoint. Shared mechanism does not establish causal lineage.') for i,x in enumerate(m['pairs']) if key in groups(' '.join([x['family'],*map(str,x['targets']),*map(str,x['mechanisms'])])) and valid(x.get('source')) and any(valid(s) for s in x['studyLinks'])]
         categories.append(dict(key=key,name=z['name'],programs=members,curated=curated,screened=pairs))
-    metrics=dict(programs=len(p),directory_names=len(u),registry_trials=len(t),baseline=len(baseline),baseline_exact=sum(x['evidence_state'].startswith('Exact') for x in baseline),baseline_linked=sum(bool(x['links']) for x in baseline),new_approvals=0,collector_entries=coverage['metrics']['collector_entries'],configured_news=coverage['metrics']['configured_news'],confirmed_news=coverage['metrics']['news_retrieved'],official_source=sum(valid(x.get('official_source')) for x in u.values()),finance=len(finance),original_briefing_records=original_count,original_briefing_unique=original_unique,feed_inputs=len(rows),feed_events=len(merged),feed_duplicates=len(rows)-len(merged),curated_fite=len(f['curated_profiles']),marketcap_profiles=sum(bool(o.get('cap')) for o in orgs.values()),category_count=len(categories),categories_with_comparisons=sum(bool(x['curated'] or x['screened']) for x in categories),validation_warnings=len(D('validation_report')['issues']),target_collector_95=(95*coverage['metrics']['collector_entries']+99)//100,target_all_names_95=(95*len(u)+99)//100)
+    db=D('atlas_db')
+    bykey={z['key']:z for z in db['mechanisms']}
+    cby={c['id']:c for c in db['comparisons']}
+    for c in categories:
+        z=bykey[c['key']];c['programs']=z['drugs']
+        c['curated']=[i for i in z['comparisons'] if cby[i]['review']=='curated']
+        c['proposed']=[i for i in z['comparisons'] if cby[i]['review']!='curated']
+    metrics=dict(programs=len(p),directory_names=len(u),registry_trials=len(t),baseline=len(baseline),baseline_exact=sum(x['evidence_state'].startswith('Exact') for x in baseline),baseline_linked=sum(bool(x['links']) for x in baseline),new_approvals=0,collector_entries=coverage['metrics']['collector_entries'],configured_news=coverage['metrics']['configured_news'],confirmed_news=coverage['metrics']['news_retrieved'],official_source=sum(valid(x.get('official_source')) for x in u.values()),finance=len(finance),original_briefing_records=original_count,original_briefing_unique=original_unique,feed_inputs=len(rows),feed_events=len(merged),feed_duplicates=len(rows)-len(merged),curated_fite=sum(c['review']=='curated' for c in db['comparisons']),proposed_fite=sum(c['review']!='curated' for c in db['comparisons']),marketcap_profiles=sum(bool(o.get('cap')) for o in orgs.values()),category_count=len(categories),categories_with_comparisons=sum(bool(x['curated'] or x['screened']) for x in categories),categories_with_any_comparison=sum(bool(x['curated'] or x['proposed']) for x in categories),validation_warnings=len(D('validation_report')['issues']),target_collector_95=(95*coverage['metrics']['collector_entries']+99)//100,target_all_names_95=(95*len(u)+99)//100)
     out=dict(schema=1,updated=m['updated'],authoritative_inputs=refs,programs=programs,organizations=orgs,ownership=ownership,baseline=baseline,source_queue=source_queue,therapeutic_categories=categories,metrics=metrics,validation_issues=D('validation_report')['issues'])
-    # Recovery provenance is anchored to the exact published evidence input files.
-    for f,field,key in [(data/'scientific_assessments.json','records','program'),(data/'pipeline_update_queue.json','records','id'),(site/'lab/daily.json','cards','program_id')]:
-        ref=read(f)
-        out['authoritative_inputs']['recovery:'+f.name]=dict(file=f.relative_to(site).as_posix(),key=key,collection=field,sha256=hashlib.sha256(f.read_bytes()).hexdigest(),rows=len(ref[field]))
-    out['recovery']=recovery(site,out,m)
-    verify_recovery(out)
-    print('Scientific evidence recovery',json.dumps(out['recovery']['summary'],sort_keys=True))
+    for name in ['scientific_assessments','pipeline_update_queue']:
+        f=data/(name+'.json');refs[name]=dict(file='data/'+f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest())
+    f=site/'lab/daily.json';refs['lab_daily']=dict(file='lab/daily.json',sha256=hashlib.sha256(f.read_bytes()).hexdigest())
+    out['recovery']=recovery(site,out,m);verify_recovery(out)
     write(data/'release-quality.json',out)
     health(site,out)
     company_screen(site)
@@ -255,12 +261,12 @@ def therapeutic_review(site,out):
     for c in out['therapeutic_categories']:
         rows=[]
         for x in c['screened']:
-            rows.append(f'<li><b>{h(x["earlier"])} → {h(x["later"])}</b><p>{h(x["reason"])} · Design: {h(" / ".join(x["difference"]))}</p><p>{link(x["source"])} {" ".join(link(v) for v in x["links"])} · {h(x["uncertainty"])}</p></li>')
-        parts.append(f'<details><summary>{h(c["name"])} · {len(c["curated"])} curated · {len(rows)} screened hypotheses</summary><p>{len(c["programs"])} mapped programs.</p>'+('<ul>'+''.join(rows)+'</ul>' if rows else '<p>No additional linked failure comparison in the current evidence set. Follow the pathway and investigate results before asserting a failure.</p>')+'</details>')
+            rows.append(f'<li><b>{h(x["earlier"])} and {h(x["later"])}</b><p>{h(x["reason"])} · Design: {h(" / ".join(x["difference"]))}</p><p>{link(x["source"])} {" ".join(link(v) for v in x["links"])} · {h(x["uncertainty"])}</p></li>')
+        if rows:parts.append(f'<details><summary>{h(c["name"])} · {len(rows)}</summary><ul>'+''.join(rows)+'</ul></details>')
     dest=site/'therapies/index.html'
     if dest.exists():
         text=dest.read_text()
-        block='<section id="evidence-review" style="margin:32px auto;max-width:1100px;padding:16px"><h2>Evidence-linked comparison review</h2><p>Candidate comparisons are automated screening leads. Curated comparisons appear above. A different design is not evidence of clinical benefit.</p>'+''.join(parts)+'<a href="/quality/">Review coverage and methods →</a></section>'
+        block='<section id="evidence-review" style="max-width:1260px;margin:0 auto;padding:10px 32px 48px"><h2>Screened leads</h2><p>Pairs found by automated screening, by category. They are not reviewed, and a different design is not evidence of benefit. Source-checked pairs are under <a href="/evolution/">Comparisons</a>.</p>'+''.join(parts)+'</section>'
         dest.write_text(text.replace('</body>',block+'</body>',1))
 def company_screen(site):
     f=site/'equity/index.html'
@@ -285,4 +291,5 @@ def health(site,out):
     warnings=''.join('<li>'+h(x['message'])+'</li>' for x in out['validation_issues'])
     path=site/'quality';path.mkdir(exist_ok=True)
     path.joinpath('index.html').write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evidence coverage · NeuroDrug Atlas</title><meta name="robots" content="noindex"><style>body{{font:15px/1.5 system-ui;color:#123c36;background:#faf9f4;margin:0}}header{{background:#103f39;color:white;padding:24px 5%}}header a{{color:#bde8da}}main{{width:min(94%,1100px);margin:24px auto}}details,section{{background:white;border:1px solid #d8e1dc;padding:18px;margin:12px 0;border-radius:10px}}summary{{cursor:pointer;font-weight:600}}.scroll{{overflow:auto;max-height:500px}}table{{border-collapse:collapse;width:100%}}th,td{{padding:9px;text-align:left;border-bottom:1px solid #eee}}th{{position:sticky;top:0;background:#f0f5ef}}a{{color:#07675c}}h1,h2{{font-family:Georgia,serif;font-weight:normal}}small{{color:#52665d}}</style><header><a href="/">NeuroDrug Atlas</a><h1>Evidence and release coverage</h1><p>{h(out['updated'])} UTC</p></header><main><section><h2>Research integrity</h2><p>Exact registry matches are identity evidence only. They do not establish drug-level status, efficacy, or approval. Directory names include aliases, collaborators and institutions. Source coverage distinguishes configuration from retrieval.</p>{summary}</section><section><h2>Scientific evidence recovery</h2><p>Screened evidence leads; no automated approval. Undated sources are not current events. Missing fields are unknown.</p>{rs}</section><details><summary>Drug-level review packets ({m['baseline']})</summary>{rr}</details><details><summary>Company completeness by field</summary>{orgtable}</details><details><summary>Outstanding baseline evidence ({m['baseline']})</summary>{base}</details><details><summary>Source discovery queue</summary>{gap}</details><details open><summary>Therapeutic coverage</summary>{cats}<p>Screened hypotheses need scientific review. Empty categories remain explicitly unknown.</p></details><details><summary>Validation warnings</summary><ul>{warnings}</ul></details><p>{a('/data/release-quality.json','Machine-readable audit and source manifest')}</p></main></html>''')
+
 if __name__=='__main__':build()

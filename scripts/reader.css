@@ -3,9 +3,12 @@
 .ndaProfile main{max-width:840px;margin:28px auto;background:white;border-radius:18px;padding:clamp(18px,4vw,46px)}
 .ndaProfile h1{font-size:clamp(23px,4vw,34px);line-height:1.24}.ndaProfile a,.ndaProfile small{color:#006965}
 .ndaProfile dt{color:#516874;font-weight:bold;font-size:13px;margin-top:14px}.ndaProfile dd{margin:0;border-bottom:1px solid #d6e7e7;padding:4px 0 10px}
-.ndaProfile nav{display:flex;flex-wrap:wrap;gap:8px}.ndaProfile nav>*{color:white;background:#066761;padding:10px;border:0;border-radius:8px;font:600 14px system-ui;text-decoration:none;cursor:pointer}
+.ndaProfile main nav{display:flex;flex-wrap:wrap;gap:8px}.ndaProfile main nav>*{color:white;background:#066761;padding:10px;border:0;border-radius:8px;font:600 14px system-ui;text-decoration:none;cursor:pointer}
 .ndaProfile meter{width:100%;height:18px}.ndaProfile footer{border-top:1px solid #bbcccd;margin-top:28px;padding-top:18px;font-size:13px}
 @media print{nav,button,header{display:none!important}.ndaProfile a:after{content:" " attr(href);font-size:10px}.ndaProfile main{margin:0;padding:0}}
 
 body.ndaProfile{background:#faf9f4;color:#173d38;font-family:Arial,sans-serif}
 .ndaProfile header{background:#123b36}.ndaProfile main{border-radius:0;border-top:3px solid #b65a37}.ndaProfile h1,.ndaProfile h2{font-family:Georgia,serif;font-weight:400}.ndaProfile a{color:#05675e}.ndaProfile header a{color:white}
+
+/* Buttons keep white text over the link colour above. */
+.ndaProfile main nav>a{color:white}
