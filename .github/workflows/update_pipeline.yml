@@ -145,6 +145,13 @@ jobs:
           SITE: ${{ steps.deployment.outputs.page_url }}
         run: python scripts/master_check.py --probe "$SITE"
 
+      - name: Check public account configuration (no email or user access)
+        if: always() && !cancelled()
+        continue-on-error: true
+        run: |
+          curl --retry 2 -fsS --max-time 15 -H 'Origin: https://neurodrugatlas.com' -H 'Content-Type: application/json' -d '{}' https://accounts.neurodrugatlas.com/config | python -c 'import json,sys; assert json.load(sys.stdin).get("key"),"No public widget configuration"'
+          echo 'Public account configuration responded. Real OTP, subscription and cross-device tests require the owner test account.' >> "$GITHUB_STEP_SUMMARY"
+
       - name: Report sources that stopped updating
         if: github.event_name == 'schedule'
         run: python scripts/pipeline.py alert
