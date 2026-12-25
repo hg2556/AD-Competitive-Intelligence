@@ -311,11 +311,62 @@ function mountPriceHistory(n,x){
  draw();
 }
 
+// Registry-derived portfolio discovery; never infer commercial ownership or current pipeline status.
+const portfolioAD=/\balzheimer(?:[’']s|s)?\b/i, portfolioUnclear=/\b(dementia|mild cognitive impairment|mci|cognitive (?:impairment|decline|dysfunction)|amyloid|tauopathy|memory impairment)\b/i;
+const portfolioControl=/\b(placebo|sham|standard of care|usual care|no intervention|vehicle|saline|control group|comparator|quality.of.life|questionnaire|counseling|counselling|assessment|telephone|training|education|exercise|diet|imaging|blood draw|biopsy|surgery|procedure|observation|monitoring)\b/i;
+const portfolioActive=new Set(['RECRUITING','ACTIVE_NOT_RECRUITING','NOT_YET_RECRUITING','ENROLLING_BY_INVITATION']);
+function portfolioClass(conditions){
+ const a=Array.isArray(conditions)?conditions.filter(v=>typeof v==='string'&&v.trim()):[];
+ if(!a.length)return 'Unclassified';
+ const ad=a.some(v=>portfolioAD.test(v));
+ if(ad)return a.some(v=>!portfolioAD.test(v)&&!portfolioUnclear.test(v))?'Mixed / AD-related':'AD-related';
+ return a.some(v=>portfolioUnclear.test(v))?'Unclassified':'Other indications';
+}
+function portfolioData(x){
+ const groups=new Map, totals={'AD-related':0,'Mixed / AD-related':0,'Other indications':0,'Unclassified':0};
+ const lead=Object.entries(x.rows||{}).filter(([,r])=>r[0]==='Lead');
+ const adNames=new Set((x.programs||[]).map(v=>String(v.name||'').trim().toLowerCase()));
+ let typed=0;
+ for(const [id,r] of lead){
+  const category=portfolioClass(r[3]);totals[category]++;
+  const details=x.intervention_details?.[id],hasTypes=Array.isArray(details)&&details.some(a=>a.type);if(hasTypes)typed++;
+  if(category!=='Other indications'&&category!=='Mixed / AD-related')continue;
+  const names=hasTypes?details:(Array.isArray(r[9])?r[9]:[]).map(name=>({name}));
+  for(const a of names){
+   const name=String(a.name||'').trim(),key=name.toLowerCase().replace(/\s+/g,' ');
+   if(!name||portfolioControl.test(name)||/^(?:none|n\/a|other|unknown|not applicable)$/i.test(name))continue;
+   if(hasTypes&&(!['DRUG','BIOLOGICAL','GENETIC'].includes(a.type)||!(a.arms||[]).includes('EXPERIMENTAL')))continue;
+   const g=groups.get(key)||{name,confirmedAD:adNames.has(key),trials:new Map,conditions:new Set,phases:new Set,statuses:new Set,typed:false,active:false};
+   g.trials.set(id,{id,conditions:r[3],phase:r[4],status:r[5],typed:hasTypes,updated:r[7],lead:r[1],category});
+   for(const c of (r[3]||[]))g.conditions.add(c);
+   for(const p of (Array.isArray(r[4])?r[4]:r[4]?[r[4]]:[]))g.phases.add(p);
+   if(r[5])g.statuses.add(r[5]);g.typed||=hasTypes;g.active||=portfolioActive.has(r[5]);groups.set(key,g);
+  }
+ }
+ return {lead:lead.length,typed,totals,groups:[...groups.values()].sort((a,b)=>Number(b.typed)-Number(a.typed)||Number(b.active)-Number(a.active)||b.trials.size-a.trials.size||a.name.localeCompare(b.name))};
+}
+function mountPortfolio(n,x){
+ const root=$('company-portfolio'),p=portfolioData(x),ad=(x.programs||[]).length;
+ let limit=25;
+ root.innerHTML='<h2>Company portfolio · beyond Alzheimer’s</h2><p>Assess AD exposure alongside the company’s other clinical activity. This is a registry-based discovery view, not a verified inventory of owned or marketed assets.</p><div class="metrics">'+[[ad,'Atlas-recorded AD programs'],[p.lead,'Direct lead-sponsor studies'],[p.groups.filter(g=>g.typed).length,'Experimental therapeutic labels'],[p.groups.filter(g=>!g.typed).length,'Unclassified intervention labels']].map(([v,label])=>'<div><strong>'+v+'</strong>'+esc(label)+'</div>').join('')+'</div><h3>Clinical focus — direct lead-sponsor studies</h3><div class="bar">'+Object.entries(p.totals).map(([label,v])=>'<div><b>'+esc(label)+'</b> · '+v+'<progress aria-label="'+esc(label)+'" max="'+Math.max(p.lead,1)+'" value="'+v+'"></progress></div>').join('')+'</div><p class="note">'+(p.lead?'Study counts, not shares of assets, spending, revenue or value. '+p.typed+' of '+p.lead+' direct studies have intervention-type metadata.':'No direct sponsor studies in the current snapshot; this does not establish absence of a non-AD portfolio.')+' '+(x.date?'Registry search: '+esc(x.date)+'. ':'')+(x.more?'Search was capped; coverage is incomplete. ':'')+(x.error?'Latest refresh failed; retained records may be stale.':'')+'</p><h3>Other-indication clinical asset discovery</h3><p class="note">Experimental-arm labels are stronger discovery evidence, not proof of ownership. Legacy labels without arm/type metadata may include comparators, procedures or aliases. Historical trials may be discontinued or completed. Drug names are grouped only by normalized spelling; aliases and combination products can remain separate.</p><div class="bar"><label>Search asset or indication<input id="portfolio-search" type="search" placeholder="Drug name, cancer, diabetes…"></label><label>Evidence<select id="portfolio-evidence"><option value="all">All discovery labels</option><option value="typed">Experimental therapeutic only</option><option value="legacy">Unclassified labels only</option></select></label><label>Activity<select id="portfolio-activity"><option value="all">All recorded statuses</option><option value="active">At least one ongoing trial</option></select></label></div><div id="portfolio-results"></div><button id="portfolio-more" type="button" hidden>Show more</button><h3>What AD means for company valuation</h3><p>AD-specific revenue, R&amp;D allocation, ownership and risk-adjusted valuation contribution are not established by these trial records. '+(link(x.pipeline_url,'Official company pipeline')||link(x.official_source,'Corporate source')||'Official pipeline source not mapped.')+' · <a href="#sales">Reported revenue &amp; markets</a> · <a href="#valuation">Valuation scenarios</a>. Review the official pipeline, current rights and financial disclosures before assigning exposure.</p>';
+ const check=x.portfolio_source_check;
+ if(check?.source){const el=document.createElement('p');el.className='note';el.innerHTML='Official source monitor: '+esc(check.status||'Status unavailable')+' · '+esc(check.checked_at||'No successful check date')+' · '+link(check.source,'Source checked')+'. A page check is not verification of an asset inventory.';root.append(el)}
+ function draw(){
+  const q=$('portfolio-search').value.toLowerCase().trim(),e=$('portfolio-evidence').value,a=$('portfolio-activity').value;
+  const matched=p.groups.filter(g=>(e==='all'||(e==='typed'?g.typed:!g.typed))&&(a==='all'||g.active)&&[g.name,...g.conditions,...g.trials.keys()].join(' ').toLowerCase().includes(q));
+  $('portfolio-results').innerHTML='<p class="note" role="status">Showing '+Math.min(limit,matched.length)+' of '+matched.length+' discovery labels. '+(!p.groups.length?'No candidates recovered from the retained direct-sponsor snapshot; other assets may exist.':'')+'</p>'+table(['Intervention label','Indications','Registry phases / activity','Evidence / trials'],matched.slice(0,limit).map(g=>[ '<strong>'+esc(g.name)+'</strong>'+(g.confirmedAD?'<p class="note">Also recorded in AD Atlas (exact name)</p>':''),esc([...g.conditions].slice(0,6).join(' · '))+ (g.conditions.size>6?' · +'+(g.conditions.size-6)+' more':''),esc([...g.phases].map(pretty).join(' / '))+'<br>'+esc(g.active?'Ongoing trial recorded':'No ongoing trial in snapshot')+'<br><small>'+esc([...g.statuses].map(pretty).join(' · '))+'</small>',(g.typed?'Experimental-arm evidence; rights unverified':'Unclassified; may be comparator')+'<details><summary>'+g.trials.size+' registry studies</summary>'+[...g.trials.values()].sort((a,b)=>Number(b.typed)-Number(a.typed)||String(b.updated||'').localeCompare(String(a.updated||''))).map(t=>'<p>'+link('https://clinicaltrials.gov/study/'+encodeURIComponent(t.id),t.id)+' · '+esc(t.lead)+' · '+esc(t.category)+' · '+esc(list(t.phase))+' · '+esc(pretty(t.status||''))+' · '+esc(t.updated||'Update date unavailable')+'<br>'+esc(list(t.conditions))+'<br><small>'+esc(t.typed?'Experimental-arm evidence':'Unclassified label')+'</small></p>').join('')+'</details>']));
+  $('portfolio-more').hidden=matched.length<=limit;
+ }
+ for(const id of ['portfolio-search','portfolio-evidence','portfolio-activity'])$(id).oninput=()=>{limit=25;draw()};
+ $('portfolio-more').onclick=()=>{limit+=25;draw()};draw();
+}
+
 function show(n,x){
  const t=studies(x),f=facts(x),conditions=count(t,3),countries=count(t,8),reg='https://clinicaltrials.gov/search?spons='+encodeURIComponent(n),trurl=i=>'https://clinicaltrials.gov/study/'+i
  const recent=new Set((x.events||[]).flatMap(v=>v.sources.map(s=>s.url)));const events=[...x.windows,...x.deals,...x.news.filter(v=>!recent.has(v.source||v.links?.[0]))].sort(dateSort),seen=new Set()
- $('profile').innerHTML=`<section><small>ORGANIZATION PROFILE</small><h1>${esc(n)}</h1>${esc([x.ticker,x.issuer,x.country,x.classification,x.parent_company&&'Parent · '+x.parent_company].filter(Boolean).join('  ·  '))}<p>${link(x.official_source,'Corporate source')} ${link(x.pipeline_url,'Pipeline')} ${link(reg,'Full registry search')} ${link('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(n),'EDGAR search')}</p><nav><a href="#snapshot">At a glance</a><a href="#company-timeline">Timeline</a><a href="#stock-history">Stock &amp; events</a><a href="#valuation">Valuation &amp; forecasts</a><a href="#sales">Revenue & markets</a><a href="#clinical">Disease areas & trials</a><a href="#events">Deals & developments</a></nav><div class="metrics">${[[docs(x).length,'Parsed filings'],[t.length,'Linked studies'],[conditions.length,'Condition labels'],[countries.length,'Trial countries']].map(([v,s])=>'<div><strong>'+v+'</strong>'+s+'</div>').join('')}</div><p class="note">Missing figures are unknown. Directory classifications and sponsor matches require confirmation. Subsidiary and parent results are kept separate.</p></section>
+ $('profile').innerHTML=`<section><small>ORGANIZATION PROFILE</small><h1>${esc(n)}</h1>${esc([x.ticker,x.issuer,x.country,x.classification,x.parent_company&&'Parent · '+x.parent_company].filter(Boolean).join('  ·  '))}<p>${link(x.official_source,'Corporate source')} ${link(x.pipeline_url,'Pipeline')} ${link(reg,'Full registry search')} ${link('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(n),'EDGAR search')}</p><nav><a href="#snapshot">At a glance</a><a href="#company-portfolio">AD &amp; other assets</a><a href="#company-timeline">Timeline</a><a href="#stock-history">Stock &amp; events</a><a href="#valuation">Valuation &amp; forecasts</a><a href="#sales">Revenue & markets</a><a href="#clinical">Disease areas & trials</a><a href="#events">Deals & developments</a></nav><div class="metrics">${[[docs(x).length,'Parsed filings'],[t.length,'Linked studies'],[conditions.length,'Condition labels'],[countries.length,'Trial countries']].map(([v,s])=>'<div><strong>'+v+'</strong>'+s+'</div>').join('')}</div><p class="note">Missing figures are unknown. Directory classifications and sponsor matches require confirmation. Subsidiary and parent results are kept separate.</p></section>
  ${snapshot(x)}
+ <section id="company-portfolio" aria-label="Company portfolio and non-Alzheimer’s assets"></section>
  <section id="company-timeline" aria-label="Company intelligence timeline"></section>
  <section id="stock-history" aria-label="Historical stock prices and events"></section>
  <details id="valuation"><summary>Equity valuation &amp; commercial forecasts</summary></details>
@@ -333,10 +384,10 @@ function show(n,x){
  $('export').onclick=()=>csv(n+' trials',[['Company','NCT','Role','Lead','Title','Conditions','Phase','Status','Primary completion','Updated','Countries','Interventions','Source'],...a.map(([i,r])=>[n,i,...r.map(list),trurl(i)])])}
  for(let id of ['period','group','term'])$(id).oninput=finance
  for(let id of ['condition','phase','search'])$(id).oninput=clinical
- finance();clinical();mountTimeline(n,x);mountPriceHistory(n,x)
+ finance();clinical();mountPortfolio(n,x);mountTimeline(n,x);mountPriceHistory(n,x)
  const capButton=$('cap-evidence-button');if(capButton)capButton.onclick=()=>{const e=$('market-cap-evidence');if(e){e.open=true;e.scrollIntoView({block:'nearest',behavior:'smooth'});e.querySelector('summary')?.focus({preventScroll:true})}}
  valuation(n,x)
- document.querySelector('a[href="#valuation"]').onclick=e=>{e.preventDefault();$('valuation').open=true;$('valuation').scrollIntoView()}
+ document.querySelectorAll('a[href="#valuation"]').forEach(a=>a.onclick=e=>{e.preventDefault();$('valuation').open=true;$('valuation').scrollIntoView()})
 }
 // The first screen of every company page: same fields, same order, and a stated gap where data are missing.
 const usd=f=>f?'$'+fmt(Math.round(f.value/1e5)/10)+'m':'Not available',gap='Not collected',cite=f=>f?link(f.url,f.form+' · '+f.end):''
