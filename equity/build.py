@@ -19,11 +19,11 @@ def fetch(path,address):
     time.sleep(.35)
     with http.urlopen(http.Request(address,headers={'User-Agent':'NeuroDrugAtlas research contact@neurodrugatlas.com'}),timeout=10) as r:return r.read(30000000)
 def trials(n):
-    q={'query.spons':n,'pageSize':1000,'sort':'LastUpdatePostDate:desc','fields':'NCTId,BriefTitle,LeadSponsorName,CollaboratorName,Condition,InterventionName,Phase,OverallStatus,PrimaryCompletionDate,LastUpdatePostDate,LocationCountry'}
+    q={'query.spons':n,'pageSize':1000,'sort':'LastUpdatePostDate:desc','fields':'NCTId,BriefTitle,LeadSponsorName,CollaboratorName,Condition,InterventionName,InterventionType,InterventionArmGroupLabel,ArmGroupLabel,ArmGroupType,Phase,OverallStatus,PrimaryCompletionDate,LastUpdatePostDate,LocationCountry'}
     res=json.loads(fetch('raw/'+hashlib.sha256(n.encode()).hexdigest()[:12],'https://clinicaltrials.gov/api/v2/studies?'+url.urlencode(q,quote_via=url.quote)))
     if res and 'studies' not in res:raise ValueError()
     names={norm(n)}|{norm(x) for x in {'Merck':['Merck Sharp & Dohme LLC','Merck & Co.'],'Eli Lilly':['Eli Lilly and Company'],'Bristol Myers Squibb':['Bristol Myers Squibb Company']}.get(n,[])}
-    out={}
+    out={};details={}
     for row in res.get('studies',[]):
         p=row['protocolSection']
         s=p['sponsorCollaboratorsModule']
@@ -34,8 +34,11 @@ def trials(n):
         else:continue
         i=p['identificationModule']
         t=p['statusModule']
+        arms=p.get('armsInterventionsModule',{})
+        armtypes={a.get('label'):a.get('type') for a in arms.get('armGroups',[]) if a.get('label')}
+        details[i['nctId']]=[dict(name=a.get('name'),type=a.get('type'),arms=[armtypes.get(label) for label in a.get('armGroupLabels',[])]) for a in arms.get('interventions',[]) if a.get('name')]
         out[i['nctId']]=[role,lead,i.get('briefTitle'),p.get('conditionsModule',{}).get('conditions',[]),p.get('designModule',{}).get('phases',[]),t.get('overallStatus'),t.get('primaryCompletionDateStruct',{}).get('date'),t.get('lastUpdatePostDateStruct',{}).get('date'),sorted({x['country'] for x in p.get('contactsLocationsModule',{}).get('locations',[]) if x.get('country')}),[x['name'] for x in p.get('armsInterventionsModule',{}).get('interventions',[])]]
-    return dict(date=today,rows=out,more=bool(res.get('nextPageToken')),screened=len(res.get('studies',[])))
+    return dict(date=today,rows=out,intervention_details=details,more=bool(res.get('nextPageToken')),screened=len(res.get('studies',[])))
 def filing(f):
     assert re.fullmatch(r'https://www.sec.gov/Archives/edgar/data/[0-9]+/[0-9]+/[\w.-]+',f['url'])
     b=fetch('reports/'+f['accn'],f['url'])
@@ -99,10 +102,15 @@ def unify(rows,db,feed):
         x={}
         for part in parts:
             for k,v in part.items():
-                if k in ('rows','news','deals','windows','facts','programs'):continue
+                if k in ('rows','news','deals','windows','facts','programs','intervention_details'):continue
                 if x.get(k) in (None,'',[],{}):x[k]=v
         x['rows']={}
         for part in parts:x['rows'].update({k:v for k,v in part['rows'].items() if k not in x['rows'] or x['rows'][k][0].startswith('Atlas')})
+        x['intervention_details']={}
+        for part in parts:
+            for i,v in part.get('intervention_details',{}).items():
+                if i in x['rows'] and part['rows'].get(i)==x['rows'][i] and v:
+                    x['intervention_details'].setdefault(i,v)
         for k in ('news','deals','windows'):x[k]=list({dump(v):v for part in parts for v in part.get(k,[])}.values())
         x['facts']=next((part['facts'] for part in parts if part.get('facts')),{})
         x['programs']=[{k:drugs[i][k] for k in ('id','name','stage','mechanism','status','source','verification')} for i in firm['drugs'] if i in drugs]
@@ -181,6 +189,14 @@ def build():
         out[n].pop('supplement',None)
     db=data('atlas_db')
     out,aliases=unify(out,db,data('feed'))
+    # Reuse existing source-monitor metadata; a page check is not asset verification.
+    monitor=site/'data'/'company_pipeline_monitor.json'
+    if monitor.exists():
+        by_name={r['company']:r for r in data('company_pipeline_monitor').get('records',[]) if r.get('company')}
+        for name,x in out.items():
+            record=by_name.get(name)
+            if record and record.get('source'):
+                x['portfolio_source_check']={k:record.get(k) for k in ('source','status','checked_at','attempted_at')}
     target=site/'equity'
     target.mkdir(exist_ok=True)
     template=(here/'view.html').read_text().replace('ASOF',today)
