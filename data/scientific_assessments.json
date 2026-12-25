@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T23:53:47.625235+00:00",
+  "last_updated": "2026-12-25T02:40:40.460659+00:00",
   "records": [
     {
       "program": "AD-0120",
@@ -439,6 +439,28 @@
       "source": "",
       "potential_links": "",
       "curated_evidence": "https://doi.org/10.1186/s13024-025-00872-7",
+      "leads": 0
+    },
+    {
+      "program": "AD-0121",
+      "asset": "AK152",
+      "company": "Akeso",
+      "baseline": true,
+      "stage": "Phase 1",
+      "original_status": "Baseline only - recheck",
+      "priority": "2 · investigate",
+      "assessment": "Planned · enrollment not established",
+      "flags": "Check currency",
+      "trials": "NCT07301502",
+      "trial_status": "NCT07301502 NOT_YET_RECRUITING",
+      "updated": "2025-12-24",
+      "stopped_reason": "",
+      "identity": "Intervention text",
+      "study_sources": "https://clinicaltrials.gov/study/NCT07301502",
+      "supplement": "",
+      "source": "",
+      "potential_links": "",
+      "curated_evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
       "leads": 0
     },
     {
@@ -3126,28 +3148,6 @@
       "leads": 0
     },
     {
-      "program": "AD-0121",
-      "asset": "AK152",
-      "company": "Akeso",
-      "baseline": true,
-      "stage": "Phase 1",
-      "original_status": "Baseline only - recheck",
-      "priority": "3 · routine",
-      "assessment": "Planned · enrollment not established",
-      "flags": "",
-      "trials": "NCT07301502",
-      "trial_status": "NCT07301502 NOT_YET_RECRUITING",
-      "updated": "2025-12-24",
-      "stopped_reason": "",
-      "identity": "Intervention text",
-      "study_sources": "https://clinicaltrials.gov/study/NCT07301502",
-      "supplement": "",
-      "source": "",
-      "potential_links": "",
-      "curated_evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
-      "leads": 0
-    },
-    {
       "program": "AD-0122",
       "asset": "ALN-5288",
       "company": "Alnylam Pharmaceuticals",
@@ -4882,8 +4882,8 @@
     "baseline": 142,
     "registry_errors": 0,
     "priority": {
-      "2 · investigate": 78,
-      "3 · routine": 54,
+      "2 · investigate": 79,
+      "3 · routine": 53,
       "1 · decision review": 10
     }
   }
