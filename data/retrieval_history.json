@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:06:31.778590+00:00",
+  "last_updated": "2026-12-25T17:22:01.045873+00:00",
   "records": [
     {
       "time": "2026-12-18T05:56:27.808985+00:00",
@@ -2306,6 +2306,78 @@
         "BioArctic"
       ],
       "delta": -2,
+      "regression": false
+    },
+    {
+      "time": "2026-12-25T17:19:38.878760+00:00",
+      "companies": [
+        "AB Science",
+        "ADEL Pharma",
+        "ADvantage Therapeutics",
+        "Acadia Pharmaceuticals",
+        "Acumen Pharmaceuticals",
+        "AgeneBio",
+        "Alector",
+        "Alnylam Pharmaceuticals",
+        "Alpha Cognition",
+        "AlzeCure Pharma",
+        "Alzheon",
+        "Alzinova",
+        "Anavex Life Sciences",
+        "Annovis Bio",
+        "AriBio",
+        "Arrowhead Pharmaceuticals",
+        "Atalanta Therapeutics",
+        "Axsome Therapeutics",
+        "BnH Research",
+        "Bristol Myers Squibb",
+        "Cognition Therapeutics",
+        "GABAeron",
+        "GSK",
+        "Genentech",
+        "General Biophysics",
+        "Halia Therapeutics",
+        "Helse Stavanger HF",
+        "Hengrui Pharmaceuticals",
+        "IGC Pharma",
+        "INmune Bio",
+        "Innovimmune",
+        "JCR Pharma",
+        "MTI Biotech",
+        "Merck",
+        "Moleac",
+        "Neurim Pharmaceuticals",
+        "Neurimmune",
+        "NewAmsterdam Pharma",
+        "Ono Pharmaceutical",
+        "Origami Therapeutics",
+        "Priavoid",
+        "ProMIS Neurosciences",
+        "Prothena",
+        "Roche",
+        "Sanofi",
+        "SciNeuro Pharmaceuticals",
+        "Spinogenix",
+        "T3D Therapeutics",
+        "Teikoku Pharma",
+        "Therini Bio",
+        "Voyager Therapeutics",
+        "Wavebreak Therapeutics"
+      ],
+      "retrieved": 52,
+      "configured": 111,
+      "total": 122,
+      "relevant": 37,
+      "pipelines": 64,
+      "lost": [
+        "BioArctic"
+      ],
+      "gained": [
+        "GSK",
+        "Roche",
+        "Spinogenix"
+      ],
+      "delta": 2,
       "regression": false
     }
   ]

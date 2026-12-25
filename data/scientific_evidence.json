@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T17:06:25.382239+00:00",
-  "total_records": 243,
+  "last_updated": "2026-12-25T17:21:45.871004+00:00",
+  "total_records": 244,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -4198,6 +4198,24 @@
       "match_scope": "summary or unresolved"
     },
     {
+      "id": "582b13f379743f7b28fb",
+      "title": "Unravelling the mechanisms of probiotics in alleviating Alzheimer's disease by modulating the gut-brain axis - a review.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43240650/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 24",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0158"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4401,39 +4419,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-24T21:25:38.611393+00:00"
+      "timestamp": "2026-12-25T17:08:54.411844+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-25T16:58:24.421808+00:00"
+      "timestamp": "2026-12-25T17:12:22.620113+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-24T21:25:47.507300+00:00"
+      "timestamp": "2026-12-25T17:09:17.528841+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:06:21.459966+00:00"
+      "timestamp": "2026-12-25T17:21:42.559259+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-25T02:41:57.299252+00:00"
+      "timestamp": "2026-12-25T17:06:25.382239+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-25T02:41:57.299252+00:00"
+      "timestamp": "2026-12-25T17:06:25.382239+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-24T16:21:55.753978+00:00"
+      "timestamp": "2026-12-25T17:09:19.815753+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-25T16:57:59.334308+00:00"
+      "timestamp": "2026-12-25T17:09:24.107886+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:06:25.347055+00:00"
+      "timestamp": "2026-12-25T17:21:45.838233+00:00"
     }
   }
 }
