@@ -7,6 +7,11 @@ on:
   issues:
     types: [opened]
   workflow_dispatch:
+    inputs:
+      portfolio_backfill:
+        description: "Prioritize legacy intervention metadata (bounded extended collection)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths-ignore:
@@ -98,6 +103,7 @@ jobs:
       - name: 6 · Publication
         env:
           CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
+          ATLAS_PORTFOLIO_BACKFILL: ${{ inputs.portfolio_backfill }}
           ATLAS_PUBLISH_FMP: ${{ vars.ATLAS_PUBLISH_FMP }}
           ATLAS_PUBLISH_FMP_HISTORY: ${{ vars.ATLAS_PUBLISH_FMP_HISTORY }}
           ATLAS_FMP_HISTORY_ISSUERS: ${{ vars.ATLAS_FMP_HISTORY_ISSUERS }}
