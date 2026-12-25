@@ -3,6 +3,9 @@ from ad_common import *
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from urllib.parse import quote, urlsplit
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"equity"))
+from portfolio import pipeline_rows
 
 class Text(HTMLParser):
     def __init__(self): super().__init__(); self.parts=[]; self.skip=0
@@ -24,12 +27,22 @@ def check(c,old,read_page):
     name=c['company']; url,label=target(c); key=uid(name,url); prev=old.get(key,{})
     if not url: return dict(id=key,company=name,source=None,status='No official page known'),None
     try:
-        parser=Text(); parser.feed(read_page(url).decode('utf-8',errors='replace')); txt='\n'.join(parser.parts)
+        raw=read_page(url).decode('utf-8',errors='replace'); parser=Text(); parser.feed(raw); txt='\n'.join(parser.parts)
         if len(txt)<200: raise ValueError('Insufficient page text; JavaScript or access restriction possible')
         digest=uid(txt); terms=c.get('keywords',[]) or ['Alzheimer']; hits=[line[:400] for line in parser.parts if any(mentions(line,k) for k in terms)][:30]
-        return dict(id=key,company=name,source=url,status=label+'; manual interpretation required',checked_at=NOW,content_hash=digest,changed_since_previous=bool(prev.get('content_hash') and prev['content_hash']!=digest),keyword_excerpts=hits),None
+        return dict(id=key,company=name,source=url,status=label+'; manual interpretation required',checked_at=NOW,content_hash=digest,changed_since_previous=bool(prev.get('content_hash') and prev['content_hash']!=digest),keyword_excerpts=hits,portfolio_rows=pipeline_rows(raw) if c.get('pipeline_url') and label=='Page checked' else []),None
     except Exception as e:
-        return dict(prev,id=key,company=name,source=url,status='Fetch failed; prior data retained',attempted_at=NOW),dict(company=name,error=str(e))
+        # A configured alternate official page is a coverage recovery, not a substitute for a pipeline.
+        result=dict(prev,id=key,company=name,source=url,status='Fetch failed; prior data retained',attempted_at=NOW)
+        fallback=next((str(c.get(k) or '').strip() for k in ('source_page','homepage') if str(c.get(k) or '').startswith('https://') and str(c.get(k))!=url),None)
+        if fallback and label=='Page checked':
+            result['fallback_source']=fallback
+            try:
+                p=Text();p.feed(read_page(fallback).decode('utf-8',errors='replace'))
+                if len(' '.join(p.parts))<200:raise ValueError('Insufficient fallback text')
+                result.update(fallback_status='Official alternate checked; pipeline still unavailable',fallback_checked_at=NOW)
+            except Exception:result['fallback_status']='Official alternate also unavailable'
+        return result,dict(company=name,error=str(e))
 
 def main(read_page=fetch):
     old={r['id']:r for r in read('company_pipeline_monitor.json')}

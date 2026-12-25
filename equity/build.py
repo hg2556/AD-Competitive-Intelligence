@@ -1,10 +1,12 @@
 """Incremental company coverage for the Atlas static release."""
 from pathlib import Path
-import datetime as dt, json, os, re, hashlib, time, urllib.request as http, urllib.parse as url
+import datetime as dt, json, os, re, hashlib, time, sys, urllib.request as http, urllib.parse as url
 import xml.etree.ElementTree as ET
 from decimal import Decimal
 from collections import defaultdict
 here=Path(__file__).parent
+sys.path.insert(0,str(here.resolve()))
+from portfolio import build_intel
 site=Path('site')
 today=dt.datetime.now(dt.timezone.utc).date().isoformat()
 pack=os.getenv('PACK_SEED')
@@ -19,7 +21,7 @@ def fetch(path,address):
     time.sleep(.35)
     with http.urlopen(http.Request(address,headers={'User-Agent':'NeuroDrugAtlas research contact@neurodrugatlas.com'}),timeout=10) as r:return r.read(30000000)
 def trials(n):
-    q={'query.spons':n,'pageSize':1000,'sort':'LastUpdatePostDate:desc','fields':'NCTId,BriefTitle,LeadSponsorName,CollaboratorName,Condition,InterventionName,InterventionType,InterventionArmGroupLabel,ArmGroupLabel,ArmGroupType,Phase,OverallStatus,PrimaryCompletionDate,LastUpdatePostDate,LocationCountry'}
+    q={'query.spons':n,'pageSize':1000,'sort':'LastUpdatePostDate:desc','fields':'NCTId,BriefTitle,LeadSponsorName,CollaboratorName,Condition,InterventionName,InterventionType,InterventionArmGroupLabel,InterventionOtherName,ArmGroupLabel,ArmGroupType,Phase,OverallStatus,PrimaryCompletionDate,LastUpdatePostDate,LocationCountry'}
     res=json.loads(fetch('raw/'+hashlib.sha256(n.encode()).hexdigest()[:12],'https://clinicaltrials.gov/api/v2/studies?'+url.urlencode(q,quote_via=url.quote)))
     if res and 'studies' not in res:raise ValueError()
     names={norm(n)}|{norm(x) for x in {'Merck':['Merck Sharp & Dohme LLC','Merck & Co.'],'Eli Lilly':['Eli Lilly and Company'],'Bristol Myers Squibb':['Bristol Myers Squibb Company']}.get(n,[])}
@@ -36,7 +38,7 @@ def trials(n):
         t=p['statusModule']
         arms=p.get('armsInterventionsModule',{})
         armtypes={a.get('label'):a.get('type') for a in arms.get('armGroups',[]) if a.get('label')}
-        details[i['nctId']]=[dict(name=a.get('name'),type=a.get('type'),arms=[armtypes.get(label) for label in a.get('armGroupLabels',[])]) for a in arms.get('interventions',[]) if a.get('name')]
+        details[i['nctId']]=[dict(name=a.get('name'),type=a.get('type'),aliases=a.get('otherNames',[]),arms=[armtypes.get(label) for label in a.get('armGroupLabels',[])]) for a in arms.get('interventions',[]) if a.get('name')]
         out[i['nctId']]=[role,lead,i.get('briefTitle'),p.get('conditionsModule',{}).get('conditions',[]),p.get('designModule',{}).get('phases',[]),t.get('overallStatus'),t.get('primaryCompletionDateStruct',{}).get('date'),t.get('lastUpdatePostDateStruct',{}).get('date'),sorted({x['country'] for x in p.get('contactsLocationsModule',{}).get('locations',[]) if x.get('country')}),[x['name'] for x in p.get('armsInterventionsModule',{}).get('interventions',[])]]
     return dict(date=today,rows=out,intervention_details=details,more=bool(res.get('nextPageToken')),screened=len(res.get('studies',[])))
 def filing(f):
@@ -136,20 +138,32 @@ def build():
     state={} if pack or not cache.exists() else json.loads(cache.read_text())
     state={n:state.get(n,{}) for n in universe}
     start=time.monotonic()
-    for n in sorted(state,key=lambda n:state[n].get('attempt',''))[:len(state) if pack else 40 if collect else 0]:
+    # Backfill old retained sponsor rows first; failed attempts rotate rather than starve other companies.
+    def priority(n):
         x=state[n]
-        if not pack and (time.monotonic()-start>80 or x.get('attempt')==today):continue
-        x['attempt']=today
+        direct=any(r[0]=='Lead' for r in x.get('rows',{}).values())
+        legacy=direct and not any(a.get('type') for v in x.get('intervention_details',{}).values() for a in v)
+        return (0 if legacy and x.get('metadata_attempt')!=today else 1, x.get('metadata_attempt' if legacy else 'attempt',''), n)
+    backfill=os.getenv('ATLAS_PORTFOLIO_BACKFILL')=='true'
+    queue=[n for n in sorted(state,key=priority) if pack or state[n].get('attempt')!=today or (priority(n)[0]==0)]
+    for n in queue[:len(state) if pack else (80 if backfill else 40) if collect else 0]:
+        x=state[n]
+        if not pack and time.monotonic()-start>(180 if backfill else 80):break
+        x['attempt']=today;x['metadata_attempt']=today
         try:
             v=trials(n)
             if not v['rows'] and x.get('rows'):raise ValueError()
+            # A successful legacy backfill must not erase previous metadata or retained studies.
+            if x.get('rows'):
+                v['rows']={**x['rows'],**v['rows']}
+                v['intervention_details']={**x.get('intervention_details',{}),**{k:d for k,d in v['intervention_details'].items() if d}}
             x.update(v,error=False)
         except Exception:x['error']=True
     mapping=json.loads((here/'issuers.json').read_text())
     for n in sorted(state,key=lambda n:state[n].get('checked','')):
         if n in fin or n not in mapping:continue
         x=state[n]
-        if pack or collect and (x.get('checked')!=today and time.monotonic()-start<110):
+        if pack or collect and (x.get('checked')!=today and time.monotonic()-start<(210 if backfill else 110)):
             x['checked']=today
             try:
                 x['supplement']=extra(mapping[n])
@@ -165,7 +179,7 @@ def build():
             if not doc:continue
             d=x.setdefault('docs',{})
             if d.get(forms[0],{}).get('accn')==doc['accn']:continue
-            if not pack and (not collect or time.monotonic()-start>140):break
+            if not pack and (not collect or time.monotonic()-start>(240 if backfill else 140)):break
             try:d[forms[0]]=filing(doc)
             except Exception:print('Unparsed',n,doc['accn'])
     cache.parent.mkdir(exist_ok=True)
@@ -191,12 +205,17 @@ def build():
     out,aliases=unify(out,db,data('feed'))
     # Reuse existing source-monitor metadata; a page check is not asset verification.
     monitor=site/'data'/'company_pipeline_monitor.json'
+    by_name={}
     if monitor.exists():
         by_name={r['company']:r for r in data('company_pipeline_monitor').get('records',[]) if r.get('company')}
         for name,x in out.items():
             record=by_name.get(name)
             if record and record.get('source'):
-                x['portfolio_source_check']={k:record.get(k) for k in ('source','status','checked_at','attempted_at')}
+                x['portfolio_source_check']={k:record.get(k) for k in ('source','status','checked_at','attempted_at','fallback_source','fallback_status','fallback_checked_at')}
+    reviewed_path=Path('config/portfolio_reviewed.json')
+    reviewed=json.loads(reviewed_path.read_text()) if reviewed_path.exists() else []
+    for name,x in out.items():
+        x['portfolio_intel']=build_intel(x,by_name.get(name),[r for r in reviewed if r.get('company')==name],today)
     target=site/'equity'
     target.mkdir(exist_ok=True)
     template=(here/'view.html').read_text().replace('ASOF',today)

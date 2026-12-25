@@ -157,6 +157,7 @@ def price_history_selection(raw):
 def publish_price_history(equity,ep):
     """Existing publication service, explicitly opted in. Never write API responses to Git data/."""
     enabled=os.getenv('ATLAS_PUBLISH_FMP_HISTORY','').lower() in ('1','true','yes') and os.getenv('FMP_API_KEY') and os.getenv('ATLAS_OFFLINE')!='1'
+    # Never publish a key or a raw provider response. The configured allowlist remains mandatory.
     if not enabled:return
     try:allowed=price_history_selection(os.getenv('ATLAS_FMP_HISTORY_ISSUERS',''))
     except ValueError:print('Historical price collection skipped: invalid issuer allowlist');return
@@ -172,7 +173,11 @@ def publish_price_history(equity,ep):
         if symbol in allowed and allowed[symbol]==cik and firm.get('ticker')==symbol and m.get('issuer'):
             eligible[symbol].append((slug,x,cik))
     for ticker,items in sorted(eligible.items()):
-        if len(items)!=1:print('History identity ambiguous',ticker);continue
+        if len(items)!=1:
+            print('History identity ambiguous',ticker)
+            for slug,x,cik in items:
+                x['price_history_status']='Issuer identity ambiguous';write(equity/(slug+'.json'),x)
+            continue
         if time.monotonic()>=deadline:print('History budget reached');break
         slug,x,cik=items[0]
         try:
@@ -182,11 +187,14 @@ def publish_price_history(equity,ep):
             with urllib.request.urlopen(request,timeout=5) as response:raw=json.loads(response.read(3_000_001))
             rows=price_history_rows(raw,ticker,start,end)
             if len(rows)<2:raise ValueError('Insufficient history')
+            x['price_history_status']='Authorized provider series retrieved'
             x['price_history']=dict(symbol=ticker,cik=cik,currency='USD',basis='Split-adjusted daily close; not dividend adjusted',provider='Financial Modeling Prep',source=public_source,retrieved=str(date.today()),points=rows)
             write(equity/(slug+'.json'),x)
             print('Historical closes',ticker,len(rows))
         except Exception:
             # Never include exception URLs (which may include the API key).
+            x['price_history_status']='Authorized provider retrieval failed; no series published'
+            write(equity/(slug+'.json'),x)
             print('Historical price unavailable',ticker)
         time.sleep(.35)
 
