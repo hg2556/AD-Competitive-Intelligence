@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:47:40.659301+00:00",
+  "last_updated": "2026-12-26T16:59:09.336894+00:00",
   "records": [
     {
       "id": "f536d2064c5bde141638ce00",
@@ -1038,74 +1038,40 @@
       "publication_date": "2026-12-22T00:00:00+00:00",
       "first_detected": "2026-12-23T17:58:50.226355+00:00",
       "source_type": ""
-    },
-    {
-      "id": "118d7b691e2e202bcc85934c",
-      "category": "Screened alert",
-      "date": "2026-12-19T02:00:48.262240+00:00",
-      "title": "[Undated source lead] BioArctic — pipeline-page signal",
-      "source": "https://www.bioarctic.com/our-science-and-research/pipeline/",
-      "review_status": "Pending scientific review",
-      "detail": {
-        "id": "65fe99205a598f500e78",
-        "title": "BioArctic — pipeline-page signal",
-        "source": "https://www.bioarctic.com/our-science-and-research/pipeline/",
-        "source_type": "Company pipeline page",
-        "company": "BioArctic",
-        "date": null,
-        "first_detected": "2026-12-19T02:00:48.262240+00:00",
-        "categories": [
-          "Potential corporate event"
-        ],
-        "possible_program_ids": [],
-        "review_status": "Pending scientific review",
-        "method": "Unified cross-source screening; not a verified outcome",
-        "unified_event_ids": [
-          "82d1aa3e018d2c4199dc420b"
-        ],
-        "related_primary_source": null,
-        "priority": "Review promptly; not confirmed"
-      },
-      "classification": "Undated source lead",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": null,
-      "first_detected": "2026-12-19T02:00:48.262240+00:00",
-      "source_type": "company pipeline page"
     }
   ],
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
       "count": 31,
-      "source_date": "2026-12-25T17:22:00.985780+00:00"
+      "source_date": "2026-12-25T17:47:40.659301+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 480,
-      "source_date": "2026-12-25T17:12:22.620113+00:00"
+      "source_date": "2026-12-26T16:50:23.662788+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "source_date": "2026-12-25T17:19:38.956028+00:00"
+      "source_date": "2026-12-26T16:56:35.647576+00:00"
     },
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-25T17:47:40.614436+00:00"
+      "source_date": "2026-12-26T16:59:09.282331+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 328,
-      "source_date": "2026-12-25T17:47:23.902630+00:00"
+      "source_date": "2026-12-26T16:59:02.395572+00:00"
     }
   },
-  "window_start": "2026-12-18T17:47:40.659317+00:00",
-  "window_end": "2026-12-25T17:47:40.659317+00:00",
+  "window_start": "2026-12-19T16:59:09.336915+00:00",
+  "window_end": "2026-12-26T16:59:09.336915+00:00",
   "classification_counts": {
     "Newly discovered historical source": 26,
-    "Undated source lead": 4,
+    "Undated source lead": 3,
     "Recent publication": 1
   },
   "first_seen_ledger": {

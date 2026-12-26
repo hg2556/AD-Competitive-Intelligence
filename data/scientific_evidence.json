@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T17:47:23.902630+00:00",
-  "total_records": 244,
+  "last_updated": "2026-12-26T16:59:02.395572+00:00",
+  "total_records": 245,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -4216,6 +4216,22 @@
       "match_scope": "title"
     },
     {
+      "id": "25101fd1ea1af6651d42",
+      "title": "Cellular and molecular mechanisms underlying the potential use of vagus nerve stimulation in Parkinson's disease and Alzheimer's disease.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43241832/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 25",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4419,27 +4435,27 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:08:54.411844+00:00"
+      "timestamp": "2026-12-26T16:48:21.682613+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:12:22.620113+00:00"
+      "timestamp": "2026-12-26T16:50:23.662788+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:09:17.528841+00:00"
+      "timestamp": "2026-12-26T16:48:30.135518+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:47:20.247556+00:00"
+      "timestamp": "2026-12-26T16:58:58.384413+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:21:45.871004+00:00"
+      "timestamp": "2026-12-25T17:47:23.902630+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:21:45.871004+00:00"
+      "timestamp": "2026-12-25T17:47:23.902630+00:00"
     },
     "fda.json": {
       "status": "available",
@@ -4447,11 +4463,11 @@
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:09:24.107886+00:00"
+      "timestamp": "2026-12-26T16:48:35.611247+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:47:23.870627+00:00"
+      "timestamp": "2026-12-26T16:59:02.357840+00:00"
     }
   }
 }
