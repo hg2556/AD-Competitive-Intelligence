@@ -7,6 +7,8 @@ from collections import defaultdict
 here=Path(__file__).parent
 sys.path.insert(0,str(here.resolve()))
 from portfolio import build_intel
+sys.path.insert(0,str((here.parent/"scripts").resolve()))
+from market_listing import choose_listing,key
 site=Path('site')
 today=dt.datetime.now(dt.timezone.utc).date().isoformat()
 pack=os.getenv('PACK_SEED')
@@ -203,6 +205,17 @@ def build():
         out[n].pop('supplement',None)
     db=data('atlas_db')
     out,aliases=unify(out,db,data('feed'))
+    observations={}
+    for f in fin.values():
+        r=f.get('market_listing')
+        if r:
+            k=key(r.get('cik'),r.get('ticker'))
+            if k and r.get('date','')>=observations.get(k,{}).get('date',''):observations[k]=r
+    seeds_path=Path('config/market_widget_reference.json')
+    seeds={key(r['cik'],r['ticker']):r for r in json.loads(seeds_path.read_text())} if seeds_path.exists() else {}
+    for x in out.values():
+        x['market_listing']=choose_listing(x,observations,seeds,today)
+    print('Dated SEC exchange/ticker matches for provider chart:',sum(bool(x['market_listing']) for x in out.values()))
     # Reuse existing source-monitor metadata; a page check is not asset verification.
     monitor=site/'data'/'company_pipeline_monitor.json'
     by_name={}
@@ -219,6 +232,7 @@ def build():
     target=site/'equity'
     target.mkdir(exist_ok=True)
     template=(here/'view.html').read_text().replace('ASOF',today)
+    (target/'market-chart.html').write_text((here/'market-chart.html').read_text())
     (target/'index.html').write_text(template.replace('/*DATA*/null','null'))
     (target/'directory.json').write_text(dump(dict(companies={n:slug(n) for n in sorted(out)},aliases=aliases,tickers={n:x.get('ticker') for n,x in out.items() if x.get('ticker')})))
     for n,x in out.items():(target/(slug(n)+'.json')).write_text(dump(x))

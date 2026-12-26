@@ -265,6 +265,25 @@ function phReaction(points,date){
  const ret=p=>100*(p[1]/before[1]-1);
  return {before,first:after[0],firstChange:ret(after[0]),fifth,fifthChange:fifth?ret(fifth):null};
 }
+function mountMarketWidget(x){
+ const root=$('ph-provider'),r=x.market_listing,ticker=String(x.ticker||'').toUpperCase(),cik=String(x.firm?.finance?.cik||'').replace(/^0+/,'');
+ if(!r||r.status!=='matched'||r.ticker!==ticker||r.cik!==cik||!/^[A-Z]{1,5}$/.test(ticker)||!['NASDAQ','NYSE'].includes(r.exchange)){
+  root.innerHTML='<p class="note">Free provider chart unavailable: no supported, dated SEC exchange/ticker match. Company events and authorized local prices remain available.</p>';return;
+ }
+ const symbol=r.exchange+':'+ticker;
+ root.innerHTML='<h3>Interactive market chart</h3><p>TradingView · '+esc(symbol)+' · listing evidence '+esc(r.date)+' · '+link(r.source,'SEC source')+'</p><p class="note">Provider-hosted market data may be delayed; chart adjustment and availability depend on the provider. This chart has its own date controls. Atlas does not receive its prices or add event markers to it. Loading it connects your browser to TradingView.</p><div class="bar"><button type="button" id="ph-widget-toggle" aria-expanded="false">Load free TradingView chart</button><a href="https://www.tradingview.com/symbols/'+esc(r.exchange+'-'+ticker)+'/" target="_blank" rel="noopener noreferrer">Open chart on TradingView ↗</a></div><div id="ph-widget-frame"></div>';
+ const button=$('ph-widget-toggle'),slot=$('ph-widget-frame');
+ button.onclick=()=>{
+  if(slot.firstChild){slot.replaceChildren();button.textContent='Load free TradingView chart';button.setAttribute('aria-expanded','false');return;}
+  const frame=document.createElement('iframe');
+  frame.title='TradingView historical stock prices for '+symbol;
+  frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
+  frame.referrerPolicy='strict-origin-when-cross-origin';
+  frame.style.cssText='width:100%;height:clamp(370px,56vh,540px);border:1px solid #d7e3da;border-radius:8px;margin-top:10px';
+  frame.src='market-chart.html?symbol='+encodeURIComponent(symbol);
+  slot.appendChild(frame);button.textContent='Hide TradingView chart';button.setAttribute('aria-expanded','true');
+ };
+}
 function mountPriceHistory(n,x){
  const root=$('stock-history');if(!root)return;
  const symbol=String(x.ticker||'').toUpperCase(),record=x.price_history,events=tlCollect(x).filter(r=>!r.future&&!r.cap&&!r.registry&&!r.metadata&&phDay(r.date)&&r.tags.some(t=>['Clinical','Corporate','Financial','Transactions','Stock & valuation'].includes(t))).sort((a,b)=>b.date.localeCompare(a.date));
@@ -272,16 +291,17 @@ function mountPriceHistory(n,x){
  if(record&&record.symbol===symbol&&record.currency==='USD'&&record.provider==='Financial Modeling Prep'&&record.cik===String(x.firm?.finance?.cik||'').replace(/^0+/,'')){
   try{series=phValidate(record.points);dataState='Historical provider series'}catch(e){dataState='Provider series did not pass validation'}
  }
- root.innerHTML='<h2>Stock price &amp; company events</h2><p class="note">Daily USD closing prices, split-adjusted but not dividend-adjusted. Event markers use published announcement or filing dates; observed changes do not establish causation.</p><div class="bar"><label>Price history range<select id="ph-window"><option value="90">3 months</option><option value="180">6 months</option><option value="365" selected>1 year</option><option value="730">2 years</option><option value="0">All available</option></select></label><label>Event type<select id="ph-type"><option value="">All clinical &amp; corporate events</option>'+['Clinical','Corporate','Financial','Transactions','Stock & valuation'].map(t=>'<option>'+esc(t)+'</option>').join('')+'</select></label></div><p id="ph-source" class="note" role="status"></p><div id="ph-chart" aria-label="Historical closing price chart"></div><div id="ph-events"></div><div id="ph-reaction" aria-live="polite"></div>'+
+ root.innerHTML='<h2>Stock price &amp; company events</h2><p class="note">Event markers use published announcement or filing dates; observed changes do not establish causation.</p><div id="ph-provider"></div><h3>Atlas event analysis</h3><p class="note">When authorized Atlas price data is available: daily USD closing prices, split-adjusted but not dividend-adjusted. Chart above is independent of these controls.</p><div class="bar"><label>Atlas history and event range<select id="ph-window"><option value="90">3 months</option><option value="180">6 months</option><option value="365" selected>1 year</option><option value="730">2 years</option><option value="0">All available</option></select></label><label>Event type<select id="ph-type"><option value="">All clinical &amp; corporate events</option>'+['Clinical','Corporate','Financial','Transactions','Stock & valuation'].map(t=>'<option>'+esc(t)+'</option>').join('')+'</select></label></div><p id="ph-source" class="note" role="status"></p><div id="ph-chart" aria-label="Historical closing price chart"></div><div id="ph-events"></div><div id="ph-reaction" aria-live="polite"></div>'+
  (symbol?'<details><summary>Use your own authorized historical prices</summary><p>Local CSV only. No file or data is uploaded or stored. Supply daily split-adjusted USD closing prices for '+esc(symbol)+' in the exact format <code>symbol,date,close</code>. Do not mix adjusted and unadjusted prices.</p><label><input type="checkbox" id="ph-authorized"> I confirm I have permission to use these prices and they are split-adjusted USD closes.</label><label>CSV file<input type="file" id="ph-file" accept=".csv,text/csv" disabled></label><p id="ph-import-status" role="status"></p><button type="button" id="ph-reset">Restore published series</button></details>':'<p class="note">No matched listed ticker is available for this organization.</p>');
+ mountMarketWidget(x);
  const base=[...series],sourceLabel=()=>{
-  if(!series.length){$('ph-source').textContent=(dataState?dataState+'. ':'')+'No historical price series published for '+(symbol||'this organization')+'. The event chronology below remains available. Use an authorized local CSV if available.';return}
+  if(!series.length){$('ph-source').textContent=(dataState?dataState+'. ':'')+'No Atlas-calculable price series published for '+(symbol||'this organization')+'. The event chronology below remains available. Use an authorized local CSV if available.';return}
   $('ph-source').innerHTML=esc((local?'Local CSV · visitor supplied; not independently verified':'Financial Modeling Prep · retrieved '+record.retrieved)+' · '+symbol+' · '+series.length+' daily observations · '+series[0][0]+' to '+series.at(-1)[0])+(local?'':' · '+link(record.source,'Provider source'))+'.';
  };
  function renderReaction(ev){
   chosen=ev||null;if(!ev){$('ph-reaction').innerHTML='';return}
   const r=phReaction(series,ev.date),pct=v=>(v>0?'+':'')+fmt(v)+'%';
-  $('ph-reaction').innerHTML='<h3>'+esc(ev.title)+'</h3><p>'+esc(ev.date)+' · '+esc(ev.basis)+(ev.eventDay?' · underlying event '+esc(ev.eventDay):'')+'</p><p>'+esc(ev.summary||'Read the source for details.')+'</p>'+ev.sources.map(s=>link(s.url,s.label)).join(' · ')+(r?'<div class="metrics"><div><small>Last close before event · '+esc(r.before[0])+'</small><strong>$'+fmt(r.before[1])+'</strong></div><div><small>First later close · '+esc(r.first[0])+'</small><strong>'+pct(r.firstChange)+'</strong>$'+fmt(r.first[1])+'</div><div><small>Fifth later observation'+(r.fifth?' · '+esc(r.fifth[0]):'')+'</small><strong>'+(r.fifth?pct(r.fifthChange):'Unavailable')+'</strong>'+(r.fifth?'$'+fmt(r.fifth[1]):'')+'</div></div><p class="note">Both changes use the last close before the publication date. Same-day returns are excluded because announcement times are unknown. Not benchmark-adjusted; missing sessions may limit interpretation.</p>':'<p class="note">Insufficient nearby price observations for a reliable date-only comparison.</p>');
+  $('ph-reaction').innerHTML='<h3>'+esc(ev.title)+'</h3><p>'+esc(ev.date)+' · '+esc(ev.basis)+(ev.eventDay?' · underlying event '+esc(ev.eventDay):'')+'</p><p>'+esc(ev.summary||'Read the source for details.')+'</p>'+ev.sources.map(s=>link(s.url,s.label)).join(' · ')+(r?'<div class="metrics"><div><small>Last close before event · '+esc(r.before[0])+'</small><strong>$'+fmt(r.before[1])+'</strong></div><div><small>First later close · '+esc(r.first[0])+'</small><strong>'+pct(r.firstChange)+'</strong>$'+fmt(r.first[1])+'</div><div><small>Fifth later observation'+(r.fifth?' · '+esc(r.fifth[0]):'')+'</small><strong>'+(r.fifth?pct(r.fifthChange):'Unavailable')+'</strong>'+(r.fifth?'$'+fmt(r.fifth[1]):'')+'</div></div><p class="note">Both changes use the last close before the publication date. Same-day returns are excluded because announcement times are unknown. Not benchmark-adjusted; missing sessions may limit interpretation.</p>':'<p class="note">Insufficient authorized Atlas price observations to calculate a return. The separate TradingView chart is display-only; compare dates visually.</p>');
  }
  function draw(){
   sourceLabel();const days=Number($('ph-window').value),type=$('ph-type').value;
@@ -290,7 +310,7 @@ function mountPriceHistory(n,x){
   // Events after latest close remain in the chronology, but not inside the price chart.
   visibleEvents=events.filter(e=>(!type||e.tags.includes(type))&&e.date>=cutoff);
   const plotted=visibleEvents.filter(e=>e.date>=minDate&&e.date<=maxDate).slice(0,24);
-  if(points.length<2)$('ph-chart').innerHTML='<p class="note">No price chart available for the selected range.</p>';
+  if(points.length<2)$('ph-chart').innerHTML='<p class="note">No Atlas price series for this range. Use the provider chart above if available; event dates remain visible below.</p>';
   else{
    const W=900,H=320,L=72,R=22,T=25,B=40,min=Math.min(...points.map(p=>p[1])),max=Math.max(...points.map(p=>p[1])),pad=Math.max((max-min)*.08,max*.015,.001),low=Math.max(0,min-pad),high=max+pad;
    const xp=d=>L+(W-L-R)*phDays(minDate,d)/Math.max(1,phDays(minDate,maxDate)),yp=v=>T+(H-T-B)*(high-v)/(high-low);
