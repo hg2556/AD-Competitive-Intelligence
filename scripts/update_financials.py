@@ -3,6 +3,7 @@ from ad_common import *
 from issuer_evidence import current_reports,international
 from datetime import date
 import math
+from market_listing import INDEX as EXCHANGE_INDEX, exchange_index, match
 
 FORMS={'10-K','10-Q','10-K/A','10-Q/A'}
 BAL={
@@ -304,13 +305,22 @@ def run(get,preview=False):
     rows=resolve(inputs(),get(INDEX),previous,overrides)
     issuers={}
     if preview:export(rows,issuers,True);return
+    try:
+        listings=exchange_index(get(EXCHANGE_INDEX))
+    except Exception:
+        listings=None
+        print('::warning::SEC exchange index unavailable; retain dated listing evidence only')
     for p in rows:
         i=p.get('cik')
         if i and i not in issuers:
             issuers[i]=collect(p,get,old.get(i,{}))
+            listing=match(listings,i,p['ticker'],TODAY) if listings is not None else old.get(i,{}).get('market_listing')
+            if listing:issuers[i]['market_listing']=listing
     for i,prior in old.items():
         if i not in issuers:
             issuers[i]={**prior,'source_status':'not_revalidated','review_status':'Historical filing retained; issuer requires revalidation'}
+            if listings is not None:
+                issuers[i]['market_listing']=match(listings,i,prior.get('ticker'),TODAY)
     errors=[dict(company=r['company'],error=r['error']) for r in issuers.values() if 'error' in r]
     export(rows,issuers)
     if not any(r['reported_facts'] for r in issuers.values()):

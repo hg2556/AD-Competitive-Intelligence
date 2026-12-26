@@ -82,7 +82,7 @@ def apply(site):
     for page in sorted(site.rglob('*.html')):
         path = page.relative_to(site).as_posix()
         text = page.read_text()
-        if path == 'index.html' or path.startswith('data/') or 'http-equiv="refresh"' in text or 'id="ndaBar"' in text:
+        if path in ('index.html','equity/market-chart.html') or path.startswith('data/') or 'http-equiv="refresh"' in text or 'id="ndaBar"' in text:
             continue
         page.write_text(insert(text, path, version))
         done += 1
