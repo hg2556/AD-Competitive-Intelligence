@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T16:59:09.336894+00:00",
+  "last_updated": "2026-12-26T17:01:33.039472+00:00",
   "records": [
     {
       "id": "f536d2064c5bde141638ce00",
@@ -1043,8 +1043,8 @@
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
-      "count": 31,
-      "source_date": "2026-12-25T17:47:40.659301+00:00"
+      "count": 30,
+      "source_date": "2026-12-26T16:59:09.336894+00:00"
     },
     "company_news.json": {
       "status": "available",
@@ -1059,16 +1059,16 @@
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-26T16:59:09.282331+00:00"
+      "source_date": "2026-12-26T17:01:32.991884+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 328,
-      "source_date": "2026-12-26T16:59:02.395572+00:00"
+      "source_date": "2026-12-26T17:01:19.772471+00:00"
     }
   },
-  "window_start": "2026-12-19T16:59:09.336915+00:00",
-  "window_end": "2026-12-26T16:59:09.336915+00:00",
+  "window_start": "2026-12-19T17:01:33.039493+00:00",
+  "window_end": "2026-12-26T17:01:33.039493+00:00",
   "classification_counts": {
     "Newly discovered historical source": 26,
     "Undated source lead": 3,
