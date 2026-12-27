@@ -81,6 +81,7 @@ def integrated(site,text,data):
     info=dict(paths=cards,programs=sorted([{k:x[k] for k in ['id','asset','target','groups','company','modality','moa','marks','status','stage']} for x in data['programs']],key=lambda x:x['asset'].casefold()),
        cases=[x for x in data['cases'] if not x.get('design') and re.fullmatch('[MS][0-9]+',x['id'])])
     info['signals']=signals(data['updated'])
+    info['briefing']=homepage_briefing(json.loads((site/'data/feed.json').read_text()),data['updated'])
     filings=Path('data/filing_evidence.json')
     info['forms']={}
     if filings.exists():
@@ -125,3 +126,76 @@ def signals(stamp):
         kind='Financing' if re.search('financ|invest|fund',cats,re.I) else 'Deals'
         add(r.get('date'),r.get('title'),r.get('source'),kind)
     return rows
+
+
+def homepage_briefing(feed, stamp):
+    """Read-only selection from the unified feed. Scores are editorial heuristics, not verification."""
+    from datetime import date
+    end=date.fromisoformat(stamp[:10])
+    def day(v):
+        try:return date.fromisoformat(v)
+        except (ValueError,TypeError):return None
+    def source(v):return isinstance(v,str) and v.startswith('https://')
+    rules=[
+        ('Clinical setback',r'failed to meet|did not meet|missed (?:its |the )?primary endpoint|futility|discontinu(?:es|ed|ation) (?:development|trial)|terminated (?:the |its )?(?:study|trial)|trial .*terminated',30,25,10,'Reassess target biology, dosing, population and endpoint; a setback alone does not establish why it failed.','Check full results and any development decision.'),
+        ('Regulatory development',r'\b(?:FDA|EMA|MHRA|regulatory|approval|approved|authori[sz]ation|clinical hold|complete response letter)\b',25,25,9,'Could affect access, timing or competitive positioning; confirm the jurisdiction and scope.','Check the regulator or original company disclosure.'),
+        ('Clinical results',r'\b(?:topline|top-line|primary endpoint|trial results|clinical results|phase [23].{0,65}(?:results|data)|efficacy results)\b',30,22,10,'May change the evidence for efficacy or safety; compare study design, population and endpoints.','Read numerical results, safety data and the next planned milestone.'),
+        ('Transaction',r'\b(?:acquisition|acquires|merger|licens(?:e|ing)|partnership|collaboration)\b',15,25,8,'Could change asset ownership, financing or development responsibility.','Confirm economics, rights and closing conditions.'),
+        ('Financing or strategy',r'\b(?:financing|restructuring|workforce reduction|strategic alternatives|offering|debt repayment)\b',10,23,7,'Could change development resources and runway; assess the reported terms.','Read the filing and assess funding and program plans.'),
+        ('Scientific publication',r'.+',23,8,7,'Adds a research observation; study design and reproducibility determine how far it generalizes.','Read the study methods, results and limitations.'),
+    ]
+    candidates=[];seen=set()
+    trust={'primary':20,'registry':16,'secondary':6}
+    for r in feed.get('records',[]):
+        d=day(r.get('date'));tier=r.get('tier');title=str(r.get('title') or '').strip()
+        urls=[s for s in r.get('sources',[]) if source(s.get('url'))]
+        if not d or not 0<=(end-d).days<=30 or not title or not urls or not r.get('relevant') or r.get('flagged') or tier not in trust:continue
+        if re.search(r'market (?:report|forecast|outlook)|stock price|price target|(?<!\w)webinar|investor conference|analyst rating|year in review',title,re.I):continue
+        # Registry status updates alone are not clinical results; quarterly filings alone are not material events.
+        matched=None
+        for cat,rx,science,commercial,novel,why,next_step in rules:
+            if cat=='Scientific publication' and r.get('kind')!='Publication':continue
+            if cat in ('Transaction','Financing or strategy') and r.get('kind') not in ('Company','Financial','Deal'):continue
+            if cat!='Scientific publication' and r.get('kind')=='Publication':continue
+            if cat=='Clinical results' and re.search(r'expected|anticipat|will report|plans to|upcoming|enrollment',title,re.I):continue
+            if re.search(rx,title,re.I):
+                matched=(cat,science,commercial,novel,why,next_step);break
+        if not matched:continue
+        cat,science,commercial,novel,why,next_step=matched
+        if r.get('kind')=='Clinical trial':
+            # Only explicitly stated status, never an inferred outcome.
+            if cat!='Clinical setback':continue
+            cat='Registry status update';why='The registry lists a terminated study; a registry status does not establish efficacy or the reason for termination.';next_step='Read the registry reason and any sponsor announcement.';science=16;commercial=10
+        age=(end-d).days
+        # Novelty is a specificity proxy, not proof of novelty or independence.
+        score=science+commercial+trust[tier]+round(15*(30-age)/30)+novel
+        key=tuple(r.get('event_key') or r.get('signature') or []) or re.sub(r'[^a-z0-9]','',title.lower())
+        candidates.append((score,str(d),title,key,dict(title=title,date=str(d),category=cat,tier=tier,basis=r.get('basis') or 'Source date',source=urls[0]['url'],source_label=urls[0].get('label') or r.get('channel') or 'Source',company=r.get('company') or '',drugs=r.get('drugs',[]),why=why,next=next_step,score=score)))
+    candidates.sort(key=lambda x:(x[0],x[1],x[2]),reverse=True)
+    selected=[]
+    for _,_,_,k,r in candidates:
+        if k in seen or r['source'] in seen:continue
+        seen.add(k);seen.add(r['source']);selected.append(r)
+    # Prefer primary or registry evidence; secondary-only reporting is clearly marked if selected.
+    material=[r for r in selected if r['tier'] in ('primary','registry') and r['category']!='Scientific publication']
+    secondary=[r for r in selected if r['category']!='Scientific publication']
+    development=(material or secondary or [None])[0]
+    catalysts=[];ids=set()
+    for r in feed.get('guidance',[]):
+        by=day(r.get('by'));d=day(r.get('date'))
+        if by and d and d<=end<=by and (by-end).days<=180 and (end-d).days<=180 and source(r.get('source')) and re.search(r'(?:topline|top-line|results|readout)',r.get('title',''),re.I):
+            catalysts.append(dict(title=r['title'],date=r.get('window') or str(by),sort=str(by),company=r.get('company',''),basis='Company guidance · not reconfirmed',source=r['source'],source_date=str(d)))
+    catalysts.sort(key=lambda r:r['sort'])
+    catalysts=catalysts[:1]
+    rows=[]
+    for r in feed.get('calendar',[]):
+        month=r.get('month') or '';d=day(r.get('day'));trial=r.get('trial')
+        if not trial or not source(r.get('source')) or not r.get('drugs') or not {'Phase 2','Phase 3'}.intersection(r.get('phase',[])):continue
+        if not month or month<str(end)[:7] or month>str(end.year+1)+'-'+str(end.month).zfill(2) or (d and d<end):continue
+        if r.get('confirmed') or not str(r.get('kind','')).startswith('Estimated') or str(r.get('status','')).lower() not in ('recruiting','active, not recruiting','active not recruiting','not yet recruiting','enrolling by invitation'):continue
+        if trial in ids:continue
+        ids.add(trial)
+        rows.append(dict(title=r['title'],date=str(d) if d else month,sort=str(d) if d else month+'-31',company=r.get('company',''),basis='Registry estimated primary completion · not readout',source=r['source'],phase=' / '.join(r['phase']),trial=trial))
+    rows.sort(key=lambda r:(r['sort'],0 if 'Phase 3' in r['phase'] else 1,r['trial']))
+    catalysts.extend(rows[:3-len(catalysts)])
+    return dict(asof=str(end),development=development,catalysts=catalysts,eligible=len(selected))

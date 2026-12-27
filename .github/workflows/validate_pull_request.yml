@@ -36,4 +36,5 @@ jobs:
           python scripts/apply_verified_updates.py --apply
           python scripts/review_center.py apply
           python scripts/pipeline.py check
+          node --check site/edition.js
           node lab/smoke.cjs

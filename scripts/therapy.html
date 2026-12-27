@@ -182,11 +182,11 @@ document.addEventListener('click',e=>{
  const b=e.composedPath().find(x=>x?.dataset?.ed?.startsWith('drug:')||x?.href&&typeof x.href==='string'&&/\/drugs\/AD-\d+\//.test(x.href));
  if(b)visited(b.dataset?.ed?.split(':')[1]||b.href.match(/\/drugs\/(AD-\d+)\//)[1])
 },true);
-function startDiscovery(){
+function startDiscovery(view){
  const host=by('ndaDiscover');if(!host)return;
  const root=host.attachShadow({mode:'open'});
  const {paths,programs,cases}=discovery, today=data.updated.slice(0,10),day=Math.floor(Date.parse(today)/86400000),week=Math.floor((day+3)/7);
- const pick=(xs,n)=>xs[n%xs.length], link=p=>'#atlas/therapies?path='+p.key;
+ const pick=(xs,n)=>xs.length?xs[((n%xs.length)+xs.length)%xs.length]:null, link=p=>'#atlas/therapies?path='+p.key;
  const $=id=>root.getElementById(id);
  const esc=E;
  const seq=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
@@ -220,7 +220,8 @@ function startDiscovery(){
  const options=programs.map(x=>'<option value="'+esc(x.id)+'">'+esc(x.asset)+'</option>').join('');
  root.innerHTML=`<style>
  :host{display:block;background:#f6f8f5;color:#123c36;font:16px/1.48 var(--ui,system-ui)}*{box-sizing:border-box}
- .wrap{width:min(91%,1280px);margin:auto;padding:34px 0 26px}
+ .wrap{width:min(94%,1280px);margin:auto;padding:15px 0 22px}
+ [hidden]{display:none!important}
  a{color:#06685c;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
  h2,h3,p{margin:0 0 10px}h2{font-size:clamp(25px,3vw,38px);letter-spacing:-.04em;line-height:1.12}h3{font-size:22px;line-height:1.18;letter-spacing:-.025em;margin-top:8px}
  p{color:#455e5b}small{display:block;font-size:12px;letter-spacing:.03em;color:#566f69;margin:6px 0 3px}
@@ -250,38 +251,39 @@ function startDiscovery(){
  .ask{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 34px}.ask a{display:block;border-top:3px solid #16766a;padding:12px 4px 4px 0;color:#123c36}.ask strong{display:block;font-size:18px;line-height:1.25;letter-spacing:-.02em}.ask span{display:block;font-weight:400;font-size:14px;color:#455e5b;margin-top:6px}
  @media(max-width:1080px){.ask{grid-template-columns:1fr 1fr}}@media(max-width:480px){.ask{grid-template-columns:1fr;gap:4px}}
  </style><div class="wrap">
- <h2 style="margin-bottom:16px">What do you want to know?</h2>
- <nav class="ask" aria-label="Start with a question">
+ <h2 data-discovery-view="research" style="margin-bottom:16px">Research questions</h2>
+ <nav data-discovery-view="research" class="ask" aria-label="Start with a question">
  <a href="watch/"><strong>Which trials are nearing completion?</strong><span>${data.insights?.watch.count??''} Phase 2 and 3 estimated completions in 18 months</span></a>
  <a href="landscape/"><strong>Where is it crowded?</strong><span>Ten mechanisms by stage, and what was stopped</span></a>
  <a href="design/"><strong>Is my trial design unusual?</strong><span>Compare a plan with ${data.insights?.design.trials??''} registered trials</span></a>
  </nav>
- <div class="row"><div><small class="eyebrow">01　 /　 What has been tried?</small><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">All comparisons</a></div></div>
- <p>Follow a target from early experiments to clinical trials. Switch mechanisms to compare approaches.</p>
- <div class="rail" id="rail">${list.map(card).join('')}</div>
- <p class="smallnote">Stages include unverified records. Programs can appear under several mechanisms. Proposed comparisons await expert review; curated and proposed counts are separate. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
- <div id="recent"></div>
- <div class="grid features">
+ <div class="row" data-discovery-view="mechanisms"><div><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">All comparisons</a></div></div>
+ <p data-discovery-view="mechanisms">Follow a target from early experiments to clinical trials. Switch mechanisms to compare approaches.</p>
+ <div class="rail" id="rail" data-discovery-view="mechanisms">${list.map(card).join('')}</div>
+ <p class="smallnote" data-discovery-view="mechanisms">Stages include unverified records. Programs can appear under several mechanisms. Proposed comparisons await expert review; curated and proposed counts are separate. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
+ <div id="recent" data-discovery-view="workspace"></div>
+ <div class="grid features" data-discovery-view="research">
  ${tile('Drug of the day','<h3>'+drugLink(drug)+'</h3><p>'+esc(drug.moa)+'</p><small>'+esc(drug.company)+' · '+esc(drug.stage)+' · '+esc(drug.marks)+'</small>')}
  <section class="dark"><small>02　 /　 Failure of the week</small><h3>${esc(failure.earlier.split(';')[0])}</h3><p>${esc(failure.observation)}</p><a href="failures/${esc(failure.id)}/">Why did it fall short? →</a></section>
  ${tile('03　 /　 Mechanism spotlight','<h3>'+esc(topic.name)+'</h3><p>'+esc(topic.q)+'</p><a href="'+link(topic)+'">What changed in the next approach? →</a>')}
  </div>
- <div class="row"><h2>This week in Alzheimer’s research</h2><a href="intelligence/">All intelligence →</a></div>
- <div class="grid week">
+ <div class="row" data-discovery-view="trends"><h2>This week in Alzheimer’s research</h2><a href="intelligence/">All intelligence →</a></div>
+ <div class="grid week" data-discovery-view="trends">
  ${tile('What changed this week?',stories.filter(x=>x.age<7&&(x.tags.length||/alzheimer|dementia/i.test(x.title))).sort((a,b)=>(a.tier==='secondary')-(b.tier==='secondary')).slice(0,3).map(story).join('')||'<p>No matching dated headlines in this snapshot.</p>')}
  ${tile('Upcoming trial completions','<p class="smallnote">Estimated completion of Phase 2 and 3 trials. Results usually come later.</p>'+(next.map(x=>'<div class="story"><small>'+esc(x.date)+' · '+esc(x.phase)+' · '+esc(x.company)+'</small><a href="drugs/'+esc(x.drug)+'/">'+esc(x.name)+'</a></div>').join('')||'<p>No estimated dates in this window.</p>')+'<a href="watch/">All readouts to watch →</a>')}
  ${tile('Trending mechanisms','<p class="smallnote">Dated records over 30 days vs the previous 30. Ranked by change. Several topics may match one record.</p><select aria-label="Trend category" id="category" style="width:100%"></select><div id="trends"></div><small id="trendStatus"></small>')}
  </div>
- <details id="personal"><summary>My research feed and account sync</summary><div class="row"><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics without changing email subscriptions.</p><div id="sync" class="row"></div><p id="syncStatus" class="smallnote" role="status"></p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></details>
- <details id="compare"><summary>Compare two drugs</summary><p class="smallnote">Explore differences in reported mechanisms and development stages. These records do not establish relative effectiveness.</p><div class="row"><select id="first" aria-label="First drug">${options}</select><select id="second" aria-label="Second drug">${options}</select></div><div id="pair" aria-live="polite"></div></details>
- <details id="quiz"><summary>Test your knowledge · scientific quiz</summary><div id="questionBox"></div></details>
- <p class="smallnote">Daily and weekly selections rotate with dataset updates. Coverage reflects dated records available through ${esc(today)}.</p>
+ <details id="personal" data-discovery-view="workspace" open><summary>My research feed and account sync</summary><div class="row"><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics without changing email subscriptions.</p><div id="sync" class="row"></div><p id="syncStatus" class="smallnote" role="status"></p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></details>
+ <details id="compare" data-discovery-view="compare" open><summary>Compare two drugs</summary><p class="smallnote">Explore differences in reported mechanisms and development stages. These records do not establish relative effectiveness.</p><div class="row"><select id="first" aria-label="First drug">${options}</select><select id="second" aria-label="Second drug">${options}</select></div><div id="pair" aria-live="polite"></div></details>
+ <details id="quiz" data-discovery-view="research"><summary>Test your knowledge · scientific quiz</summary><div id="questionBox"></div></details>
+ <p class="smallnote" data-discovery-view="research">Daily and weekly selections rotate with dataset updates. Coverage reflects dated records available through ${esc(today)}.</p>
  </div>`;
+ root.querySelectorAll('[data-discovery-view]').forEach(el=>el.hidden=el.dataset.discoveryView!==view);
  if(innerWidth<=720){
   root.querySelectorAll('.week section').forEach((box,i)=>{
    if(!i)return;
    const fold=document.createElement('details'),summary=document.createElement('summary');
-   summary.textContent=box.firstElementChild.textContent;box.firstElementChild.remove();fold.append(summary);
+   summary.textContent=box.firstElementChild.textContent;box.firstElementChild.remove();fold.append(summary);fold.open=view==='trends';
    box.replaceWith(fold);fold.append(...box.childNodes)
   })
  }
