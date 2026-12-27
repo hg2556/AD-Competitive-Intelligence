@@ -12,17 +12,17 @@ LOGO = '<img src="/mark.svg" alt="" width="34" height="34">'
 SECTIONS = [
     ('home', 'Home', '/#atlas/home', []),
     ('atlas', 'Therapeutic Atlas', '/#atlas/therapies', [
-        ('Pathways', '/therapies/'), ('Landscape', '/landscape/'), ('Comparisons', '/evolution/'), ('Design risks', '/scorecards/'),
+        ('Pathways', '/therapies/'), ('Mechanism explorer', '/#atlas/mechanisms'), ('Landscape', '/landscape/'), ('Comparisons', '/evolution/'), ('Design risks', '/scorecards/'),
         ('About FITE', '/fite.html'), ('Evidence labels', '/evolution/methods/')]),
     ('pipeline', 'Drug Pipeline', '/#atlas/programs', [
-        ('Programs', '/#atlas/programs'), ('Evidence directory', '/evidence/'), ('Trial design check', '/design/'), ('Readout ledger', '/readouts/')]),
+        ('Programs', '/#atlas/programs'), ('Compare drugs', '/#atlas/compare'), ('Evidence directory', '/evidence/'), ('Trial design check', '/design/'), ('Readout ledger', '/readouts/')]),
     ('companies', 'Companies', '/#atlas/developers', [
         ('Directory', '/#atlas/developers'), ('Company research', '/equity/'), ('Valuation worksheet', '/research/')]),
     ('intelligence', 'Intelligence', '/intelligence/', [
-        ('Updates and calendar', '/intelligence/'), ('Readouts to watch', '/watch/'),
+        ('Updates and calendar', '/intelligence/'), ('Trends', '/#atlas/trends'), ('Readouts to watch', '/watch/'),
         ('Changes since last run', '/lab/today.html')]),
     ('research', 'Research', '/library/', [
-        ('Library', '/library/'), ('Research lab', '/lab/'), ('Datasets', '/releases/'), ('Methods', '/methods.html'),
+        ('Library', '/library/'), ('Field notes & tools', '/#atlas/research-tools'), ('Research lab', '/lab/'), ('Datasets', '/releases/'), ('Methods', '/methods.html'),
         ('User guide', '/#atlas/guide')]),
 ]
 # The first match decides the section of a page. Pages outside the list show no active section.

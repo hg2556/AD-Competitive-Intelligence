@@ -215,7 +215,7 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
  },true);
 })();
 </script>"""
-    boot += ''.join('<link rel="preload" as="fetch" crossorigin="anonymous" href="data/'+key+'.json">' for key in ['home','feed'])
+    boot += ''.join('<link rel="preload" as="fetch" crossorigin="anonymous" href="data/'+key+'.json">' for key in ['home'])
     style_id=hashlib.sha256((site/'hybrid.css').read_bytes()).hexdigest()[:12]
     boot += f'<link rel="stylesheet" href="hybrid.css?v={style_id}"><link rel="preload" as="image" href="neuron.webp" fetchpriority="high"><link rel="preload" as="font" href="Geist.ttf" crossorigin>'
     from search_order import canonical_search

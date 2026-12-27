@@ -114,3 +114,75 @@ body.hybrid{--book:Geist,Arial,sans-serif;--pine:#0b3532;background:#f6f8f5}
 @media print{.hStory[aria-hidden=true],#noteKeys{display:none}.hHero{background:white;padding:10px}#folio .hHero :is(h1,p){color:black}}
 
 .ndaJourney{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:18px}.ndaJourney a{display:flex;flex-direction:column;gap:5px;padding:14px;border:1px solid #cad8ce;border-radius:8px;text-decoration:none;color:#123c36;background:#fff}.ndaJourney a:hover,.ndaJourney a:focus-visible{border-color:#087667;background:#f0f7f2}.ndaJourney span{font-size:13px;color:#45635a}.ndaJourney strong{font-size:16px}@media(max-width:780px){.ndaJourney{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:400px){.ndaJourney a{padding:10px}}
+
+/* Homepage hierarchy: the detailed research workspaces use the same legacy tools. */
+#folio .conciseHero{padding:142px 0 54px;background-position:center,center,center 46%;background-image:linear-gradient(90deg,#001615ed 0%,#001615d0 36%,#00161542 73%,#00161512),linear-gradient(#00151788,transparent 35%),url(neuron.webp)}
+#folio .conciseHero h1{font-size:clamp(38px,4.25vw,68px);max-width:800px;margin-bottom:16px}
+#folio .conciseHero p{max-width:610px;font-size:18px;margin-bottom:20px}
+#folio .conciseHero .hCtas button{background:transparent;color:white;border:1px solid #9fcec5;border-radius:40px;padding:13px 19px;font-size:14px}
+#folio .conciseHero .hCtas a:first-child{padding:13px 22px}
+.homeLanding{padding-bottom:6px}
+.homeBlock{margin:28px 0 0}
+.homeHeading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.hybrid #folio .homeHeading h2,.hybrid #folio .homeMember h2{margin:0 0 5px;font-size:clamp(24px,2.3vw,34px);line-height:1.15}
+.homeHeading p,.homeNote,.homeMember p{margin:0;color:#536d67;font-size:14px;line-height:1.5}
+.homeHeading a,.briefLinks a{font-size:14px;font-weight:600}
+.briefGrid,.flagGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.briefCard,.flagship{min-width:0;background:white;border:1px solid #d5e2dd;border-radius:12px;padding:19px;overflow-wrap:anywhere}
+.briefCard{border-top:3px solid #168075}
+.briefCard.catalyst{border-top-color:#ad793c}.briefCard.insight{border-top-color:#4a7994}
+#folio .briefCard h4{font:600 13px/1.4 var(--ui);color:#436762;margin:0 0 12px}
+#folio .briefCard h3,#folio .flagship h3{font:590 19px/1.28 var(--ui);letter-spacing:-.02em;margin:9px 0 10px;color:#103a35}
+.briefCard p,.flagship p{font-size:14px;line-height:1.46;color:#3b5651;margin:10px 0}
+.briefCard .briefmeta,.briefLinks,.briefCard li small,.briefCard li span{font-size:12px;color:#516d66}
+.briefCard .briefstatus{display:inline-block;font-size:12px;line-height:1.3;background:#f4eee1;color:#6c4e22;padding:4px 7px;border-radius:4px}
+.briefCard ul{margin:0;padding:0;list-style:none}
+.briefCard li{padding:6px 0 10px;margin-bottom:5px;border-bottom:1px solid #e3eae5}
+.briefCard li:last-child{border-bottom:0}
+.briefCard li strong,.briefCard li span,.briefCard li small{display:block;margin:3px 0}
+.briefCard li strong{font-size:14px;line-height:1.3}
+.briefCard li a{font-size:12px}
+.briefCard a,.flagship a{font-weight:600}
+.rankExplain{font-size:13px;color:#536d67;margin-top:9px}.rankExplain summary{cursor:pointer}
+.rankExplain p{margin:7px 0;max-width:900px}
+.flagship{padding:18px;border-top:3px solid #218171}
+.flagship.fClinical{border-top-color:#ad793c}.flagship.fCompany{border-top-color:#4a7994}
+.flagship h3 a{color:#103a35}.flaglinks{font-size:13px;line-height:1.6}
+.mechanismGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.mechanismGrid a{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #d2e3dc;background:#fff;border-radius:8px;padding:12px 10px;font-size:13px;font-weight:580;color:#144a42;line-height:1.25}
+.mechanismGrid a:hover,.mechanismGrid a:focus-visible{background:#e5f0e9;border-color:#218171}
+.mechanismGrid b{font-size:13px;color:#156d60;border-radius:8px;background:#e6f3ec;padding:4px 6px;font-variant-numeric:tabular-nums}
+.homeNote{font-size:12px;margin-top:10px}
+.coverageGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:white;border:1px solid #d5e2dd;border-radius:12px;padding:15px 5px}
+.coverageGrid>div{padding:8px 14px;border-right:1px solid #e1eae3;min-width:0}.coverageGrid>div:last-child{border:0}
+.coverageGrid b,.coverageGrid span{display:block}.coverageGrid b{font:560 30px/1.15 var(--ui);color:#146f60}.coverageGrid span{font-size:13px;color:#4c6860;margin-top:4px}
+.homeMember{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:22px;background:#e5f0e9;border-radius:12px}
+.memberActions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.homeMember button{background:#125b50;color:white;border-radius:24px;padding:11px 17px;white-space:nowrap}
+.homeFooter{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;padding-top:18px;font-size:12px;color:#526b65}
+#folio .homeFooter button{border:0;background:none;color:#17695d;text-decoration:underline;padding:3px;font-size:12px}
+.toolsView #folio [hidden]{display:none!important}
+.toolsView #folio .hGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.toolsView #folio .hGrid:has(>[hidden]){grid-template-columns:1fr}
+.toolsView #folio .toolsIntro h1{margin:24px 0 12px}.toolsView #folio .toolsIntro p{font-size:14px;line-height:1.8}
+.toolsView #folio .hCard h2{font-size:25px}.toolsView #folio .hCard p{font-size:15px}
+@media(max-width:1080px){#folio .conciseHero{padding-top:145px}.briefGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.briefCard{padding:14px}.mechanismGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+ #folio .conciseHero{padding:94px 0 26px;background-image:linear-gradient(90deg,#001615f7 0%,#001615e5 55%,#00161580),url(neuron.webp);background-size:cover;background-position:center,65% center}
+ #folio .conciseHero h1{font-size:clamp(29px,8.7vw,45px);margin-bottom:13px}
+ #folio .conciseHero p{font-size:15px;max-width:100%;margin-bottom:17px}
+ #folio .conciseHero .hCtas{gap:8px}#folio .conciseHero .hCtas a:first-child,#folio .conciseHero .hCtas button{font-size:12px;padding:10px 13px}
+ .homeBlock{margin-top:22px}.homeHeading{margin-bottom:10px}.homeHeading p{font-size:13px}
+ .briefGrid,.flagGrid{grid-template-columns:1fr;gap:10px}.briefCard,.flagship{padding:16px}.briefCard h4{margin:0}
+ .mechanismGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.mechanismGrid a{padding:10px 8px}
+ .coverageGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.coverageGrid>div:nth-child(2){border:0}
+ .homeMember{flex-direction:column;align-items:start;padding:16px}.homeFooter{gap:10px}
+}
+
+/* Keep the briefing readable without inheriting the legacy large display typography. */
+#folio .briefCard li strong{font:600 14px/1.35 var(--ui);letter-spacing:0;margin:3px 0}
+#folio .briefCard p,#folio .flagship p{font:400 14px/1.48 var(--ui);margin:8px 0}
+#folio .briefCard .briefmeta,#folio .briefLinks,#folio .homeNote{font-size:12px;line-height:1.4}
+#folio .homeHeading p,#folio .homeMember p{font:400 14px/1.45 var(--ui);margin:0}
+#folio .homeHeading{align-items:center}
+#folio .briefCard h3{font:600 18px/1.3 var(--ui)}
+#folio .briefCard li small{letter-spacing:.025em;text-transform:none}

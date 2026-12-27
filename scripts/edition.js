@@ -3,8 +3,8 @@
 const E=x=>esc(String(x??'')), by=id=>document.getElementById(id), one=s=>document.querySelector(s);
 const main=by('view').parentNode, head=one('.ndaBrand'), legacyNav=by('pf-navigation');
 // Order matters: old #atlas/ addresses depend on these positions.
-const pages=['Home','Drug Pipeline','Companies','Therapeutic comparisons','Intelligence','User guide','Therapeutic Atlas'];
-const sections=['home','programs','developers','evolution','brief','guide','therapies'];
+const pages=['Home','Drug Pipeline','Companies','Therapeutic comparisons','Intelligence','User guide','Therapeutic Atlas','Research tools','Intelligence trends','Personal research feed','Drug comparison','Mechanism explorer'];
+const sections=['home','programs','developers','evolution','brief','guide','therapies','research-tools','trends','workspace','compare','mechanisms'];
 // The same six sections as scripts/shell.py uses on every other page.
 const tabs=[0,6,1,2,4,-2];
 const navigation=()=>pageLink(0)+pageLink(6)+pageLink(1)+pageLink(2)+'<a href="intelligence/">Intelligence</a><a href="library/">Research</a>';
@@ -25,8 +25,9 @@ const oldGo=go,oldRestore=pfRestore,oldSync=pfSyncURL;
 let data=null,updates=null,mode=-1,last='#atlas/home',returnY=0,pageSize=32,filtered=[],selected=new Set();
 function activate(i){
  document.body.classList.toggle("hybrid",i===0);
+ document.body.classList.toggle('toolsView',i>=7);
  mode=i;main.hidden=i>=0;back.hidden=i>=0;site.hidden=i<0;
- Array.from(by('edTabs').children).forEach((a,j)=>tabs[j]===i?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ Array.from(by('edTabs').children).forEach((a,j)=>tabs[j]===({7:-2,8:4,10:1,11:6}[i]??i)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 }
 function close(){drawer.close();pfClose();by('atlasMember')?.close()}
 // Detailed tools and profiles use the larger data files, which load on first use.
@@ -36,6 +37,7 @@ function prepare(then){
  return window.ndaTools().then(()=>new Promise(done=>setTimeout(done,60))).then(()=>{toolsReady=true;then?.()})
 }
 function classic(name){
+ if(!updates)ensureFeed().then(()=>{if(mode<0)render()}).catch(()=>{});
  if(!toolsReady)prepare(()=>{if(mode<0)render()});
  if(mode>=0){returnY=scrollY;if(!location.hash||location.hash.startsWith('#atlas/'))history.pushState(null,'','#tool')}
  activate(-1);
@@ -47,7 +49,7 @@ pfSyncURL=function(){if(mode<0)oldSync()};
 const sheet=(label,body)=>{drawer.innerHTML='<div class="edLine">'+action('close','Close ×')+'<small>NEURODRUG ATLAS</small></div><h2>'+E(label)+'</h2>'+body;if(!drawer.open)drawer.showModal();drawer.scrollTop=0};
 function directory(){
  sheet('All tools','<input id="edFind" type="search" placeholder="Find a report, calendar or dataset" aria-label="Filter tools"><div id="edList"></div>');
- const draw=()=>{const q=by('edFind').value.toLowerCase();by('edList').innerHTML='<div class="edLine">'+action('library','Explore profiles')+'<a href="library/">Research library</a>'+action('share','Copy view link')+'</div>'+Object.entries(groups).map(([g,arr])=>{
+ const draw=()=>{const q=by('edFind').value.toLowerCase();by('edList').innerHTML='<div class="edLine">'+action('library','Explore profiles')+'<a href="library/">Research library</a>'+action('share','Copy view link')+'<a href="#atlas/research-tools">Field notes & scientific tools</a><a href="#atlas/trends">Intelligence trends</a><a href="#atlas/workspace">Personal feed & history</a><a href="#atlas/compare">Compare two drugs</a><a href="#atlas/mechanisms">Mechanism explorer</a></div>'+Object.entries(groups).map(([g,arr])=>{
  const list=arr.filter(t=>!/source health|validation|coverage audit|scientific review|failure screening|fite shortlist|data quality|evidence review/i.test(t)&&(g+' '+t).toLowerCase().includes(q));return list.length?'<h3>'+E(g)+'</h3><div class="edLine">'+list.map(t=>tool(t,t==='Overview'?'Detailed overview':t)).join('')+'</div>':''}).join('')};
  by('edFind').oninput=draw;draw();by('edFind').focus()
 }
@@ -194,9 +196,9 @@ function wireNotes(){
  },15000)
 }
 /*HOME_MODULE*/
-function home(){
+function homeTools(view){
  const m=data.metrics,q=data.quality.verification;
- const lead='<strong>'+num(m.programs)+' programs · '+num(q.verified||0)+' expert-verified · '+num(q.registry_confirmed||0)+' confirmed by an active trial record · '+num(q.registry_stopped||0)+' with stopped trials</strong>';
+ const lead='<strong>'+num(m.programs)+' programs · '+num(m.verified||0)+' expert-verified · '+num(q.registry_confirmed||0)+' confirmed by an active trial record · '+num(q.registry_stopped||0)+' with stopped trials</strong>';
  const stamp=new Date(data.updated);
  const valid=Number.isFinite(stamp.getTime())&&String(data.updated).includes('T');
  const fmt=utc=>stamp.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',second:'2-digit',timeZoneName:'short',...(utc?{timeZone:'UTC'}:{})});
@@ -217,41 +219,66 @@ function home(){
  const chart=groups.map(([k,n])=>'<a class="hBar" href="#atlas/programs?phase='+encodeURIComponent(k)+'">'+bar(k,n)+'</a>').join('')+
  (totalOther?'<details class="hOther"><summary class="hBar">'+bar('Other stages ▾',totalOther)+'</summary>'+others.map(([k,n])=>pageLink(1,k+' · '+n,'?phase='+encodeURIComponent(k))).join('')+'</details>':'');
  site.innerHTML=`
- <section class="hHero"><div class="hWrap"><h1>How Alzheimer’s<br>therapies evolve</h1>
- <p>Why past trials fell short, what is running now and what reads out next. Sourced and updated daily.</p>
- <div class="hCtas"><a href="#atlas/therapies">Open the Therapeutic Atlas →</a>${pageLink(1,'Browse the drug pipeline')}</div></div></section>
- <section class="hWrap ndaJourney" aria-label="Choose your research task">
- <a href="#atlas/therapies"><strong>Understand a mechanism</strong><span>Biology, milestones and FITE comparisons</span></a>
- <a href="intelligence/#calendar"><strong>Track clinical catalysts</strong><span>Company guidance and registry estimates</span></a>
- <a href="equity/"><strong>Research a company</strong><span>Financials, pipeline and peer screening</span></a>
- <a href="intelligence/#latest"><strong>Build a research brief</strong><span>Filter events and export cited evidence</span></a>
- </section>
- <div id="ndaDiscover"></div><div class="hMetrics"><div class="hWrap edLine" style="padding-block:19px">${lead} <a href="evidence/">See every record</a> <a href="evolution/methods/">What the labels mean</a></div></div>
- <div class="hWrap"><details class="ndaFold"><summary>More research tools, field notes and pipeline overview</summary>
- <div class="hGrid" style="margin-bottom:20px">
+ <div class="hWrap toolsIntro"><h1>${E(pages[mode])}</h1><p><a href="#atlas/home">← Home</a> · <a href="#atlas/research-tools">Research tools</a> · <a href="#atlas/trends">Intelligence trends</a> · <a href="#atlas/workspace">Personal feed</a> · <a href="#atlas/compare">Compare drugs</a> · <a href="#atlas/mechanisms">Mechanism explorer</a></p></div>
+ <div id="ndaDiscover"></div>
+ <div class="hWrap" id="archiveTools">
+ <div class="hGrid" data-tool-view="research" style="margin-bottom:20px">
  <section class="hCard hStage"><small>Compared approaches　 /　 Amyloid</small><h2>From soluble amyloid to protofibrils</h2><p>Compare solanezumab and lecanemab. Which changes in binding and patient selection matter for interpreting the results?</p><div class="edLine"><a href="failures/M01/">Read the comparison →</a>${pageLink(3,'All comparisons ↗')}</div></section>
  <section class="hCard"><small>Trial design</small><h2>Which risks remain?</h2><p>Explore twelve questions about exposure, patient selection, safety and other risks for each program.</p><div class="edLine"><a href="scorecards/">Design assessments →</a><a href="readouts/">Readout ledger ↗</a></div></section>
  </div>
- <div class="hGrid">
- <section class="hCard hStage"><div class="hLine"><small>Pipeline overview</small>${pageLink(1,'View all ↗')}</div><h2>Recorded stages</h2><p>Includes historical programs. ${num(data.science.length-(q.registry_confirmed||0)-(q.verified||0))} records lack a current registry confirmation.</p>${chart}
+ <div class="hGrid" data-tool-view="research compare">
+ <section class="hCard hStage" data-tool-view="compare"><div class="hLine"><small>Pipeline overview</small>${pageLink(1,'View all ↗')}</div><h2>Recorded stages</h2><p>Includes historical programs. ${num(data.science.length-(q.registry_confirmed||0)-(m.verified||0))} records lack a current registry confirmation.</p>${chart}
  <div class="hLine hMinor">${tool('Preclinical',num(m.preclinical)+' preclinical records')}${action('families','By mechanism →')}</div></section>
- ${feature()}</div>
- <a href="releases/" class="hFite"><div><small>Data library　 /　 Quarterly editions</small><h2>Download the evidence report and datasets</h2></div><span>↗</span></a>
- <div class="hGrid hLower"><section class="hLatest"><div class="hLine"><h2>Latest intelligence</h2>${pageLink(4,'All updates →')}</div>
+ <div data-tool-view="research">${feature()}</div></div>
+ <a href="releases/" data-tool-view="research" class="hFite"><div><small>Data library　 /　 Quarterly editions</small><h2>Download the evidence report and datasets</h2></div><span>↗</span></a>
+ <div class="hGrid hLower" data-tool-view="trends research workspace"><section class="hLatest" data-tool-view="trends"><div class="hLine"><h2>Latest intelligence</h2>${pageLink(4,'All updates →')}</div>
  ${latest.map(newsRow).join('')||'<p>No dated updates in this snapshot.</p>'}
  <div class="edLine">${pageLink(4,'Trial milestones →','?group=Milestones')}${tool('Weekly digest report','Weekly report')}</div></section>
- <div class="hStack"><section class="hCard"><small>Company spotlight</small>${focusBody}</section>
- <section class="hCard hBrief"><small>Weekly newsletter</small><h2>Follow the research that matters to you.</h2><p>Choose topics or companies in your account’s email settings. Select weekly delivery and save your preferences.</p><div class="edLine">${action('account','Account & alerts →')}${tool('Weekly digest report','Read the report')}</div></section></div></div>
- <div class="hTools">${line('Research tools','<a href="research/">Equity research ↗</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+action('tools','All tools'))}</div>
- </details>${dateLine}</div>`;
- try{startDiscovery()}catch(error){console.error(error);by('ndaDiscover').innerHTML='<a href="#atlas/therapies">Explore mechanisms →</a>'}
+ <div class="hStack" data-tool-view="research workspace"><section class="hCard" data-tool-view="research"><small>Company spotlight</small>${focusBody}</section>
+ <section class="hCard hBrief" data-tool-view="workspace"><small>Weekly newsletter</small><h2>Follow the research that matters to you.</h2><p>Choose topics or companies in your account’s email settings. Select weekly delivery and save your preferences.</p><div class="edLine">${action('space','Saved searches & workspace')}${action('account','Account & alerts →')}${tool('Weekly digest report','Read the report')}</div></section></div></div>
+ <div class="hTools" data-tool-view="research">${line('Research tools','<a href="research/">Equity research ↗</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+action('tools','All tools'))}</div>
+ ${dateLine}</div>`;
+ try{startDiscovery(view)}catch(error){console.error(error);by('ndaDiscover').innerHTML='<a href="#atlas/therapies">Explore mechanisms →</a>'}
  const spot=site.querySelector('[data-ed=spotlight]');
  if(spot)spot.onclick=()=>company(focus);
  const mechanisms=site.querySelector('[data-ed=families]');
- mechanisms.onclick=()=>sheet('Programs by mechanism',bars(data.science,'family',true));
+ if(mechanisms)mechanisms.onclick=()=>sheet('Programs by mechanism',bars(data.science,'family',true));
  let utc=false;
  if(valid)by('ndaZone').onclick=()=>{utc=!utc;by('ndaTime').textContent=fmt(utc);by('ndaZone').textContent=utc?'Show local':'Show UTC'};
- wireNotes()
+ site.querySelectorAll('[data-tool-view]').forEach(el=>el.hidden=!el.dataset.toolView.split(' ').includes(view));
+ if(view==='research')wireNotes();else clearInterval(noteTimer)
+}
+function home(){
+ const m=data.metrics,q=data.quality.verification,b=discovery.briefing||{}, d=b.development;
+ const stamp=new Date(data.updated),valid=Number.isFinite(stamp.getTime())&&String(data.updated).includes('T');
+ const fmt=utc=>stamp.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short',...(utc?{timeZone:'UTC'}:{})});
+ const clock=valid?'<time id="ndaTime" datetime="'+E(stamp.toISOString())+'">'+E(fmt(false))+'</time> <button id="ndaZone" type="button">Show UTC</button>':E(data.updated||'Unavailable');
+ const week=Math.floor((Math.floor(Date.parse(data.updated.slice(0,10))/86400000)+3)/7);
+ const curated=discovery.cases.filter(x=>!x.pending);
+ const insight=curated.length?curated[(week%curated.length+curated.length)%curated.length]:null;
+ const title=s=>String(s||'').replace(/\s+/g,' ').trim();
+ const label=d?.tier==='secondary'?'Secondary report · not independently confirmed':d?.tier==='registry'?'Registry record · not an outcome verification':'Primary source · not expert verified';
+ const development=d?'<p class="briefmeta">'+E(d.category)+' · '+E(d.date)+'</p><h3>'+E(title(d.title))+'</h3><span class="briefstatus">'+E(label)+'</span><p><b>Why it matters:</b> '+E(d.why)+'</p><p><b>Next:</b> '+E(d.next)+'</p>'+(d.company?'<p class="briefmeta">Company: <a href="equity/?company='+encodeURIComponent(d.company)+'">'+E(d.company)+'</a></p>':'')+(d.drugs?.length?'<p class="briefmeta">Linked programs: '+d.drugs.map(id=>{const p=discovery.programs.find(x=>x.id===id);return p?'<a href="drugs/'+E(id)+'/">'+E(p.asset)+'</a>':''}).filter(Boolean).join(' · ')+'</p>':'')+'<div class="briefLinks">'+ref(d.source,'Original source ↗')+' · '+E(d.basis)+'</div>':'<h3>No eligible material development</h3><p>See the full feed for dated reports and screening leads.</p>';
+ const catalysts=(b.catalysts||[]).map(c=>'<li><small>'+E(c.date)+' · '+E(c.phase||c.company)+'</small><strong>'+E(title(c.title))+'</strong><span>'+E(c.basis)+(c.source_date?' · dated '+E(c.source_date):'')+'</span><div>'+ref(c.source,'Source ↗')+'</div></li>').join('');
+ const insightCard=insight?'<p class="briefmeta">From the curated FITE collection</p><h3>'+E(insight.earlier.split(';')[0])+'</h3><p>'+E(insight.observation)+'</p><p><b>Research question:</b> '+E(insight.alternative.split(';')[0])+' — examine differences in design and remaining uncertainty.</p><a href="failures/'+E(insight.id)+'/">Read comparison & evidence →</a>':'<p>No curated case available in this snapshot.</p>';
+ function flagship(title,desc,href,links,cls){return '<article class="flagship '+cls+'"><h3><a href="'+href+'">'+title+' <span aria-hidden="true">↗</span></a></h3><p>'+desc+'</p><div class="flaglinks">'+links+'</div></article>'}
+ site.innerHTML=`
+ <section class="hHero conciseHero"><div class="hWrap"><h1>Alzheimer’s intelligence,<br>from science to strategy.</h1><p>Understand what failed, what is progressing and what matters next. Scientific evidence, clinical development and company intelligence in one place.</p><div class="hCtas"><a href="#atlas/therapies">Explore the Atlas →</a><button data-ed="search" type="button">Search drugs, companies & evidence</button></div></div></section>
+ <div class="hWrap homeLanding">
+ <section class="homeBlock" aria-labelledby="brief-title"><div class="homeHeading"><div><h2 id="brief-title">What matters now</h2><p>Selected developments and upcoming milestones · snapshot ${E(b.asof||data.updated.slice(0,10))}</p></div><div class="briefLinks"><a href="intelligence/">All intelligence →</a> · <a href="lab/today.html">Overnight changes →</a></div></div>
+ <div class="briefGrid"><article class="briefCard material"><h4>Priority development</h4>${development}</article><article class="briefCard catalyst"><h4>Upcoming catalysts</h4><ul>${catalysts||'<li>No eligible dated milestones in this snapshot.</li>'}</ul><a href="intelligence/#calendar">Full catalyst calendar →</a></article><article class="briefCard insight"><h4>Scientific insight of the week</h4>${insightCard}</article></div><details class="rankExplain"><summary>How this briefing is selected</summary><p>Uses the existing deduplicated feed and source dates. Priority is a heuristic based on scientific significance (30), commercial relevance (25), source tier (20), recency (15) and specificity as a novelty proxy (10). Primary and registry evidence are preferred; secondary reports are labelled. No independent verification or causal assessment is implied. Registry completion is not a predicted results date. Company guidance may have changed. <a href="methods.html">Methods</a> · <a href="intelligence/">Full source feed</a></p></details></section>
+ <section class="homeBlock"><div class="homeHeading"><h2>Three ways to explore</h2></div><div class="flagGrid">
+ ${flagship('Therapeutic Evolution','Trace mechanisms, past setbacks and emerging designs.','#atlas/therapies','<a href="evolution/">FITE comparisons</a> · <a href="landscape/">Mechanism landscape</a>','fScience')}
+ ${flagship('Clinical & competitive intelligence','Follow drug programs, clinical evidence and competitor milestones.','#atlas/programs','<a href="watch/">Readouts to watch</a> · <a href="intelligence/#latest">Build a research brief</a>','fClinical')}
+ ${flagship('Company & commercial intelligence','Research portfolios, financials, stock events and peers.','equity/','<a href="#atlas/developers">Company directory</a> · <a href="research/">Valuation worksheet</a>','fCompany')}
+ </div></section>
+ <section class="homeBlock"><div class="homeHeading"><div><h2>Explore the therapeutic landscape</h2><p>Choose a mechanism to see biological pathways, evolution and programs.</p></div><a href="#atlas/mechanisms">Detailed explorer →</a></div><div class="mechanismGrid">${discovery.paths.map(p=>'<a href="#atlas/therapies?path='+encodeURIComponent(p.key)+'"><span>'+E(p.name)+'</span><b>'+discovery.programs.filter(x=>x.groups[p.key]).length+'</b></a>').join('')}</div><p class="homeNote">Programs may belong to multiple mechanisms; includes historical and unverified entries.</p></section>
+ <section class="homeBlock coverageBlock"><div class="homeHeading"><div><h2>Coverage & evidence</h2><p>Know what is reported and what has been independently reviewed.</p></div><a href="evidence/">Evidence directory →</a></div><div class="coverageGrid"><div><b>${num(m.programs)}</b><span>Drug programs</span></div><div><b>${discovery.paths.length}</b><span>Therapeutic categories</span></div><div><b>${num(q.registry_confirmed||0)}</b><span>Active registry-confirmed records</span></div><div><b>${num(m.verified||0)}</b><span>Expert-verified programs</span></div></div><p class="homeNote">${num(q.registry_stopped||0)} records with stopped trials. Registry confirmation is identity/status evidence, not expert verification or proof of efficacy. <a href="evolution/methods/">Evidence labels</a> · <a href="quality/">Coverage and gaps</a></p></section>
+ <section class="homeMember"><div><h2>Follow the research that matters to you.</h2><p>Free membership · save searches and choose weekly email updates.</p></div><div class="memberActions">${action('account','Sign in · Alerts')}<a href="#atlas/workspace">Personal research feed →</a></div></section>
+ <div class="homeFooter"><a href="#atlas/research-tools">Research tools & field notes</a><a href="#atlas/trends">Intelligence trends</a><a href="#atlas/compare">Compare drugs</a><span>Website snapshot built ${clock}${valid&&Date.now()-stamp>48*3600000?' · Snapshot over 48 hours old':''}</span></div>
+ </div>`;
+ let utc=false;if(valid)by('ndaZone').onclick=()=>{utc=!utc;by('ndaTime').textContent=fmt(utc);by('ndaZone').textContent=utc?'Show local':'Show UTC'};
+ clearInterval(noteTimer)
 }
 function bars(rows,k,jump=false){
  const a=count(rows,x=>x[k]).sort((x,y)=>k==='stage'?stageRank(x[0])-stageRank(y[0]):y[1]-x[1]);
@@ -259,8 +286,15 @@ function bars(rows,k,jump=false){
 }
 // data/feed.json is the only source of updates: deduplicated and dated by scripts/unified_db.py.
 const feedTypes={Company:'News',Financial:'Filings',Publication:'Literature','Clinical trial':'Registry',Deal:'Deals'};
-let stream;
+let stream,feedPending;
+function ensureFeed(){
+ if(updates)return Promise.resolve(updates);
+ if(!feedPending)feedPending=fetch('data/feed.json',{signal:AbortSignal.timeout(15000)}).then(r=>{if(!r.ok)throw Error('Feed unavailable');return r.json()}).then(f=>{if(!Array.isArray(f.records))throw Error('Invalid feed');updates=f;window.ndaCanonicalFeed=f;return f}).catch(e=>{feedPending=null;throw e});
+ return feedPending;
+}
+
 function feed(){
+ if(!updates)return [];
  return stream??=updates.records.map(({kind,...x})=>({...x,type:feedTypes[kind]||kind,source:x.sources[0].url,alert:x.flagged}))
 }
 function newsRow(x){x={...x,title:briefTitle(x)};return '<article class="edNews"><small>'+E(x.date||'Undated')+' · '+E(x.channel||x.type)+(x.alert?' · Unconfirmed lead':'')+'</small><h3>'+ (ref(x.source,x.title+' →')||E(x.title))+'</h3>'+(x.summary?'<p>'+E(x.summary)+'</p>':'')+(x.implication?'<p><strong>Equity research:</strong> '+E(x.implication)+'</p>':'')+(x.sources.length>1?'<small>'+x.sources.slice(1).map(s=>ref(s.url,'Additional source ↗')).join(' · ')+'</small>':'')+'</article>'}
@@ -285,6 +319,7 @@ function profile(type,id){
  prepare(()=>{pfOpenProfile(type,id);const d=by('pf-dialog');d.classList.add('edProfile');d.addEventListener('close',()=>d.classList.remove('edProfile'),{once:true})});
 }
 function company(x){
+ if(!updates)return ensureFeed().then(()=>company(x)).catch(()=>pfToast("Company updates temporarily unavailable; retry."));
  const k=clean(x.company),same=v=>clean(canon(v||''))===k,latest=data.finance.filter(y=>same(y.company)).sort(dates)[0];
  const years=[...new Map(data.finance.filter(y=>same(y.company)&&y.cash!=null).sort(dates).map(y=>[y.date,y])).values()].slice(0,5);
  const chart=years.length>1?'<h3>Cash at period end</h3>'+years.map(y=>'<div class="edMoney"><span>'+E(y.date)+'</span><i style="width:'+100*y.cash/Math.max(1,...years.map(z=>z.cash))+'%"></i><span>'+money(y.cash)+'</span></div>').join('')+'<p>Cash only. Marketable securities may be separate.</p>':'';
@@ -325,7 +360,7 @@ function catalogPage(){
  const i=mode,g=params.get('group')||'',ph=params.get('phase')||'';
  if(i===2)loadCaps();
  const configs={
- 1:['Drug pipeline','Explore candidates across development stages, including historical programs.',[...new Set(data.science.map(x=>x.family))].sort(),'All mechanisms','<a href="evidence/">Evidence directory</a><a href="readouts/">Readout ledger</a>'+tool('Trial monitor')+tool('Outcome plots')+tool('World map')+tool('Preclinical','Preclinical watch')+action('fulltable','Advanced table & saving')],
+ 1:['Drug pipeline','Explore candidates across development stages, including historical programs.',[...new Set(data.science.map(x=>x.family))].sort(),'All mechanisms','<a href="evidence/">Evidence directory</a><a href="readouts/">Readout ledger</a><a href="#atlas/compare">Compare two drugs</a>'+tool('Trial monitor')+tool('Outcome plots')+tool('World map')+tool('Preclinical','Preclinical watch')+action('fulltable','Advanced table & saving')],
  2:['Companies','Explore organizations and their linked programs. Open Company research for the full analyst page, or use Quick overview for a compact summary.',[...new Set(orgs.map(x=>x.country).filter(Boolean))].sort(),'All countries','<a href="equity/">Company research →</a><a href="research/">Valuation worksheet</a>'+tool('Financial health')+tool('Compare issuers')+tool('Deal economics')+tool('Companies','Company index')+tool('Business development & licensing','Licensing')]
  };
  const [name,note,choices,label,links]=configs[i];
@@ -368,17 +403,23 @@ function guide(){
  ['Research a company','Search by company or drug. Open the company name to go directly to the full Company research page; Quick overview shows a short summary.',pageLink(2,'Browse companies →')+tool('Compare issuers')],
  ['Interpret a setback','Compare the historical observation with a later design. Expand each pair for the hypothesis and remaining uncertainty.',pageLink(3,'Read comparisons →')],
  ['Track an event','Intelligence lists dated updates by source tier, with the trial calendar and weekly view. Calendar dates are registry estimates unless a company has given guidance.',pageLink(4,'See updates →')+tool('Alerts')],
- ['Save and revisit','Workspace stores items on this browser. For device sync, use your account and import your own local entries. Use Search to save a query.',action('space','Workspace')+action('account','Account & alerts')],
+ ['Save and revisit','Workspace stores items on this browser. For device sync, use your account and import your own local entries. Use Search to save a query.',action('space','Workspace')+'<a href="#atlas/workspace">Personal research feed & history</a>'+action('account','Account & alerts')],
  ['Inspect the data','Use the detailed guide for definitions, shortcuts and methodology. Scientific approvals still require authorized review.',tool('User Guide','Full guide')+tool('Sources')]].map(([h,p,b])=>'<section class="edHelp"><h3>'+h+'</h3><div><p>'+p+'</p><div class="edLine">'+b+'</div></div></section>').join('')
 }
 function science(){
- site.innerHTML='<div id="atlasScience"><p>Opening the Atlas…</p></div>';
+ site.innerHTML='<p class="edLine"><a href="#atlas/mechanisms">Detailed mechanism explorer</a><a href="landscape/">Landscape</a></p><div id="atlasScience"><p>Opening the Atlas…</p></div>';
  const box=by('atlasScience'),key=params.get('path')||'amyloid';
  import('./therapies/section.js?v=SECTION_VERSION').then(mod=>{if(box.isConnected){box.textContent='';mod.mount(box,key)}}).catch(()=>{if(box.isConnected)site.innerHTML='<a href="therapies/">Open the full Atlas →</a>'})
 }
 function renderPage(i){
  close();activate(i);pageSize=32;params=new URLSearchParams(location.hash.split('?')[1]);last=location.hash||'#atlas/home';
- if(i===0)home();else if(i===5)guide();else if(i===6)science();else catalogPage();
+ if(i===0)home();else if(i===5)guide();else if(i===6)science();
+ else if(i>=7){
+  const view=['research','trends','workspace','compare','mechanisms'][i-7];
+  site.innerHTML='<div class="edIntro"><h1>'+E(pages[i])+'</h1><p role="status">Loading research tools…</p></div>';
+  const revision=last;
+  ensureFeed().then(()=>{if(mode===i&&last===revision)homeTools(view)}).catch(()=>{if(mode===i)site.innerHTML='<div class="edIntro"><h1>'+E(pages[i])+'</h1><p>Research data temporarily unavailable. <a href="#atlas/'+sections[i]+'">Retry</a> · <a href="intelligence/">Intelligence</a></p></div>'});
+ }else catalogPage();
  window.scrollTo(0,0)
 }
 function route(){
@@ -397,7 +438,7 @@ function command(k){
  if(a==='figure')return openNote(Number(v));
  if(a==='catalog')return catalog();
  if(a==='tools')return directory();
- if(a==='tool'&&tools.includes(v))return go(v);
+ if(a==='tool'&&tools.includes(v))return ensureFeed().then(()=>go(v)).catch(()=>pfToast('Research data unavailable; retry.'));
  if(a==='page')return jump(+v);
  if(a==='menu')return sheet('Navigate','<div class="edLine">'+navigation()+pageLink(5)+'</div>'+'<div class="edLine">'+action('tools','All tools')+action('space','Workspace')+action('library','Explore profiles')+action('account',by('atlasLogin')?.textContent||'Account')+'</div>');
  if(a==='return'){const y=returnY;location.hash=last;setTimeout(()=>scrollTo(0,y),80);return}
@@ -406,9 +447,8 @@ function command(k){
  drawer.close();
  if(a==='account')return by('atlasLogin')?.click();
  if(a==='library')return by('readerLibrary')?.click();
- if(a==='space'||a==='search'||a==='related')prepare();
- if(a==='space')return one('.pf-workspace-button').click();
- if(a==='search'||a==='related')return pfOpenSearch(v);
+ if(a==='space')return ensureFeed().then(()=>prepare(()=>one('.pf-workspace-button').click())).catch(()=>pfToast('Research data unavailable; retry.'));
+ if(a==='search'||a==='related')return ensureFeed().then(()=>prepare(()=>pfOpenSearch(v))).catch(()=>pfToast('Search data unavailable; retry.'));
  if(a==='full'||a==='drug')return profile(a==='drug'?'Drug':'Company',v);
  if(a==='jump'){drawer.close();return jump(1,'?group='+encodeURIComponent(v))}
  if(a==='fulltable'){
@@ -428,9 +468,9 @@ document.addEventListener('click',e=>{
 site.onchange=e=>{const id=e.target.dataset.pick;if(!id)return;if(e.target.checked&&selected.size===4){e.target.checked=false;return pfToast('Choose up to four.')}if(e.target.checked)selected.add(id);else selected.delete(id);one('[data-ed="compare"]').textContent='Compare ('+selected.size+'/4)'};
 window.addEventListener('hashchange',route);
 top.hidden=site.hidden=back.hidden=true;
-Promise.all(['home','feed'].map(x=>fetch('data/'+x+'.json',{signal:AbortSignal.timeout(9500)}).then(r=>r.json()).catch(()=>null))).then(([d,f])=>{
- if(!d||!f)throw Error('Data files unavailable');
- data=d;updates=f;window.ndaCanonicalFeed=f;orgs=organizations();if(by('atlasLogin'))by('edActions').append(by('atlasLogin'));top.hidden=false;document.body.classList.add('edition');
+fetch('data/home.json',{signal:AbortSignal.timeout(9500)}).then(r=>{if(!r.ok)throw Error('Home data unavailable');return r.json()}).then(d=>{
+ if(!d)throw Error('Data files unavailable');
+ data=d;orgs=organizations();if(by('atlasLogin'))by('edActions').append(by('atlasLogin'));top.hidden=false;document.body.classList.add('edition');
  const mark=top.querySelector('svg').cloneNode(true);mark.setAttribute('xmlns','http://www.w3.org/2000/svg');
  const favicon=one('link[rel=icon]');if(favicon)favicon.href='data:image/svg+xml,'+encodeURIComponent(mark.outerHTML);
  if(window.atlasJump?.startsWith('#atlas/')&&!location.hash)history.replaceState(null,'',window.atlasJump);
