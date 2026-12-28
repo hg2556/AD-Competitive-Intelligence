@@ -32,6 +32,9 @@ def verify():
         check(len({r['event_id'] for r in records})==len(records),'Duplicate intelligence events')
         for n in ['equity-cache.json','atlas-literature-cache.json','lab-literature.json','marketcap-cache.json']:
             check('data/'+n not in actual,'Internal cache in publication '+n)
+    if 'deployment.json' in actual:
+        from master_check import local_release
+        local_release(site)
     ET.parse(site/'sitemap.xml')
     for p in site.glob('*.html'):
         s=p.read_text()
@@ -266,6 +269,8 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     insights.build(site,beacon)
     import shell
     shell.apply(site)
+    from master_check import stamp_release
+    stamp_release(site)
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
 if __name__=='__main__':
     if '--verify' not in sys.argv:build()

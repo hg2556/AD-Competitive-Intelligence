@@ -43,7 +43,7 @@ def links(raw,base):
         if url and 'comment' not in url.lower():add('rss',url)
     for url,label in page.links:
         if not url:continue
-        for key,pattern in [('pipeline_url',r'(?:(?:our |product |clinical |research |development |r&d |drug |therapeutic )?pipeline(?: overview)?|project portfolio|development portfolio|clinical development pipeline|research and development pipeline|研发管线|产品管线|研究管线|파이프라인)'),('source_page',r'(?:press releases?|news(?:room| and events| & events| releases)?|media center|新闻中心|新闻资讯|公司动态|新闻动态|뉴스|보도자료|공지사항|nyheter)'),('investor',r'investors?(?: relations)?')]:
+        for key,pattern in [('pipeline_url',r'(?:(?:our |product |clinical |research |development |r&d |drug |therapeutic |product development |research and development )?pipeline(?: overview| and research)?|research and pipeline|project portfolio|development portfolio|clinical development pipeline|research and development pipeline|研发管线|产品管线|研究管线|파이프라인)'),('source_page',r'(?:press releases?|news(?:room| and events| & events| releases)?|media center|新闻中心|新闻资讯|公司动态|新闻动态|뉴스|보도자료|공지사항|nyheter)'),('investor',r'investors?(?: relations)?')]:
             if re.fullmatch(pattern,label.strip(),re.I):add(key,url)
     return [dict(field=k,url=u,same_host=host(u)==host(base)) for k,u in found[:20]]
 def inspect(site):
@@ -170,9 +170,13 @@ def prepare(offline):
         row['news_sources']=list(dict.fromkeys(more))
     active={names[x['company']] for x in universe if x.get('ongoing_trial_count')}
     unknown=(set(names.values())|set(companies))-set(sites)-set(reviews)
-    todo=sorted(unknown,key=lambda n:(previous.get(n,{}).get('attempted_at',''),n not in active,n not in companies,n))
+    # Reserve capacity for missing monitored companies without starving the broader discovery backlog.
+    todo=sorted(unknown,key=lambda n:(previous.get(n,{}).get('attempted_at',''),n not in active,n))
+    limit=min(30,max(0,int(cfg['website_lookups_per_run'])))
+    priority=[n for n in todo if n in companies][:min(limit, max(1,limit//2))]
+    todo=priority+[n for n in todo if n not in priority]
     if not offline:
-        for n in todo[:min(30,max(0,int(cfg['website_lookups_per_run'])))]:
+        for n in todo[:limit]:
             res=lookup(n)
             if res['status']=='unavailable':res['suggestions']=previous.get(n,{}).get('suggestions',[])
             previous[n]=res
