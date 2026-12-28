@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cross-source screening and reconciliation. No changes to curated or approved records."""
-import argparse, hashlib, json, os, re, tempfile, urllib.request
+import argparse, hashlib, json, os, re, tempfile, time, urllib.error, urllib.request
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -64,6 +64,18 @@ def alias_patterns(asset):
         else:p=re.escape(x)
         yield re.compile(r'(?<!\w)'+p+r'(?!\w)',re.I)
 
+def fetch_feed(u):
+    # One bounded retry for transient HTTP errors only; never bypass a publisher restriction.
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ADIntelligenceResearch/1.0'}),timeout=15) as resp:
+                return resp.read(2_000_001)
+        except urllib.error.HTTPError as e:
+            if attempt or e.code not in (408,429,500,502,503,504):raise
+            delay=(e.headers.get('Retry-After','2') if e.headers else '2')
+            if not delay.isdigit() or int(delay)>10:raise
+            time.sleep(max(2,int(delay)))
+
 def collect_feeds(config, match, now):
     articles=[]; health=[]
     for f in config.get('secondary_feeds',[]):
@@ -72,8 +84,7 @@ def collect_feeds(config, match, now):
         for u in list(dict.fromkeys([f['url'],*f.get('alternates',[])]))[:3]:
             try:
                 if not u.startswith('https://'):raise ValueError('HTTPS feed required')
-                with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ADIntelligenceResearch/1.0'}),timeout=15) as resp:
-                    raw=resp.read(2_000_001)
+                raw=fetch_feed(u)
                 if len(raw)>2_000_000 or b'<!DOCTYPE' in raw.upper():raise ValueError('Unsafe or oversized feed')
                 tree=ET.fromstring(raw)
                 for el in tree.iter():el.tag=el.tag.split('}')[-1]
