@@ -138,14 +138,18 @@ def validate():
             if not isinstance(v,dict): invalid+=1; continue
             d=dateval(v.get('end')); value=v.get('val'); start=dateval(v.get('start')); filed=dateval(v.get('filed'))
             if not d or d>NOW+timedelta(days=1) or not isinstance(value,(int,float)) or isinstance(value,bool) or not math.isfinite(value) or (start and start>d) or (filed and filed<d): invalid+=1
-            elif NOW-d>timedelta(days=180): stale+=1
-            if end and v.get('end')!=end: mismatched+=1
+            elif (NOW.date()-d.date()).days>180:
+                stale+=1
+                print('Stale financial fact:',r.get('company'),k,v.get('end'))
+            if end and v.get('end')!=end:
+                mismatched+=1
+                print('Period mismatch:',r.get('company'),k,v.get('end'),'expected',end)
         if facts and not end: warn('finance_anchor','company_financials.json',str(r.get('company'))+' lacks latest report anchor')
-        if r.get('source_status')=='fetch_failed' and facts: err('finance_failed_current','company_financials.json','Failed retrieval exposes current facts')
+        if r.get('source_status') in ('fetch_failed','not_revalidated') and facts: err('finance_failed_current','company_financials.json','Unvalidated retrieval or issuer exposes current facts')
     if invalid: err('finance_invalid','company_financials.json',f'{invalid} invalid current financial facts')
     if stale or mismatched: err('finance_period','company_financials.json',f'{stale} stale and {mismatched} period-mismatched current facts; correct or withhold them')
     if not finance: warn('finance_empty','company_financials.json','No financial coverage')
-    metrics.update(financial_issuers=len(finance),stale_financial_facts=stale,mismatched_financial_facts=mismatched)
+    metrics.update(financial_issuers=len(finance),stale_financial_facts=stale,mismatched_financial_facts=mismatched,withheld_financial_facts=sum(len(r.get('withheld_financial_facts',[])) for r in finance))
     _,hist=load('pipeline_history.json')
     if not ids.issubset({r.get('id') for r in hist}): err('history_coverage','pipeline_history.json','Missing baseline program history')
     unified,unified_rows=load('unified_intelligence.json',ids='id')

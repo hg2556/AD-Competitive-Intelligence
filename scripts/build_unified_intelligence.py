@@ -68,26 +68,34 @@ def collect_feeds(config, match, now):
     articles=[]; health=[]
     for f in config.get('secondary_feeds',[]):
         if not f.get('enabled'):continue
-        u=f['url']; item={'publisher':f['publisher'],'source':u,'attempted_at':now}
-        try:
-            if not u.startswith('https://'):raise ValueError('HTTPS feed required')
-            with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ADIntelligenceResearch/1.0'}),timeout=15) as resp:
-                raw=resp.read(2_000_001)
-            if len(raw)>2_000_000 or b'<!DOCTYPE' in raw.upper():raise ValueError('Unsafe or oversized feed')
-            tree=ET.fromstring(raw)
-            for el in tree.iter():el.tag=el.tag.split('}')[-1]
-            if tree.tag not in ('rss','feed','RDF'):raise ValueError('Not RSS/Atom')
-            entries=tree.findall('.//item')+tree.findall('.//entry'); hits=0
-            for x in entries[:250]:
-                t=' '.join((x.findtext('title') or '').split())
-                if not t or not (AD.search(t) or match(t)):continue
-                link=next((e.get('href') or e.text for e in x.findall('link') if e.get('rel','alternate')=='alternate'),'')
-                if not canonical(link):continue
-                d=iso(x.findtext('pubDate') or x.findtext('published'))
-                articles.append(dict(title=t,source=link,published=d,publisher=f['publisher'],source_type='Secondary news',summary='',provenance='Public RSS headline; not verified'))
-                hits+=1
-            item.update(status='available',items=len(entries),relevant=hits)
-        except Exception as e:item.update(status='unavailable',error=str(e))
+        item={'publisher':f['publisher'],'source':f['url'],'attempted_at':now,'attempts':[]}
+        for u in list(dict.fromkeys([f['url'],*f.get('alternates',[])]))[:3]:
+            try:
+                if not u.startswith('https://'):raise ValueError('HTTPS feed required')
+                with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ADIntelligenceResearch/1.0'}),timeout=15) as resp:
+                    raw=resp.read(2_000_001)
+                if len(raw)>2_000_000 or b'<!DOCTYPE' in raw.upper():raise ValueError('Unsafe or oversized feed')
+                tree=ET.fromstring(raw)
+                for el in tree.iter():el.tag=el.tag.split('}')[-1]
+                if tree.tag not in ('rss','feed','RDF'):raise ValueError('Not RSS/Atom')
+                entries=tree.findall('.//item')+tree.findall('.//entry')
+                if not entries:raise ValueError('Empty publisher feed; no articles confirmed')
+                hits=0
+                for x in entries[:250]:
+                    t=' '.join((x.findtext('title') or '').split())
+                    if not t or not (AD.search(t) or match(t)):continue
+                    link=next((e.get('href') or e.text for e in x.findall('link') if e.get('rel','alternate')=='alternate'),'')
+                    if not canonical(link):continue
+                    d=iso(x.findtext('pubDate') or x.findtext('published'))
+                    articles.append(dict(title=t,source=link,published=d,publisher=f['publisher'],source_type='Secondary news',summary='',provenance='Public RSS headline; not verified'))
+                    hits+=1
+                item['attempts'].append(dict(url=u,status='available'))
+                item.update(status='available',source=u,items=len(entries),relevant=hits,fallback_used=u!=f['url'])
+                break
+            except Exception as e:
+                item['attempts'].append(dict(url=u,status='unavailable',error=str(e)[:200]))
+                item.update(status='unavailable',error=str(e)[:200])
+        if item.get('status')=='available':item.pop('error',None)
         health.append(item)
     return articles,health
 
@@ -113,6 +121,12 @@ def run(root, offline=False):
     news=read('company_news.json','articles')
     # Persist source discovery into existing news view, without pretending editorial RSS is company PR.
     if health['company_news.json']['status']!='available':raise ValueError('Company news unavailable; existing outputs retained')
+    recovery=load(root/'config/source_recovery.json') if (root/'config/source_recovery.json').exists() else {}
+    from update_companies import restore_reviewed_dates
+    corrections=restore_reviewed_dates(news,recovery,now[:10])
+    if corrections:print('Original publication dates restored:',corrections)
+    for f in config.get('secondary_feeds',[]):
+        f['alternates']=recovery.get('secondary_feed_alternates',{}).get(f['publisher'],[])
     feed,feed_health=([],[]) if offline else collect_feeds(config,match,now)
     seen={canonical(x.get('source')):x for x in news if canonical(x.get('source'))}
     added=0

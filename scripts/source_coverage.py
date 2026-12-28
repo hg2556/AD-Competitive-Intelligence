@@ -43,7 +43,7 @@ def links(raw,base):
         if url and 'comment' not in url.lower():add('rss',url)
     for url,label in page.links:
         if not url:continue
-        for key,pattern in [('pipeline_url',r'(?:our |product |clinical |research |development |r&d )?pipeline'),('source_page',r'(?:press releases?|news(?:room| and events| & events| releases)?|media center|新闻中心|新闻资讯|公司动态|新闻动态|뉴스|보도자료|공지사항|nyheter)'),('investor',r'investors?(?: relations)?')]:
+        for key,pattern in [('pipeline_url',r'(?:(?:our |product |clinical |research |development |r&d |drug |therapeutic )?pipeline(?: overview)?|project portfolio|development portfolio|clinical development pipeline|research and development pipeline|研发管线|产品管线|研究管线|파이프라인)'),('source_page',r'(?:press releases?|news(?:room| and events| & events| releases)?|media center|新闻中心|新闻资讯|公司动态|新闻动态|뉴스|보도자료|공지사항|nyheter)'),('investor',r'investors?(?: relations)?')]:
             if re.fullmatch(pattern,label.strip(),re.I):add(key,url)
     return [dict(field=k,url=u,same_host=host(u)==host(base)) for k,u in found[:20]]
 def inspect(site):
@@ -134,11 +134,19 @@ def prepare(offline):
             sites[n]=site
         for url in [row.get('rss'),row.get('pipeline_url'),row.get('source_page'),*row.get('news_sources',[])]:
             if url and not host(url):raise ValueError('Check configured HTTPS source for '+n)
+    recovery=read('config/source_recovery.json',{})
+    for n,u in recovery.get('pipeline_sources',{}).items():
+        if n in companies and reviews.get(n,{}).get('decision')!='rejected' and not companies[n].get('pipeline_url') and host(u):
+            companies[n]['pipeline_url']=u
+            companies[n]['pipeline_source_evidence']=u
+            sites.setdefault(n,urljoin(u,'/'))
+    for n,r in recovery.get('related_sources',{}).items():
+        if n in companies and host(r.get('url')):companies[n]['related_source_evidence']=r
     old=read('data/source_directory.json',{});cache=old.get('discovery',{});previous=old.get('website_candidates',{})
     if not offline:
         with ThreadPoolExecutor(max_workers=5) as pool:
             previous_coverage=read('data/source_coverage.json',{'records':[]})
-            failed_homes={sites[r['company']] for r in previous_coverage['records'] if r['company'] in sites and r.get('news_status') in ('failed','no items')}
+            failed_homes={sites[r['company']] for r in previous_coverage['records'] if r['company'] in sites and (r.get('news_status') in ('failed','no items','unconfigured') or r.get('pipeline_status') in ('failed','unconfigured'))}
             now_ts=datetime.now(timezone.utc).timestamp()
             def due(site):
                 try:return datetime.fromisoformat(cache[site]['checked_at']).timestamp()<now_ts-(2 if site in failed_homes or cache[site].get('status')!='checked' else 7)*86400
@@ -149,13 +157,14 @@ def prepare(offline):
                 if res['status']=='unavailable':res['links']=cache.get(site,{}).get('links',[])
                 cache[site]=res
     for n,site in sites.items():
-        row=companies[n];more=row.get('news_sources',[])
+        row=companies[n];more=row.get('news_sources',[]);row['homepage']=site
         for item in cache.get(site,{}).get('links',[]):
             f=item['field'];u=item['url']
             if host(u)!=host(site) and not (host(u).endswith('.'+host(site)) or host(site).endswith('.'+host(u))):continue
+            if f=='pipeline_url' and row.get(f) and u!=row[f]:row['pipeline_alternates']=list(dict.fromkeys(row.get('pipeline_alternates',[])+[u]))
             if f in ('pipeline_url','rss','source_page') and not row.get(f):row[f]=u
             elif f in ('source_page','investor','rss') and u!=row.get('source_page') and u!=row.get('rss'):more.append(u)
-        if site in cfg['homepages'].values() or n in reviews:more.append(site)
+        if site in cfg['homepages'].values() or n in reviews or row.get('pipeline_source_evidence'):more.append(site)
         if not row.get('source_page') and more:row['source_page']=more[0]
         more=[u for u in more if u!=row.get('source_page')]
         row['news_sources']=list(dict.fromkeys(more))
@@ -195,7 +204,7 @@ def report(offline):
         if external:issues.append('Review linked domains')
         if x.get('parent_company'):issues.append('Check parent coverage')
         if len([k for k,v in names.items() if v==n])>1:issues.append('Check aliases')
-        r=dict(company=n,collector_entry=n in cfg,classification=x.get('classification'),listing=x.get('listing_status'),ticker=x.get('ticker'),parent=x.get('parent_company'),ongoing_trials=x.get('ongoing_trial_count'),aliases=[k for k,v in names.items() if v==n and k!=n],homepage=site,news_status=newsstate,pipeline_status=pipestate,relevant_news=a.get('relevant_items') if nf else None,issues=issues,review=src['reviews'].get(n,{}).get('decision'),news_failures=(before.get('news_failures',0)+1 if newsstate=='failed' else 0),last_news_success=news.get('last_checked') if newsstate=='retrieved' else before.get('last_news_success'),source_links={k:c.get(k) for k in ('source_page','rss','news_sources','pipeline_url')})
+        r=dict(company=n,collector_entry=n in cfg,classification=x.get('classification'),listing=x.get('listing_status'),ticker=x.get('ticker'),parent=x.get('parent_company'),ongoing_trials=x.get('ongoing_trial_count'),aliases=[k for k,v in names.items() if v==n and k!=n],homepage=site,news_status=newsstate,pipeline_status=pipestate,relevant_news=a.get('relevant_items') if nf else None,issues=issues,review=src['reviews'].get(n,{}).get('decision'),news_failures=(before.get('news_failures',0)+1 if newsstate=='failed' else 0),last_news_success=news.get('last_checked') if newsstate=='retrieved' else before.get('last_news_success'),source_links={k:c.get(k) for k in ('source_page','rss','news_sources','pipeline_url')},related_source_evidence=c.get('related_source_evidence'))
         rows.append(r)
         if issues:queue.append(dict(r,external_links=external,website_lookup=src['website_candidates'].get(n),errors=[t.get('error') for t in a.get('attempts',[]) if t.get('error')][:3]))
     queue.sort(key=lambda r:(not r['collector_entry'],not r['ongoing_trials'],-r['news_failures'],r['company']))

@@ -49,7 +49,24 @@ def date(s):
     for fmt in ('%B %d, %Y','%b %d, %Y','%Y-%m-%d','%d %B %Y','%d %b %Y','%Y.%m.%d','%Y/%m/%d'):
         try:return datetime.strptime(s.strip(),fmt).date().isoformat()
         except ValueError:pass
+    # Normalize common press-release abbreviations, whitespace and Japanese/Chinese dates.
+    t=re.sub(r'\bSept\.?\b','Sep',s.strip(),flags=re.I)
+    t=re.sub(r'(?<=[A-Za-z])\.(?=\s+\d)','',t)
+    for fmt in ('%b %d, %Y','%B %d, %Y','%Y年%m月%d日','%d %B %Y'):
+        try:return datetime.strptime(t,fmt).date().isoformat()
+        except ValueError:pass
     return ''
+
+def restore_reviewed_dates(articles,recovery,asof):
+    # Exact original URL match; never invent dates or overwrite a conflicting date.
+    fixes={norm(u):d for u,d in recovery.get('publication_dates',{}).items()}
+    changed=0
+    for row in articles:
+        d=fixes.get(norm(row.get('source','')))
+        if d and date(d)==d and d<=asof and not date(row.get('published')):
+            row.update(published=d,published_raw=d,date_status='Original company release dateline checked',date_evidence=row['source'])
+            changed+=1
+    return changed
 
 class Page(HTMLParser):
     def __init__(self,raw):
@@ -202,6 +219,7 @@ def collect(c):
                 # lastmod is a prioritization hint, never a publication date.
                 queue(u,'',item.findtext('lastmod') or '');n+=1
         return n
+    for u in c.get('undated_urls',[]):queue(u,'', '')
     if c.get('rss'):attempt(c['rss'],'configured feed',parsefeed)
     indexes.extend([u for u in [c.get('source_page'),*c.get('news_sources',[])] if u])
     # A verified pipeline page can reveal a linked official news index; it is not a news article.
@@ -219,7 +237,7 @@ def collect(c):
                 if host_ok(u):attempt(u,'sitemap',sitemap)
     def priority(item):
         u,(title,hint)=item
-        return (bool(matches(title+' '+u.replace('-',' '),keywords)),date(hint) or '',bool(title))
+        return (u in {norm(v) for v in c.get('undated_urls',[])},bool(matches(title+' '+u.replace('-',' '),keywords)),date(hint) or '',bool(title))
     for u,(title,hint) in sorted(candidates.items(),key=priority,reverse=True)[:24 if c.get('recovery_priority') else 18]:
         if budget<=0 or time.monotonic()-start>110:break
         def article(raw,final):
@@ -230,8 +248,8 @@ def collect(c):
             body=clean(j.get('articleBody') or ' '.join(p.text))[:15000]
             if not date(d):d=published(p,body,final)
             if not d:
-                m=re.search(r'\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.? \d{1,2}, \d{4}\b',body[:700],re.I)
-                if m:d=m.group().replace('.','')
+                m=re.search(r'\b((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.? \d{1,2}, \d{4})\s*\((?:GLOBE NEWSWIRE|BUSINESS WIRE|PR NEWSWIRE)\)',body[:700],re.I)
+                if m:d=m.group(1).replace('.','')
             if not t or (not j and not date(d)):raise ValueError('Article identity/date not established')
             if not NEWS.search(urlsplit(final).path) and not j and not p.meta.get('article:published_time') and not re.search(r'press release|news release|globe newswire|business wire|pr newswire|globenewswire',body[:2000],re.I):raise ValueError('No article evidence')
             add(t,desc,final,d,'official HTML',body,'article publication metadata or visible dateline');return 1
@@ -275,8 +293,14 @@ def main():
     sources=enrich(sources); old=json.loads(PATH.read_text()) if PATH.exists() else {}; prev={r['id']:r for r in old.get('articles',[])}; existing={(r.get('company'),norm(r.get('source',''))) for r in prev.values()}; aliases={c['company']:c.get('canonical_company') or c['company'] for c in sources}; existing={(aliases.get(n,n),u) for n,u in existing}; statuses=[]; count=0
     backups=json.loads(Path('config/news_backups.json').read_text())
     previous={x['company']:x for x in old.get('source_status',[])}
+    recovery=json.loads(Path('config/source_recovery.json').read_text()) if Path('config/source_recovery.json').exists() else {}
+    restore_reviewed_dates(prev.values(),recovery,NOW[:10])
+    undated={}
+    for r in prev.values():
+        if not date(r.get('published')) and r.get('source'):undated.setdefault(aliases.get(r.get('company'),r.get('company')),[]).append(r['source'])
     for c in sources:
         extra=backups.get(c['company'],[])
+        c['undated_urls']=undated.get(c['company'],[])[:8]
         c['recovery_priority']=bool(previous.get(c['company']) and not previous[c['company']].get('items_retrieved'))
         roots=[x for x in [c.get('source_page'),c.get('rss'),c.get('pipeline_url'),*extra,*c.get('news_sources',[])] if x]
         good=[u for u in previous.get(c['company'],{}).get('successful_indexes',[]) if any(allowed(u,r) for r in roots)]
@@ -293,9 +317,21 @@ def main():
                 if key in existing or r['id'] in prev:
                     # Preserve discovery date; fill in newly established publication dates.
                     for oldrow in prev.values():
-                        if (aliases.get(oldrow.get('company'),oldrow.get('company')),norm(oldrow.get('source','')))==key and not oldrow.get('published') and r.get('published'):
+                        if (aliases.get(oldrow.get('company'),oldrow.get('company')),norm(oldrow.get('source','')))==key and not date(oldrow.get('published')) and date(r.get('published')):
                             oldrow.update({k:r[k] for k in ('published','published_raw','date_status')})
                     continue
                 prev[r['id']]=r;existing.add(key);count+=1
     PATH.parent.mkdir(exist_ok=True); tmp=PATH.with_suffix('.tmp');tmp.write_text(json.dumps(dict(last_checked=NOW,total_articles=len(prev),new_articles=count,source_status=statuses,articles=list(prev.values()),coverage={"configured_entries":len(sources),"successful_sources":sum(x["status"]=="Success" for x in statuses),"sources_without_configuration":sum(not x["attempts"] for x in statuses),"sources_without_confirmed_retrieval":sum(x["status"] in ("No article/feed retrieval confirmed","Empty feed") for x in statuses)}),indent=2,ensure_ascii=False));tmp.replace(PATH); print(f'New company announcements: {count}; sources checked: {len(statuses)}')
-if __name__=='__main__':main()
+def repair_dates():
+    if not PATH.exists():raise ValueError('Company news dataset missing')
+    p=Path('config/source_recovery.json')
+    if not p.exists():return
+    obj=json.loads(PATH.read_text())
+    count=restore_reviewed_dates(obj['articles'],json.loads(p.read_text()),NOW[:10])
+    if count:
+        tmp=PATH.with_suffix('.tmp');tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n');tmp.replace(PATH)
+    print('Original company release publication dates restored:',count)
+if __name__=='__main__':
+    import sys
+    repair_dates() if '--repair-dates' in sys.argv else main()
+

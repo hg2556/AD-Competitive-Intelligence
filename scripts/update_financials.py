@@ -3,6 +3,7 @@ from ad_common import *
 from issuer_evidence import current_reports,international
 from datetime import date
 import math
+from copy import deepcopy
 from market_listing import INDEX as EXCHANGE_INDEX, exchange_index, match
 
 FORMS={'10-K','10-Q','10-K/A','10-Q/A'}
@@ -266,7 +267,129 @@ def collect(p,get,old):
         row['prior_history']=old.get('history') or old.get('prior_history',[])
     return row
 
-def export(rows,issuers,preview=False):
+# Recovery uses the same SEC collector and expiry policy. Never bless historical records
+# as current, even when an external service is unavailable.
+FRESHNESS_DAYS=180
+
+def expired_fact(fact,today):
+    if not isinstance(fact,dict):return False
+    end=day(fact.get('end'))
+    return bool(end and (today-end).days>FRESHNESS_DAYS)
+
+def needs_recovery(row,today):
+    facts=row.get('reported_facts',{})
+    return isinstance(facts,dict) and bool(facts) and (
+        row.get('source_status') in ('not_revalidated','fetch_failed') or
+        any(expired_fact(f,today) for f in facts.values()))
+
+def archive_fact(row,metric,fact,reason):
+    archive=row.setdefault('withheld_financial_facts',[])
+    entry=dict(metric=metric,fact=fact,reason=reason)
+    if entry not in archive:archive.append(entry)
+
+def withhold(row,today):
+    """Only expire valid dated facts or known unvalidated records; other corruption
+    must still fail the strict validator. Annual history is never a current metric."""
+    facts=row.get('reported_facts',{})
+    if not isinstance(facts,dict):return []
+    removed=[]
+    unvalidated=row.get('source_status') in ('not_revalidated','fetch_failed')
+    for k,v in list(facts.items()):
+        # Preserve malformed/period-mismatched facts for the validator to reject.
+        if not isinstance(v,dict) or not day(v.get('end')) or day(v['end'])>today:continue
+        val=v.get('val'); start=v.get('start'); filed=v.get('filed'); anchor=(row.get('latest_report') or {}).get('end')
+        if not isinstance(val,(int,float)) or isinstance(val,bool) or not math.isfinite(val) or (start and (not day(start) or day(start)>day(v['end']))) or (filed and (not day(filed) or day(filed)<day(v['end']))) or (anchor and anchor!=v['end']):continue
+        if not (expired_fact(v,today) or unvalidated):continue
+        reason='Expired reporting period' if expired_fact(v,today) else 'Issuer or retrieval not revalidated'
+        archive_fact(row,k,v,reason);del facts[k];removed.append(k)
+    for group, payload in row.get('period_groups',{}).items():
+        if group=='annual' or not isinstance(payload,dict):continue
+        values=payload.get('facts',{})
+        if not isinstance(values,dict):continue
+        for k,v in list(values.items()):
+            if isinstance(v,dict) and day(v.get('end')) and (expired_fact(v,today) or unvalidated):
+                archive_fact(row,k,v,'Historical '+group+'; not current')
+                del values[k]
+    if removed:
+        row['review_status']='Current figures withheld; historical facts retained' if not facts else 'Some current figures withheld; historical facts retained'
+    return removed
+
+def combine_archive(old,new):
+    """Do not erase dated evidence when refreshing an issuer."""
+    for x in old.get('withheld_financial_facts',[]):
+        if x not in new.setdefault('withheld_financial_facts',[]):new['withheld_financial_facts'].append(x)
+    for k in ('prior_history','filings','prior_filing_links'):
+        if old.get(k):
+            target=new.setdefault(k,[])
+            for x in old[k]:
+                if x not in target:target.append(x)
+    existing={h.get('end'):h for h in new.setdefault('history',[])}
+    for h in old.get('history',[]):
+        if h.get('end') not in existing:
+            new['history'].append(h);existing[h.get('end')]=h
+        elif h!=existing[h.get('end')] and h not in new.setdefault('prior_history',[]):
+            new['prior_history'].append(h)
+    new['history'].sort(key=lambda h:h.get('end') or '',reverse=True)
+    if old.get('prior_snapshot') and not new.get('prior_snapshot'):new['prior_snapshot']=old['prior_snapshot']
+    return new
+
+def recover_payload(payload,today,get=None,limit=8):
+    rows=payload['records']; report=dict(as_of=str(today),policy_days=FRESHNESS_DAYS,attempted=0,refreshed=0,withheld=0,issuers=[])
+    # A previously withheld issuer remains a candidate on subsequent runs.
+    candidates=[r for r in rows if needs_recovery(r,today) or (r.get('withheld_financial_facts') and not r.get('reported_facts'))]
+    candidates.sort(key=lambda r:(r.get('freshness',{}).get('last_attempt',''),str(r.get('id'))))
+    eligible=[r for r in candidates if str(r.get('id','')).isdigit() and r.get('source_status')!='not_revalidated']
+    selected={id(r) for r in eligible[:limit]} if get else set()
+    for i,row in enumerate(rows):
+        if not any(row is c for c in candidates):continue
+        original=deepcopy(row)
+        removed=withhold(row,today)
+        result='Withheld' if removed else 'Historical only'
+        last_attempt=row.get('freshness',{}).get('last_attempt')
+        if id(row) in selected and str(row.get('id','')).isdigit() and row.get('source_status')!='not_revalidated':
+            report['attempted']+=1
+            last_attempt=str(today)
+            try:
+                p=dict(cik=str(row['id']),company=row['company'],ticker=row.get('ticker'),issuer=row.get('issuer'))
+                new=collect(p,get,original)
+                if new.get('source_status')=='retrieved' and new.get('reported_facts') and not needs_recovery(new,today):
+                    for k in ('market_listing',):
+                        if k in row and k not in new:new[k]=row[k]
+                    rows[i]=row=combine_archive(row,new)
+                    report['refreshed']+=1;result='Refreshed'
+                else:result='Refresh unavailable or no current report; historical facts retained'
+            except Exception as e:
+                result='Refresh failed; historical facts retained'
+                row['freshness_error']=str(e)[:180]
+        report['withheld']+=len(removed)
+        row['freshness']=dict(as_of=str(today),state=result,last_attempt=last_attempt,withheld_count=len(row.get('withheld_financial_facts',[])))
+        report['issuers'].append(dict(company=row.get('company'),id=row.get('id'),metrics=removed,state=result))
+    payload['financial_freshness']=report
+    return report
+
+def recover(get=None):
+    path=DATA/'company_financials.json'
+    if not path.exists():raise ValueError('Financial dataset missing')
+    payload=json.loads(path.read_text())
+    report=recover_payload(payload,TODAY,get)
+    tmp=path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2,allow_nan=False)+'\n');tmp.replace(path)
+    # Keep status in the equity discovery and CSV views aligned with recovered facts.
+    # Preserve the timestamp of the original SEC discovery rather than implying a new collection.
+    discovery=DATA/'financial_discovery.json'
+    if report['withheld'] or report['refreshed']:
+        if discovery.exists():
+            snapshot=json.loads(discovery.read_text())
+            if not snapshot.get('preview'):
+                export(snapshot['records'],{str(r['id']):r for r in payload['records']},snapshot=snapshot)
+    print('Financial freshness:',report['attempted'],'targeted refreshes,',report['refreshed'],'refreshed,',report['withheld'],'expired/unvalidated facts withheld')
+    for row in report['issuers']:print('Financial freshness:',row['company'],row['state'],', '.join(row['metrics']))
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+            f.write('### Financial freshness recovery\n'+str(report['withheld'])+' facts withheld; '+str(report['refreshed'])+' issuers refreshed. Historical records retained.\n')
+    return report
+
+def export(rows,issuers,preview=False,snapshot=None):
     for r in rows:
         if 'cik' not in r:continue
         a=issuers.get(r['cik'],{})
@@ -280,6 +403,10 @@ def export(rows,issuers,preview=False):
                  current_issuers=None if preview else sum(bool(r['reported_facts']) for r in issuers.values()),
                  retrieval_failures=None if preview else sum(r['source_status']=='fetch_failed' for r in issuers.values()))
     if preview:(DATA/"financial_discovery.json").write_text(json.dumps(dict(records=rows,metrics=summary,index=INDEX,preview=True),indent=2))
+    elif snapshot is not None:
+        snapshot.update(records=rows,metrics=summary,financial_status_checked=str(TODAY))
+        p=DATA/'financial_discovery.json'; tmp=p.with_suffix('.tmp')
+        tmp.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2)+'\n');tmp.replace(p)
     else:write("financial_discovery.json",rows,metrics=summary,index=INDEX,preview=False)
     target=DATA/'financial_coverage.csv'
     tmp=target.with_suffix('.tmp')
@@ -316,11 +443,16 @@ def run(get,preview=False):
             issuers[i]=collect(p,get,old.get(i,{}))
             listing=match(listings,i,p['ticker'],TODAY) if listings is not None else old.get(i,{}).get('market_listing')
             if listing:issuers[i]['market_listing']=listing
+            prior=old.get(i,{})
+            if prior:
+                withhold(prior,TODAY)
+                combine_archive(prior,issuers[i])
     for i,prior in old.items():
         if i not in issuers:
             issuers[i]={**prior,'source_status':'not_revalidated','review_status':'Historical filing retained; issuer requires revalidation'}
             if listings is not None:
                 issuers[i]['market_listing']=match(listings,i,prior.get('ticker'),TODAY)
+    for r in issuers.values():withhold(r,TODAY)
     errors=[dict(company=r['company'],error=r['error']) for r in issuers.values() if 'error' in r]
     export(rows,issuers)
     if not any(r['reported_facts'] for r in issuers.values()):
@@ -335,8 +467,17 @@ def main():
     import argparse
     parser=argparse.ArgumentParser()
     parser.add_argument('--preview',action='store_true',help='Resolve identities in a temporary workspace only')
+    parser.add_argument('--recover',action='store_true',help='Expire current facts, preserve history and selectively refresh SEC issuers')
     args=parser.parse_args()
     email=os.environ.get('SEC_EMAIL','').strip()
+    if args.recover:
+        def targeted(url):
+            time.sleep(.35)
+            with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'ADIntelligenceResearch '+email,'Accept':'application/json'}),timeout=12) as r:
+                raw=r.read(100000001)
+            if len(raw)>100000000:raise ValueError('Response exceeds size limit')
+            return json.loads(raw)
+        return recover(targeted if email and not os.getenv('ATLAS_OFFLINE')=='1' and os.getenv('AD_MODE')!='offline' else None)
     if not email:raise SystemExit('SEC_EMAIL required')
     headers={'User-Agent':'ADIntelligenceResearch '+email,'Accept':'application/json'}
     def get(url):
