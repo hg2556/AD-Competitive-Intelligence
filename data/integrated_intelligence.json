@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T17:12:27.851030+00:00",
+  "last_updated": "2026-12-28T17:24:47.986806+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -10499,58 +10499,45 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1745,
-      "timestamp": "2026-12-28T17:00:00.654212+00:00"
+      "timestamp": "2026-12-28T17:14:25.675582+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 480,
-      "timestamp": "2026-12-28T17:03:48.893832+00:00"
+      "timestamp": "2026-12-28T17:15:26.683598+00:00"
     },
     "pubmed.json": {
       "status": "available",
       "count": 1832,
-      "timestamp": "2026-12-28T17:00:24.319139+00:00"
+      "timestamp": "2026-12-28T17:14:43.546138+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "timestamp": "2026-12-28T17:09:58.023567+00:00"
+      "timestamp": "2026-12-28T17:22:05.682598+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 328,
-      "timestamp": "2026-12-28T17:12:24.274350+00:00"
+      "timestamp": "2026-12-28T17:24:42.874817+00:00"
     },
     "latest_changes.json": {
       "status": "available",
-      "count": 2,
+      "count": 0,
       "timestamp": null
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 297,
-      "timestamp": "2026-12-28T17:12:27.768794+00:00"
+      "timestamp": "2026-12-28T17:24:47.891672+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "timestamp": "2026-12-28T17:00:00.829078+00:00"
+      "timestamp": "2026-12-28T17:14:25.865174+00:00"
     }
   },
-  "registry_changes": [
-    {
-      "nct_id": "NCT07033494",
-      "field": "status",
-      "old": "RECRUITING",
-      "new": "ACTIVE_NOT_RECRUITING"
-    },
-    {
-      "nct_id": "NCT07252310",
-      "field": "status",
-      "old": "ENROLLING_BY_INVITATION",
-      "new": "ACTIVE_NOT_RECRUITING"
-    }
-  ],
+  "registry_changes": [],
   "company_count": 501,
   "review_status": "Screened links only; no curated stage changes",
   "results_errors": []
