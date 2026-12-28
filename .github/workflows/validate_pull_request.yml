@@ -29,7 +29,7 @@ jobs:
           node Checks/worker.mjs
           node Checks/model.cjs
           python Checks/test_extras.py
-      - name: Build and check the site from the saved data
+      - name: Check financial freshness, validate datasets and build from saved data
         env:
           AD_MODE: offline
         run: |

@@ -47,7 +47,7 @@ def collect(name, command, timeout=600, inputs=(), group=None):
 
 
 SOURCES = ['config/company_sources.json', 'config/unified_sources.json', 'config/news_backups.json',
-           'config/source_discovery.json']
+           'config/source_discovery.json', 'config/source_recovery.json']
 # Execution order. A step may only read files written by the steps above it.
 STEPS = [
     collect('trials', 'scripts/update_clinical_trials.py', 900),
@@ -64,6 +64,8 @@ STEPS = [
     collect('filing evidence', 'scripts/filing_news.py', 600),
     collect('secondary feeds', 'scripts/master_sources.py', 600),
 
+    step('entities', 'financial freshness', 'scripts/update_financials.py --recover', timeout=400),
+    step('entities', 'publication date recovery', 'scripts/update_companies.py --repair-dates'),
     step('entities', 'cross-source records', 'scripts/build_unified_intelligence.py'),
     step('entities', 'normalized entities', 'scripts/normalize_entities.py'),
 
@@ -94,7 +96,7 @@ STEPS = [
     step('publication', 'links and evidence', 'scripts/check_site.py'),
 ]
 # The checks a pull request can run without collecting anything.
-OFFLINE = ['coverage snapshot', 'public dataset', 'unified database', 'review desk']
+OFFLINE = ['dataset validation', 'coverage snapshot', 'public dataset', 'unified database', 'review desk']
 
 
 def output_count(name):
@@ -374,7 +376,8 @@ def main(argv=None):
     if task == 'alert':
         return alert()
     if task == 'check':
-        return run_service('quality', 'offline', OFFLINE) and run_service('publication', 'offline')
+        os.environ['AD_MODE']='offline'
+        return run_service('entities', 'offline', ['financial freshness','publication date recovery']) and run_service('quality', 'offline', OFFLINE) and run_service('publication', 'offline')
     if task == 'plan':
         reasons = plan(mode, record_run(mode))
         if os.getenv('GITHUB_ENV'):

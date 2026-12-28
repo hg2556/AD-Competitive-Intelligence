@@ -24,16 +24,23 @@ def target(c):
     return None,None
 
 def check(c,old,read_page):
-    name=c['company']; url,label=target(c); key=uid(name,url); prev=old.get(key,{})
+    name=c['company']; url,label=target(c); key=uid(name,url); prev=old.get(key,{}) or next((r for r in old.values() if r.get('company')==name),{})
     if not url: return dict(id=key,company=name,source=None,status='No official page known'),None
+    attempts=[]
+    alternatives=[u for u in c.get('pipeline_alternates',[]) if u and u.startswith('https://') and u!=url]
+    for candidate in [url,*alternatives[:2]]:
+        try:
+            raw=read_page(candidate).decode('utf-8',errors='replace'); parser=Text(); parser.feed(raw); txt='\n'.join(parser.parts)
+            if len(txt)<200:raise ValueError('Insufficient page text; JavaScript or access restriction possible')
+            digest=uid(txt); terms=c.get('keywords',[]) or ['Alzheimer']; hits=[line[:400] for line in parser.parts if any(mentions(line,k) for k in terms)][:30]
+            attempts.append(dict(source=candidate,status='checked'))
+            return dict(id=uid(name,candidate),company=name,source=candidate,status=label+'; manual interpretation required',checked_at=NOW,content_hash=digest,changed_since_previous=bool(old.get(uid(name,candidate),{}).get('content_hash') and old[uid(name,candidate)]['content_hash']!=digest),keyword_excerpts=hits,portfolio_rows=pipeline_rows(raw) if label=='Page checked' else [],attempts=attempts,configured_source=url),None
+        except Exception as exc:attempts.append(dict(source=candidate,status='unavailable',error=str(exc)[:160]))
     try:
-        raw=read_page(url).decode('utf-8',errors='replace'); parser=Text(); parser.feed(raw); txt='\n'.join(parser.parts)
-        if len(txt)<200: raise ValueError('Insufficient page text; JavaScript or access restriction possible')
-        digest=uid(txt); terms=c.get('keywords',[]) or ['Alzheimer']; hits=[line[:400] for line in parser.parts if any(mentions(line,k) for k in terms)][:30]
-        return dict(id=key,company=name,source=url,status=label+'; manual interpretation required',checked_at=NOW,content_hash=digest,changed_since_previous=bool(prev.get('content_hash') and prev['content_hash']!=digest),keyword_excerpts=hits,portfolio_rows=pipeline_rows(raw) if c.get('pipeline_url') and label=='Page checked' else []),None
+        raise ValueError(attempts[-1]['error'])
     except Exception as e:
         # A configured alternate official page is a coverage recovery, not a substitute for a pipeline.
-        result=dict(prev,id=key,company=name,source=url,status='Fetch failed; prior data retained',attempted_at=NOW)
+        result=dict(prev,id=key,company=name,source=url,status='Fetch failed; prior data retained',attempted_at=NOW,attempts=attempts)
         fallback=next((str(c.get(k) or '').strip() for k in ('source_page','homepage') if str(c.get(k) or '').startswith('https://') and str(c.get(k))!=url),None)
         if fallback and label=='Page checked':
             result['fallback_source']=fallback

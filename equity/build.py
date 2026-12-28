@@ -106,7 +106,7 @@ def unify(rows,db,feed):
         x={}
         for part in parts:
             for k,v in part.items():
-                if k in ('rows','news','deals','windows','facts','programs','intervention_details'):continue
+                if k in ('rows','news','deals','windows','facts','programs','intervention_details','financial_freshness','withheld_financial_facts','financial_status'):continue
                 if x.get(k) in (None,'',[],{}):x[k]=v
         x['rows']={}
         for part in parts:x['rows'].update({k:v for k,v in part['rows'].items() if k not in x['rows'] or x['rows'][k][0].startswith('Atlas')})
@@ -116,7 +116,9 @@ def unify(rows,db,feed):
                 if i in x['rows'] and part['rows'].get(i)==x['rows'][i] and v:
                     x['intervention_details'].setdefault(i,v)
         for k in ('news','deals','windows'):x[k]=list({dump(v):v for part in parts for v in part.get(k,[])}.values())
-        x['facts']=next((part['facts'] for part in parts if part.get('facts')),{})
+        financial=next((part for part in parts if part.get('facts')),next((part for part in parts if part.get('withheld_financial_facts')),{}))
+        x['facts']=financial.get('facts',{})
+        for k in ('financial_freshness','withheld_financial_facts','financial_status'):x[k]=financial.get(k)
         x['programs']=[{k:drugs[i][k] for k in ('id','name','stage','mechanism','status','source','verification')} for i in firm['drugs'] if i in drugs]
         x['calendar']=[c for c in feed['calendar'] if c['company'] in labels or set(c['drugs'])&set(firm['drugs'])][:12]
         x['events']=[r for r in feed['records'] if r['company']==firm['name'] and r['kind'] in ('Company','Financial','Deal','Regulatory')]
@@ -201,7 +203,7 @@ def build():
             t=ad.get(i,{})
             rows.setdefault(i,['Atlas · '+str(r.get('role')),t.get('company'),r.get('title'),t.get('conditions',[]),r.get('phase'),r.get('status'),t.get('primary_completion'),t.get('last_update'),t.get('countries',[]),r.get('interventions')])
         def linked(k,*keys):return linked_rows[k,norm(n)]
-        out[n]=dict({k:u.get(k) for k in ('classification','country','parent_company','official_source','pipeline_url','listing_status','classification_evidence')}|x,rows=rows,ticker=f.get('ticker') or u.get('ticker'),facts=f.get('reported_facts',{}),filings=f.get('filings',[])[:10],news=linked('news','company'),deals=linked('deals','buyer','seller'),windows=linked('windows','company'),programs=linked('science','company'))
+        out[n]=dict({k:u.get(k) for k in ('classification','country','parent_company','official_source','pipeline_url','listing_status','classification_evidence')}|x,rows=rows,ticker=f.get('ticker') or u.get('ticker'),facts=f.get('reported_facts',{}),financial_freshness=f.get('freshness',{}),withheld_financial_facts=f.get('withheld_financial_facts',[]),financial_status=f.get('review_status'),filings=f.get('filings',[])[:10],news=linked('news','company'),deals=linked('deals','buyer','seller'),windows=linked('windows','company'),programs=linked('science','company'))
         out[n].pop('supplement',None)
     db=data('atlas_db')
     out,aliases=unify(out,db,data('feed'))
