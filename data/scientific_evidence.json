@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T17:01:19.772471+00:00",
-  "total_records": 245,
+  "last_updated": "2026-12-28T17:12:24.274350+00:00",
+  "total_records": 246,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -8,7 +8,7 @@
       "source": "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
       "source_type": "Company announcement",
       "company": "Acadia Pharmaceuticals",
-      "date": null,
+      "date": "2026-11-04",
       "first_detected": "2026-12-12T22:23:41.628687+00:00",
       "categories": [
         "Clinical evidence lead"
@@ -24,7 +24,7 @@
       "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
       "source_type": "Company announcement",
       "company": "Annovis Bio",
-      "date": null,
+      "date": "2026-09-23",
       "first_detected": "2026-12-12T22:23:41.628687+00:00",
       "categories": [
         "Clinical evidence lead",
@@ -46,7 +46,7 @@
       "source": "https://www.annovisbio.com/press-release/annovis-to-host-corporate-update-webinar-on-september-2-2026",
       "source_type": "Company announcement",
       "company": "Annovis Bio",
-      "date": null,
+      "date": "2026-08-25",
       "first_detected": "2026-12-12T22:23:41.628687+00:00",
       "categories": [
         "Clinical evidence lead"
@@ -64,7 +64,7 @@
       "source": "https://www.annovisbio.com/press-release/annovis-provides-corporate-updates-and-second-quarter-2026-financial-results",
       "source_type": "Company announcement",
       "company": "Annovis Bio",
-      "date": null,
+      "date": "2026-08-14",
       "first_detected": "2026-12-12T22:23:41.628687+00:00",
       "categories": [
         "Clinical evidence lead"
@@ -4232,6 +4232,24 @@
       "match_scope": "summary or unresolved"
     },
     {
+      "id": "990e52f7be3c41d675e7",
+      "title": "Effects of CYP2D6 Polymorphisms on the Efficacy of Donepezil in Patients with Alzheimer's Disease: A Systematic Review and Meta-Analysis.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43243224/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 26",
+      "first_detected": null,
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0018"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4435,39 +4453,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-26T16:48:21.682613+00:00"
+      "timestamp": "2026-12-28T17:00:00.654212+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-26T16:50:23.662788+00:00"
+      "timestamp": "2026-12-28T17:03:48.893832+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-26T16:48:30.135518+00:00"
+      "timestamp": "2026-12-28T17:00:24.319139+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-26T17:01:16.184239+00:00"
+      "timestamp": "2026-12-28T17:12:17.716522+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-26T16:59:02.395572+00:00"
+      "timestamp": "2026-12-26T17:01:19.772471+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-26T16:59:02.395572+00:00"
+      "timestamp": "2026-12-26T17:01:19.772471+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-25T17:09:19.815753+00:00"
+      "timestamp": "2026-12-28T17:00:27.349142+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-26T16:48:35.611247+00:00"
+      "timestamp": "2026-12-28T17:00:32.529871+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-26T17:01:19.741683+00:00"
+      "timestamp": "2026-12-28T17:12:24.240828+00:00"
     }
   }
 }

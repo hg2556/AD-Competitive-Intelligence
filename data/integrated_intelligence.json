@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T17:01:24.119835+00:00",
+  "last_updated": "2026-12-28T17:12:27.851030+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -252,7 +252,7 @@
             "type": "ESTIMATED"
           },
           "actual_start": "2023-11-14",
-          "last_update": "2026-12-14",
+          "last_update": "2026-12-28",
           "source": "https://clinicaltrials.gov/study/NCT06159673"
         }
       ],
@@ -350,7 +350,7 @@
         {
           "title": "Annovis Announces Partnership with Weave Bio, AI Regulatory Platform, in Preparation of NDA for Buntanetap in Alzheimer’s Disease",
           "source": "https://www.annovisbio.com/press-release/annovis-announces-partnership-with-weave-bio-ai-regulatory-platform-in-preparation-of-nda-for-buntanetap-in-alzheimers-disease",
-          "date": "",
+          "date": "2026-09-23",
           "review_status": "Name match; review required"
         },
         {
@@ -744,7 +744,7 @@
             "type": "ESTIMATED"
           },
           "actual_start": "2025-12-02",
-          "last_update": "2026-12-02",
+          "last_update": "2026-12-28",
           "source": "https://clinicaltrials.gov/study/NCT06937229"
         }
       ],
@@ -1495,6 +1495,12 @@
           "title": "Molecular Dynamics Reveals Persistent Alternative Binding Conformations of a Donepezil-Melatonin Hybrid in Human Butyrylcholinesterase: Implications for Alzheimer's Disease Drug Discovery.",
           "source": "https://pubmed.ncbi.nlm.nih.gov/43093451/",
           "date": "2026 Nov 11",
+          "review_status": "Name match; review required"
+        },
+        {
+          "title": "Effects of CYP2D6 Polymorphisms on the Efficacy of Donepezil in Patients with Alzheimer's Disease: A Systematic Review and Meta-Analysis.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43243224/",
+          "date": "2026 Dec 26",
           "review_status": "Name match; review required"
         }
       ],
@@ -5551,7 +5557,7 @@
           "phase": [
             "PHASE2"
           ],
-          "status": "RECRUITING",
+          "status": "ACTIVE_NOT_RECRUITING",
           "interventions": [
             "MK-2214",
             "Placebo"
@@ -5561,7 +5567,7 @@
             "type": "ESTIMATED"
           },
           "actual_start": "2025-07-16",
-          "last_update": "2026-10-20",
+          "last_update": "2026-12-28",
           "source": "https://clinicaltrials.gov/study/NCT07033494"
         }
       ],
@@ -10493,45 +10499,58 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1745,
-      "timestamp": "2026-12-26T16:48:21.682613+00:00"
+      "timestamp": "2026-12-28T17:00:00.654212+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 480,
-      "timestamp": "2026-12-26T16:50:23.662788+00:00"
+      "timestamp": "2026-12-28T17:03:48.893832+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "count": 1828,
-      "timestamp": "2026-12-26T16:48:30.135518+00:00"
+      "count": 1832,
+      "timestamp": "2026-12-28T17:00:24.319139+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "timestamp": "2026-12-26T16:56:35.647576+00:00"
+      "timestamp": "2026-12-28T17:09:58.023567+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 328,
-      "timestamp": "2026-12-26T17:01:19.772471+00:00"
+      "timestamp": "2026-12-28T17:12:24.274350+00:00"
     },
     "latest_changes.json": {
       "status": "available",
-      "count": 0,
+      "count": 2,
       "timestamp": null
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 297,
-      "timestamp": "2026-12-26T17:01:24.034465+00:00"
+      "timestamp": "2026-12-28T17:12:27.768794+00:00"
     },
     "company_universe.json": {
       "status": "available",
       "count": 501,
-      "timestamp": "2026-12-25T17:08:54.552805+00:00"
+      "timestamp": "2026-12-28T17:00:00.829078+00:00"
     }
   },
-  "registry_changes": [],
+  "registry_changes": [
+    {
+      "nct_id": "NCT07033494",
+      "field": "status",
+      "old": "RECRUITING",
+      "new": "ACTIVE_NOT_RECRUITING"
+    },
+    {
+      "nct_id": "NCT07252310",
+      "field": "status",
+      "old": "ENROLLING_BY_INVITATION",
+      "new": "ACTIVE_NOT_RECRUITING"
+    }
+  ],
   "company_count": 501,
   "review_status": "Screened links only; no curated stage changes",
   "results_errors": []

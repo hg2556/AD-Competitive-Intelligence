@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-26T16:56:35.560744+00:00",
+  "last_updated": "2026-12-28T17:09:57.946604+00:00",
   "metrics": {
     "organizations": 501,
     "collector_entries": 122,
-    "news_retrieved": 49,
-    "pipeline_checked": 65,
+    "news_retrieved": 45,
+    "pipeline_checked": 71,
     "review_rows": 472,
     "configured_news": 111,
     "target_percent": 95,
     "configured_percent": 91.0,
-    "news_percent": 40.2,
+    "news_percent": 36.9,
     "target_count": 116,
-    "additional_successes_needed": 67,
+    "additional_successes_needed": 71,
     "lookup_history": {
-      "unavailable": 37,
+      "unavailable": 47,
       "no match": 48,
       "review": 6
     },
     "fallback_history": {
       "not run": 15,
-      "review": 54,
-      "no match": 21,
+      "review": 61,
+      "no match": 24,
       "unavailable": 1
     }
   },
@@ -50,7 +50,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AB Science",
@@ -63,20 +64,19 @@
       "aliases": [],
       "homepage": "https://www.ab-science.com/",
       "news_status": "retrieved",
-      "pipeline_status": "unconfigured",
+      "pipeline_status": "checked",
       "relevant_news": 17,
-      "issues": [
-        "Pipeline unconfigured"
-      ],
+      "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.ab-science.com/",
         "rss": "https://www.ab-science.com/feed/",
         "news_sources": [],
-        "pipeline_url": null
-      }
+        "pipeline_url": "https://www.ab-science.com/pipeline/?univers=professional"
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AC Immune",
@@ -96,7 +96,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.acimmune.com/",
@@ -106,7 +106,8 @@
           "https://ir.acimmune.com/news"
         ],
         "pipeline_url": "https://www.acimmune.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AC Immune SA",
@@ -133,7 +134,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ACADIA Pharmaceuticals Inc.",
@@ -160,7 +162,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ADEL Pharma",
@@ -178,7 +181,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://adelpharm.com/en/ir-en/press/",
         "rss": "https://adelpharm.com/wp-content/plugins/kboard/rss.php",
@@ -187,7 +190,8 @@
           "https://adelpharm.com/en/ir-en/disclosure/"
         ],
         "pipeline_url": "https://adelpharm.com/en/pipeline-en/approach/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ADM Korea Inc",
@@ -214,7 +218,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ADvantage Therapeutics",
@@ -232,13 +237,14 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://advantagetherapeutics.com/",
         "rss": "https://advantagetherapeutics.com/feed/",
         "news_sources": [],
         "pipeline_url": "https://advantagetherapeutics.com/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "APRINOIA Therapeutics",
@@ -258,14 +264,15 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://aprinoia.com/news/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "APRINOIA Therapeutics, LLC",
@@ -292,7 +299,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AZTherapies, Inc.",
@@ -319,7 +327,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AbbVie",
@@ -340,14 +349,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investors.abbvie.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.abbvie.com/science/pipeline.html"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AbbVie (prior sponsor, Abbott)",
@@ -374,7 +384,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Abbott",
@@ -401,7 +412,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Abrexa Pharmaceuticals, Inc.",
@@ -428,7 +440,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Acadia Pharmaceuticals",
@@ -448,7 +461,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://ir.acadia.com/",
         "rss": null,
@@ -456,7 +469,8 @@
           "https://ir.acadia.com"
         ],
         "pipeline_url": "https://acadia.com/en-us/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Acta Pharmaceuticals",
@@ -483,7 +497,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Actinogen Medical",
@@ -503,14 +518,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 36,
+      "news_failures": 37,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.actinogen.com.au/activity-updates",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://actinogen.com.au/clinical-development-pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Acumen Pharmaceuticals",
@@ -530,7 +546,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://investors.acumenpharm.com/news-events/news-releases/",
         "rss": "https://acumenpharm.com/feed/",
@@ -538,7 +554,8 @@
           "https://investors.acumenpharm.com/news-events/news-releases"
         ],
         "pipeline_url": "https://acumenpharm.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Affiris AG",
@@ -565,7 +582,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ageless Regenerative Institute",
@@ -592,7 +610,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AgeneBio",
@@ -610,7 +629,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://agenebio.com/about-us/recent-news/",
         "rss": null,
@@ -618,7 +637,8 @@
           "https://agenebio.com/investor-relations/"
         ],
         "pipeline_url": "https://agenebio.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Akeso",
@@ -639,14 +659,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://akesobio.com/en/media/akeso-news",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alector",
@@ -666,7 +687,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://investors.alector.com/news-events/news-releases",
         "rss": "https://alector.com/feed/",
@@ -674,7 +695,8 @@
           "https://investors.alector.com/"
         ],
         "pipeline_url": "https://alector.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alfasigma S.p.A.",
@@ -701,7 +723,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Aliada Therapeutics",
@@ -729,6 +752,10 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
+      },
+      "related_source_evidence": {
+        "relationship": "Acquired by AbbVie; historical acquisition evidence, not independent newsroom or pipeline",
+        "url": "https://news.abbvie.com/2024-12-11-AbbVie-Completes-Acquisition-of-Aliada-Therapeutics"
       }
     },
     {
@@ -756,7 +783,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Allergan",
@@ -783,7 +811,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Allyx Therapeutics",
@@ -802,14 +831,15 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.allyxthera.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.allyxthera.com/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alnylam Pharmaceuticals",
@@ -821,14 +851,15 @@
       "ongoing_trials": 3,
       "aliases": [],
       "homepage": "https://www.alnylam.com/",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "checked",
-      "relevant_news": 10,
+      "relevant_news": 0,
       "issues": [
+        "News failed",
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://investors.alnylam.com/press-releases",
@@ -839,7 +870,8 @@
           "https://investors.alnylam.com/"
         ],
         "pipeline_url": "https://www.alnylam.com/alnylam-rnai-pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alpha Cognition",
@@ -851,12 +883,14 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://www.alphacognition.com/",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "checked",
-      "relevant_news": 15,
-      "issues": [],
+      "relevant_news": 0,
+      "issues": [
+        "News failed"
+      ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://www.alphacognition.com/investors/news/",
@@ -866,7 +900,8 @@
           "https://www.alphacognition.com/"
         ],
         "pipeline_url": "https://www.alphacognition.com/our-focus/our-pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alpha Cognition, Inc",
@@ -893,7 +928,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AltPep Corporation",
@@ -919,7 +955,8 @@
         "rss": "https://altpep.com/feed/",
         "news_sources": [],
         "pipeline_url": "https://altpep.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alzamend Neuro, Inc.",
@@ -946,7 +983,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AlzeCure Pharma",
@@ -959,14 +997,12 @@
       "aliases": [],
       "homepage": "https://www.alzecurepharma.se/en/",
       "news_status": "retrieved",
-      "pipeline_status": "unconfigured",
-      "relevant_news": 11,
-      "issues": [
-        "Pipeline unconfigured"
-      ],
+      "pipeline_status": "checked",
+      "relevant_news": 10,
+      "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.alzecurepharma.se/en/media-news/",
         "rss": null,
@@ -976,8 +1012,9 @@
           "https://www.alzecurepharma.se/en/investors-contact/",
           "https://www.alzecurepharma.se/en/"
         ],
-        "pipeline_url": null
-      }
+        "pipeline_url": "https://www.alzecurepharma.se/en/project-portfolio/"
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alzeca Biosciences, Inc.",
@@ -1004,7 +1041,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alzheimer's Disease Expert Lab (ADEL), Inc.",
@@ -1031,7 +1069,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alzheon",
@@ -1049,7 +1088,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://alzheon.com/media/press-releases/",
         "rss": "https://alzheon.com/feed/",
@@ -1057,7 +1096,8 @@
           "https://alzheon.com/"
         ],
         "pipeline_url": "https://alzheon.com/science/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alzheon Inc.",
@@ -1084,7 +1124,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alzinova",
@@ -1104,7 +1145,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.alzinova.com/news/",
         "rss": null,
@@ -1115,7 +1156,8 @@
           "https://www.alzinova.com/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Alzinova AB",
@@ -1142,7 +1184,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Amgen",
@@ -1169,7 +1212,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Amydis Inc.",
@@ -1196,7 +1240,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Amyloid Solution",
@@ -1217,14 +1262,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://amyloidsolution.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Amyloid Solution Inc",
@@ -1251,7 +1297,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Amylyx Pharmaceuticals Inc.",
@@ -1278,7 +1325,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Anavex Australia Pty Ltd.",
@@ -1305,7 +1353,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Anavex Germany GmbH",
@@ -1332,7 +1381,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Anavex Life Sciences",
@@ -1350,7 +1400,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://anavex.com/category/news/",
         "rss": "https://anavex.com/feed/",
@@ -1359,7 +1409,8 @@
           "https://anavex.com/news/"
         ],
         "pipeline_url": "https://anavex.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Anavex Life Sciences Corp.",
@@ -1386,7 +1437,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Annovis Bio",
@@ -1404,7 +1456,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.annovisbio.com/",
         "rss": null,
@@ -1412,7 +1464,8 @@
           "https://www.annovisbio.com/investors-relations"
         ],
         "pipeline_url": "https://www.annovisbio.com/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Annovis Bio Inc.",
@@ -1439,7 +1492,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Aphios",
@@ -1466,7 +1520,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Applied Cognition",
@@ -1493,7 +1548,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Aptuit",
@@ -1520,7 +1576,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Araclon Biotech",
@@ -1541,14 +1598,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.araclon.com/en/home",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Araclon Biotech S.L.",
@@ -1575,7 +1633,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Archer Pharmaceuticals, Inc.",
@@ -1602,7 +1661,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Arctic Therapeutics",
@@ -1629,7 +1689,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AriBio",
@@ -1649,13 +1710,14 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://aribio.aribiogroup.com/irpr/pressRelease",
         "rss": "https://aribio.aribiogroup.com/rss.xml",
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AriBio Co., Ltd.",
@@ -1682,7 +1744,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Arrowhead Pharmaceuticals",
@@ -1702,7 +1765,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://arrowheadpharma.com/en-us/newsroom",
         "rss": null,
@@ -1710,7 +1773,8 @@
           "https://ir.arrowheadpharma.com"
         ],
         "pipeline_url": "https://arrowheadpharma.com/en-us/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Artery Therapeutics",
@@ -1731,14 +1795,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.arterytx.com/news",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Artery Therapeutics, Inc.",
@@ -1765,7 +1830,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Asceneuron Pty Ltd.",
@@ -1792,7 +1858,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Asceneuron S.A.",
@@ -1819,7 +1886,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ashvattha Therapeutics, Inc.",
@@ -1846,7 +1914,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Astellas Pharma Inc",
@@ -1873,7 +1942,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Astellas Pharma US, Inc.",
@@ -1900,7 +1970,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "AstraZeneca",
@@ -1927,7 +1998,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Atalanta Therapeutics",
@@ -1939,12 +2011,14 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://arexeratx.com/",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "checked",
       "relevant_news": 0,
-      "issues": [],
+      "issues": [
+        "News failed"
+      ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://arexeratx.com/news/",
@@ -1953,7 +2027,8 @@
           "https://arexeratx.com/"
         ],
         "pipeline_url": "https://arexeratx.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Atridia Pty Ltd.",
@@ -1980,7 +2055,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ausio Pharmaceuticals, LLC",
@@ -2007,7 +2083,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Avance Clinical Pty Ltd.",
@@ -2034,7 +2111,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Avanir Pharmaceuticals",
@@ -2061,7 +2139,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Avid Radiopharmaceuticals",
@@ -2088,7 +2167,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Avraham Pharmaceuticals Ltd",
@@ -2115,7 +2195,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Axoltis Pharma",
@@ -2142,7 +2223,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Axon Neuroscience",
@@ -2161,14 +2243,15 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 36,
+      "news_failures": 37,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.axon-neuroscience.eu/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.axon-neuroscience.eu/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Axon Neuroscience SE",
@@ -2195,7 +2278,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Axovant Sciences Ltd.",
@@ -2222,7 +2306,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Axsome Therapeutics",
@@ -2240,7 +2325,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.axsome.com/investors/press-releases",
         "rss": null,
@@ -2248,7 +2333,8 @@
           "https://www.axsome.com/investors"
         ],
         "pipeline_url": "https://www.axsome.com/innovation/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Axsome Therapeutics, Inc.",
@@ -2275,7 +2361,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Balchem Corporation",
@@ -2302,7 +2389,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Bausch Health Americas, Inc.",
@@ -2329,7 +2417,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Baxalta now part of Shire",
@@ -2356,7 +2445,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Baxter BioScience",
@@ -2383,7 +2473,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Bayer",
@@ -2410,7 +2501,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Beijing Joekai Biotechnology",
@@ -2437,7 +2529,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Beijing Joekai Biotechnology LLC",
@@ -2464,7 +2557,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Beijing Suncadia Pharmaceuticals Co., Ltd",
@@ -2491,7 +2585,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Bellus Health Inc. - a GSK company",
@@ -2518,7 +2613,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Benuvia Therapeutics Inc.",
@@ -2545,7 +2641,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "BeyondBio",
@@ -2566,14 +2663,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.beyondbio.co.kr/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "BeyondBio Inc.",
@@ -2600,7 +2698,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Bigespas LTD",
@@ -2620,14 +2719,15 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://bigespas.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "BioArctic",
@@ -2646,7 +2746,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 2,
+      "news_failures": 3,
       "last_news_success": "2026-12-25T16:58:24.421808+00:00",
       "source_links": {
         "source_page": "https://www.bioarctic.com/media/press-releases/",
@@ -2655,7 +2755,8 @@
           "https://www.bioarctic.com/investors/"
         ],
         "pipeline_url": "https://www.bioarctic.com/our-science-and-research/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "BioVie",
@@ -2668,14 +2769,13 @@
       "aliases": [],
       "homepage": "https://investors.bioviepharma.com/overview/",
       "news_status": "failed",
-      "pipeline_status": "unconfigured",
+      "pipeline_status": "checked",
       "relevant_news": 0,
       "issues": [
-        "News failed",
-        "Pipeline unconfigured"
+        "News failed"
       ],
       "review": null,
-      "news_failures": 36,
+      "news_failures": 37,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.bioviepharma.com/news/default.aspx",
@@ -2684,8 +2784,9 @@
           "https://investors.bioviepharma.com/news/",
           "https://investors.bioviepharma.com/overview/"
         ],
-        "pipeline_url": null
-      }
+        "pipeline_url": "https://bioviepharma.com/science/"
+      },
+      "related_source_evidence": null
     },
     {
       "company": "BioVie Inc.",
@@ -2712,7 +2813,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Biogen",
@@ -2733,7 +2835,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 36,
+      "news_failures": 37,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.biogen.com/news/news-releases",
@@ -2743,7 +2845,8 @@
           "https://investors.biogen.com/"
         ],
         "pipeline_url": "https://www.biogen.com/science-and-innovation/pipeline.html"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Biohaven Pharmaceuticals, Inc.",
@@ -2770,7 +2873,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Biomed Industries, Inc.",
@@ -2797,7 +2901,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Biossil Inc.",
@@ -2824,7 +2929,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Blueskin AS",
@@ -2851,7 +2957,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "BnH Research",
@@ -2869,13 +2976,14 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.bnhresearch.net/",
         "rss": "https://www.bnhresearch.net/blog-feed.xml",
         "news_sources": [],
         "pipeline_url": "https://www.bnhresearch.net/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Boehringer Ingelheim",
@@ -2902,7 +3010,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Boryung Pharmaceutical Co., Ltd",
@@ -2929,7 +3038,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Botanicure Co., Ltd.",
@@ -2956,7 +3066,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Bright Cloud International Corp",
@@ -2983,7 +3094,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Bristol Myers Squibb",
@@ -2997,22 +3109,24 @@
         "BMS"
       ],
       "homepage": "https://news.bms.com/news/default.aspx",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "unconfigured",
       "relevant_news": 0,
       "issues": [
+        "News failed",
         "Pipeline unconfigured",
         "Check aliases"
       ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://news.bms.com/news/default.aspx",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Bupa Chile",
@@ -3039,7 +3153,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CERESPIR",
@@ -3066,7 +3181,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CHABiotech CO., Ltd",
@@ -3093,7 +3209,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CKD Bio Corporation",
@@ -3120,7 +3237,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CLAIRIgene",
@@ -3147,7 +3265,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CRST Oy",
@@ -3174,7 +3293,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CanSino Biologics Inc.",
@@ -3201,7 +3321,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Carnot Laboratories",
@@ -3228,7 +3349,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Celerion",
@@ -3255,7 +3377,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Celgene",
@@ -3282,7 +3405,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CellSight Technologies, Inc.",
@@ -3309,7 +3433,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cenna Biosciences",
@@ -3329,14 +3454,15 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://cennabiosciences.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cenna Biosciences Inc.",
@@ -3363,7 +3489,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cephalon",
@@ -3390,7 +3517,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CereMark Pharma, LLC",
@@ -3417,7 +3545,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cerecin",
@@ -3436,7 +3565,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://cerecin.com/news",
@@ -3445,7 +3574,8 @@
           "https://cerecin.com/"
         ],
         "pipeline_url": "https://cerecin.com/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ceregene",
@@ -3472,7 +3602,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cerveau Technologies, Inc.",
@@ -3499,7 +3630,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ChainGen Biopharma Ltd",
@@ -3526,7 +3658,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Changchun Huayang High-tech Co., Ltd",
@@ -3553,7 +3686,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Charsire Biotechnology Corp.",
@@ -3580,7 +3714,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Chase Pharmaceuticals Corporation, an affiliate of Allergan plc",
@@ -3607,7 +3742,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Chiesi Farmaceutici S.p.A.",
@@ -3634,7 +3770,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Chong Kun Dang Pharmaceutical",
@@ -3661,7 +3798,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Chong Kun Dang Pharmaceutical Corp.",
@@ -3688,7 +3826,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Chugai Pharmaceutical",
@@ -3715,7 +3854,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Clayton Sleep Insititute",
@@ -3742,7 +3882,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Clinartis",
@@ -3769,7 +3910,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CoMentis",
@@ -3796,7 +3938,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cognition Therapeutics",
@@ -3816,7 +3959,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://ir.cogrx.com/press-releases/",
         "rss": "https://cogrx.com/feed/",
@@ -3824,7 +3967,8 @@
           "https://ir.cogrx.com/"
         ],
         "pipeline_url": "https://cogrx.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cognoptix, Inc.",
@@ -3851,7 +3995,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Corcept Therapeutics",
@@ -3878,7 +4023,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Corium, Inc.",
@@ -3905,7 +4051,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cortexyme Inc.",
@@ -3932,7 +4079,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Covance",
@@ -3959,7 +4107,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "CuraSen Therapeutics, Inc.",
@@ -3986,7 +4135,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Cyclo Therapeutics, Inc.",
@@ -4013,7 +4163,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Daehwa Pharmaceutical Co., Ltd.",
@@ -4040,7 +4191,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Daewoong Bio Inc.",
@@ -4067,7 +4219,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Daewoong Pharmaceutical Co. LTD.",
@@ -4094,7 +4247,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Debiopharm International SA",
@@ -4121,7 +4275,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Denali Therapeutics",
@@ -4140,14 +4295,15 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investors.denalitherapeutics.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.denalitherapeutics.com/product-and-pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Denali Therapeutics Inc.",
@@ -4174,7 +4330,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Dong-A Pharmaceutical Co., Ltd.",
@@ -4201,7 +4358,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Dong-A ST Co., Ltd.",
@@ -4228,7 +4386,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Dongkook Pharmaceutical Co., Ltd.",
@@ -4255,7 +4414,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "EIP Pharma Inc",
@@ -4282,7 +4442,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Editas Medicine",
@@ -4304,7 +4465,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://www.editasmedicine.com/newsroom/",
@@ -4314,7 +4475,8 @@
           "https://ir.editasmedicine.com/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eidos Therapeutics, a BridgeBio company",
@@ -4341,7 +4503,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eisai",
@@ -4360,7 +4523,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://www.eisai.com/ir/",
@@ -4369,7 +4532,8 @@
           "https://us.eisai.com/media-center"
         ],
         "pipeline_url": "https://us.eisai.com/our-science/global-pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eisai China Inc.",
@@ -4396,7 +4560,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eisai Co., Ltd.",
@@ -4423,7 +4588,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eisai Inc.",
@@ -4450,7 +4616,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eisai Korea Inc.",
@@ -4477,7 +4644,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eisai Limited",
@@ -4504,7 +4672,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Elan Pharmaceuticals",
@@ -4531,7 +4700,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eli Lilly",
@@ -4552,14 +4722,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investor.lilly.com/rss-news-feeds",
         "rss": "https://investor.lilly.com/rss/news-releases.xml?items=10",
         "news_sources": [],
         "pipeline_url": "https://www.lilly.com/science/research-development/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Eli Radiopharma",
@@ -4586,7 +4757,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Elixiron Immunotherapeutics",
@@ -4606,14 +4778,15 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://elixiron.com/about.php",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Elixiron Immunotherapeutics Inc.",
@@ -4640,7 +4813,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Epix Pharmaceuticals, Inc.",
@@ -4667,7 +4841,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Epoch Biotech",
@@ -4696,7 +4871,8 @@
           "https://epochbiotech.com/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ever Neuro Pharma GmbH",
@@ -4723,7 +4899,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Evon Medics LLC",
@@ -4750,7 +4927,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Excelsior",
@@ -4777,7 +4955,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Exciva GmbH",
@@ -4804,7 +4983,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Exonhit",
@@ -4831,7 +5011,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "FORUM Pharmaceuticals Inc",
@@ -4858,7 +5039,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "FUJIFILM Toyama Chemical Co., Ltd.",
@@ -4885,7 +5067,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Filana Therapeutics, Inc.",
@@ -4912,7 +5095,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Firalis SA",
@@ -4939,7 +5123,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Five Eleven Pharma, Inc.",
@@ -4966,7 +5151,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Forest Laboratories",
@@ -4993,7 +5179,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "G2GBio, Inc.",
@@ -5020,7 +5207,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "GABAeron",
@@ -5038,13 +5226,14 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://gabaeron.com/press-publications/",
         "rss": "https://gabaeron.com/feed/",
         "news_sources": [],
         "pipeline_url": "https://gabaeron.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "GE Healthcare",
@@ -5071,7 +5260,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "GSK",
@@ -5083,15 +5273,13 @@
       "ongoing_trials": 2,
       "aliases": [],
       "homepage": "https://www.gsk.com/en-gb/media/",
-      "news_status": "failed",
+      "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 0,
-      "issues": [
-        "News failed"
-      ],
+      "relevant_news": 1,
+      "issues": [],
       "review": null,
-      "news_failures": 1,
-      "last_news_success": "2026-12-25T17:12:22.620113+00:00",
+      "news_failures": 0,
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.gsk.com/en-gb/media/press-releases/",
         "rss": null,
@@ -5100,7 +5288,8 @@
           "https://www.gsk.com/en-gb/investors/"
         ],
         "pipeline_url": "https://www.gsk.com/en-gb/innovation/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Galimedix Therapeutics Inc",
@@ -5127,7 +5316,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "GemVax & Kael",
@@ -5154,7 +5344,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Genentech",
@@ -5166,21 +5357,23 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://www.gene.com/media/press-releases",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "checked",
-      "relevant_news": 11,
+      "relevant_news": 0,
       "issues": [
+        "News failed",
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://www.gene.com/media/press-releases",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.gene.com/medical-professionals/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Genentech, Inc.",
@@ -5207,7 +5400,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "General Biophysics",
@@ -5227,7 +5421,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://generalbiophysics.com/blog/",
         "rss": "https://generalbiophysics.com/feed/",
@@ -5236,7 +5430,8 @@
           "https://generalbiophysics.com/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "General Biophysics LLC",
@@ -5263,7 +5458,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "General Electric",
@@ -5290,7 +5486,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "GliaCure, Inc.",
@@ -5317,7 +5514,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",
@@ -5344,7 +5542,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Grifols",
@@ -5365,7 +5564,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.grifols.com/en/press-releases",
@@ -5376,7 +5575,8 @@
           "https://www.grifols.com/en/investors"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Grifols Biologicals, LLC",
@@ -5403,7 +5603,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "H. Lundbeck A/S",
@@ -5430,7 +5631,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "HTA Co., Ltd.",
@@ -5457,7 +5659,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Halia Therapeutics",
@@ -5471,11 +5674,11 @@
       "homepage": "https://haliatx.com/",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 2,
+      "relevant_news": 1,
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://haliatx.com/news",
         "rss": null,
@@ -5483,7 +5686,8 @@
           "https://haliatx.com/"
         ],
         "pipeline_url": "https://haliatx.com/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Halia Therapeutics, Inc.",
@@ -5510,7 +5714,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Helse Stavanger HF",
@@ -5530,13 +5735,14 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.helse-stavanger.no/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Hengrui Pharmaceuticals",
@@ -5556,13 +5762,14 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.hengrui.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "High Point Pharmaceuticals, LLC.",
@@ -5589,7 +5796,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Hoffmann-La Roche",
@@ -5616,7 +5824,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Hope Biosciences LLC",
@@ -5643,7 +5852,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Hope Biosciences Research Foundation",
@@ -5670,7 +5880,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Humanetics Corporation",
@@ -5697,7 +5908,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Hunter-Fleming Ltd",
@@ -5724,7 +5936,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Hyundai Pharm",
@@ -5751,7 +5964,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Hyundai Pharmaceutical Co., LTD.",
@@ -5778,7 +5992,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "I-Mab Biopharma US Limited",
@@ -5805,7 +6020,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ICON Clinical Research",
@@ -5832,7 +6048,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "IGC Pharma",
@@ -5852,7 +6069,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://igcpharma.com/category/news/",
         "rss": "https://igcpharma.com/feed/",
@@ -5861,7 +6078,8 @@
           "https://igcpharma.com/"
         ],
         "pipeline_url": "https://igcpharma.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "IGC Pharma, LLC",
@@ -5888,7 +6106,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "INC Research Limited",
@@ -5915,7 +6134,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "INmune Bio",
@@ -5933,7 +6153,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.inmunebio.com/news",
         "rss": "https://www.inmunebio.com/?format=feed&type=rss",
@@ -5943,7 +6163,8 @@
           "https://www.inmunebio.com/"
         ],
         "pipeline_url": "https://www.inmunebio.com/pipeline/pipeline-overview"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "IQVIA Pty Ltd",
@@ -5970,7 +6191,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Icure Pharmaceutical Inc.",
@@ -5997,7 +6219,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Idorsia Pharmaceuticals Ltd.",
@@ -6024,7 +6247,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "IlDong Pharmaceutical Co Ltd",
@@ -6051,7 +6275,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Immungenetics AG",
@@ -6078,7 +6303,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Immunobrain Checkpoint",
@@ -6105,7 +6331,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "InSightec",
@@ -6132,7 +6359,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Incyte Corporation",
@@ -6159,7 +6387,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Inmune Bio, Inc.",
@@ -6186,7 +6415,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Innovimmune",
@@ -6204,7 +6434,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.innovimmune.com/news",
         "rss": null,
@@ -6212,7 +6442,8 @@
           "https://www.innovimmune.com/"
         ],
         "pipeline_url": "https://www.innovimmune.com/oral-cancer-immunoncology-autoimmune-pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Instituto Grifols, S.A.",
@@ -6239,7 +6470,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "IntelGenx Corp.",
@@ -6266,7 +6498,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Intra-Cellular Therapies",
@@ -6293,6 +6526,10 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
+      },
+      "related_source_evidence": {
+        "relationship": "Acquired by Johnson & Johnson; historical acquisition evidence, not independent newsroom or pipeline",
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-closes-landmark-intra-cellular-therapies-acquisition-to-solidify-neuroscience-leadership"
       }
     },
     {
@@ -6320,7 +6557,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Inventage Lab",
@@ -6341,7 +6579,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://inventagelab.com/en/press-room",
@@ -6350,7 +6588,8 @@
           "https://inventagelab.com/en"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Inventage Lab., Inc.",
@@ -6377,7 +6616,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ionis Pharmaceuticals",
@@ -6401,14 +6641,15 @@
         "Check aliases"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.ionis.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://neurology.ionis.com/our-pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ipsen",
@@ -6435,7 +6676,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "JANSSEN Alzheimer Immunotherapy Research & Development, LLC",
@@ -6462,7 +6704,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "JCR Pharma",
@@ -6480,7 +6723,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.jcrpharm.co.jp/en/pressrelease/",
         "rss": null,
@@ -6489,7 +6732,8 @@
           "https://www.jcrpharm.co.jp/en/news/"
         ],
         "pipeline_url": "https://www.jcrpharm.co.jp/en/ir/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "JYAMS PET Research & Development Limited",
@@ -6516,7 +6760,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen Korea, Ltd., Korea",
@@ -6543,7 +6788,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen Pharmaceutica",
@@ -6570,7 +6816,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen Pharmaceutica N.V., Belgium",
@@ -6597,7 +6844,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen Pharmaceutical K.K.",
@@ -6624,7 +6872,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen Pharmaceuticals",
@@ -6651,7 +6900,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen Research & Development, LLC",
@@ -6678,7 +6928,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen Scientific Affairs, LLC",
@@ -6705,7 +6956,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen, LP",
@@ -6732,7 +6984,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen-Cilag Farmaceutica Ltda.",
@@ -6759,7 +7012,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen-Cilag Pty Ltd",
@@ -6786,7 +7040,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen-Cilag S.p.A.",
@@ -6813,7 +7068,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Janssen-Cilag, S.A.",
@@ -6840,7 +7096,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Jiangsu Nhwa Pharmaceutical Co., Ltd.",
@@ -6867,7 +7124,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Johnson & Johnson",
@@ -6882,16 +7140,15 @@
       ],
       "homepage": "https://www.jnj.com/media-center/press-releases",
       "news_status": "failed",
-      "pipeline_status": "unconfigured",
+      "pipeline_status": "checked",
       "relevant_news": 0,
       "issues": [
         "News failed",
-        "Pipeline unconfigured",
         "Review linked domains",
         "Check aliases"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.jnj.com/latest-news",
@@ -6901,8 +7158,9 @@
           "https://www.investor.jnj.com/overview/default.aspx",
           "https://www.jnj.com/media-center"
         ],
-        "pipeline_url": null
-      }
+        "pipeline_url": "https://investor.jnj.com/pipeline/development-pipeline/default.aspx"
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",
@@ -6929,7 +7187,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Julius Clinical",
@@ -6956,7 +7215,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Karuna Therapeutics, Inc., a Bristol Myers Squibb company",
@@ -6983,7 +7243,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Karyopharm Therapeutics Inc",
@@ -7010,7 +7271,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "KeifeRx",
@@ -7029,14 +7291,15 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.keiferx.com/media",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.keiferx.com/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "KeifeRx, LLC",
@@ -7063,7 +7326,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Keymed Biosciences",
@@ -7082,7 +7346,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://en.keymedbio.com/en/news.html",
@@ -7091,7 +7355,8 @@
           "https://en.keymedbio.com/en/government.html"
         ],
         "pipeline_url": "https://en.keymedbio.com/en/pipeline.html"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Keymed Biosciences Co.Ltd",
@@ -7118,7 +7383,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Kisbee Therapeutics",
@@ -7145,7 +7411,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Klotho Sciences",
@@ -7164,7 +7431,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.klothosciences.com/subPage/reference/index.jsp",
@@ -7173,7 +7440,8 @@
           "https://www.klothosciences.com/"
         ],
         "pipeline_url": "https://www.klothosciences.com/subPage/pipeline/pipeline/index.jsp"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Klotho Sciences Australia Pty Ltd.",
@@ -7200,7 +7468,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Korsana Biosciences",
@@ -7220,7 +7489,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investors.korsana.com/news-events/news-releases",
@@ -7229,7 +7498,8 @@
           "https://investors.korsana.com/"
         ],
         "pipeline_url": "https://korsana.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Kowa Company, Ltd.",
@@ -7256,7 +7526,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Kyowa Hakko Kirin Pharma, Inc.",
@@ -7283,7 +7554,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Kyowa Kirin Co., Ltd.",
@@ -7310,7 +7582,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Laboratory Corporation of America",
@@ -7337,7 +7610,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Lantheus Biosciences Ltd.",
@@ -7364,7 +7638,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "LeonaBio",
@@ -7391,7 +7666,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Lexeo Therapeutics",
@@ -7412,7 +7688,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.lexeotx.com/news-events/news-releases",
@@ -7421,7 +7697,8 @@
           "https://ir.lexeotx.com/"
         ],
         "pipeline_url": "https://www.lexeotx.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Libella Gene Therapeutics",
@@ -7448,7 +7725,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Life Molecular Imaging GmbH",
@@ -7475,7 +7753,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Life Molecular Imaging SA.",
@@ -7502,7 +7781,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Lighthouse Pharmaceuticals",
@@ -7521,7 +7801,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.lighthousepharma.com",
@@ -7530,7 +7810,8 @@
           "https://www.lighthousepharma.com/"
         ],
         "pipeline_url": "https://www.lighthousepharma.com/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Lighthouse Pharmaceuticals, Inc.",
@@ -7557,7 +7838,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Link Medicine Corporation",
@@ -7584,7 +7866,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "LiteCure LLC",
@@ -7611,7 +7894,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Longeveron Inc.",
@@ -7638,7 +7922,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Lundbeck Canada Inc.",
@@ -7665,7 +7950,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Luye Pharma",
@@ -7685,14 +7971,15 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.luye.cn/lvye_en/news.php",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Luye Pharma Group Ltd.",
@@ -7719,7 +8006,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Lycia Therapeutics",
@@ -7740,7 +8028,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.lyciatx.com/news-events/press-releases",
@@ -7751,7 +8039,8 @@
           "https://ir.lyciatx.com/"
         ],
         "pipeline_url": "https://lyciatx.com/pipeline/programs/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Lyndra Inc.",
@@ -7778,7 +8067,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "M. H MediCane Ltd.",
@@ -7805,7 +8095,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "MODAG GmbH",
@@ -7832,7 +8123,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "MTI Biotech",
@@ -7852,7 +8144,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.mtibiotech.com/news",
         "rss": null,
@@ -7860,7 +8152,8 @@
           "https://www.mtibiotech.com/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "MTI Biotech Inc",
@@ -7887,7 +8180,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "MapLight Therapeutics",
@@ -7908,14 +8202,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.maplightrx.com/news-events/news-releases",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Masimo Corporation",
@@ -7942,7 +8237,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Medesis Pharma SA",
@@ -7969,7 +8265,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Mediforum Ltd., Co.",
@@ -7996,7 +8293,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Medipost Co Ltd.",
@@ -8023,7 +8321,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Medivation, Inc.",
@@ -8050,7 +8349,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Medpace, Inc.",
@@ -8077,7 +8377,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Memory Pharmaceuticals",
@@ -8104,7 +8405,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Mentis Cura",
@@ -8131,7 +8433,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Merck",
@@ -8149,7 +8452,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.merck.com/media/news/",
         "rss": null,
@@ -8157,7 +8460,8 @@
           "https://www.merck.com/investor-relations/"
         ],
         "pipeline_url": "https://www.merck.com/research/product-pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Merck KGaA, Darmstadt, Germany",
@@ -8184,7 +8488,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Merck Serono S.P.A., Italy",
@@ -8211,7 +8516,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Merck Sharp & Dohme LLC",
@@ -8238,7 +8544,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Merry Life Biomedical Co., Ltd.",
@@ -8265,7 +8572,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Merz Pharmaceuticals GmbH",
@@ -8292,7 +8600,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Metabolic Solutions Development Company",
@@ -8319,7 +8628,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Millennium Pharmaceuticals, Inc.",
@@ -8346,7 +8656,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Mindful Diagnostics and Therapeutics, LLC",
@@ -8373,7 +8684,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Moleac",
@@ -8387,17 +8699,18 @@
       "homepage": "https://moleac.com/news/",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 10,
+      "relevant_news": 1,
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://moleac.com/news/",
         "rss": "https://moleac.com/feed/",
         "news_sources": [],
         "pipeline_url": "https://moleac.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Moleac Pte Ltd.",
@@ -8424,7 +8737,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Mylan Inc.",
@@ -8451,7 +8765,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Myrexis Inc.",
@@ -8478,7 +8793,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NKGen Biotech, Inc.",
@@ -8505,7 +8821,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NSC Therapeutics",
@@ -8525,14 +8842,15 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.nsctherapeutics.com/",
         "rss": "https://www.nsctherapeutics.com/feed/",
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Nature Cell Co. Ltd.",
@@ -8559,7 +8877,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Navidea Biopharmaceuticals",
@@ -8586,7 +8905,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neumora Therapeutics, Inc.",
@@ -8613,7 +8933,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neuraltus Pharmaceuticals, Inc.",
@@ -8640,7 +8961,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neurim Pharmaceuticals",
@@ -8658,13 +8980,14 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://neurim.com/news/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://neurim.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neurim Pharmaceuticals Ltd.",
@@ -8691,7 +9014,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neurimmune",
@@ -8705,17 +9029,18 @@
       "homepage": "https://neurimmune.com/company/news",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 2,
+      "relevant_news": 1,
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://neurimmune.com/company/news",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://neurimmune.com/pipeline/pipeline-overview"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neuro-Hitech",
@@ -8742,7 +9067,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroBiogen",
@@ -8761,7 +9087,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://neurobiogen.com/eng/communication/news.php",
@@ -8770,7 +9096,8 @@
           "https://neurobiogen.com/eng/main/"
         ],
         "pipeline_url": "https://neurobiogen.com/eng/business/pipeline.php"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroBiogen Co., Ltd",
@@ -8797,7 +9124,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroGenetic Pharmaceuticals Inc",
@@ -8824,7 +9152,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroPro Therapeutics",
@@ -8844,7 +9173,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://neuropro.io/news/",
@@ -8853,7 +9182,8 @@
           "https://neuropro.io/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroPro Therapeutics, Inc.",
@@ -8880,7 +9210,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroSense Therapeutics",
@@ -8892,23 +9223,23 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://neurosense.investorroom.com/",
-      "news_status": "failed",
-      "pipeline_status": "unconfigured",
+      "news_status": "retrieved",
+      "pipeline_status": "failed",
       "relevant_news": 0,
       "issues": [
-        "News failed",
-        "Pipeline unconfigured",
+        "Pipeline failed",
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
-      "last_news_success": null,
+      "news_failures": 0,
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://neurosense.investorroom.com/",
         "rss": null,
         "news_sources": [],
-        "pipeline_url": null
-      }
+        "pipeline_url": "https://www.neurosense-tx.com/pipeline/"
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroSense Therapeutics Ltd.",
@@ -8935,7 +9266,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroTherapia",
@@ -8955,7 +9287,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.neurotherapia.com/press-releases",
@@ -8964,7 +9296,8 @@
           "https://www.neurotherapia.com/investors"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NeuroTherapia, Inc.",
@@ -8991,7 +9324,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neurocrine Biosciences",
@@ -9018,7 +9352,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neurokine Therapeutics",
@@ -9045,7 +9380,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neuronascent, Inc.",
@@ -9072,7 +9408,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Neurotrope Bioscience, Inc.",
@@ -9099,7 +9436,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NewAmsterdam Pharma",
@@ -9119,13 +9457,14 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://ir.newamsterdampharma.com/news-events/press-releases",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NextCure",
@@ -9138,15 +9477,14 @@
       "aliases": [],
       "homepage": "https://ir.nextcure.com/news-releases/",
       "news_status": "failed",
-      "pipeline_status": "unconfigured",
+      "pipeline_status": "checked",
       "relevant_news": 0,
       "issues": [
         "News failed",
-        "Pipeline unconfigured",
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 10,
+      "news_failures": 11,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.nextcure.com/news-releases",
@@ -9154,8 +9492,9 @@
         "news_sources": [
           "https://ir.nextcure.com/news-releases/"
         ],
-        "pipeline_url": null
-      }
+        "pipeline_url": "https://www.nextcure.com/home/pipeline/"
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Noah Pharmaceuticals",
@@ -9174,14 +9513,15 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://noah-pharma.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://noah-pharma.com/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Noah Pharmaceuticals, Inc.",
@@ -9208,7 +9548,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Noah Tech, Corp.",
@@ -9235,7 +9576,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Nordic Bioscience A/S",
@@ -9262,7 +9604,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Noscira SA",
@@ -9289,7 +9632,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Novartis",
@@ -9310,7 +9654,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 36,
+      "news_failures": 37,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.novartis.com/investors",
@@ -9319,7 +9663,8 @@
           "https://www.novartis.com/news"
         ],
         "pipeline_url": "https://www.novartis.com/research-development/novartis-pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Novartis Korea Ltd.",
@@ -9346,7 +9691,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Novartis Pharmaceuticals",
@@ -9373,7 +9719,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Novo Nordisk",
@@ -9386,14 +9733,13 @@
       "aliases": [],
       "homepage": "https://www.novonordisk.com/news-and-media/latest-news.html",
       "news_status": "failed",
-      "pipeline_status": "unconfigured",
+      "pipeline_status": "checked",
       "relevant_news": 0,
       "issues": [
-        "News failed",
-        "Pipeline unconfigured"
+        "News failed"
       ],
       "review": null,
-      "news_failures": 36,
+      "news_failures": 37,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.novonordisk.com/investors.html",
@@ -9402,8 +9748,9 @@
           "https://www.novonordisk.com/news-and-media/latest-news.html",
           "https://www.novonordisk.com/news-and-media/news-and-ir-materials.html"
         ],
-        "pipeline_url": null
-      }
+        "pipeline_url": "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Novo Nordisk A/S",
@@ -9430,7 +9777,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "NsGene A/S",
@@ -9457,7 +9805,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Nuravax",
@@ -9478,14 +9827,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://nuravax.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Nuravax, Inc.",
@@ -9512,7 +9862,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Nxera Pharma UK Limited",
@@ -9539,7 +9890,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Nyree Penn",
@@ -9566,7 +9918,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "OPKO Health, Inc.",
@@ -9593,7 +9946,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Octapharma",
@@ -9620,7 +9974,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Oligomerix",
@@ -9639,7 +9994,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 36,
+      "news_failures": 37,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://oligomerix.com/news-category/news/",
@@ -9649,7 +10004,8 @@
           "https://oligomerix.com/"
         ],
         "pipeline_url": "https://oligomerix.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Oligomerix, Inc",
@@ -9676,7 +10032,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ono Pharma USA Inc",
@@ -9703,7 +10060,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ono Pharmaceutical",
@@ -9715,12 +10073,14 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://www.ono-pharma.com/en/news",
-      "news_status": "retrieved",
+      "news_status": "failed",
       "pipeline_status": "checked",
-      "relevant_news": 1,
-      "issues": [],
+      "relevant_news": 0,
+      "issues": [
+        "News failed"
+      ],
       "review": null,
-      "news_failures": 0,
+      "news_failures": 1,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://www.ono-pharma.com/en/news",
@@ -9730,7 +10090,8 @@
           "https://www.ono-pharma.com/en/news?article_id=211&years_id=396&news_id=All"
         ],
         "pipeline_url": "https://www.ono-pharma.com/en/ir/library/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ono Pharmaceutical Co., Ltd.",
@@ -9757,7 +10118,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Origami Therapeutics",
@@ -9775,7 +10137,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://origamitherapeutics.com/category/news/",
         "rss": "https://origamitherapeutics.com/feed/",
@@ -9783,7 +10145,8 @@
           "https://origamitherapeutics.com/media/"
         ],
         "pipeline_url": "https://origamitherapeutics.com/huntingtons/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Orion Corporation, Orion Pharma",
@@ -9810,7 +10173,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Ortho-McNeil Neurologics, Inc.",
@@ -9837,7 +10201,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Oryzon Genomics S.A.",
@@ -9864,7 +10229,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Oscotec Inc.",
@@ -9891,7 +10257,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Otsuka America Pharmaceutical",
@@ -9918,7 +10285,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Otsuka Pharmaceutical Co., Ltd.",
@@ -9945,7 +10313,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
@@ -9972,7 +10341,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "P1vital Limited",
@@ -9999,7 +10369,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "PRA Health Sciences",
@@ -10026,7 +10397,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "PRAECIS Pharmaceuticals Inc.",
@@ -10053,7 +10425,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "PRInnovation",
@@ -10072,14 +10445,15 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 5,
+      "news_failures": 6,
       "last_news_success": null,
       "source_links": {
         "source_page": "",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.sprind.org/en/projects/prinnovation"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "PRInnovation GmbH",
@@ -10106,7 +10480,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "PROSOMNIA Sleep Health & Wellness",
@@ -10133,7 +10508,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "PSI CRO",
@@ -10160,7 +10536,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Pain Therapeutics",
@@ -10187,7 +10564,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Panacela Labs LLC",
@@ -10214,7 +10592,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Parexel",
@@ -10241,7 +10620,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Partner Therapeutics, Inc.",
@@ -10268,7 +10648,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Perha Pharmaceuticals",
@@ -10289,14 +10670,15 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.perha-pharma.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Pfizer",
@@ -10323,7 +10705,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Pfizer's Upjohn has merged with Mylan to form Viatris Inc.",
@@ -10350,7 +10733,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Pharmacobio",
@@ -10377,7 +10761,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "PharmatrophiX Inc.",
@@ -10404,7 +10789,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Pharmazz, Inc.",
@@ -10431,7 +10817,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Phytopharm",
@@ -10458,7 +10845,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Prana Biotechnology Limited",
@@ -10485,7 +10873,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Prevail Infoworks",
@@ -10512,7 +10901,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Priavoid",
@@ -10530,13 +10920,14 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "",
         "rss": "https://priavoid.com/feed/",
         "news_sources": [],
         "pipeline_url": "https://priavoid.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ProMIS Neurosciences",
@@ -10550,11 +10941,11 @@
       "homepage": "https://www.promisneurosciences.com/",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 9,
+      "relevant_news": 8,
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.promisneurosciences.com/investors/news-events",
         "rss": "https://www.promisneurosciences.com/news-media/press-releases/rss",
@@ -10562,7 +10953,8 @@
           "https://www.promisneurosciences.com/investors"
         ],
         "pipeline_url": "https://www.promisneurosciences.com/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ProMis Neurosciences, Inc",
@@ -10589,7 +10981,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ProPharma Group",
@@ -10616,7 +11009,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Proclara Biosciences, Inc.",
@@ -10643,7 +11037,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Protgen",
@@ -10663,7 +11058,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.protgen.com/news_list.html",
@@ -10673,7 +11068,8 @@
           "https://www.protgen.com/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Prothena",
@@ -10693,7 +11089,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://ir.prothena.com/investors/press-releases/default.aspx",
         "rss": "https://www.prothena.com/feed/",
@@ -10703,7 +11099,8 @@
           "https://ir.prothena.com/press-releases"
         ],
         "pipeline_url": "https://www.prothena.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Prothena Biosciences Ltd.",
@@ -10730,7 +11127,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Purdue Pharma LP",
@@ -10757,7 +11155,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Qilu Pharmaceutical Co., Ltd.",
@@ -10784,7 +11183,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Quintiles, Inc.",
@@ -10811,7 +11211,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Quotient Sciences",
@@ -10838,7 +11239,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "R3 Stem Cell",
@@ -10865,7 +11267,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "RAMO",
@@ -10892,7 +11295,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ReST Therapeutics",
@@ -10919,7 +11323,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ReXceptor, Inc.",
@@ -10946,7 +11351,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Regenera Pharma Ltd",
@@ -10973,7 +11379,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Regeneration Biomedical, Inc.",
@@ -11000,7 +11407,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Regeneron Pharmaceuticals",
@@ -11027,7 +11435,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "RespireRx",
@@ -11054,7 +11463,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Risen (Suzhou) Pharma Tech Co., Ltd.",
@@ -11081,7 +11491,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Roche",
@@ -11093,15 +11504,13 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://www.roche.com/media/releases",
-      "news_status": "failed",
+      "news_status": "retrieved",
       "pipeline_status": "checked",
       "relevant_news": 0,
-      "issues": [
-        "News failed"
-      ],
+      "issues": [],
       "review": null,
-      "news_failures": 1,
-      "last_news_success": "2026-12-25T17:12:22.620113+00:00",
+      "news_failures": 0,
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.roche.com/investors",
         "rss": null,
@@ -11109,7 +11518,8 @@
           "https://www.roche.com/media/releases"
         ],
         "pipeline_url": "https://www.roche.com/solutions/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Roche Pharma AG",
@@ -11136,7 +11546,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Rznomics",
@@ -11156,14 +11567,15 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.rznomics.com/",
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "SK Chemicals Co., Ltd.",
@@ -11190,7 +11602,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Saegis Pharmaceuticals",
@@ -11217,7 +11630,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Samsung Pharmaceutical",
@@ -11237,7 +11651,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.sspharm.co.kr/new/sub_customer/news.php",
@@ -11246,7 +11660,8 @@
           "https://www.sspharm.co.kr/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Samsung Pharmaceutical Co., Ltd.",
@@ -11273,7 +11688,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Samus Therapeutics, Inc.",
@@ -11300,7 +11716,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sangamo Therapeutics",
@@ -11327,7 +11744,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sanofi",
@@ -11345,7 +11763,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.sanofi.com/en/investors",
         "rss": null,
@@ -11354,7 +11772,8 @@
           "https://www.sanofi.com/en/investors/news-events"
         ],
         "pipeline_url": "https://www.sanofi.com/en/our-science/our-pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "ScandiBio Therapeutics AB",
@@ -11381,7 +11800,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "SciNeuro",
@@ -11408,7 +11828,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "SciNeuro Pharmaceuticals",
@@ -11426,7 +11847,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://scineuro.com/news/",
         "rss": "https://scineuro.com/feed/",
@@ -11434,7 +11855,8 @@
           "https://scineuro.com/"
         ],
         "pipeline_url": "https://scineuro.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Seelos Therapeutics, Inc.",
@@ -11461,7 +11883,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Selonterra",
@@ -11488,7 +11911,8 @@
         "rss": "https://selonterra.com/index.php/feed/",
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shandong Luye Pharmaceutical Co., Ltd.",
@@ -11515,7 +11939,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shandong Qilu Stem Cells Engineering Co., Ltd.",
@@ -11542,7 +11967,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shanghai AbelZeta Ltd.",
@@ -11569,7 +11995,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shanghai Auzone Biological",
@@ -11589,7 +12016,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.auzonebio.com/news",
@@ -11598,7 +12025,8 @@
           "https://www.auzonebio.com/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shanghai Auzone Biological Technology Co., Ltd.",
@@ -11625,7 +12053,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shanghai Greenvalley Pharmaceutical Co., Ltd.",
@@ -11652,7 +12081,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shanghai Hengrui Pharmaceutical Co., Ltd.",
@@ -11679,7 +12109,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shanghai Synergy Pharmaceutical",
@@ -11706,7 +12137,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shanghai Synergy Pharmaceutical Sciences Co., Ltd.",
@@ -11733,7 +12165,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shenzhen Protgen Co., Ltd.",
@@ -11760,7 +12193,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Shire",
@@ -11787,7 +12221,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sichuan Jishengtang Pharma",
@@ -11814,7 +12249,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sichuan Jishengtang Pharmaceutical Co., Ltd.",
@@ -11841,7 +12277,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Siemens Molecular Imaging",
@@ -11868,7 +12305,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sinotau Pharmaceutical Group",
@@ -11895,7 +12333,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Solvay Pharmaceuticals",
@@ -11922,7 +12361,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sonexa Therapeutics, Inc.",
@@ -11949,7 +12389,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Spinogenix",
@@ -11975,7 +12416,8 @@
         "rss": "https://spinogenix.com/feed/",
         "news_sources": [],
         "pipeline_url": "https://spinogenix.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Stemedica Cell Technologies, Inc.",
@@ -12002,7 +12444,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sumitomo Pharma America, Inc.",
@@ -12029,7 +12472,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Sun Pharmaceutical Industries Limited",
@@ -12056,7 +12500,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Supernus Pharmaceuticals, Inc.",
@@ -12083,7 +12528,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Suven Life Sciences",
@@ -12103,14 +12549,15 @@
         "Pipeline failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.suven.com/newsandevents.aspx",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.suven.com/pdf/Suven Clinical Pipeline.pptx"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Suven Life Sciences Limited",
@@ -12137,7 +12584,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "T3D Therapeutics",
@@ -12151,17 +12599,18 @@
       "homepage": "https://www.t3dtherapeutics.com/",
       "news_status": "retrieved",
       "pipeline_status": "checked",
-      "relevant_news": 17,
+      "relevant_news": 18,
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.t3dtherapeutics.com/",
         "rss": "https://www.t3dtherapeutics.com/feed/",
         "news_sources": [],
         "pipeline_url": "https://www.t3dtherapeutics.com/product-portfolio/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "T3D Therapeutics, Inc.",
@@ -12188,7 +12637,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Takeda",
@@ -12215,7 +12665,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Takeda Pharmaceuticals North America, Inc.",
@@ -12242,7 +12693,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Tanabe Pharma Corporation",
@@ -12269,7 +12721,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Targacept Inc.",
@@ -12296,7 +12749,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "TauRx Therapeutics Management Ltd.",
@@ -12323,7 +12777,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Teikoku Pharma",
@@ -12335,10 +12790,12 @@
       "ongoing_trials": 0,
       "aliases": [],
       "homepage": "https://teikokuusa.com/",
-      "news_status": "retrieved",
+      "news_status": "no items",
       "pipeline_status": "checked",
       "relevant_news": 0,
-      "issues": [],
+      "issues": [
+        "News no items"
+      ],
       "review": null,
       "news_failures": 0,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
@@ -12350,7 +12807,8 @@
           "https://teikokuusa.com/"
         ],
         "pipeline_url": "https://teikokuusa.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Teikoku Pharma USA, Inc.",
@@ -12377,7 +12835,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Tetra Discovery Partners",
@@ -12404,7 +12863,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Teva Branded Pharmaceutical Products R&D, Inc.",
@@ -12431,7 +12891,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Teva Pharmaceutical Industries, Ltd.",
@@ -12458,7 +12919,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Theranexus",
@@ -12485,7 +12947,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Theravance Biopharma",
@@ -12512,7 +12975,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Therini Bio",
@@ -12530,7 +12994,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://www.therinibio.com/news/",
         "rss": "https://www.therinibio.com/feed/",
@@ -12538,7 +13002,8 @@
           "https://www.therinibio.com/about/"
         ],
         "pipeline_url": "https://www.therinibio.com/science/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Therini Bio, Inc.",
@@ -12565,7 +13030,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Thomas Advanced Medical LLC",
@@ -12592,7 +13058,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Tisento Therapeutics",
@@ -12619,7 +13086,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Tiziana Life Sciences LTD",
@@ -12646,7 +13114,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Treeway B.V.",
@@ -12673,7 +13142,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "TricelX Inc.",
@@ -12700,7 +13170,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "TrueBinding, Inc.",
@@ -12727,7 +13198,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "UCB Biopharma SRL",
@@ -12754,7 +13226,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "UCB Pharma",
@@ -12781,7 +13254,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "United Biomedical",
@@ -12808,7 +13282,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "United Neuroscience Ltd.",
@@ -12835,7 +13310,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "VIVUS LLC",
@@ -12862,7 +13338,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "VTBIO Co. LTD",
@@ -12889,7 +13366,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Vaccinex Inc.",
@@ -12916,7 +13394,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Vigil Neuroscience, Inc.",
@@ -12943,7 +13422,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Vigonvita Life Sciences",
@@ -12970,7 +13450,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Virogenics, Inc.",
@@ -12997,7 +13478,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Vivoryon Therapeutics N.V.",
@@ -13024,7 +13506,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Voyager Pharmaceutical Corporation",
@@ -13051,7 +13534,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Voyager Therapeutics",
@@ -13071,7 +13555,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://ir.voyagertherapeutics.com/press-releases/",
         "rss": "https://www.voyagertherapeutics.com/feed/",
@@ -13080,7 +13564,8 @@
           "https://ir.voyagertherapeutics.com/press-releases"
         ],
         "pipeline_url": "https://www.voyagertherapeutics.com/pipeline-overview/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "WCCT Global",
@@ -13107,7 +13592,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Wanbangde Pharmaceutical",
@@ -13127,7 +13613,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.wanbang.com.cn/News.html",
@@ -13137,7 +13623,8 @@
           "https://www.wanbang.com.cn/"
         ],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Wanbangde Pharmaceutical Group Co., LTD",
@@ -13164,7 +13651,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Wavebreak Therapeutics",
@@ -13182,7 +13670,7 @@
       "issues": [],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-26T16:50:23.662788+00:00",
+      "last_news_success": "2026-12-28T17:03:48.893832+00:00",
       "source_links": {
         "source_page": "https://wavebreaktx.com/news/",
         "rss": "https://wavebreaktx.com/home/feed/",
@@ -13190,7 +13678,8 @@
           "https://wavebreaktx.com/"
         ],
         "pipeline_url": "https://wavebreaktx.com/pipeline/"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Whanin Pharmaceutical Company",
@@ -13217,7 +13706,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Wyeth is now a wholly owned subsidiary of Pfizer",
@@ -13244,7 +13734,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Xian-Janssen Pharmaceutical Ltd.",
@@ -13271,7 +13762,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Xinjiang Uygur Pharmaceutical Co., Ltd.",
@@ -13298,7 +13790,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Yuhan Corporation",
@@ -13325,7 +13818,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Zaparackas and Knepper LTD",
@@ -13352,7 +13846,8 @@
         "rss": null,
         "news_sources": [],
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Zhejiang Hisun Pharmaceutical Co. Ltd.",
@@ -13379,7 +13874,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "Zinfandel Pharmaceuticals Inc.",
@@ -13406,7 +13902,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "acromion GmbH",
@@ -13433,7 +13930,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "bioRASI, LLC",
@@ -13460,7 +13958,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "dsm-firmenich Switzerland AG",
@@ -13487,7 +13986,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "i3 Research",
@@ -13514,7 +14014,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "i3 Statprobe",
@@ -13541,7 +14042,8 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "reMYND",
@@ -13560,14 +14062,15 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.remynd.com/news-2",
         "rss": null,
         "news_sources": [],
         "pipeline_url": "https://www.remynd.com/pipeline2"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "uniQure",
@@ -13586,7 +14089,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 35,
+      "news_failures": 36,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.uniqure.com/investors-media/press-releases",
@@ -13595,7 +14098,8 @@
           "https://www.uniqure.com/investors-media"
         ],
         "pipeline_url": "https://www.uniqure.com/programs-pipeline/pipeline"
-      }
+      },
+      "related_source_evidence": null
     },
     {
       "company": "vTv Therapeutics",
@@ -13622,9 +14126,10 @@
         "rss": null,
         "news_sources": null,
         "pipeline_url": null
-      }
+      },
+      "related_source_evidence": null
     }
   ],
-  "registry_snapshot": "2026-12-25T17:08:54.552805+00:00",
+  "registry_snapshot": "2026-12-28T17:00:00.829078+00:00",
   "offline": false
 }

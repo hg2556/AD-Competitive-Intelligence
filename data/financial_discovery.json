@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T16:56:35.785248+00:00",
+  "last_updated": "2026-12-28T17:09:58.134718+00:00",
   "records": [
     {
       "company": "Biogen",
@@ -380,7 +380,7 @@
       "classification": "Unverified discovery lead",
       "listing": "Needs verification",
       "parent": "",
-      "status": "current facts",
+      "status": "No current supported financial facts",
       "reason": "exact legal name",
       "candidates": [
         {
@@ -395,7 +395,7 @@
       "ticker": "AVXL",
       "issuer": "ANAVEX LIFE SCIENCES CORP.",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1314052",
-      "metrics_available": 12,
+      "metrics_available": 0,
       "latest_filing": {
         "form": "10-Q",
         "filed": "2026-08-28",
@@ -12587,7 +12587,7 @@
     "monitored_matched": 37,
     "distinct_issuers": 37,
     "review_entries": 835,
-    "current_issuers": 31,
+    "current_issuers": 30,
     "retrieval_failures": 0
   },
   "index": "https://www.sec.gov/files/company_tickers.json",
