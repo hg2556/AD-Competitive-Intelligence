@@ -40,5 +40,6 @@ jobs:
           python scripts/review_center.py apply
           python scripts/pipeline.py check
           python scripts/launch.py --verify
+          python scripts/scientific_review.py
           node --check site/edition.js
           node lab/smoke.cjs
