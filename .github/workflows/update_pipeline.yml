@@ -134,6 +134,7 @@ jobs:
       - name: Check public files and record recovery checksum
         run: |
           python scripts/launch.py --verify
+          python scripts/scientific_review.py
           python scripts/master_check.py --check-release
           sha256sum site/manifest.json >> "$GITHUB_STEP_SUMMARY"
       - name: Save release backup
@@ -226,5 +227,6 @@ jobs:
           ATTEMPT: ${{ inputs.verification_attempt }}
         run: |
           python scripts/launch.py --verify
+          if test -f site/data/scientific-adjudication.json; then python scripts/scientific_review.py; fi
           test -f site/deployment.json || { echo "This backup predates release receipts; use a new release."; exit 1; }
           python scripts/master_check.py --probe https://neurodrugatlas.com/ --expected-run "$RUN_ID" --expected-attempt "$ATTEMPT"

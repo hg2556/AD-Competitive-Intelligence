@@ -157,7 +157,7 @@ def short(text):
 
 
 def case_link(case):
-    return f'<a href="{h(case["page"])}">{h(short(case["earlier"]))}</a>: {h(case["observed"])}' + ('' if case['review'] == 'curated' else ' <small>(expert review pending)</small>')
+    return f'<a href="{h(case["page"])}">{h(short(case["earlier"]))}</a>: {h(case["observed"])}' + ('' if case['review'] == 'curated' else ' <small>(source-linked hypothesis; no expert approval)</small>')
 
 
 # --- Drug briefs ---------------------------------------------------------------------------------------------------

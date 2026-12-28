@@ -70,7 +70,7 @@ def evidence(site, db, feed):
     for item in db['comparisons']:
         page = (site / item['page'].strip('/') / 'index.html').read_text()
         need(item['sources'] and all(u.replace('&', '&amp;') in page or u in page for u in item['sources'][:2]), 'Comparison page lost its sources: ' + item['id'])
-        need((item['review'] == 'curated') == ('· Expert review pending</p>' not in page), 'Wrong review label on ' + item['id'])
+        need((item['review'] == 'curated') == ('· No expert approval</p>' not in page), 'Wrong review label on ' + item['id'])
     need(all(r['sources'] for r in feed['records']), 'Update without a source')
 
 

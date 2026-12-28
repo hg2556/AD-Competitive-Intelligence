@@ -28,6 +28,13 @@ def verify():
         if 'recovery' in report:
             from release_contract import verify_recovery
             verify_recovery(report)
+        if 'scientific_review' in report:
+            from scientific_review import validate
+            adjudication=json.loads((site/'data/scientific-adjudication.json').read_text())
+            validate(adjudication,report)
+            check(adjudication['summary']==report['scientific_review'],'Scientific review summary mismatch')
+            check(adjudication['summary']==json.loads((site/'data/home.json').read_text())['scientific_review'],'Homepage scientific review mismatch')
+            check(set(adjudication['comparisons'])=={c['id'] for c in json.loads((site/'data/atlas_db.json').read_text())['comparisons']},'Scientific review comparison scope mismatch')
         records=json.loads((site/'data/briefing.json').read_text())['records']
         check(len({r['event_id'] for r in records})==len(records),'Duplicate intelligence events')
         for n in ['equity-cache.json','atlas-literature-cache.json','lab-literature.json','marketcap-cache.json']:
