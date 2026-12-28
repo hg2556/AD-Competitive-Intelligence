@@ -34,11 +34,11 @@ results=group(records('standardized_clinical_results'),'nct_id')
 external={'available':False,'rows':{}}
 offline=os.getenv('LAB_OFFLINE')=='1'
 try:
-    if offline:raise ValueError('Offline')
+    if offline or not gate.FEED:raise ValueError('Offline or not configured')
     external=gate.report(m,get('review_desk'),registry,gate.download(),dt.datetime.now(dt.timezone.utc).date())
 except Exception as exc:
-    external['reason']='Offline build; external verification not attempted' if offline else ('External gated registry feed unavailable (HTTP %s); no automatic promotion' % exc.code if getattr(exc,'code',None) else 'External feed unavailable or rejected; no automatic promotion')
-    print('::warning::'+external['reason'])
+    external['reason']='Offline build; external verification not attempted' if offline else 'Optional external gated feed not configured; local registry review remains active' if not gate.FEED else ('External gated registry feed unavailable (HTTP %s); no automatic promotion' % exc.code if getattr(exc,'code',None) else 'External feed unavailable or rejected; no automatic promotion')
+    print(('::notice::' if offline or not gate.FEED else '::warning::')+external['reason'])
 write(data/'bridge_status.json',{k:v for k,v in external.items() if k!='rows'})
 # Never infer efficacy or failure from a registry state or from a title.
 patterns=[r'genetic|GWAS|variant|genome',r'postmortem|autopsy|neuropatholog',r'mouse|mice|rat model|preclinical',r'brain exposure|blood.brain|cerebrospinal|pharmacokinet',r'target engagement|receptor occupancy',r'biomarker|plasma|PET imaging|CSF',r'clinical efficacy|cognitive|CDR.SB|ADAS.Cog|iADRS',r'safety|adverse event|tolerab',r'inclusion criteria|enrichment|eligib',r'early.stage|prodromal|presymptomatic',r'strategic|sponsor decision|financing']

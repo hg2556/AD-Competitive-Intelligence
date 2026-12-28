@@ -1,9 +1,9 @@
 """Read only the gated registry projection. No changes to curated evidence."""
 from identity_rules import match, names, indication, token, base, clean
-import json, re, datetime as dt, urllib.request, collections
+import json, re, datetime as dt, urllib.request, collections, os
 from pathlib import Path
 
-FEED = 'https://raw.githubusercontent.com/hg2556/atlas-registry-feed/main/trials.json'
+FEED = os.getenv('ATLAS_GATED_REGISTRY_FEED','').strip()
 STATUS = set('NOT_YET_RECRUITING RECRUITING ENROLLING_BY_INVITATION ACTIVE_NOT_RECRUITING SUSPENDED TERMINATED COMPLETED WITHDRAWN UNKNOWN'.split())
 ROOT = 'https://clinicaltrials.gov/study/'
 def require(ok, why):
@@ -16,6 +16,7 @@ def unique(pairs):
     return obj
 
 def download():
+    require(bool(re.fullmatch(r'https://raw\.githubusercontent\.com/hg2556/atlas-registry-feed/(?:main|[a-f0-9]{40})/trials\.json',FEED)), 'External feed not configured or not allowlisted')
     with urllib.request.urlopen(FEED,timeout=12) as response:
         require(response.geturl()==FEED,'unexpected location')
         raw=response.read(2000001)

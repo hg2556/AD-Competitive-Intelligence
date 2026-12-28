@@ -342,6 +342,8 @@ def build(site=Path('site')):
     scientific_review.validate(adjudication,out)
     f=data/'scientific-adjudication.json';write(f,adjudication)
     refs['scientific_adjudication']=dict(file='data/'+f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest())
+    if (data/'fite_evidence.json').exists():
+        evidence=data/'fite_evidence.json';refs['fite_evidence']=dict(file='data/'+evidence.name,sha256=hashlib.sha256(evidence.read_bytes()).hexdigest())
     out['scientific_review']=adjudication['summary']
     home=D('home');home['scientific_review']=adjudication['summary'];write(data/'home.json',home)
     print('Autonomous scientific review',json.dumps(adjudication['summary'],sort_keys=True))

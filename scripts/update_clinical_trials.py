@@ -1,4 +1,5 @@
 from master_outcomes import summary
+from registry_identity import details
 import json
 import time
 import urllib.request
@@ -65,6 +66,7 @@ while True:
             "phase": design.get("phases", []),
             "status": status.get("overallStatus"),
             "interventions": interventions,
+            "intervention_details": details(arms),
             "primary_completion": status.get(
                 "primaryCompletionDateStruct", {}
             ),

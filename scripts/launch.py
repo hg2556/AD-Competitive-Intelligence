@@ -197,7 +197,7 @@ def build():
     site.mkdir(exist_ok=False)
     shutil.copy(a/'share.png',site/'share.png')
     (site/'mark.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none">\n<path fill="#103f39" d="M46 13C43 2 25 3 22 15C12 15 5 24 8 35C0 40 0 55 8 61C5 73 14 82 24 81C28 94 46 93 46 81Z"/>\n<g stroke="#faf9f4" stroke-width="4.5" stroke-linecap="round"><path d="M20 12Q18 29 33 30M8 35Q23 33 23 48Q23 54 16 57M46 42Q33 42 33 55M22 82Q20 67 34 67M32 20L32 30"/></g>\n<path fill="#087667" d="M50 6A42 42 0 0 1 50 90Z"/>\n<g stroke="#faf9f4" stroke-width="4" stroke-linecap="round"><path d="M52 7C76 22 76 74 52 89M50 48H93M50 28Q71 28 84 21M50 68Q71 68 84 75"/></g>\n<g transform="rotate(-42 63 67)"><rect x="29" y="53" width="68" height="28" rx="14" fill="#faf9f4" stroke="#faf9f4" stroke-width="12"/><rect x="29" y="53" width="68" height="28" rx="14" stroke="#a54121" stroke-width="5"/><path d="M63 53H83A14 14 0 0 1 83 81H63Z" fill="#a54121"/></g>\n</svg>')
-    for file in ('edition.js','edition.css','hybrid.css','Geist.ttf','Geist-OFL.txt','neuron.webp'):
+    for file in ('edition.js','research-selection.js','edition.css','hybrid.css','Geist.ttf','Geist-OFL.txt','neuron.webp'):
         shutil.copy(Path('scripts')/file,site/file)
     # Start data downloads before parsing the embedded legacy interface.
     boot = """<style>
@@ -231,7 +231,7 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     from search_order import canonical_search
     public=canonical_search(s).replace('</head>',boot+'</head>',1)
     rev=hashlib.sha256((site/'edition.js').read_bytes()).hexdigest()[:12]
-    (site/path).write_text(public.replace('</body>',f'<script defer src="edition.js?v={rev}"></script></body>',1))
+    (site/path).write_text(public.replace('</body>',f'<script defer src="research-selection.js?v={hashlib.sha256((site / "research-selection.js").read_bytes()).hexdigest()[:12]}"></script><script defer src="edition.js?v={rev}"></script></body>',1))
     for p in Path('data').rglob('*'):
         check(not p.is_symlink() and (p.is_dir() or p.suffix in ['.json','.csv','.html']) and not p.name.startswith('.'),'Unexpected public file '+str(p))
     shutil.copytree('data',site/'data',ignore=shutil.ignore_patterns(*WORKING_FILES))
