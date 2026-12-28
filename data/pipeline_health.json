@@ -47,7 +47,7 @@
   },
   "source discovery": {
    "service": "ingestion",
-   "status": "ok",
+   "status": "reused",
    "finished": "2026-12-28T20:32:57+00:00",
    "seconds": 27.5,
    "attempts": 1,
@@ -56,7 +56,7 @@
   },
   "announcements": {
    "service": "ingestion",
-   "status": "ok",
+   "status": "reused",
    "finished": "2026-12-28T20:37:51+00:00",
    "seconds": 294.4,
    "attempts": 1,
@@ -65,7 +65,7 @@
   },
   "company pages": {
    "service": "ingestion",
-   "status": "ok",
+   "status": "reused",
    "finished": "2026-12-28T20:38:08+00:00",
    "seconds": 16.9,
    "attempts": 1,
@@ -74,7 +74,7 @@
   },
   "source coverage": {
    "service": "ingestion",
-   "status": "ok",
+   "status": "reused",
    "finished": "2026-12-28T20:38:08+00:00",
    "seconds": 0.1,
    "attempts": 1,
@@ -120,239 +120,245 @@
   "cross-source records": {
    "service": "entities",
    "status": "ok",
-   "finished": "2026-12-28T20:38:13+00:00",
-   "seconds": 2.6,
+   "finished": "2026-12-28T21:27:01+00:00",
+   "seconds": 3.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:13+00:00",
+   "last_success": "2026-12-28T21:27:01+00:00",
    "fingerprint": "595bb24cf8f8151e"
   },
   "normalized entities": {
    "service": "entities",
    "status": "ok",
-   "finished": "2026-12-28T20:38:13+00:00",
+   "finished": "2026-12-28T21:27:01+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:13+00:00",
+   "last_success": "2026-12-28T21:27:01+00:00",
    "fingerprint": "ce72f90563f5f887"
   },
   "program review queue": {
    "service": "verification",
    "status": "ok",
-   "finished": "2026-12-28T20:38:14+00:00",
-   "seconds": 0.5,
+   "finished": "2026-12-28T21:27:01+00:00",
+   "seconds": 0.6,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:14+00:00",
+   "last_success": "2026-12-28T21:27:01+00:00",
    "fingerprint": "2c6b77b862fd1df4"
   },
   "registry reconciliation": {
    "service": "verification",
    "status": "ok",
-   "finished": "2026-12-28T20:38:15+00:00",
-   "seconds": 1.2,
+   "finished": "2026-12-28T21:27:03+00:00",
+   "seconds": 1.4,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:15+00:00",
+   "last_success": "2026-12-28T21:27:03+00:00",
    "fingerprint": "0123d32c69826974"
   },
   "events": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:15+00:00",
+   "finished": "2026-12-28T21:27:03+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:15+00:00",
+   "last_success": "2026-12-28T21:27:03+00:00",
    "fingerprint": "d07a0ca8d08a2287"
   },
   "scientific signals": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:20+00:00",
-   "seconds": 5.0,
+   "finished": "2026-12-28T21:27:10+00:00",
+   "seconds": 6.7,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:20+00:00",
+   "last_success": "2026-12-28T21:27:10+00:00",
    "fingerprint": "a0d49f0c3e3c5144"
   },
   "therapeutic evolution": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:20+00:00",
+   "finished": "2026-12-28T21:27:10+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:20+00:00",
+   "last_success": "2026-12-28T21:27:10+00:00",
    "fingerprint": "e07596d3b03c3486"
   },
   "drug and trial profiles": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
-   "seconds": 1.5,
+   "finished": "2026-12-28T21:27:12+00:00",
+   "seconds": 1.9,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:12+00:00",
    "fingerprint": "67102174ec8f1eec"
   },
   "clinical results": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
+   "finished": "2026-12-28T21:27:12+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:12+00:00",
    "fingerprint": "d2e64e36d6be61e0"
   },
   "mechanism review packets": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
+   "finished": "2026-12-28T21:27:12+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:12+00:00",
    "fingerprint": "0b03ed158caf5c92"
   },
   "target network": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
+   "finished": "2026-12-28T21:27:12+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:12+00:00",
    "fingerprint": "78b2113ca0b5de9e"
   },
   "pipeline history": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
+   "finished": "2026-12-28T21:27:12+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:12+00:00",
    "fingerprint": "2f614bd85c8e3763"
   },
   "weekly digest": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
+   "finished": "2026-12-28T21:27:12+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:12+00:00",
    "fingerprint": "4026e99d8cc115ad"
   },
   "ownership and evidence history": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
-   "seconds": 0.2,
+   "finished": "2026-12-28T21:27:12+00:00",
+   "seconds": 0.3,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:12+00:00",
    "fingerprint": "d6a15199e85514d2"
   },
   "company evidence": {
    "service": "intelligence",
    "status": "ok",
-   "finished": "2026-12-28T20:38:22+00:00",
+   "finished": "2026-12-28T21:27:13+00:00",
    "seconds": 0.3,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:22+00:00",
+   "last_success": "2026-12-28T21:27:13+00:00",
    "fingerprint": "83849479f804bd02"
   },
   "dataset validation": {
    "service": "quality",
    "status": "ok",
-   "finished": "2026-12-28T20:38:23+00:00",
+   "finished": "2026-12-28T21:27:13+00:00",
    "seconds": 0.7,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:23+00:00",
+   "last_success": "2026-12-28T21:27:13+00:00",
    "fingerprint": "30c87cf566af28a1"
   },
   "coverage snapshot": {
    "service": "quality",
    "status": "ok",
-   "finished": "2026-12-28T20:38:23+00:00",
+   "finished": "2026-12-28T21:27:14+00:00",
    "seconds": 0.2,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:23+00:00",
+   "last_success": "2026-12-28T21:27:14+00:00",
    "fingerprint": "6ceb0d2f433c7861"
   },
   "public dataset": {
    "service": "quality",
    "status": "ok",
-   "finished": "2026-12-28T20:38:25+00:00",
-   "seconds": 1.2,
+   "finished": "2026-12-28T21:27:15+00:00",
+   "seconds": 1.5,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:25+00:00",
+   "last_success": "2026-12-28T21:27:15+00:00",
    "fingerprint": "e3247c77b427ce9e"
   },
   "unified database": {
    "service": "quality",
    "status": "ok",
-   "finished": "2026-12-28T20:38:26+00:00",
-   "seconds": 1.3,
+   "finished": "2026-12-28T21:27:17+00:00",
+   "seconds": 1.7,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:26+00:00",
+   "last_success": "2026-12-28T21:27:17+00:00",
    "fingerprint": "0f4310660219ab62"
   },
   "review desk": {
    "service": "quality",
    "status": "ok",
-   "finished": "2026-12-28T20:38:26+00:00",
+   "finished": "2026-12-28T21:27:17+00:00",
    "seconds": 0.2,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:26+00:00",
+   "last_success": "2026-12-28T21:27:17+00:00",
    "fingerprint": "f223a0873286993c"
   },
   "website": {
    "service": "publication",
    "status": "ok",
-   "finished": "2026-12-28T20:40:06+00:00",
-   "seconds": 99.4,
+   "finished": "2026-12-28T21:28:34+00:00",
+   "seconds": 76.9,
    "attempts": 1,
-   "last_success": "2026-12-28T20:40:06+00:00",
-   "fingerprint": "2c4f0ce3b83f1bec"
+   "last_success": "2026-12-28T21:28:34+00:00",
+   "fingerprint": "a6fbd7138f9cafc7"
   },
   "installed files": {
    "service": "publication",
    "status": "ok",
-   "finished": "2026-12-28T20:40:06+00:00",
-   "seconds": 0.5,
+   "finished": "2026-12-28T21:28:35+00:00",
+   "seconds": 0.6,
    "attempts": 1,
-   "last_success": "2026-12-28T20:40:06+00:00",
+   "last_success": "2026-12-28T21:28:35+00:00",
    "fingerprint": "d7daf95bd863d9c5"
   },
   "release contents": {
    "service": "publication",
    "status": "ok",
-   "finished": "2026-12-28T20:40:06+00:00",
+   "finished": "2026-12-28T21:28:35+00:00",
    "seconds": 0.2,
    "attempts": 1,
-   "last_success": "2026-12-28T20:40:06+00:00",
+   "last_success": "2026-12-28T21:28:35+00:00",
    "fingerprint": "a58f91320df46069"
   },
   "links and evidence": {
    "service": "publication",
    "status": "ok",
-   "finished": "2026-12-28T20:40:07+00:00",
-   "seconds": 1.0,
+   "finished": "2026-12-28T21:28:36+00:00",
+   "seconds": 1.3,
    "attempts": 1,
-   "last_success": "2026-12-28T20:40:07+00:00",
-   "fingerprint": "4626878958211cb0"
+   "last_success": "2026-12-28T21:28:36+00:00",
+   "fingerprint": "c9a683991b1788bc"
   },
   "financial freshness": {
    "service": "entities",
    "status": "ok",
-   "finished": "2026-12-28T20:38:10+00:00",
-   "seconds": 2.1,
+   "finished": "2026-12-28T21:26:57+00:00",
+   "seconds": 1.2,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:10+00:00",
+   "last_success": "2026-12-28T21:26:57+00:00",
    "fingerprint": "814420a09434bf3f"
   },
   "publication date recovery": {
    "service": "entities",
    "status": "ok",
-   "finished": "2026-12-28T20:38:11+00:00",
+   "finished": "2026-12-28T21:26:58+00:00",
    "seconds": 0.1,
    "attempts": 1,
-   "last_success": "2026-12-28T20:38:11+00:00",
+   "last_success": "2026-12-28T21:26:58+00:00",
    "fingerprint": "47a286d29df46d6d"
   }
  },
  "runs": [
+  {
+   "id": "52389031653",
+   "event": "push",
+   "mode": "rebuild",
+   "started": "2026-12-28T21:26:56+00:00"
+  },
   {
    "id": "52379814681",
    "event": "push",
@@ -438,5 +444,5 @@
    "started": "2026-12-24T16:20:54+00:00"
   }
  ],
- "updated": "2026-12-28T20:32:29+00:00"
+ "updated": "2026-12-28T21:26:56+00:00"
 }
