@@ -54,14 +54,14 @@ def share(value):
 
 
 def evidence_queue(release):
-    """Work that still needs a person: baseline programs and companies without a newsroom source."""
+    """Historical baseline cohort and source coverage gaps; machine claims separate."""
     def link(url, text):
         return f'<a href="{h(url)}">{h(text)}</a>' if str(url or '').startswith('https://') else h(text)
     programs = [[f'<a href="/drugs/{h(r["id"])}/">{h(r["asset"])}</a>', ' · '.join(link(x['source'], f'{x["id"]} {x["status"] or "unknown"}') for x in r['links']) or 'No linked study',
                  h(r['evidence_state'])] for r in release['baseline']]
     companies = [[h(r['name']), link(r['official'], 'Company website') if r['official'] else 'Unknown', h(str(r['news_status']).replace('_', ' '))] for r in release['source_queue']]
     warnings = ''.join(f'<li>{h(x["message"])}</li>' for x in release['validation_issues'])
-    return (f'<h2>Open evidence work</h2><details><summary>Baseline programs not yet approved by a reviewer · {len(programs)}</summary>{table(["Program", "Linked studies", "Evidence"], programs, "Baseline programs")}</details>'
+    return (f'<h2>Evidence work</h2><p><a href="/quality/#autonomous-scientific-review">Autonomous scientific review: checked facts and unresolved claims</a></p><details><summary>Historical baseline cohort (not an outstanding task count) · {len(programs)}</summary>{table(["Program", "Linked studies", "Evidence"], programs, "Baseline programs")}</details>'
             f'<details><summary>Directory names without a collected newsroom · {len(companies)}</summary>{table(["Name", "Website", "Newsroom"], companies, "Source queue")}</details>'
             + (f'<details><summary>Validation warnings · {len(release["validation_issues"])}</summary><ul>{warnings}</ul></details>' if warnings else ''))
 
@@ -96,7 +96,7 @@ def health(site, db, state, release, beacon):
 <h2>Evidence links</h2>{table(["Measure", "Result"], [[h(k), share(v)] for k, v in checks], "Evidence links")}
 <h2>Source coverage of {s["monitored"]} monitored companies</h2><p>The target is 95%. Each kind of source is counted separately, because a trial record is not a substitute for a company’s own disclosure.</p>{table(["Source", "Companies covered"], [[h(k), share(v)] for k, v in coverage], "Source coverage")}
 {evidence_queue(release)}
-<h2>Changes proposed for review · {len(proposals)}</h2><p>The registry disagrees with the recorded stage or status. Nothing changes until the owner approves it.</p><details><summary>Show proposals</summary>{table(["Program", "Field", "Recorded", "Registry", "Evidence"], [[f'<a href="/drugs/{h(p["program"])}/">{h(p["asset"])}</a>', h(p["field"]), h(p["current"]), h(p["registry"]), f'<a href="{h(p["evidence"])}">{h(p["trial"])}</a>'] for p in proposals], "Proposals")}</details>
+<h2>Changes proposed for review · {len(proposals)}</h2><p>The registry disagrees with the recorded stage or status. Recorded stage and status are retained; automated trial-level facts appear separately. Authorized approval remains optional.</p><details><summary>Show proposals</summary>{table(["Program", "Field", "Recorded", "Registry", "Evidence"], [[f'<a href="/drugs/{h(p["program"])}/">{h(p["asset"])}</a>', h(p["field"]), h(p["current"]), h(p["registry"]), f'<a href="{h(p["evidence"])}">{h(p["trial"])}</a>'] for p in proposals], "Proposals")}</details>
 <h2>Automation</h2><p>Latest recorded ingestion and build steps; publication outcome and scheduled alert status are verified in GitHub Actions. A successful collector can still have individual source gaps.</p>{table(["Service", "Step", "Latest result", "Last success, UTC", "Seconds"], rows, "Automation steps")}
 <p>{'<a href="/data/pipeline_health.json">Run history</a> · ' if state["runs"] else ''}<a href="/data/atlas_db.json">Unified database</a> · <a href="/data/release-quality.json">Source checksums</a></p>'''
     write(site, 'health/', document('health/', 'Platform status', 'What the Atlas checked, what it could not check, and when each source last worked.', body, beacon, index=False))

@@ -97,7 +97,7 @@ def build(site,beacon):
         waiting=c['review']!='curated'
         unanswered=c['later'].startswith('No confirmed')
         validate(re.fullmatch(r'S[0-9]+',i) and len(c['sources'])>=(1 if unanswered else 2) and all(safe(u) for u in c['sources']),'Comparison needs a public source for each side '+i)
-        cases[i]=dict(pathway=names[c['categories'][0]],earlier=c['earlier'],alternative=c['later'],observation=c['observed'],hypothesis=c['hypothesis'],difference=c['difference'],risk=c['uncertainty'],grade='Sources linked · expert review pending' if waiting else 'Reviewed comparison',result=c['result'],date=c['checked'],author='Expert review pending' if waiting else 'Authorized reviewer',old=c['sources'][0],new='' if unanswered else c['sources'][1],other=(c['sources']+['',''])[2],open=unanswered,codes=[],pending=waiting)
+        cases[i]=dict(pathway=names[c['categories'][0]],earlier=c['earlier'],alternative=c['later'],observation=c['observed'],hypothesis=c['hypothesis'],difference=c['difference'],risk=c['uncertainty'],grade='Sources linked · automated review, not expert-approved' if waiting else 'Reviewed comparison',result=c['result'],date=c['checked'],author='No expert approval' if waiting else 'Authorized reviewer',old=c['sources'][0],new='' if unanswered else c['sources'][1],other=(c['sources']+['',''])[2],open=unanswered,codes=[],pending=waiting)
         if c.get('program'):cases[i]['program']=c['program']
     for c in db['comparisons']:
         if c['id'] in cases:cases[c['id']]['categories']=c['categories']
@@ -123,14 +123,14 @@ def build(site,beacon):
         validate(group,'No comparison for '+name)
         tree=''.join(branch(i) for i in group)
         pending=sum(bool(cases[i].get('pending')) for i in group)
-        forest+=f'<details open class="evTree" id="{k}"><summary>{h(name)} · {len(group)}{" · "+str(pending)+" awaiting expert review" if pending else ""}</summary>{tree}{a("/therapies/#"+k,"Pathway, timeline and programs")}</details>'
+        forest+=f'<details open class="evTree" id="{k}"><summary>{h(name)} · {len(group)}{" · "+str(pending)+" without expert approval" if pending else ""}</summary>{tree}{a("/therapies/#"+k,"Pathway, timeline and programs")}</details>'
     other=[i for i,c in cases.items() if not c.get('categories')]
     if other:forest+='<details open class="evTree"><summary>Other reviewed comparisons</summary>'+''.join(branch(i) for i in other)+'</details>'
     # Former pathway pages now live in the Therapeutic Atlas. Their addresses keep working.
     for p,group in paths.items():
         moved(site,'evolution/'+slug(p)+'/',lineage(cases[group[0]]),p)
     reviewed=len(cases)-sum(bool(c.get('pending')) for c in cases.values())
-    page('evolution/','What changed after a setback?','Failure-Informed Therapeutic Evolution (FITE): documented setbacks compared with later designs, across ten therapeutic categories. Arrows indicate comparisons, not documented succession.',f'''<p>{len(cases)} comparisons · {reviewed} reviewed · {len(cases)-reviewed} with sources linked and expert review pending. A comparison can appear in more than one category.</p><input id="evQuery" type="search" placeholder="Find a drug or pathway" aria-label="Filter comparisons"><button id="evExpand">Collapse all</button><p id="evTotal" aria-live="polite"></p>{forest}''')
+    page('evolution/','What changed after a setback?','Failure-Informed Therapeutic Evolution (FITE): documented setbacks compared with later designs, across ten therapeutic categories. Arrows indicate comparisons, not documented succession.',f'''<p>{len(cases)} comparisons · {reviewed} reviewed · {len(cases)-reviewed} with source-linked hypotheses (no expert approval). A comparison can appear in more than one category.</p><input id="evQuery" type="search" placeholder="Find a drug or pathway" aria-label="Filter comparisons"><button id="evExpand">Collapse all</button><p id="evTotal" aria-live="polite"></p>{forest}''')
     registry={t['nct_id']:t for t in read('data/clinical_trials.json')['trials']}
     derived={2:'target engagement|occupancy',3:'cerebrospinal|brain penetration',4:'dose|titration',5:'mild|early|prodromal|preclinical',6:'inclusion|eligibility|age ',7:'biomarker|amyloid pet|tau pet|p-tau',8:'CDR|ADAS|ADCS|MMSE|primary outcome',9:'safety|adverse|ARIA',10:'recruitment|enrollment|randomized'}
     ratings={}
