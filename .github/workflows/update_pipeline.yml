@@ -86,6 +86,7 @@ jobs:
           test "$status" = 0
           node Checks/worker.mjs
           node Checks/model.cjs
+          node Checks/home_selection.cjs
           python Checks/test_extras.py
 
       - name: Apply approved scientific updates
@@ -121,6 +122,7 @@ jobs:
       - name: 6 · Publication
         env:
           CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
+          ATLAS_GATED_REGISTRY_FEED: ${{ vars.ATLAS_GATED_REGISTRY_FEED }}
           ATLAS_PORTFOLIO_BACKFILL: ${{ inputs.portfolio_backfill }}
           ATLAS_PUBLISH_FMP: ${{ vars.ATLAS_PUBLISH_FMP }}
           ATLAS_PUBLISH_FMP_HISTORY: ${{ vars.ATLAS_PUBLISH_FMP_HISTORY }}
@@ -129,6 +131,7 @@ jobs:
         run: |
           python scripts/pipeline.py publication
           node --check site/edition.js
+          node --check site/research-selection.js
           node lab/smoke.cjs
 
       - name: Check public files and record recovery checksum
