@@ -12,6 +12,18 @@ on:
         description: "Prioritize legacy intervention metadata (bounded extended collection)"
         type: boolean
         default: false
+      verify_only:
+        description: "Check an existing published release without collecting or deploying"
+        type: boolean
+        default: false
+      verification_run_id:
+        description: "Existing run ID (number in the Actions run URL)"
+        type: string
+        default: ""
+      verification_attempt:
+        description: "Existing run attempt (usually 1)"
+        type: string
+        default: "1"
   push:
     branches: [main]
     paths-ignore:
@@ -28,6 +40,7 @@ jobs:
     if: >-
       github.repository == 'hg2556/AD-Competitive-Intelligence' &&
       github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_dispatch' || !inputs.verify_only) &&
       (
         github.event_name == 'schedule' ||
         (github.event_name != 'issues' && github.actor_id == '77214521') ||
@@ -67,7 +80,10 @@ jobs:
       - name: Check installation and run tests
         run: |
           python scripts/master_check.py
-          python -m unittest discover -s tests
+          status=0
+          env -u GITHUB_STEP_SUMMARY -u GITHUB_OUTPUT -u GITHUB_ENV python -m unittest discover -s tests > "$RUNNER_TEMP/atlas-tests.log" 2>&1 || status=$?
+          sed 's/^/test: /' "$RUNNER_TEMP/atlas-tests.log"
+          test "$status" = 0
           node Checks/worker.mjs
           node Checks/model.cjs
           python Checks/test_extras.py
@@ -118,9 +134,10 @@ jobs:
       - name: Check public files and record recovery checksum
         run: |
           python scripts/launch.py --verify
+          python scripts/master_check.py --check-release
           sha256sum site/manifest.json >> "$GITHUB_STEP_SUMMARY"
       - name: Save release backup
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.0
         with:
           name: atlas-${{ github.run_id }}-${{ github.run_attempt }}
           path: site/
@@ -131,12 +148,12 @@ jobs:
         run: bash scripts/publish_checked.sh
 
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6.0.0
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v5.0.0
         with:
-          name: github-pages
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: site
           retention-days: 7
 
@@ -147,13 +164,13 @@ jobs:
 
       - name: Deploy website
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.0
         with:
-          artifact_name: github-pages
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
-      - name: Verify published dashboard
+      - name: Verify exact public release (automatic bounded retries)
         env:
-          SITE: ${{ steps.deployment.outputs.page_url }}
+          SITE: https://neurodrugatlas.com/
         run: python scripts/master_check.py --probe "$SITE"
 
       - name: Check public account configuration (no email or user access)
@@ -164,5 +181,50 @@ jobs:
           echo 'Public account configuration responded. Real OTP, subscription and cross-device tests require the owner test account.' >> "$GITHUB_STEP_SUMMARY"
 
       - name: Report sources that stopped updating
-        if: github.event_name == 'schedule'
+        if: always() && !cancelled() && github.event_name == 'schedule' && steps.deployment.outcome == 'success'
         run: python scripts/pipeline.py alert
+
+  verify-existing-release:
+    if: >-
+      github.repository == 'hg2556/AD-Competitive-Intelligence' &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'workflow_dispatch' && inputs.verify_only &&
+      github.actor_id == '77214521' && github.triggering_actor == 'hg2556'
+    concurrency:
+      group: ad-platform
+      cancel-in-progress: false
+    permissions:
+      actions: read
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate release provenance
+        env:
+          RUN_ID: ${{ inputs.verification_run_id }}
+          ATTEMPT: ${{ inputs.verification_attempt }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$RUN_ID" =~ ^[0-9]+$ && "$ATTEMPT" =~ ^[1-9][0-9]*$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/attempts/$ATTEMPT" | jq -e '.head_branch=="main" and .status=="completed" and .path==".github/workflows/update_pipeline.yml" and .repository.id==1493194984 and .head_repository.id==1493194984'
+      - uses: actions/download-artifact@v8.0.1
+        with:
+          name: atlas-${{ inputs.verification_run_id }}-${{ inputs.verification_attempt }}
+          run-id: ${{ inputs.verification_run_id }}
+          github-token: ${{ github.token }}
+          path: site
+      - name: Confirm backup and check public release only
+        env:
+          RUN_ID: ${{ inputs.verification_run_id }}
+          ATTEMPT: ${{ inputs.verification_attempt }}
+        run: |
+          python scripts/launch.py --verify
+          test -f site/deployment.json || { echo "This backup predates release receipts; use a new release."; exit 1; }
+          python scripts/master_check.py --probe https://neurodrugatlas.com/ --expected-run "$RUN_ID" --expected-attempt "$ATTEMPT"
