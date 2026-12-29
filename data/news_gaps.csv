@@ -1,20 +1,20 @@
 ﻿company,status,last_success,errors,source,recently_lost
 AC Immune,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 4}",https://ir.acimmune.com/,False
-AbbVie,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 3, 'Origin paused after robots access failure': 4}",https://investors.abbvie.com/,False
+AbbVie,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 4, 'Origin paused after robots access failure': 5}",https://investors.abbvie.com/,False
 Alnylam Pharmaceuticals,No article/feed retrieval confirmed,2026-12-26T16:56:35.560744+00:00,{'Article identity/date not established': 24},https://investors.alnylam.com/press-releases,False
 Alpha Cognition,No article/feed retrieval confirmed,2026-12-26T16:56:35.560744+00:00,{'Article identity/date not established': 24},https://www.alphacognition.com/investors/news/,False
 BioVie,No article/feed retrieval confirmed,,{'Article identity/date not established': 2},https://investors.bioviepharma.com/news/default.aspx,False
 Biogen,No article/feed retrieval confirmed,,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 5}",https://investors.biogen.com/news/news-releases,False
+Bristol Myers Squibb,Empty feed,2026-12-29T18:16:43.689861+00:00,{'Article identity/date not established': 1},https://news.bms.com/news/default.aspx,True
 Denali Therapeutics,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 5}",https://investors.denalitherapeutics.com/,False
 Editas Medicine,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 9, 'Outside configured source hosts': 1}",https://www.editasmedicine.com/newsroom/,False
-Eli Lilly,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 4, 'Origin paused after robots access failure': 3}",https://investor.lilly.com/rss-news-feeds,False
+Eli Lilly,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 5, 'Origin paused after robots access failure': 3}",https://investor.lilly.com/rss-news-feeds,False
 Grifols,No article/feed retrieval confirmed,,"{'Article identity/date not established': 22, 'robots.txt disallows retrieval': 2}",https://www.grifols.com/en/press-releases,False
-Ionis Pharmaceuticals,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 3, 'Origin paused after robots access failure': 3}",https://ir.ionis.com/,False
+Ionis Pharmaceuticals,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 4, 'Origin paused after robots access failure': 3}",https://ir.ionis.com/,False
 Johnson & Johnson,No article/feed retrieval confirmed,,"{'syntax error': 2, 'HTTP Error 404': 1, 'Article identity/date not established': 3}",https://www.jnj.com/latest-news,False
 Korsana Biosciences,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 3}",https://investors.korsana.com/news-events/news-releases,False
 Lexeo Therapeutics,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 5}",https://ir.lexeotx.com/news-events/news-releases,False
 Lycia Therapeutics,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 2, 'Origin paused after robots access failure': 4}",https://ir.lyciatx.com/news-events/press-releases,False
-MapLight Therapeutics,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 2, 'HTTP Error 504': 1}",https://ir.maplightrx.com/news-events/news-releases,False
 Novartis,No article/feed retrieval confirmed,,{'HTTP Error 403': 27},https://www.novartis.com/investors,False
 Novo Nordisk,No article/feed retrieval confirmed,,"{'Response exceeds size limit': 1, 'Article identity/date not established': 8}",https://www.novonordisk.com/investors.html,False
 uniQure,No article/feed retrieval confirmed,,{},https://www.uniqure.com/investors-media/press-releases,False
@@ -27,7 +27,6 @@ AltPep Corporation,Empty feed,,{'not well-formed (invalid token)': 3},https://al
 Amyloid Solution,No article/feed retrieval confirmed,,{'Redirect outside configured hosts': 1},https://amyloidsolution.com/,False
 Araclon Biotech,No article/feed retrieval confirmed,,{},https://www.araclon.com/en/home,False
 Artery Therapeutics,No article/feed retrieval confirmed,,{'HTTP Error 404': 1},https://www.arterytx.com/,False
-Atalanta Therapeutics,No article/feed retrieval confirmed,2026-12-26T16:56:35.560744+00:00,"{'Outside configured source hosts': 3, 'Article identity/date not established': 2}",https://arexeratx.com/news/,False
 Axon Neuroscience,No article/feed retrieval confirmed,,{'HTTP Error 404': 1},https://www.axon-neuroscience.eu/,False
 Beijing Joekai Biotechnology,Manual review required,,{},,False
 BeyondBio,No article/feed retrieval confirmed,,"{'robots.txt unavailable': 1, 'Origin paused after robots access failure': 1}",https://www.beyondbio.co.kr/,False
@@ -36,12 +35,11 @@ BioArctic,No article/feed retrieval confirmed,2026-12-25T17:05:19.450397+00:00,{
 CLAIRIgene,Manual review required,,{},,False
 Cenna Biosciences,No article/feed retrieval confirmed,,{},https://cennabiosciences.com/,False
 Cerecin,No article/feed retrieval confirmed,,"{'Article identity/date not established': 23, 'Response exceeds size limit': 1}",https://cerecin.com/news,False
-Eisai,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'HTTP Error 404': 1, 'Origin paused after robots access failure': 3, 'Article identity/date not established': 4}",https://www.eisai.com/ir/,False
+Eisai,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 404': 1, 'HTTP Error 403': 1, 'Origin paused after robots access failure': 3, 'Article identity/date not established': 4}",https://www.eisai.com/ir/,False
 Elixiron Immunotherapeutics,No article/feed retrieval confirmed,,{},https://elixiron.com/about.php,False
 Epoch Biotech,Empty feed,,{},https://epochbiotech.com/news/,False
 Excelsior,Manual review required,,{},,False
-GSK,No article/feed retrieval confirmed,2026-12-29T15:47:42.855230+00:00,"{'not well-formed (invalid token)': 1, 'Response exceeds size limit': 1, 'Article identity/date not established': 18}",https://www.gsk.com/en-gb/media/press-releases/,True
-Genentech,No article/feed retrieval confirmed,2026-12-26T16:56:35.560744+00:00,"{'Redirect outside configured hosts': 13, 'Article identity/date not established': 12}",https://www.gene.com/media/press-releases,False
+Genentech,No article/feed retrieval confirmed,2026-12-26T16:56:35.560744+00:00,"{'Article identity/date not established': 12, 'HTTP Error 410': 1, 'Redirect outside configured hosts': 11}",https://www.gene.com/media/press-releases,False
 Intra-Cellular Therapies,Manual review required,,{},,False
 Inventage Lab,No article/feed retrieval confirmed,,{},https://inventagelab.com/en/press-room,False
 KeifeRx,No article/feed retrieval confirmed,,{},https://www.keiferx.com/media,False
@@ -51,20 +49,18 @@ Klotho Sciences,No article/feed retrieval confirmed,,{'HTTP Error 404': 1},https
 Lighthouse Pharmaceuticals,No article/feed retrieval confirmed,,{},https://www.lighthousepharma.com,False
 Luye Pharma,No article/feed retrieval confirmed,,{'HTTP Error 404': 1},https://www.luye.cn/lvye_en/news.php,False
 NSC Therapeutics,No article/feed retrieval confirmed,,{'duplicate attribute': 3},https://www.nsctherapeutics.com/,False
-NeuroBiogen,No article/feed retrieval confirmed,,"{'robots.txt unavailable': 1, 'Origin paused after robots access failure': 3}",https://neurobiogen.com/eng/communication/news.php,False
+NeuroBiogen,No article/feed retrieval confirmed,,"{'HTTP Error 404': 1, 'Article identity/date not established': 12}",https://neurobiogen.com/eng/communication/news.php,False
 NeuroPro Therapeutics,No article/feed retrieval confirmed,,{},https://neuropro.io/news/,False
 NeuroTherapia,No article/feed retrieval confirmed,,{},https://www.neurotherapia.com/press-releases,False
 NextCure,No article/feed retrieval confirmed,2026-12-22T02:47:35.663335+00:00,"{'HTTP Error 403': 1, 'Origin paused after robots access failure': 2, 'Redirect outside configured hosts': 2}",https://ir.nextcure.com/news-releases,False
 Noah Pharmaceuticals,No article/feed retrieval confirmed,,{},https://noah-pharma.com/,False
 Nuravax,No article/feed retrieval confirmed,,"{'Response exceeds size limit': 1, 'HTTP Error 404': 1}",https://nuravax.com/,False
 Oligomerix,No article/feed retrieval confirmed,,{'robots.txt disallows retrieval': 11},https://oligomerix.com/news-category/news/,False
-Ono Pharmaceutical,No article/feed retrieval confirmed,2026-12-26T16:56:35.560744+00:00,{'Article identity/date not established': 24},https://www.ono-pharma.com/en/news,False
 PRInnovation,No article/feed retrieval confirmed,,{},https://www.sprind.org/en/projects/prinnovation,False
 Perha Pharmaceuticals,No article/feed retrieval confirmed,,{'robots.txt disallows retrieval': 2},https://www.perha-pharma.com/,False
 Pharmacobio,Manual review required,,{},,False
 RAMO,Manual review required,,{},,False
-Roche,No article/feed retrieval confirmed,2026-12-29T15:47:42.855230+00:00,{'Article identity/date not established': 18},https://www.roche.com/investors,True
-Rznomics,No article/feed retrieval confirmed,,{'not well-formed (invalid token)': 1},https://www.rznomics.com/,False
+Rznomics,No article/feed retrieval confirmed,,"{'human verification required': 1, 'not well-formed (invalid token)': 1}",https://www.rznomics.com/,False
 Samsung Pharmaceutical,No article/feed retrieval confirmed,,"{'HTTP Error 404': 1, 'Article identity/date not established': 6}",https://www.sspharm.co.kr/new/sub_customer/news.php,False
 Selonterra,Empty feed,,{'Outside configured source hosts': 1},https://selonterra.com/,False
 Shanghai Auzone Biological,No article/feed retrieval confirmed,,"{'HTTP Error 404': 1, 'Article identity/date not established': 15}",https://www.auzonebio.com/news,False

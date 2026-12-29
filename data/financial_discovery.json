@@ -311,7 +311,7 @@
       "classification": "Unverified discovery lead",
       "listing": "Needs verification",
       "parent": "",
-      "status": "No current supported financial facts",
+      "status": "current facts",
       "reason": "exact legal name",
       "candidates": [
         {
@@ -326,13 +326,13 @@
       "ticker": "AVXL",
       "issuer": "ANAVEX LIFE SCIENCES CORP.",
       "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1314052",
-      "metrics_available": 0,
+      "metrics_available": 14,
       "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-08-28",
-        "end": "2026-06-30",
-        "accn": "0001731122-26-001167",
-        "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001167/e7886_10-q.htm"
+        "form": "10-K",
+        "filed": "2026-12-29",
+        "end": "2026-09-30",
+        "accn": "0001731122-26-001575",
+        "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001575/e8143_10-k.htm"
       }
     },
     {
@@ -12587,9 +12587,10 @@
     "monitored_matched": 37,
     "distinct_issuers": 37,
     "review_entries": 835,
-    "current_issuers": 30,
+    "current_issuers": 31,
     "retrieval_failures": 0
   },
   "index": "https://www.sec.gov/files/company_tickers.json",
-  "preview": false
+  "preview": false,
+  "financial_status_checked": "2026-12-29"
 }

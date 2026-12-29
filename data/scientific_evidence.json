@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T18:50:51.367906+00:00",
-  "total_records": 249,
+  "last_updated": "2026-12-29T22:42:20.497544+00:00",
+  "total_records": 257,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -127,10 +127,12 @@
         "Clinical evidence lead",
         "Potential regulatory event"
       ],
-      "possible_program_ids": [],
+      "possible_program_ids": [
+        "AD-0206"
+      ],
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "match_scope": "title"
     },
     {
       "id": "41e9efc41dcad59682bb",
@@ -714,10 +716,12 @@
       "categories": [
         "Clinical evidence lead"
       ],
-      "possible_program_ids": [],
+      "possible_program_ids": [
+        "AD-0206"
+      ],
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
-      "match_scope": "summary or unresolved"
+      "match_scope": "title"
     },
     {
       "id": "8d65df8a9563dc1a9fb2",
@@ -2052,7 +2056,8 @@
       ],
       "possible_program_ids": [
         "AD-0044",
-        "AD-0171"
+        "AD-0171",
+        "AD-0258"
       ],
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
@@ -2069,7 +2074,9 @@
       "categories": [
         "Clinical evidence lead"
       ],
-      "possible_program_ids": [],
+      "possible_program_ids": [
+        "AD-0258"
+      ],
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
       "match_scope": "summary or unresolved"
@@ -3019,6 +3026,110 @@
       ],
       "possible_program_ids": [
         "AD-0070"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "d6bf4cbaf9c3f26e5155",
+      "title": "Anavex Life Sciences Reports New Publication in Medical Journal Highlighting the Established Precise Autophagy Mechanism with Blarcamesine",
+      "source": "https://anavex.com/news/anavex-life-sciences-reports-new-publication-in-medical-journal-highlighting-the-established-precise-autophagy-mechanism-with-blarcamesine",
+      "source_type": "Company announcement",
+      "company": "Anavex Life Sciences",
+      "date": "2025-08-26",
+      "first_detected": "2026-12-29T22:35:30.853781+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0206"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "ed516f428175874e63dd",
+      "title": "MapLight Therapeutics Announces Initiation of Phase 2 Trial of Novel M₁/M₄ Muscarinic Agonist ML-007C-MA for the Treatment of Alzheimer’s Disease Psychosis",
+      "source": "https://maplightrx.com/maplight-therapeutics-announces-ml-007c-ma-phase-2-initiation-alzheimers-disease-psychosis",
+      "source_type": "Company announcement",
+      "company": "MapLight Therapeutics",
+      "date": "2025-09-17",
+      "first_detected": "2026-12-29T22:35:30.853781+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0078"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "1553671e509709e60392",
+      "title": "MapLight Therapeutics Announces Initiation of Phase 2 Trial of Its Novel M₁/M₄ Muscarinic Agonist ML-007C-MA for the Treatment of Schizophrenia",
+      "source": "https://maplightrx.com/maplight-therapeutics-announces-ml-007c-ma-phase-2-initiation-schizophrenia",
+      "source_type": "Company announcement",
+      "company": "MapLight Therapeutics",
+      "date": "2025-07-07",
+      "first_detected": "2026-12-29T22:35:30.853781+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0078"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "title"
+    },
+    {
+      "id": "7c023dcd17d83dfd5409",
+      "title": "MapLight Therapeutics Announces Initiation of Phase 1 Clinical Trial for ML-007/PAC, Under Development for Schizophrenia and Alzheimer’s Disease Psychosis",
+      "source": "https://maplightrx.com/maplight-therapeutics-an-nounces-initiation-of-phase-1-clinical-trial-for-ml-007-pac-under-development-for-schizophrenia-and-alzheimers-disease-psychosis",
+      "source_type": "Company announcement",
+      "company": "MapLight Therapeutics",
+      "date": "2024-03-28",
+      "first_detected": "2026-12-29T22:35:30.853781+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "0d3139c2edf706a29300",
+      "title": "MapLight Therapeutics Announces Completion of Phase 1 Clinical Trial for Novel M₁/M₄ Muscarinic Agonist in Development for Schizophrenia and Alzheimer’s Disease Psychosis",
+      "source": "https://maplightrx.com/maplight-therapeutics-announces-completion-of-phase-1-clinical-trial-for-novel-m1-m4-muscarinic-agonist-in-development-for-schizophrenia-and-alzheimers-disease-psychosis",
+      "source_type": "Company announcement",
+      "company": "MapLight Therapeutics",
+      "date": "2024-01-03",
+      "first_detected": "2026-12-29T22:35:30.853781+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "e7a6d55a26e28fe7678c",
+      "title": "MapLight Therapeutics Closes $225 Million Series C Funding Round to Advance Pipeline of CNS Therapeutics",
+      "source": "https://maplightrx.com/maplight-therapeutics-closes-225-million-series-c-funding-round-to-advance-pipeline-of-cns-therapeutics",
+      "source_type": "Company announcement",
+      "company": "MapLight Therapeutics",
+      "date": "2023-10-26",
+      "first_detected": "2026-12-29T22:35:30.853781+00:00",
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [
+        "AD-0078"
       ],
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
@@ -4286,6 +4397,39 @@
       "match_scope": "summary or unresolved"
     },
     {
+      "id": "5a2a6ab8178e05d1c06a",
+      "title": "Longitudinal semantic fluency decline and lexical simplification in preclinical Alzheimer's disease: Associations with dementia conversion and biomarkers.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43252533/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 29",
+      "first_detected": null,
+      "categories": [
+        "Preclinical lead",
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
+      "id": "e8ba9be3d275388ee0d9",
+      "title": "Brain-body interactions in Alzheimer's disease: Pathogenesis, blood biomarkers, and therapy.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43250687/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 28",
+      "first_detected": null,
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4509,39 +4653,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:23:20.934777+00:00"
+      "timestamp": "2026-12-29T22:31:48.215374+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-29T18:08:17.420925+00:00"
+      "timestamp": "2026-12-29T22:35:30.853781+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:23:44.385468+00:00"
+      "timestamp": "2026-12-29T22:31:55.429672+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-29T18:50:47.551988+00:00"
+      "timestamp": "2026-12-29T22:41:26.249560+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-29T18:16:48.705858+00:00"
+      "timestamp": "2026-12-29T18:50:51.367906+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-29T18:16:48.705858+00:00"
+      "timestamp": "2026-12-29T18:50:51.367906+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:24:16.737346+00:00"
+      "timestamp": "2026-12-29T22:34:10.791486+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:24:21.699098+00:00"
+      "timestamp": "2026-12-29T22:34:16.123515+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-29T18:50:51.331506+00:00"
+      "timestamp": "2026-12-29T22:42:20.449576+00:00"
     }
   }
 }

@@ -1,15 +1,18 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T01:43:49.231400+00:00",
+  "checked": "2026-12-29T22:34:07.381872+00:00",
   "records": {
     "S01": {
       "claim_sha256": "e0a5eaf528d0e4636a8f59e9689187c8dfb30f76b9272c8776bd03f5d4223aa3",
-      "signature": "c83e32897f7ae455189d8959d69dd01391592b87caf78e7f3d087d9351a3462a",
+      "signature": "75cf22282e6d797e5204ad3b84222d73ac2d359764ccea601c6821c6f84cf89e",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
-          "status": "retrieval failed",
-          "error": "TimeoutError"
+          "status": "retrieved",
+          "pmcid": "PMC9486635",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
+          "body_sha256": "19e6809825ad9e28ed985868b39ac80bd28bc4b471f5835ab89ad1521f44c36f",
+          "paragraphs": 25
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/0001576885/000162828026080412/acumen_altitude-adxtlrx2.htm",
@@ -23,15 +26,20 @@
       "claims": [
         {
           "field": "observed",
-          "status": "full text unavailable"
+          "sentence": 1,
+          "status": "candidate passage (not verified)",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
+          "section": "Statistical Analysis",
+          "locator": "H2-4-NOI220054",
+          "passage_sha256": "9f4260c365030b032ecc9355ca8a1e29e373f13a67d9e7bff4ffc3f88d4c15b3"
         },
         {
           "field": "hypothesis",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "difference",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "later_result",
@@ -39,14 +47,31 @@
         },
         {
           "field": "uncertainty",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         }
       ],
       "changes": [],
       "initial": false,
       "literature_leads": [],
-      "history": [],
-      "last_successful_sources": {}
+      "history": [
+        {
+          "checked": "2026-12-29T19:35:27.734772+00:00",
+          "changes": [
+            "Source access/check status changed: https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
+            "Claim-level passage screening changed; scientific direction not established."
+          ]
+        }
+      ],
+      "last_successful_sources": {
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/": {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
+          "status": "retrieved",
+          "pmcid": "PMC9486635",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
+          "body_sha256": "19e6809825ad9e28ed985868b39ac80bd28bc4b471f5835ab89ad1521f44c36f",
+          "paragraphs": 25
+        }
+      }
     },
     "S02": {
       "claim_sha256": "02334e5da06b6a9401057f741ba3e4160ae96a9e32211d86f13c349a446d6e32",
@@ -90,13 +115,29 @@
           "pmid": "43127839",
           "date": "2026 Dec",
           "source": "https://pubmed.ncbi.nlm.nih.gov/43127839/",
-          "title": "Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation."
+          "title": "Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation.",
+          "screening": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43127839/",
+            "status": "retrieved",
+            "pmcid": "PMC13830904",
+            "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830904/",
+            "body_sha256": "97356e6ac60281fd9de5b3f1909e7e61be9f3c941fe1d9b1559b6df5cda132bd",
+            "paragraphs": 24
+          }
         },
         {
           "pmid": "43195436",
           "date": "2026",
           "source": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
-          "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy."
+          "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
+          "screening": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
+            "status": "retrieved",
+            "pmcid": "PMC13870916",
+            "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13870916/",
+            "body_sha256": "98256c5df080421134c88fabf6518debc3091cedc38dcecf027eb7c8f75f464d",
+            "paragraphs": 86
+          }
         }
       ],
       "history": [],
@@ -186,10 +227,7 @@
           "status": "no matching passage"
         }
       ],
-      "changes": [
-        "Source access/check status changed: https://pubmed.ncbi.nlm.nih.gov/35696185/",
-        "Claim-level passage screening changed; scientific direction not established."
-      ],
+      "changes": [],
       "initial": false,
       "literature_leads": [],
       "history": [
@@ -255,7 +293,7 @@
     },
     "S07": {
       "claim_sha256": "e84956a9ddf3eeb6009a12b7205ea473d49af3e55da3ead96bc1393f4c28bf9f",
-      "signature": "de1a16f0de5486285a74543a8b5ed41ba7ec798f921fe31f44eadeb00aabfeac",
+      "signature": "822bec01cc469d53850358cc327f7e0bca6e9ed5b4dc7003a42a5975024d5cba",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149154/",
@@ -264,7 +302,7 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12725711/",
           "status": "retrieval failed",
-          "error": "TimeoutError"
+          "error": "ValueError"
         }
       ],
       "claims": [
@@ -297,31 +335,34 @@
     },
     "S08": {
       "claim_sha256": "3e665b0c3ac9f36987c9657510a1e7669430c674460afd28aa67b797dd8ab736",
-      "signature": "d1d013f50b84340e94f800b0810102419aadbd9cf140c46dd628197d3e0c1009",
+      "signature": "4782b812f0d25e8835b3ab261e4f48fa4d8a197e7470c5b010d7418796e8ea10",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/26822146/",
-          "status": "retrieval failed",
-          "error": "TimeoutError"
+          "status": "retrieved",
+          "pmcid": "PMC4731943",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4731943/",
+          "body_sha256": "8f4d8e6a8312d5ded6ae35badcc470558ec4f62fa2e83036cd7e1d951ca78cbd",
+          "paragraphs": 34
         },
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12739747/",
           "status": "retrieval failed",
-          "error": "TimeoutError"
+          "error": "ValueError"
         }
       ],
       "claims": [
         {
           "field": "observed",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "hypothesis",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "difference",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "later_result",
@@ -329,18 +370,35 @@
         },
         {
           "field": "uncertainty",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         }
       ],
       "changes": [],
       "initial": false,
       "literature_leads": [],
-      "history": [],
-      "last_successful_sources": {}
+      "history": [
+        {
+          "checked": "2026-12-29T19:35:27.767448+00:00",
+          "changes": [
+            "Source access/check status changed: https://pubmed.ncbi.nlm.nih.gov/26822146/",
+            "Claim-level passage screening changed; scientific direction not established."
+          ]
+        }
+      ],
+      "last_successful_sources": {
+        "https://pubmed.ncbi.nlm.nih.gov/26822146/": {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26822146/",
+          "status": "retrieved",
+          "pmcid": "PMC4731943",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4731943/",
+          "body_sha256": "8f4d8e6a8312d5ded6ae35badcc470558ec4f62fa2e83036cd7e1d951ca78cbd",
+          "paragraphs": 34
+        }
+      }
     },
     "S09": {
       "claim_sha256": "c253d2696b4aaaa34485c4223ea84303a0b376433975b169921b3de1f866ebef",
-      "signature": "15c54886697e299dbdef217270afeec7b27c21938c7aa95be4dbfb95a1ba8cff",
+      "signature": "1d2b1128b4359a4d82a6a5edf64f2e1662a4162f175d3b249af4f554c6fc5092",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159618/",
@@ -348,8 +406,11 @@
         },
         {
           "url": "https://link.springer.com/article/10.1007/s40265-025-02250-5",
-          "status": "retrieval failed",
-          "error": "TimeoutError"
+          "status": "retrieved",
+          "pmcid": "PMC12572085",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572085/",
+          "body_sha256": "e09e8e6a5cee316668ac5b532cc55e9eaf5a6da5dc68af8f784ec264e5b3fe6a",
+          "paragraphs": 45
         }
       ],
       "claims": [
@@ -359,30 +420,55 @@
         },
         {
           "field": "hypothesis",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "difference",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "later_result",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "uncertainty",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         }
       ],
-      "changes": [],
+      "changes": [
+        "Source body changed: https://link.springer.com/article/10.1007/s40265-025-02250-5"
+      ],
       "initial": false,
       "literature_leads": [],
-      "history": [],
-      "last_successful_sources": {}
+      "history": [
+        {
+          "checked": "2026-12-29T19:35:27.773361+00:00",
+          "changes": [
+            "Source access/check status changed: https://link.springer.com/article/10.1007/s40265-025-02250-5",
+            "Claim-level passage screening changed; scientific direction not established."
+          ]
+        },
+        {
+          "checked": "2026-12-29T22:34:07.313040+00:00",
+          "changes": [
+            "Source body changed: https://link.springer.com/article/10.1007/s40265-025-02250-5"
+          ]
+        }
+      ],
+      "last_successful_sources": {
+        "https://link.springer.com/article/10.1007/s40265-025-02250-5": {
+          "url": "https://link.springer.com/article/10.1007/s40265-025-02250-5",
+          "status": "retrieved",
+          "pmcid": "PMC12572085",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572085/",
+          "body_sha256": "e09e8e6a5cee316668ac5b532cc55e9eaf5a6da5dc68af8f784ec264e5b3fe6a",
+          "paragraphs": 45
+        }
+      }
     },
     "S10": {
       "claim_sha256": "d56a6077ff2f401b6c008dc0d0923ae8b555a9db15900ebd5454abeae251a2ee",
-      "signature": "8d87d81b5db376e048f370fb1cc0a462fccafa7f73dd8f3ec884f4339ef0dcc7",
+      "signature": "8b3f0ba3c4944ab218fc6eb914fb88ae7b6f1f2feaac7cb04cdec98a50f5d28a",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/9109749/",
@@ -390,8 +476,11 @@
         },
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
-          "status": "retrieval failed",
-          "error": "TimeoutError"
+          "status": "retrieved",
+          "pmcid": "PMC10102054",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
+          "body_sha256": "28982fed56092177d147c212e35114e33fff5a75bbfc2cade87cf42d26e83db5",
+          "paragraphs": 23
         },
         {
           "url": "https://finviz.com/news/424703/bristol-myers-squibb-presents-first-clinical-data-from-two-phase-3-studies-in-the-adept-program-evaluating-karxt-for-psychosis-associated-with-alzheimers-disease",
@@ -405,26 +494,48 @@
         },
         {
           "field": "hypothesis",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "difference",
-          "status": "full text unavailable"
+          "sentence": 1,
+          "status": "candidate passage (not verified)",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
+          "section": "Discussion",
+          "locator": "Par23",
+          "passage_sha256": "c88eb922c46ea2609fffb87185c05c2eefdabbf2ca4a495b7050b572b6f5e40a"
         },
         {
           "field": "later_result",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "uncertainty",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         }
       ],
       "changes": [],
       "initial": false,
       "literature_leads": [],
-      "history": [],
-      "last_successful_sources": {}
+      "history": [
+        {
+          "checked": "2026-12-29T19:35:27.779391+00:00",
+          "changes": [
+            "Source access/check status changed: https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
+            "Claim-level passage screening changed; scientific direction not established."
+          ]
+        }
+      ],
+      "last_successful_sources": {
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/": {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
+          "status": "retrieved",
+          "pmcid": "PMC10102054",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
+          "body_sha256": "28982fed56092177d147c212e35114e33fff5a75bbfc2cade87cf42d26e83db5",
+          "paragraphs": 23
+        }
+      }
     },
     "S11": {
       "claim_sha256": "ee291188674d927146d7e3e479787618c47293171b5ac14d5f5ca92ad9f29189",
@@ -506,7 +617,7 @@
     },
     "S13": {
       "claim_sha256": "043a7905a70cadf4f0c1b57d2282f594f841f89201e237b0aa4a316f9a023636",
-      "signature": "4ac3a38ccc1ef4ffbcdb0ad0be95aefdcf48332af2455e909190f65d994f3863",
+      "signature": "6d8b00718e8fa5603b767ddaebaf3b0ff467456a21ef19e9afa90bb165892bd6",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/20733306/",
@@ -515,7 +626,7 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11713541",
           "status": "retrieval failed",
-          "error": "TimeoutError"
+          "error": "ValueError"
         }
       ],
       "claims": [
@@ -548,53 +659,97 @@
     },
     "S15": {
       "claim_sha256": "f39a001892f3ac45e93ba16ad8d1d497fa4b67e9e170d52b77aee10691218f83",
-      "signature": "f62b0733622361d04e7321a00266d734e6f614f83fd5f3ef57a853834bafa848",
+      "signature": "477878c9a1fe44f5031c26ca6ba73ea1d8ee04898e55c3118505561ea34ac401",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/20376313/",
-          "status": "retrieval failed",
-          "error": "TimeoutError"
+          "status": "retrieved",
+          "pmcid": "PMC2848616",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2848616/",
+          "body_sha256": "f4d5f70e42c29007997c8fcac6e5544b035326b96e14669e80978b176b25e3b7",
+          "paragraphs": 17
         },
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/40394335/",
-          "status": "retrieval failed",
-          "error": "TimeoutError"
+          "status": "retrieved",
+          "pmcid": "PMC12092812",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092812/",
+          "body_sha256": "2a7ddfed9eaf33ce905e036e1ed7f18291c2d8df4e553f518064b01915972ce7",
+          "paragraphs": 40
         }
       ],
       "claims": [
         {
           "field": "observed",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "hypothesis",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "difference",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "later_result",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "uncertainty",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         }
       ],
-      "changes": [],
+      "changes": [
+        "Source body changed: https://pubmed.ncbi.nlm.nih.gov/40394335/"
+      ],
       "initial": false,
       "literature_leads": [
         {
           "pmid": "43239668",
           "date": "2027 Feb 1",
           "source": "https://pubmed.ncbi.nlm.nih.gov/43239668/",
-          "title": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model."
+          "title": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model.",
+          "screening": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43239668/",
+            "status": "open full text unavailable"
+          }
         }
       ],
-      "history": [],
-      "last_successful_sources": {}
+      "history": [
+        {
+          "checked": "2026-12-29T19:35:27.813309+00:00",
+          "changes": [
+            "Source access/check status changed: https://pubmed.ncbi.nlm.nih.gov/20376313/",
+            "Source access/check status changed: https://pubmed.ncbi.nlm.nih.gov/40394335/",
+            "Claim-level passage screening changed; scientific direction not established."
+          ]
+        },
+        {
+          "checked": "2026-12-29T22:34:07.347561+00:00",
+          "changes": [
+            "Source body changed: https://pubmed.ncbi.nlm.nih.gov/40394335/"
+          ]
+        }
+      ],
+      "last_successful_sources": {
+        "https://pubmed.ncbi.nlm.nih.gov/20376313/": {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20376313/",
+          "status": "retrieved",
+          "pmcid": "PMC2848616",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2848616/",
+          "body_sha256": "f4d5f70e42c29007997c8fcac6e5544b035326b96e14669e80978b176b25e3b7",
+          "paragraphs": 17
+        },
+        "https://pubmed.ncbi.nlm.nih.gov/40394335/": {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40394335/",
+          "status": "retrieved",
+          "pmcid": "PMC12092812",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092812/",
+          "body_sha256": "2a7ddfed9eaf33ce905e036e1ed7f18291c2d8df4e553f518064b01915972ce7",
+          "paragraphs": 40
+        }
+      }
     },
     "S16": {
       "claim_sha256": "fa52f3f62196c2d9648f589ecec45f8afda40f9d51c4252b830d56139a3a86e6",
@@ -684,7 +839,7 @@
     },
     "S20": {
       "claim_sha256": "4ec8c70a5aeca75ecd585a5a2a600c8f961f08682566205676fa84d511c80ba0",
-      "signature": "0ee45668da6924e60862d59908b753cd653c3eab1defe326c96fb5c9be36a681",
+      "signature": "2952c259bcc29783baa783cd029accabbf38252aa7b0c5e059e6361c8685a435",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5885277",
@@ -693,7 +848,7 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12740129/",
           "status": "retrieval failed",
-          "error": "TimeoutError"
+          "error": "ValueError"
         },
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7194314",
@@ -804,9 +959,10 @@
     }
   },
   "health": {
+    "related_leads_screened": 3,
     "comparisons": 18,
-    "retrieved_articles": 1,
-    "retrieval_failures": 10,
+    "retrieved_articles": 7,
+    "retrieval_failures": 4,
     "unsupported_or_unavailable": 26
   }
 }

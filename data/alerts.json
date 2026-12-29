@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T18:50:51.367906+00:00",
-  "total_records": 329,
+  "last_updated": "2026-12-29T22:42:20.497544+00:00",
+  "total_records": 330,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -8087,25 +8087,19 @@
           "program_id": "AD-0016",
           "candidate": "Solanezumab",
           "company": "Eli Lilly",
-          "stage": "Phase 3 (legacy study)"
+          "stage": "Phase 3 (stopped)"
         },
         {
           "program_id": "AD-0026",
           "candidate": "Gantenerumab",
           "company": "Roche",
-          "stage": "Phase 3 (legacy study)"
+          "stage": "Phase 3 (stopped)"
         },
         {
           "program_id": "AD-0066",
           "candidate": "SHR-1707",
           "company": "Hengrui Pharmaceuticals",
-          "stage": "Phase 2"
-        },
-        {
-          "program_id": "AD-0094",
-          "candidate": "Contraloid acetate",
-          "company": "PRInnovation",
-          "stage": "Phase 2"
+          "stage": "Phase 2 (stopped)"
         },
         {
           "program_id": "AD-0116",
@@ -8129,7 +8123,7 @@
           "program_id": "AD-0143",
           "candidate": "AV-1959R",
           "company": "Nuravax",
-          "stage": "Phase 1"
+          "stage": "Phase 2"
         },
         {
           "program_id": "AD-0150",
@@ -8138,16 +8132,34 @@
           "stage": "Phase 1"
         },
         {
-          "program_id": "AD-0175",
-          "candidate": "BAN1503",
-          "company": "BioArctic / BMS",
-          "stage": "Preclinical"
+          "program_id": "AD-0205",
+          "candidate": "Aducanumab (Aduhelm)",
+          "company": "Biogen",
+          "stage": "Phase 3 (stopped)"
         },
         {
-          "program_id": "AD-0179",
-          "candidate": "DNL921",
-          "company": "Denali Therapeutics",
-          "stage": "Preclinical"
+          "program_id": "AD-0227",
+          "candidate": "ALZN002",
+          "company": "Alzamend Neuro",
+          "stage": "Phase 1/2"
+        },
+        {
+          "program_id": "AD-0230",
+          "candidate": "GAL-101",
+          "company": "Galimedix Therapeutics",
+          "stage": "Phase 2"
+        },
+        {
+          "program_id": "AD-0245",
+          "candidate": "LY4405094",
+          "company": "Eli Lilly",
+          "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0246",
+          "candidate": "LY4560736",
+          "company": "Eli Lilly",
+          "stage": "Phase 1"
         }
       ],
       "observed_failure": null,
@@ -8365,7 +8377,7 @@
           "program_id": "AD-0075",
           "candidate": "Posdinemab",
           "company": "Johnson & Johnson",
-          "stage": "Phase 2"
+          "stage": "Phase 2 (stopped)"
         },
         {
           "program_id": "AD-0083",
@@ -8377,7 +8389,7 @@
           "program_id": "AD-0120",
           "candidate": "ADEL-Y01",
           "company": "ADEL Pharma",
-          "stage": "Phase 1"
+          "stage": "Phase 1 (study ended)"
         },
         {
           "program_id": "AD-0132",
@@ -8390,6 +8402,12 @@
           "candidate": "OLX-07010",
           "company": "Oligomerix",
           "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0208",
+          "candidate": "Bepranemab (UCB0107)",
+          "company": "UCB",
+          "stage": "Phase 2"
         }
       ],
       "observed_failure": null,
@@ -8483,7 +8501,7 @@
           "program_id": "AD-0075",
           "candidate": "Posdinemab",
           "company": "Johnson & Johnson",
-          "stage": "Phase 2"
+          "stage": "Phase 2 (stopped)"
         },
         {
           "program_id": "AD-0083",
@@ -8495,7 +8513,7 @@
           "program_id": "AD-0120",
           "candidate": "ADEL-Y01",
           "company": "ADEL Pharma",
-          "stage": "Phase 1"
+          "stage": "Phase 1 (study ended)"
         },
         {
           "program_id": "AD-0132",
@@ -8508,6 +8526,12 @@
           "candidate": "OLX-07010",
           "company": "Oligomerix",
           "stage": "Phase 1"
+        },
+        {
+          "program_id": "AD-0208",
+          "candidate": "Bepranemab (UCB0107)",
+          "company": "UCB",
+          "stage": "Phase 2"
         }
       ],
       "observed_failure": null,
@@ -9408,6 +9432,28 @@
       "review_status": "Pending scientific review",
       "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
       "match_scope": "summary or unresolved",
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "3b3e4eb53a4c9dd33763",
+      "title": "auvelity — FDA application submission approved",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430Orig1s022lbl.pdf",
+      "source_type": "FDA record",
+      "company": "AXSOME",
+      "date": "2026-10-29",
+      "first_detected": "2026-12-29T22:41:26.249560+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0198"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "c5883af582464424b3504c16"
+      ],
+      "related_primary_source": null,
       "priority": "Review promptly; not confirmed"
     }
   ],
