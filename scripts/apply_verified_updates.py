@@ -118,5 +118,9 @@ def run(root,apply=False):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('--apply',action='store_true'); p.add_argument('--root',type=Path,default=ROOT); a=p.parse_args()
-    try: run(a.root,a.apply)
+    try:
+        # Sourced corrections first, so an approved review always has the last word.
+        import curate_programs
+        curate_programs.run(a.root,a.apply)
+        run(a.root,a.apply)
     except Exception as e: p.exit(1,f'Approval validation failed: {e}\n')

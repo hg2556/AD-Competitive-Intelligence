@@ -12,7 +12,7 @@ def preflight():
     w=(R/'.github/workflows/update_pipeline.yml').read_text()
     paths=re.findall(r'scripts/[\w.-]+\.(?:py|js|sh)\b',w)
     paths+=['scripts/'+s for s in ['master_check.py','master_build.py','master_sources.py','master.js','master_outcomes.py','ad_common.py','platform.js','evidence_center.js']]
-    paths+=['config/'+s+'.json' for s in 'company_sources companies unified_sources source_discovery pipeline_reviews company_classification_reviews news_backups scientific_context fite_candidates coverage_seed ownership_evidence master_events master_registry map_centers world_land'.split()]
+    paths+=['config/'+s+'.json' for s in 'company_sources companies program_corrections entity_aliases unified_sources source_discovery pipeline_reviews company_classification_reviews news_backups scientific_context fite_candidates coverage_seed ownership_evidence master_events master_registry map_centers world_land'.split()]
     paths+=['tests/test_master.py','tests/test_evidence_upgrade.py','.github/workflows/validate_pull_request.yml','index.html']
     missing=[x for x in paths if not (R/x).is_file()]
     check(not missing,'Install missing files: '+str(missing))

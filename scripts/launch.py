@@ -154,7 +154,7 @@ def structured(k,t,desc,url):
     return json.dumps({'@context':'https://schema.org','@graph':[page,person,org]}).replace('<',r'\u003c')
 
 # Collector caches. They stay in the repository but no page or download uses them.
-WORKING_FILES=['equity-cache.json','atlas-literature-cache.json','lab-literature.json','evolution_archive.json','marketcap-cache.json','financial_discovery.json','retrieval_history.json']
+WORKING_FILES=['program_correction_history.json','equity-cache.json','atlas-literature-cache.json','lab-literature.json','evolution_archive.json','marketcap-cache.json','financial_discovery.json','retrieval_history.json']
 def build():
     token=os.getenv('CLOUDFLARE_WEB_ANALYTICS_TOKEN','').strip()
     check(not token or re.fullmatch('[0-9a-fA-F]{32}',token),'Use only the 32 hex character public analytics beacon token')

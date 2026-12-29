@@ -25,12 +25,16 @@ def build(site,s,beacon):
     refs={t['nct_id']:t for t in read('registry_checks')['records']}
     review={r['pid']:r for r in read('review_desk')['rows'] if r.get('pid') and r['group']=='Programs'}
     pub=read('pubmed')['articles']
+    from program_integrity import config, approved_info, index_eligible, comparisons_for
+    regulatory=config(); comparisons=read('atlas_db')['comparisons']
     drug=d['science'];orgs=collections.defaultdict(list);mechs=collections.defaultdict(list)
     report=[];rows=[]
-    listings={r[0]:r[21] for r in json.loads(s.split('id="dataset" type="application/json">',1)[1].split('</script>',1)[0])['AD Pipeline']['rows']}
+    sheet=json.loads(s.split('id="dataset" type="application/json">',1)[1].split('</script>',1)[0])['AD Pipeline']
+    source_rows={r[0]:dict(zip(sheet['headers'],r)) for r in sheet['rows']}
+    listings={r[0]:r[21] for r in sheet['rows']}
     assets=[(re.compile(r'(?<!\w)'+re.escape(x['asset'])+r'(?!\w)',re.I),x) for x in drug if len(x['asset'])>=4]
     def group(x):
-        for pattern,label in [('discontinued','Discontinued'),('approved','Approved'),('in development|recruiting','Active / reported ongoing'),('hold|paused','On hold'),('planned','Planned'),('withdrawn','Withdrawn')]:
+        for pattern,label in [('discontinued','Discontinued'),('approved','Approved'),('in development|recruiting|trial ongoing','Active / reported ongoing'),('hold|paused','On hold'),('planned|not started','Planned'),('withdrawn','Withdrawn')]:
             if re.search(pattern,x,re.I):return label
         return 'Needs verification'
     def event(day,title,kind,url,extra='',**fields):
@@ -95,7 +99,28 @@ def build(site,s,beacon):
             trail.append(f'<p>{link(evidence[-1],n)} · {h(status)} · {h(posted)}<br>{h(r.get("reason") or "No stop reason recorded here")}</p>')
         flags=list(dict.fromkeys(str(i) for i in flags if i))
         if flags:report.append(dict(id=x['id'],asset=x['asset'],stage=x['stage'],flags=flags,source=x['source'],registry=evidence))
-        page('drugs',x['id'],x['asset'],[('Developer',x['company']),('Documented stage',x['stage']),('Program status',x['status']),('Target',x['target']),('Mechanism',x['moa']),('Modality',x['modality']),('Registry assessment',x['assessment']),('Review notes',' · '.join(flags) or 'No automated flags')],[x['source']]+evidence,not flags and x['evidence']!='Investigate' and bool(ids),'<h2>Registry evidence</h2>'+(''.join(trail) or 'No linked registry record'),x['family'])
+        reg=approved_info(x); event_info=regulatory['events'].get(x['id'])
+        fields=[('Developer',x['company']),('Documented stage',x['stage']),('Program status',x['status']),('Target',x['target']),('Mechanism',x['moa']),('Modality',x['modality']),('Registry assessment',x['assessment']),('Review notes',' · '.join(flags) or 'No automated flags')]
+        evidence_links=[x['source']]+evidence
+        body='<h2>Registry evidence (individual studies)</h2>'+(''.join(trail) or 'No linked registry record')
+        if reg:
+            fields += [('US-approved treatment type',reg['category']),('Original US approval',reg['initial_us_approval']),('AD-specific regulatory milestone',reg['ad_indication_approval']),('Regulatory source checked',reg['source_checked'])]
+            body += '<p>'+link(reg['source'],'FDA regulatory evidence')+' · '+h(reg['note'] or 'Dates reported only to supported precision.')+'</p>'
+            evidence_links.insert(0,reg['source'])
+        if event_info:
+            body += '<h2>Documented clinical event</h2><p>'+h(event_info['date'])+' · '+h(event_info['description'])+' '+link(event_info['source'],'Sponsor announcement')+'</p>'
+            evidence_links.append(event_info['source'])
+        body += '<p>Database snapshot '+h(stamp)+' · Clinical source date(s) '+h(source_rows[x['id']].get('Stage/status source date'))+'. These dates are distinct from approval and event dates.</p>'
+        matches=comparisons_for(x,comparisons)
+        body += '<h2>What changed after failure?</h2>'
+        if matches:
+            for c in matches:
+                body += '<p>'+link(ROOT+'failures/'+c['id']+'/',c['earlier']+' → '+c['later'])+' · '+h(c.get('uncertainty'))+'</p>'
+        else:
+            body += '<p>No direct comparison linked. Explore the therapeutic mechanisms and unresolved questions in <a href="/evolution/">Therapeutic Atlas</a>.</p>'
+        body += '<p>Comparison explanations are hypotheses, not proof of causality or expert endorsements.</p>'
+        page('drugs',x['id'],x['asset'],fields,evidence_links,index_eligible(x,flags,ids,reg,event_info),body,x['family']+' '+ ' '.join(x.get('aliases') or []))
+
     # One page per company. Other names of the same company forward to it.
     firms=read('atlas_db')['companies'];known={x['id']:x for x in drug};label={c['company']:c for c in d['companies']}
     from credibility import moved as redirect
@@ -147,7 +172,7 @@ def build(site,s,beacon):
     links=[]
     for group in sorted(set(x['group'] for x in catalog)):
         links.append('<h2>'+group.title()+'</h2>')
-        links.extend('<p><a href="/'+x['path']+'">'+h(x['name'])+'</a></p>' for x in catalog if x['group']==group and x['indexed'])
+        links.extend('<p><a href="/'+x['path']+'">'+h(x['name'])+'</a></p>' for x in catalog if x['group']==group)
     (folder/'index.html').write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research library | NeuroDrug Atlas</title><link rel="canonical" href="'+ROOT+'library/"><link rel="stylesheet" href="/reader.css">'+beacon+'</head><body class="ndaProfile"><header><a href="/">NeuroDrug Atlas</a></header><main><h1>Research library</h1><a href="/#library">Search all profiles, including provisional records →</a><p>Selected linked records. Each page includes a source and a print option. Confirm current status independently.</p>'+''.join(links)+'</main></body></html>')
     indexed.append('library/')
     xml=site/'sitemap.xml';xml.write_text(xml.read_text().replace('</urlset>',''.join('<url><loc>'+ROOT+p+'</loc></url>' for p in indexed)+'</urlset>'));ET.parse(xml)

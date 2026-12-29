@@ -35,6 +35,13 @@ def resolve(ids,local=None):
         prior=cache.get(n,{})
         cur=snap.get(n,{})
         if not local and prior and prior.get('intervention_details') and prior.get('checked','')[:10]>=str(TODAY-timedelta(days=6)) and prior['posted']>=str(cur.get('last_update') or '') and not prior.get('error'):return prior
+        if not local and os.getenv('ATLAS_OFFLINE') and (cur or prior):
+            if prior.get('intervention_details') and prior.get('posted','')>=str(cur.get('last_update') or ''):return prior
+            iv=cur.get('intervention_details') or []
+            # No download: use the dated study list, which has everything needed to match a drug and disease.
+            return dict(nct_id=n,title=cur.get('title') or '',status=cur.get('status') or 'UNAVAILABLE',reason='',phase=cur.get('phase') or [],conditions=cur.get('conditions') or [],
+                intervention_details=[],interventions=cur.get('interventions') or [],synonyms=[a for x in iv for a in x.get('aliases') or []],descriptions=[],sponsor=cur.get('company'),partners=[],
+                posted=cur.get('last_update') or '',enrollment={},results=None,endpoints=[],checked='',source='https://clinicaltrials.gov/study/'+n)
         try:
             if local:raw=json.loads((Path(local)/n).read_bytes())
             else:
@@ -100,6 +107,10 @@ def export(name,rows):
 def main(local=None):
     programs=drugs(); trials=read('clinical_trials.json','trials',True)
     extra=candidates(programs,trials)
+    # Carry separately flagged leads into the existing bounded direct NCT lookup.
+    for row in read('registry_leads.json') if (DATA/'registry_leads.json').exists() else []:
+        if row.get('program') in {p['Program ID'] for p in programs}:
+            extra[row['program']].update(t for t in row['ids'][:5] if re.fullmatch(r'NCT[0-9]{8}',t))
     known={p['Program ID']:set(ncts(p['NCT IDs'])) for p in programs}
     ids=set().union(*known.values(),*extra.values())
     allstudies=resolve(ids,local)

@@ -32,6 +32,14 @@ function pfIndex(){"""),
         h=h.replace(a,b)
     return h
 
+def program_groups(h):
+    """Sort the plain status wording into the filter groups the page already has."""
+    for a,b in (('/in development|recruiting/.test(x)','/in development|recruiting|trial ongoing/.test(x)'),("/planned/.test(x))return 'Planned'","/planned|not started/.test(x))return 'Planned'")):
+        if b in h:continue
+        if h.count(a)!=1:raise ValueError('Program groups changed, check integration point '+a[:55])
+        h=h.replace(a,b)
+    return h
+
 def canonical_search(h):
     """Use the same published event IDs as the unified feed; retain unmatched legacy records."""
     start=" const groups=new Map(),out=[],relations=new Map();"

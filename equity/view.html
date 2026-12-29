@@ -443,7 +443,7 @@ function adPanel(x){
  const {peers,prior}=x.ad_context,o=x.market_listing;
  return '<section id="ad-focus"><small>'+esc(o.exchange+' · '+o.ticker+' · CIK '+o.cik+' · '+o.date)+' '+link(o.source,'Listing evidence')+'</small><h2>Alzheimer’s exposure</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:18px">'+
  tile('Lead studies involving AD',known?(100*ad/known).toFixed(1)+'%':'Unknown',ad+' of '+known+' classified lead studies, including mixed indications. '+p.totals.Unclassified+' unclassified. Historical studies included.')+
- tile('Recorded AD programs',x.programs.length,'Includes historical programs. <a href="#snapshot">Check status</a>')+
+ tile('Recorded AD programs',x.programs.length,'Recorded stopped or discontinued · '+x.programs.filter(p=>/discontinued|terminated|withdrawn|stopped/i.test(p.status||'')).length+'. Includes historical programs. <a href="#snapshot">Check status</a>')+
  tile('Reported AD-related revenue line',line?(100*line.share).toFixed(2)+'%':'Unavailable',line?esc(line.label+' · '+line.start+' to '+line.end)+' '+link(line.source,'Filing'):'No separate line identified. Missing values do not imply zero sales.')+
  tile('Estimated cash horizon',cashEnd||'Unavailable',r?esc(r.months+' months from '+r.end+' at historical burn. ')+cite(m.cash):'Requires matching cash and cash flow.')+'</div>'+
  '<h3>Can cash reach the next milestone?</h3>'+(d?link(d.source,d.day+' · '+d.kind+' · '+d.trial)+' '+(cashEnd?(cashEnd>=d.day?'Within':'Beyond')+' estimated runway.':'Runway unknown.'):'No qualifying dated AD milestone in the linked calendar sample.')+' Registry completion estimates do not predict the results announcement. Future financing and changes in spending are excluded.'+
@@ -472,6 +472,19 @@ function show(n,x){
  const para=document.createElement('p');
  para.textContent='News · '+r.news+' | Pipeline · '+r.pipeline+' · '+r.notes;
  panel.append(para);
+ const buckets=r.exposure||{};
+ const label={active:'Recorded active',approved:'Approved',preclinical:'Preclinical',stopped:'Discontinued',historical:'Historical',uncertain:'Other or unresolved'};
+ for(const [key,names] of Object.entries(buckets)){
+   if(!names.length)continue;
+   const line=document.createElement('p');
+   line.textContent=label[key]+' ('+names.length+') · '+names.join(', ');
+   panel.append(line);
+ }
+ if(Object.values(buckets).some(a=>a.length)){
+   const hint=document.createElement('small');
+   hint.textContent='Recorded status only. Shared programs may overlap. Ownership, licensing economics and revenue are not inferred.';
+   panel.append(hint);
+ }
  for(const [label,url] of Object.entries(r.links)){
  if(!url.startsWith('https://'))continue;
  const a=document.createElement('a');a.href=url;a.textContent=label+' ↗ ';panel.append(a,document.createTextNode(' '))}

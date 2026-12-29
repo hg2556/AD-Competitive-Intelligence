@@ -1,0 +1,5205 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-29",
+  "note": "Source check of every program on the date above. Not an expert review and never shown as Verified. expected is the earlier value: a correction is applied only while the record still holds it, so later approved reviews are never overwritten. registry_status programs take their status from their linked ClinicalTrials.gov studies on every run.",
+  "left_out": {
+    "NCT07579689": "Phase 4 study of a marketed ginkgo extract in mild cognitive impairment.",
+    "NCT03082755": "Phase 4 study of a marketed restless legs drug; registry entry not updated for years.",
+    "NCT08000616": "The code LPM526000133 could not be matched to a named Luye program from a public source.",
+    "NCT06644573": "Anesthetic used to study sleep, not a treatment program.",
+    "NCT07214974": "Wellness study combining stem cells and a device.",
+    "NCT07392723": "Diet study.",
+    "NCT07094438": "Usual-care treatments, no single drug.",
+    "NCT07115238": "Imaging agent.",
+    "NCT05336695": "Imaging agent.",
+    "NCT07007208": "Imaging study.",
+    "NCT06600880": "Ultrasound study.",
+    "NCT06514001": "Eye imaging agent.",
+    "NCT03899298": "Sponsor-run tissue procedure for many conditions.",
+    "NCT07323914": "Pain relief study.",
+    "NCT07413744": "Supplement study in healthy people."
+  },
+  "corrections": [
+    {
+      "program": "AD-0001",
+      "candidate": "Masitinib",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0002",
+      "candidate": "Gonadorelin",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        },
+        "Developer / company": {
+          "expected": "Academic investigator",
+          "new": "Nelly Pitteloud (investigator)"
+        }
+      }
+    },
+    {
+      "program": "AD-0003",
+      "candidate": "ACP-204",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Update / clinical context": {
+          "expected": "Phase 3 as indexed; latest trial status needs registry review",
+          "new": "Also called remlifanserin. The Phase 2 RADIANT study missed its primary endpoint in Alzheimer’s psychosis (p=0.0603). Phase 3 studies of the 60 mg dose are enrolling."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-30"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.neurologylive.com/view/remlifanserin-misses-primary-end-point-radiant-shows-secondary-signals-ad-psychosis"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT06159673",
+          "new": "NCT06159673; NCT06194799"
+        }
+      }
+    },
+    {
+      "program": "AD-0004",
+      "candidate": "Valiltramiprosate (ALZ-801)",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "ORION-E4 second Phase 3 trial launched",
+          "new": "APOLLOE4 is complete and its long-term extension ended in 2026 by sponsor decision. A second Phase 3 trial, ORION-E4, is announced; no start was confirmed when checked on 29 December 2026."
+        },
+        "Stage/status source date": {
+          "expected": "2026-11-10",
+          "new": "2026-09-08"
+        },
+        "Stage evidence URL": {
+          "expected": "https://alzheon.com/",
+          "new": "https://www.businesswire.com/news/home/20260908873733/en/"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT06304883",
+          "new": "NCT06304883; NCT04770220"
+        }
+      }
+    },
+    {
+      "program": "AD-0005",
+      "candidate": "Buntanetap",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Tau / MAPT",
+          "new": "Other / multidomain"
+        },
+        "Update / clinical context": {
+          "expected": "Phase 3 DUET-AD and extension program; readout remains pending",
+          "new": "Phase 3 study fully enrolled. The company expects six-month results in March 2027."
+        },
+        "Stage/status source date": {
+          "expected": "2026-11-18",
+          "new": "2026-11-13"
+        },
+        "Stage evidence URL": {
+          "expected": "https://www.annovisbio.com/pipeline",
+          "new": "https://biospace.com/press-releases/annovis-provides-corporate-updates-and-reports-third-quarter-2026-financial-results"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT06709014",
+          "new": "NCT06709014; NCT07757204"
+        }
+      }
+    },
+    {
+      "program": "AD-0006",
+      "candidate": "AR1001",
+      "fields": {
+        "Program status": {
+          "expected": "Phase data reported",
+          "new": "Primary endpoint missed"
+        },
+        "Update / clinical context": {
+          "expected": "Phase 3 completed last participant visit mid-2026; final readout/registry status requires verification",
+          "new": "POLARIS-AD missed its primary endpoint in the full population (CDR-SB difference −0.11, p=0.40). A subgroup not taking other Alzheimer’s drugs did better; that finding is exploratory. The company plans to talk to the FDA."
+        },
+        "Stage/status source date": {
+          "expected": "2026-10-01",
+          "new": "2026-11-17"
+        },
+        "Stage evidence URL": {
+          "expected": "https://beingpatient.com/trials-update-october-2026/",
+          "new": "https://www.neurologylive.com/view/ar1001-slows-decline-monotherapy-group-phase-3-alzheimer-trial"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0007",
+      "candidate": "Latrepirdine",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0008",
+      "candidate": "KarXT (xanomeline/trospium)",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 3 ADEPT program is ongoing. Results of the controlled studies are expected in 2027."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-19"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.psychiatrictimes.com/view/clinical-data-from-phase-3-adept-studies-evaluating-karxt-for-alzheimer-disease-psychosis"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT05511363",
+          "new": "NCT05511363; NCT05980949; NCT06585787; NCT06126224"
+        }
+      }
+    },
+    {
+      "program": "AD-0009",
+      "candidate": "KarXT + KarX-EC",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 3 ADEPT program is ongoing. Results of the controlled studies are expected in 2027."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-19"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.psychiatrictimes.com/view/clinical-data-from-phase-3-adept-studies-evaluating-karxt-for-alzheimer-disease-psychosis"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "NCT IDs": {
+          "expected": "NCT06937229",
+          "new": "NCT06937229; NCT06976216; NCT06976203; NCT07011745; NCT07011732; NCT06947941"
+        }
+      }
+    },
+    {
+      "program": "AD-0010",
+      "candidate": "Tricaprilin",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0011",
+      "candidate": "Metformin",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT04098666",
+          "new": "NCT04098666; NCT07724132"
+        }
+      }
+    },
+    {
+      "program": "AD-0012",
+      "candidate": "Etalanetug + lecanemab",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Mechanism family": {
+          "expected": "Amyloid-beta",
+          "new": "Tau / MAPT"
+        }
+      }
+    },
+    {
+      "program": "AD-0013",
+      "candidate": "Lecanemab",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "FDA-approved anti-amyloid therapy; Phase 3 follow-up and prevention studies continue",
+          "new": "FDA-approved as Leqembi. The under-the-skin form, Leqembi Iqlik, was approved as a starting dose in July 2026. Follow-up and prevention studies continue."
+        },
+        "NCT IDs": {
+          "expected": "NCT04468659",
+          "new": "NCT04468659; NCT03887455; NCT06384573; NCT07688460; NCT07604896; NCT07034222"
+        }
+      }
+    },
+    {
+      "program": "AD-0014",
+      "candidate": "Donanemab",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "FDA-approved anti-amyloid therapy; additional studies continue",
+          "new": "FDA-approved as Kisunla. Additional studies continue."
+        },
+        "NCT IDs": {
+          "expected": "NCT05026866",
+          "new": "NCT05026866; NCT05738486; NCT05508789; NCT07602582; NCT04437511; NCT07571161; NCT06911944; NCT07838155"
+        }
+      }
+    },
+    {
+      "program": "AD-0015",
+      "candidate": "Remternetug",
+      "fields": {
+        "NCT IDs": {
+          "expected": "NCT06653153",
+          "new": "NCT06653153; NCT05552157; NCT06647498; NCT05463731"
+        }
+      }
+    },
+    {
+      "program": "AD-0016",
+      "candidate": "Solanezumab",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Discontinued"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 3 (legacy study)",
+          "new": "Phase 3 (stopped)"
+        },
+        "Update / clinical context": {
+          "expected": "Historical Lilly development not to be interpreted as active commercial program",
+          "new": "Lilly ended development after the A4 study missed its primary endpoint. The DIAN-TU platform study is still listed as active, but that does not mean solanezumab is still being developed."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2023-03-08"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://investor.lilly.com/news-releases/news-release-details/lilly-provides-update-a4-study-solanezumab-preclinical"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "NCT IDs": {
+          "expected": "NCT01760005",
+          "new": "NCT02008357"
+        },
+        "ClinicalTrials.gov": {
+          "expected": "https://clinicaltrials.gov/study/NCT01760005",
+          "new": "https://clinicaltrials.gov/study/NCT02008357"
+        }
+      }
+    },
+    {
+      "program": "AD-0018",
+      "candidate": "Donepezil",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0019",
+      "candidate": "Levetiracetam",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT07234695; NCT03875638",
+          "new": "NCT07234695; NCT03875638; NCT07477431"
+        }
+      }
+    },
+    {
+      "program": "AD-0020",
+      "candidate": "Guanfacine",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0021",
+      "candidate": "Escitalopram",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0022",
+      "candidate": "Nilotinib",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0023",
+      "candidate": "MLC901",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Botanical / natural product"
+        }
+      }
+    },
+    {
+      "program": "AD-0024",
+      "candidate": "Piromelatine",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3 (stopped)"
+        },
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Trial stopped early"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The trial was terminated because 20 mg piromelatine was not better than placebo on memory and thinking tests."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Registry record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-09-09"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://clinicaltrials.gov/study/NCT05267535"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0025",
+      "candidate": "Semaglutide",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Metabolism"
+        },
+        "Update / clinical context": {
+          "expected": "Evoke/Evoke+ corporate Phase 3 studies failed efficacy; separate investigator-led studies may persist",
+          "new": "Both large company-run Phase 3 studies, EVOKE and EVOKE+, failed to slow decline. Small university-led Phase 2 studies are separate from that program."
+        },
+        "NCT IDs": {
+          "expected": "NCT04777396; NCT07135245",
+          "new": "NCT04777396; NCT04777409"
+        }
+      }
+    },
+    {
+      "program": "AD-0026",
+      "candidate": "Gantenerumab",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Discontinued"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 3 (legacy study)",
+          "new": "Phase 3 (stopped)"
+        },
+        "Update / clinical context": {
+          "expected": "Roche program discontinued earlier; listed via academic DIAN-TU master protocol, not active commercial development",
+          "new": "Roche ended development after the GRADUATE Phase 3 studies missed their endpoints. The DIAN-TU platform study is still listed as active, but that does not mean gantenerumab is still being developed."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2022-11-30"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://medically.roche.com/content/dam/pdmahub/restricted/neurology/ctad-2022/CTAD-2022-presentation-bateman-topline-results-of-phase-III-GRADUATE.pdf#page=40"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "NCT IDs": {
+          "expected": "NCT01760005",
+          "new": "NCT03444870; NCT03443973"
+        },
+        "ClinicalTrials.gov": {
+          "expected": "https://clinicaltrials.gov/study/NCT01760005",
+          "new": "https://clinicaltrials.gov/study/NCT03444870"
+        }
+      }
+    },
+    {
+      "program": "AD-0027",
+      "candidate": "RG6289",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Amyloid-beta"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0028",
+      "candidate": "RG6289 + donanemab",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Modality (indicative)": {
+          "expected": "Antibody",
+          "new": "Combination / other"
+        }
+      }
+    },
+    {
+      "program": "AD-0029",
+      "candidate": "Trontinemab",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "PrevenTRON Phase 3 enrollment underway; earlier-phase brain-shuttle data presented",
+          "new": "The two Phase 3 studies in early Alzheimer’s have finished enrolling. PrevenTRON, a Phase 3 study in people without symptoms, is recruiting."
+        },
+        "NCT IDs": {
+          "expected": "NCT07169578; NCT04639050",
+          "new": "NCT07169578; NCT04639050; NCT07170150; NCT07717411"
+        }
+      }
+    },
+    {
+      "program": "AD-0030",
+      "candidate": "Tertomotide",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        }
+      }
+    },
+    {
+      "program": "AD-0031",
+      "candidate": "Wujia Yizhi",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Combination / other",
+          "new": "Botanical / natural product"
+        }
+      }
+    },
+    {
+      "program": "AD-0032",
+      "candidate": "Nabilone",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Neurotransmission / synapses"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0033",
+      "candidate": "Masupirdine",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "All 423 participants have finished the Phase 3 study in agitation. Suven expects main results by May 2027."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-12-22"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.indianpharmapost.com/clinical-trials/suven-life-sciences-completes-global-phase-iii-study-of-masupirdine-for-alzheimers-related-agitation-22711"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0034",
+      "candidate": "T3D-959",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0035",
+      "candidate": "Caffeine",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Neurotransmission / synapses"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0036",
+      "candidate": "Huperzine A",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 3",
+          "new": "Phase 2/3"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0037",
+      "candidate": "ACI-24.060",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Vaccine"
+        },
+        "Mode of action (summary)": {
+          "expected": "Aβ-targeting immunotherapy",
+          "new": "Active anti-Aβ vaccine"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Interim data showed antibody responses at all doses and no ARIA-E among 74 participants. Takeda holds an option."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-20"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.dementiaresearcher.nihr.ac.uk/ctad-2026-alzheimers-trial-news-round-up/"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0038",
+      "candidate": "Aldesleukin",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        },
+        "Developer / company": {
+          "expected": "Academic consortium",
+          "new": "Centre Hospitalier St Anne"
+        },
+        "NCT IDs": {
+          "expected": "NCT05468073",
+          "new": "NCT05468073; NCT07651319"
+        }
+      }
+    },
+    {
+      "program": "AD-0039",
+      "candidate": "Semaglutide + candesartan + vitamins",
+      "fields": {
+        "Candidate / asset": {
+          "expected": "Semaglutide + candesartan + vitamins",
+          "new": "Metformin + candesartan + vitamins"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Metabolism"
+        },
+        "Primary target / pathway": {
+          "expected": "GLP-1 / angiotensin",
+          "new": "Insulin signaling / angiotensin"
+        },
+        "Mode of action (summary)": {
+          "expected": "GLP-1 agonist + ARB + D and calcium",
+          "new": "Metformin plus ARB, with vitamin D and calcium"
+        },
+        "Developer / company": {
+          "expected": "Academic consortium",
+          "new": "Rune Skovgaard Rasmussen (investigator)"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The registry now lists metformin with candesartan, vitamins and other measures. An earlier index listed semaglutide."
+        }
+      }
+    },
+    {
+      "program": "AD-0040",
+      "candidate": "Losartan + amlodipine",
+      "fields": {
+        "Developer / company": {
+          "expected": "Academic investigator",
+          "new": "Rong Zhang (investigator)"
+        }
+      }
+    },
+    {
+      "program": "AD-0041",
+      "candidate": "Ozanimod",
+      "fields": {
+        "Developer / company": {
+          "expected": "Academic investigator",
+          "new": "ChenXiaoChun (investigator)"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0042",
+      "candidate": "Rifaximin",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Developer / company": {
+          "expected": "Academic investigator",
+          "new": "Jasmohan Bajaj (investigator)"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0043",
+      "candidate": "Emestedastat (Xanamem)",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 2/3"
+        },
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Primary endpoint missed"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "XanaMIA missed its primary endpoint. The company reported a benefit in older participants, which is exploratory, and plans to talk to the FDA."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-19"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.rttnews.com/3716419/actinogen-reports-mixed-alzheimer-s-trial-results-sees-benefit-in-older-patients.aspx"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0044",
+      "candidate": "Sabirnetug (ACU193)",
+      "fields": {
+        "Stage/status source date": {
+          "expected": "2026-10-30",
+          "new": "2026-11-03"
+        },
+        "Stage evidence URL": {
+          "expected": "https://investors.acumenpharm.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2/",
+          "new": "https://www.neurologylive.com/view/alzheimer-agent-sabirnetug-misses-primary-endpoint-acumen-halts-development"
+        },
+        "Review priority": {
+          "expected": "High — action needed",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0045",
+      "candidate": "Benfotiamine",
+      "fields": {
+        "Developer / company": {
+          "expected": "ADCS / academic",
+          "new": "Weill Medical College of Cornell University"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0046",
+      "candidate": "Aluminum hydroxide",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Developer / company": {
+          "expected": "ADvantage Therapeutics",
+          "new": "AmyriAD Therapeutics"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Inflammation / immune"
+        },
+        "Mode of action (summary)": {
+          "expected": "Immunomodulation using aluminum adjuvant",
+          "new": "Immunomodulation using aluminum hydroxide (AD04)"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "AD04. AmyriAD acquired the program from ADvantage Therapeutics in November 2026 and plans a Phase 2b study."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-16"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://pulse2.com/amyriad-therapeutics-acquires-ad04-alzheimers-program-from-advantage-therapeutics/"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0047",
+      "candidate": "ARO-MAPT",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "In healthy volunteers, tau in spinal fluid fell by up to 73%. Groups with Alzheimer’s disease are enrolling."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-10-14"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.rttnews.com/3699001/arrowhead-reports-positive-phase-1-2a-data-for-alzheimer-s-candidate-aro-mapt.aspx"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0048",
+      "candidate": "AADvac1",
+      "fields": {
+        "NCT IDs": {
+          "expected": "NCT07167966",
+          "new": "NCT07167966; NCT06957418"
+        }
+      }
+    },
+    {
+      "program": "AD-0049",
+      "candidate": "AADvac1 + AAmAb",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Vaccine",
+          "new": "Combination / other"
+        }
+      }
+    },
+    {
+      "program": "AD-0050",
+      "candidate": "BEY2153",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0051",
+      "candidate": "BIIB080 (diranersen)",
+      "fields": {
+        "Program status": {
+          "expected": "Phase data reported",
+          "new": "Primary endpoint missed"
+        },
+        "Update / clinical context": {
+          "expected": "CELIA Phase 2 tau-targeting data reported; no Phase 3 claim inferred",
+          "new": "CELIA missed its primary dose-response endpoint. Biogen plans a Phase 3 study based on the other findings; it has not started."
+        },
+        "Stage evidence URL": {
+          "expected": "https://www.alz.org/news/2026/phase-2-results-celia-clinical-trial-tau-targeting-therapy-diranersen",
+          "new": "https://investors.biogen.com/node/30826"
+        }
+      }
+    },
+    {
+      "program": "AD-0052",
+      "candidate": "MIB-626",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0053",
+      "candidate": "BMS-986368",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Metabolism",
+          "new": "Neurotransmission / synapses"
+        },
+        "Primary target / pathway": {
+          "expected": "FAAH / MAGL",
+          "new": "FAAH / MAGL (endocannabinoid)"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0054",
+      "candidate": "KarXT + lecanemab",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Antibody",
+          "new": "Combination / other"
+        },
+        "Developer / company": {
+          "expected": "Bristol Myers Squibb / Eisai",
+          "new": "Neurology Office of South Florida"
+        },
+        "Organization category": {
+          "expected": "Company / partner",
+          "new": "Academic / hospital"
+        },
+        "Developer listing status": {
+          "expected": "Mixed / partner-specific",
+          "new": "Academic / non-company"
+        },
+        "Ticker / listing identifier": {
+          "expected": "Eisai: 4523 (Tokyo)",
+          "new": "—"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Investigator-led study combining two marketed drugs. It is not run by Bristol Myers Squibb or Eisai."
+        }
+      }
+    },
+    {
+      "program": "AD-0055",
+      "candidate": "BMS-986446 (PRX005)",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "TargetTau-1 Phase 2 clinical program",
+          "new": "Also called moponetug. TargetTau-1 Phase 2 is expected to finish its main measurements in the first half of 2027."
+        },
+        "Stage/status source date": {
+          "expected": "2026-11-05",
+          "new": "2026-08-06"
+        },
+        "Stage evidence URL": {
+          "expected": "https://www.sec.gov/Archives/edgar/data/1559053/000155905326000030/exhibit991q32026earningsre.htm",
+          "new": "https://www.businesswire.com/news/home/20260806855960/en/Prothena-Reports-Second-Quarter-2026-Financial-Results-and-Business-Highlights"
+        },
+        "NCT IDs": {
+          "expected": "NCT06268886",
+          "new": "NCT06268886; NCT07780383"
+        }
+      }
+    },
+    {
+      "program": "AD-0057",
+      "candidate": "Zervimesine (CT1812)",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Amyloid-beta"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The START Phase 2 study in early Alzheimer’s is fully enrolled, with results expected in 2027. The company’s near-term focus is dementia with Lewy bodies."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-03-26"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.globenewswire.com/news-release/2026/03/26/3262885/0/en/Cognition-Therapeutics-Reports-Year-End-2025-Financial-Results-and-Provides-Clinical-Development-Update.html"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0058",
+      "candidate": "Daridorexant",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0059",
+      "candidate": "Mevidalen",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Discontinued"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 2 (stopped)"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Lilly dropped mevidalen in October 2026 because the Phase 2 results did not meet its internal bar."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-10-29"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.fiercebiotech.com/biotech/lilly-scraps-ph-2-alzheimers-disease-drug-it-did-not-meet-high-internal-bar"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0060",
+      "candidate": "Enrupatinib",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "A small Phase 2 study reported interim results in seven evaluable people. A placebo-controlled study is planned."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-06-11"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://en.prnasia.com/releases/global/elixiron-immunotherapeutics-reports-positive-phase-2-interim-results-for-enrupatinib-evidence-of-neuroinflammation-reduction-and-early-cognitive-benefit-in-alzheimer-s-disease-536790.shtml"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0061",
+      "candidate": "EX039",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0062",
+      "candidate": "Astragalus",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Botanical / natural product"
+        }
+      }
+    },
+    {
+      "program": "AD-0063",
+      "candidate": "Memantine",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0064",
+      "candidate": "AL101",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Inflammation / immune"
+        },
+        "NCT IDs": {
+          "expected": "NCT06079190",
+          "new": "NCT06079190; NCT07105709"
+        }
+      }
+    },
+    {
+      "program": "AD-0065",
+      "candidate": "Fasudil",
+      "fields": {
+        "Organization category": {
+          "expected": "Company / partner",
+          "new": "Academic / hospital"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0066",
+      "candidate": "SHR-1707",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 2 (stopped)"
+        },
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Trial stopped early"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 2 study was ended early after a change in the sponsor’s research strategy."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Registry record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-05-13"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://clinicaltrials.gov/study/NCT06199037"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0067",
+      "candidate": "IGC-AD1",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Neurotransmission / synapses"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0068",
+      "candidate": "Tadalafil",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0069",
+      "candidate": "Nicotinic acid",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0070",
+      "candidate": "XPro1595",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Next trial planned"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 2 study is complete and its extension was ended to save resources. A Phase 2b/3 design was agreed with the FDA, but the study has not started."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-02-13"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.psychiatrictimes.com/view/strategy-confirmed-with-fda-for-phase-2b-3-study-of-xpro1595-to-treat-early-alzheimer-disease"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "NCT IDs": {
+          "expected": "NCT05522387",
+          "new": "NCT05522387; NCT05318976"
+        }
+      }
+    },
+    {
+      "program": "AD-0071",
+      "candidate": "ITI-1284",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT06540833",
+          "new": "NCT06540833; NCT06651567"
+        }
+      }
+    },
+    {
+      "program": "AD-0072",
+      "candidate": "IVL3003",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0073",
+      "candidate": "CORT108297",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0074",
+      "candidate": "Trazodone",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0075",
+      "candidate": "Posdinemab",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Discontinued"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 2 (stopped)"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 2b AuTonomy study was stopped because posdinemab did not significantly slow clinical decline."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Registry record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-05"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://clinicaltrials.gov/study/NCT04619420"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0076",
+      "candidate": "JNJ-64042056 (ACI-35.030)",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "On hold"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Vaccine"
+        },
+        "Mode of action (summary)": {
+          "expected": "Active tau immunotherapy",
+          "new": "Active anti-phospho-tau vaccine"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "J&J paused new enrollment in the ReTain Phase 2b study in February 2026. The study has not been terminated."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-02-19"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.fiercebiotech.com/biotech/jj-halts-enrollment-phase-2-trial-ac-immune-partnered-alzheimers-therapy"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0077",
+      "candidate": "LHP588",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0078",
+      "candidate": "ML-007C-MA",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The VISTA Phase 2 study in Alzheimer’s psychosis is enrolling. Results are expected in the second half of 2027."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-16"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://biospace.com/press-releases/maplight-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT06887192",
+          "new": "NCT06887192; NCT07459660"
+        }
+      }
+    },
+    {
+      "program": "AD-0079",
+      "candidate": "Baricitinib",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0081",
+      "candidate": "Dimethyl fumarate",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0082",
+      "candidate": "MK-1167",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Discontinued"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 2 (stopped)"
+        },
+        "Primary target / pathway": {
+          "expected": "Undisclosed",
+          "new": "Alpha-7 nicotinic receptor"
+        },
+        "Mode of action (summary)": {
+          "expected": "Target not publicly disclosed in baseline",
+          "new": "Alpha-7 nicotinic acetylcholine receptor positive allosteric modulation"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Neurotransmission / synapses"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Merck stopped the Phase 2 study after it failed to meet efficacy criteria."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-07-01"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.fiercebiotech.com/biotech/merck-halts-ph-2-alzheimers-trial-after-neuphoria-small-molecule-underwhelms"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0084",
+      "candidate": "2-HOBA",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0085",
+      "candidate": "Tisolagiline",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Neurotransmission / synapses"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0086",
+      "candidate": "Ciprofloxacin + celecoxib",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Next trial planned"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Also called PrimeC. The RoAD Phase 2 study ended early after eight people. The company is designing a new study."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-06-30"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.neurologylive.com/view/proof-concept-trial-suggests-primec-engages-multiple-alzheimer-disease-biomarkers-phase-2-road-study"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0087",
+      "candidate": "NTRX-07",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Next trial planned"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 2a study is complete and met its safety goal. The company intends to run another Phase 2 study."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-04-07"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.biospace.com/press-releases/neurotherapia-announces-completion-of-its-phase-2a-trial-of-a-novel-treatment-for-alzheimers-disease"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0091",
+      "candidate": "NSC001",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0092",
+      "candidate": "NSC001 + trospium",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        }
+      }
+    },
+    {
+      "program": "AD-0093",
+      "candidate": "ONO-2020",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Primary endpoint missed"
+        },
+        "Primary target / pathway": {
+          "expected": "Epigenetic regulators",
+          "new": "Undisclosed epigenetic regulator"
+        },
+        "Mode of action (summary)": {
+          "expected": "Epigenetic modulation affecting immune function",
+          "new": "Epigenetic regulation; exact target not disclosed"
+        },
+        "Mechanism family": {
+          "expected": "Inflammation / immune",
+          "new": "Other / multidomain"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "ONO-2020 missed the primary memory and thinking endpoint in Phase 2. Ono still plans a Phase 3 study."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-12-03"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT06803823",
+          "new": "NCT06803823; NCT06881836"
+        }
+      }
+    },
+    {
+      "program": "AD-0094",
+      "candidate": "Contraloid acetate",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Primary endpoint missed"
+        },
+        "Developer / company": {
+          "expected": "PRInnovation",
+          "new": "Priavoid"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        },
+        "Primary target / pathway": {
+          "expected": "Amyloid-beta",
+          "new": "Amyloid-beta oligomers"
+        },
+        "Mode of action (summary)": {
+          "expected": "Aβ aggregation inhibition",
+          "new": "Oral D-peptide that breaks up Aβ oligomers"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Also called PRI-002. The PRImus-AD Phase 2 study missed its primary endpoint. The company has not said what comes next."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-11-18"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.fiercebiotech.com/biotech/priavoids-alzheimers-pill-fails-prove-efficacy-phase-2-trial"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0095",
+      "candidate": "RO7269162",
+      "fields": {
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 2 study is complete. Roche has not publicly settled the next step."
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Amyloid-beta"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0096",
+      "candidate": "Edaravone",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0097",
+      "candidate": "SPG302",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Next trial planned"
+        },
+        "Primary target / pathway": {
+          "expected": "Synaptic spines / fascin",
+          "new": "Glutamatergic synapses"
+        },
+        "Mode of action (summary)": {
+          "expected": "Fascin-targeting spine restoration",
+          "new": "Regeneration of glutamatergic synapses"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Also called tazbentetol. The Phase 2a study has reported and another Alzheimer’s study is planned."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-07-28"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.neurologylive.com/view/tazbentetol-shows-durable-cognitive-benefit-through-84-weeks-alzheimers"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0098",
+      "candidate": "Lenalidomide",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0099",
+      "candidate": "Siponimod",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0100",
+      "candidate": "Bumetanide",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0102",
+      "candidate": "Sodium pentaborate pentahydrate",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0103",
+      "candidate": "Dexmedetomidine",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0104",
+      "candidate": "Foralumab",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Inflammation / immune"
+        },
+        "Developer / company": {
+          "expected": "Tiziana Life Sciences / academia",
+          "new": "Tiziana Life Sciences / Brigham and Women’s Hospital"
+        },
+        "Mode of action (summary)": {
+          "expected": "Anti-CD3 antibody immunomodulation",
+          "new": "Intranasal anti-CD3 antibody; T-cell immunomodulation"
+        }
+      }
+    },
+    {
+      "program": "AD-0105",
+      "candidate": "Senicapoc",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0106",
+      "candidate": "Brivaracetam",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0107",
+      "candidate": "Brexanolone",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0108",
+      "candidate": "Sargramostim",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        }
+      }
+    },
+    {
+      "program": "AD-0109",
+      "candidate": "Cannabidiol",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Neurotransmission / synapses"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT05822362; NCT04075435",
+          "new": "NCT05822362; NCT04075435; NCT06014424; NCT04436081"
+        }
+      }
+    },
+    {
+      "program": "AD-0110",
+      "candidate": "Sirolimus",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0111",
+      "candidate": "VY7523",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Discontinued"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 2",
+          "new": "Phase 1/2 (stopped)"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Voyager discontinued VY7523 in December 2026 after it missed a key secondary endpoint. Remaining follow-up may still appear in the registry."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-12-10"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.neurologylive.com/view/voyager-discontinues-anti-tau-agent-vy7523-after-missing-key-secondary-end-point"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0112",
+      "candidate": "Lemborexant",
+      "fields": {
+        "Developer / company": {
+          "expected": "Washington University",
+          "new": "University of Minnesota"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0113",
+      "candidate": "Suvorexant",
+      "fields": {
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Approved for insomnia as Belsomra, not as a treatment for Alzheimer’s disease itself. This record covers its Alzheimer’s prevention research."
+        },
+        "Developer / company": {
+          "expected": "Washington University",
+          "new": "University of Minnesota"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0115",
+      "candidate": "Leuprolide",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        }
+      }
+    },
+    {
+      "program": "AD-0116",
+      "candidate": "RQC",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Combination / other"
+        }
+      }
+    },
+    {
+      "program": "AD-0117",
+      "candidate": "J4",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0118",
+      "candidate": "BCG vaccine",
+      "fields": {
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Inflammation / immune"
+        },
+        "Developer / company": {
+          "expected": "Academic investigator",
+          "new": "Tamir Ben-Hur (investigator)"
+        }
+      }
+    },
+    {
+      "program": "AD-0119",
+      "candidate": "Choline",
+      "fields": {
+        "Developer / company": {
+          "expected": "Academic investigator",
+          "new": "Paul E Schulz (investigator)"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0120",
+      "candidate": "ADEL-Y01",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 1",
+          "new": "Phase 1 (study ended)"
+        },
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "On hold"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Now SAR449548, licensed to Sanofi. The first study ended after the transfer. In December 2026 Sanofi said it will start no new Alzheimer’s trials, and ADEL is seeking clarification."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-12-10"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://news.bizwatch.co.kr/article/healthcare/2026/12/10/0035"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0122",
+      "candidate": "ALN-5288",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "MAPT siRNA program in trial at research index date",
+          "new": "Phase 1 study of a tau-lowering RNA medicine, developed with Regeneron."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-07-15"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.biospace.com/press-releases/alnylam-highlights-progress-with-neuroscience-programs-at-aaic-2026-showcasing-potential-of-rnai-in-neurological-disease"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0123",
+      "candidate": "Mivelsiran",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 1",
+          "new": "Phase 2"
+        },
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Amyloid-beta"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Phase 2 is open in people with Down syndrome and Alzheimer’s disease. The Phase 1 study in early-onset Alzheimer’s continues."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-07-15"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.biospace.com/press-releases/alnylam-highlights-progress-with-neuroscience-programs-at-aaic-2026-showcasing-potential-of-rnai-in-neurological-disease"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "NCT IDs": {
+          "expected": "NCT05231785",
+          "new": "NCT05231785; NCT07636811"
+        }
+      }
+    },
+    {
+      "program": "AD-0124",
+      "candidate": "AS-S603",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0125",
+      "candidate": "BnH-015B",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0126",
+      "candidate": "Emtricitabine",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "ASO",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0127",
+      "candidate": "LY3954068",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "siRNA"
+        },
+        "Primary target / pathway": {
+          "expected": "Undisclosed",
+          "new": "MAPT / tau"
+        },
+        "Mode of action (summary)": {
+          "expected": "Biologic mechanism not disclosed",
+          "new": "MAPT-directed siRNA to lower tau"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Tau / MAPT"
+        }
+      }
+    },
+    {
+      "program": "AD-0128",
+      "candidate": "LY4006895",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Not disclosed"
+        },
+        "Mode of action (summary)": {
+          "expected": "Biologic mechanism not disclosed",
+          "new": "Target and mechanism not disclosed"
+        }
+      }
+    },
+    {
+      "program": "AD-0129",
+      "candidate": "Xenon",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Inhaled gas"
+        }
+      }
+    },
+    {
+      "program": "AD-0130",
+      "candidate": "Phenserine",
+      "fields": {
+        "Organization category": {
+          "expected": "Company / partner",
+          "new": "Academic / hospital"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0133",
+      "candidate": "ION269",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Discontinued"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 1",
+          "new": "Phase 1 (stopped)"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Amyloid-beta"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Ionis dropped the program in February 2026. The sponsor said the decision was not based on safety."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-02-20"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.fiercebiotech.com/biotech/ionis-scraps-early-experimental-treatment-alzheimers-people-down-syndrome"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0134",
+      "candidate": "Psilocybin",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 1",
+          "new": "Phase 2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT04123314",
+          "new": "NCT04123314; NCT07721467"
+        }
+      }
+    },
+    {
+      "program": "AD-0135",
+      "candidate": "CM383",
+      "fields": {
+        "NCT IDs": {
+          "expected": "NCT06412185",
+          "new": "NCT06412185; NCT06619613"
+        }
+      }
+    },
+    {
+      "program": "AD-0136",
+      "candidate": "KS101",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Not disclosed"
+        },
+        "Primary target / pathway": {
+          "expected": "Klotho",
+          "new": "Klotho (exact target not disclosed)"
+        },
+        "Mode of action (summary)": {
+          "expected": "Klotho-restoring metabolic agent",
+          "new": "Mechanism not disclosed"
+        },
+        "Mechanism family": {
+          "expected": "Metabolism",
+          "new": "Other / multidomain"
+        }
+      }
+    },
+    {
+      "program": "AD-0137",
+      "candidate": "LX1001",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 1",
+          "new": "Phase 1/2"
+        }
+      }
+    },
+    {
+      "program": "AD-0138",
+      "candidate": "LY03017",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": "NCT06388551",
+          "new": "NCT06388551; NCT06793995; NCT06980207"
+        }
+      }
+    },
+    {
+      "program": "AD-0139",
+      "candidate": "Nicotinamide riboside",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0141",
+      "candidate": "NPT 2042",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0142",
+      "candidate": "NIO752",
+      "fields": {
+        "NCT IDs": {
+          "expected": "NCT05469360",
+          "new": "NCT05469360; NCT06372821"
+        }
+      }
+    },
+    {
+      "program": "AD-0143",
+      "candidate": "AV-1959R",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 1",
+          "new": "Phase 2"
+        },
+        "NCT IDs": {
+          "expected": "NCT06831812",
+          "new": "NCT06831812; NCT07827768"
+        }
+      }
+    },
+    {
+      "program": "AD-0145",
+      "candidate": "CpG1018",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Oligonucleotide"
+        }
+      }
+    },
+    {
+      "program": "AD-0146",
+      "candidate": "OLX-07010",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Next trial planned"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 1a study in healthy volunteers is complete. Further studies are planned."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-05-25"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.neurologylive.com/view/oligomerix-completes-phase-1a-study-olx-07010-alzheimer-disease"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0147",
+      "candidate": "Centella asiatica",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Botanical / natural product"
+        }
+      }
+    },
+    {
+      "program": "AD-0149",
+      "candidate": "Leucettinib-21",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0150",
+      "candidate": "DDN-A-0101",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Not disclosed"
+        }
+      }
+    },
+    {
+      "program": "AD-0151",
+      "candidate": "PMN310",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "In development"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "Phase 1b is ongoing. A six-month interim analysis reported no ARIA-E. Twelve-month results are expected in the first quarter of 2027."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-07-29"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://www.neurologylive.com/view/alzheimer-agent-pmn310-shows-no-aria-e-six-month-interim-analysis-phase-1b-ad-trial"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0152",
+      "candidate": "Recombinant human serum albumin",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Peptide / protein"
+        }
+      }
+    },
+    {
+      "program": "AD-0153",
+      "candidate": "REM0045392",
+      "fields": {
+        "Program status": {
+          "expected": "Baseline only - recheck",
+          "new": "Trial stopped early"
+        },
+        "Latest documented stage": {
+          "expected": "Phase 1",
+          "new": "Phase 1 (stopped)"
+        },
+        "Update / clinical context": {
+          "expected": null,
+          "new": "The Phase 1 study was terminated by the sponsor. No further reason is given in the registry."
+        },
+        "Source classification": {
+          "expected": "Peer-reviewed 2026 index",
+          "new": "Registry record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-01-01",
+          "new": "2026-02-04"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140253/",
+          "new": "https://clinicaltrials.gov/study/NCT07016464"
+        },
+        "Review priority": {
+          "expected": "High — refresh baseline",
+          "new": "Routine — source checked"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0155",
+      "candidate": "HHT201",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0156",
+      "candidate": "THN391",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Antibody"
+        }
+      }
+    },
+    {
+      "program": "AD-0158",
+      "candidate": "Probiotics",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Live biotherapeutic"
+        }
+      }
+    },
+    {
+      "program": "AD-0160",
+      "candidate": "ALZ-507",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0161",
+      "candidate": "DNL628",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "First patient dosed March 2026",
+          "new": "Phase 1b study in people with Alzheimer’s disease. The first person was dosed in March 2026."
+        },
+        "NCT IDs": {
+          "expected": null,
+          "new": "NCT07328451"
+        },
+        "ClinicalTrials.gov": {
+          "expected": null,
+          "new": "https://clinicaltrials.gov/study/NCT07328451"
+        }
+      }
+    },
+    {
+      "program": "AD-0162",
+      "candidate": "Obicetrapib",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 2b",
+          "new": "Phase 2"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "NCT IDs": {
+          "expected": null,
+          "new": "NCT07794670"
+        },
+        "ClinicalTrials.gov": {
+          "expected": null,
+          "new": "https://clinicaltrials.gov/study/NCT07794670"
+        }
+      }
+    },
+    {
+      "program": "AD-0163",
+      "candidate": "RG6434",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        }
+      }
+    },
+    {
+      "program": "AD-0164",
+      "candidate": "SAR448851",
+      "fields": {
+        "Program status": {
+          "expected": "In development",
+          "new": "Trial ongoing"
+        },
+        "Update / clinical context": {
+          "expected": "Phase 2 NCT07688213; modality corrected using 2026 publication",
+          "new": "Formerly VG-3927. In December 2026 Sanofi said it is leaving Alzheimer’s research. Running studies continue to their next milestone without further investment."
+        },
+        "Source classification": {
+          "expected": "Company / public 2026 update",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage/status source date": {
+          "expected": "2026-11-20",
+          "new": "2026-12-09"
+        },
+        "Stage evidence URL": {
+          "expected": "https://pubmed.ncbi.nlm.nih.gov/42873892/",
+          "new": "https://pharmaphorum.com/news/sanofis-new-ceo-sets-new-strategy-amid-pipeline-cull"
+        }
+      }
+    },
+    {
+      "program": "AD-0165",
+      "candidate": "VY1706",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Phase 1 (screening)",
+          "new": "Phase 1"
+        },
+        "Program status": {
+          "expected": "Recruiting / screening",
+          "new": "In development"
+        },
+        "Update / clinical context": {
+          "expected": "IND cleared; patient screening underway, dosing not yet confirmed",
+          "new": "The Phase 1 dose-escalation study is recruiting."
+        },
+        "Source classification": {
+          "expected": "Company / public 2026 update",
+          "new": "Registry record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-11-10",
+          "new": "2026-12-21"
+        },
+        "Stage evidence URL": {
+          "expected": "https://ir.voyagertherapeutics.com/news-releases/news-release-details/voyager-reports-third-quarter-2026-financial-and-operating",
+          "new": "https://clinicaltrials.gov/study/NCT07764146"
+        },
+        "NCT IDs": {
+          "expected": null,
+          "new": "NCT07764146"
+        },
+        "ClinicalTrials.gov": {
+          "expected": null,
+          "new": "https://clinicaltrials.gov/study/NCT07764146"
+        }
+      }
+    },
+    {
+      "program": "AD-0166",
+      "candidate": "Acumen EBD AβO program",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Publicly reported as preclinical; verify new INDs and company updates",
+          "new": "Reported as preclinical by the developer in 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0167",
+      "candidate": "AEL-YO4",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0168",
+      "candidate": "ADP065-ABC",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "A lead candidate is being selected."
+        },
+        "Source classification": {
+          "expected": "Published 2025 preclinical / company 2026",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage evidence URL": {
+          "expected": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
+          "new": "https://finviz.com/news/417692/alector-reports-third-quarter-2026-financial-results-and-provides-business-update"
+        }
+      }
+    },
+    {
+      "program": "AD-0169",
+      "candidate": "AL137",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "First human study is targeted by April 2027."
+        },
+        "Source classification": {
+          "expected": "Published 2025 preclinical / company 2026",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage evidence URL": {
+          "expected": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
+          "new": "https://finviz.com/news/417692/alector-reports-third-quarter-2026-financial-results-and-provides-business-update"
+        }
+      }
+    },
+    {
+      "program": "AD-0170",
+      "candidate": "AL164",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "First human study is targeted for the second quarter of 2028."
+        },
+        "Source classification": {
+          "expected": "Published 2025 preclinical / company 2026",
+          "new": "Company / regulatory / 2026 update"
+        },
+        "Stage evidence URL": {
+          "expected": "https://www.sec.gov/Archives/edgar/data/1653087/000119312526449871/alec-20260930.htm",
+          "new": "https://finviz.com/news/417692/alector-reports-third-quarter-2026-financial-results-and-provides-business-update"
+        }
+      }
+    },
+    {
+      "program": "AD-0171",
+      "candidate": "ALZ-201",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Publicly reported as preclinical; verify new INDs and company updates",
+          "new": "Reported as preclinical by the developer in 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0172",
+      "candidate": "APOE siRNA program",
+      "fields": {
+        "Developer / company": {
+          "expected": "Atalanta Therapeutics",
+          "new": "Arexera Therapeutics"
+        },
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Atalanta Therapeutics was renamed Arexera Therapeutics. The current status of this APOE program was not confirmed publicly when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0173",
+      "candidate": "AD-1801",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0174",
+      "candidate": "ND-BT8226",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Publicly reported as preclinical; verify new INDs and company updates",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Not disclosed"
+        }
+      }
+    },
+    {
+      "program": "AD-0175",
+      "candidate": "BAN1503",
+      "fields": {
+        "Primary target / pathway": {
+          "expected": "Amyloid-beta",
+          "new": "Pyroglutamate amyloid-beta"
+        },
+        "Mode of action (summary)": {
+          "expected": "Anti-Aβ antibody program",
+          "new": "Anti-pyroglutamate Aβ antibody"
+        },
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Preclinical. Licensed to Bristol Myers Squibb."
+        }
+      }
+    },
+    {
+      "program": "AD-0176",
+      "candidate": "BAN2803",
+      "fields": {
+        "Primary target / pathway": {
+          "expected": "Amyloid-beta + BBB",
+          "new": "Pyroglutamate amyloid-beta + TfR"
+        },
+        "Mode of action (summary)": {
+          "expected": "BBB-shuttled anti-Aβ antibody",
+          "new": "BBB-shuttled anti-pyroglutamate Aβ antibody"
+        },
+        "Update / clinical context": {
+          "expected": "Publicly reported as preclinical; verify new INDs and company updates",
+          "new": "Preclinical. Licensed to Bristol Myers Squibb."
+        }
+      }
+    },
+    {
+      "program": "AD-0177",
+      "candidate": "BAN2802",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0178",
+      "candidate": "CLRI-002/003",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0179",
+      "candidate": "DNL921",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Preclinical",
+          "new": "Phase 1"
+        },
+        "Program status": {
+          "expected": "Preclinical (2026 confirmed)",
+          "new": "In development"
+        },
+        "Pipeline segment": {
+          "expected": "Preclinical",
+          "new": "Clinical"
+        },
+        "Primary target / pathway": {
+          "expected": "Amyloid-beta",
+          "new": "Amyloid-beta + TfR"
+        },
+        "Update / clinical context": {
+          "expected": "Publicly reported as preclinical; verify new INDs and company updates",
+          "new": "A Phase 1 study in healthy volunteers and people with Alzheimer’s disease is recruiting."
+        },
+        "Source classification": {
+          "expected": "Company disclosure / secondary slide",
+          "new": "Registry record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-03-16",
+          "new": "2026-08-20"
+        },
+        "Stage evidence URL": {
+          "expected": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026021189/acumen_ncxcorporatexdeck.htm",
+          "new": "https://clinicaltrials.gov/study/NCT07758595"
+        },
+        "NCT IDs": {
+          "expected": null,
+          "new": "NCT07758595"
+        },
+        "ClinicalTrials.gov": {
+          "expected": null,
+          "new": "https://clinicaltrials.gov/study/NCT07758595"
+        }
+      }
+    },
+    {
+      "program": "AD-0180",
+      "candidate": "APOE4-to-APOE2 editing",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0181",
+      "candidate": "7C11",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Antibody"
+        },
+        "Mode of action (summary)": {
+          "expected": "Blocks ApoE interactions with receptors",
+          "new": "Antibody blocking ApoE binding to receptors"
+        }
+      }
+    },
+    {
+      "program": "AD-0182",
+      "candidate": "GABAergic cell program",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0183",
+      "candidate": "HT-4253",
+      "fields": {
+        "Latest documented stage": {
+          "expected": "Preclinical",
+          "new": "Phase 2"
+        },
+        "Program status": {
+          "expected": "Preclinical (2026 confirmed)",
+          "new": "In development"
+        },
+        "Pipeline segment": {
+          "expected": "Preclinical",
+          "new": "Clinical"
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "Inflammation / immune"
+        },
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "A Phase 2 prevention study in people with the APOE4 gene is recruiting."
+        },
+        "Source classification": {
+          "expected": "Published 2025 preclinical / company 2026",
+          "new": "Registry record"
+        },
+        "Stage/status source date": {
+          "expected": "2026-07-12",
+          "new": "2026-08-05"
+        },
+        "Stage evidence URL": {
+          "expected": "https://haliatx.com/halia-therapeutics-pipeline",
+          "new": "https://clinicaltrials.gov/study/NCT07399171"
+        },
+        "NCT IDs": {
+          "expected": null,
+          "new": "NCT07399171"
+        },
+        "ClinicalTrials.gov": {
+          "expected": null,
+          "new": "https://clinicaltrials.gov/study/NCT07399171"
+        }
+      }
+    },
+    {
+      "program": "AD-0184",
+      "candidate": "INV-25",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Small molecule"
+        },
+        "Mechanism family": {
+          "expected": "Other / multidomain",
+          "new": "APOE / lipids"
+        }
+      }
+    },
+    {
+      "program": "AD-0185",
+      "candidate": "APOE ASO program",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0186",
+      "candidate": "Kisbee Disc",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Not disclosed"
+        }
+      }
+    },
+    {
+      "program": "AD-0187",
+      "candidate": "LX1020",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Gene therapy / editing"
+        },
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Preclinical gene therapy program listed in the Lexeo pipeline."
+        }
+      }
+    },
+    {
+      "program": "AD-0188",
+      "candidate": "LX1021",
+      "fields": {
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Gene therapy / editing"
+        },
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Preclinical gene therapy program listed in the Lexeo pipeline."
+        }
+      }
+    },
+    {
+      "program": "AD-0189",
+      "candidate": "ApoE4 LYTAC",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Protein degrader"
+        }
+      }
+    },
+    {
+      "program": "AD-0190",
+      "candidate": "NC181",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Preclinical. NextCure said it was seeking a partner. No later update was found."
+        },
+        "Source classification": {
+          "expected": "Published 2025 preclinical / company 2026",
+          "new": "Company / regulatory record"
+        },
+        "Stage/status source date": {
+          "expected": "2025-08-06",
+          "new": "2025-05-01"
+        },
+        "Stage evidence URL": {
+          "expected": "https://doi.org/10.1186/s13024-025-00872-7",
+          "new": "https://www.globenewswire.com/news-release/2025/05/01/3072828/0/en/NextCure-Provides-Business-Update-and-Reports-First-Quarter-2025-Financial-Results.html"
+        },
+        "Review priority": {
+          "expected": "Medium — older disclosure",
+          "new": "Routine — source checked"
+        }
+      }
+    },
+    {
+      "program": "AD-0191",
+      "candidate": "ApoE4 degrader",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Protein degrader"
+        }
+      }
+    },
+    {
+      "program": "AD-0192",
+      "candidate": "PRX012-TfR",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical by the developer in 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0193",
+      "candidate": "ABCA1 agonist research",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Not disclosed"
+        }
+      }
+    },
+    {
+      "program": "AD-0194",
+      "candidate": "RZ-003",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0195",
+      "candidate": "SNP234 / BBB-shuttle Aβ program",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Publicly reported as preclinical; verify new INDs and company updates",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        }
+      }
+    },
+    {
+      "program": "AD-0196",
+      "candidate": "APOE4 transcription program",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Not disclosed"
+        }
+      }
+    },
+    {
+      "program": "AD-0197",
+      "candidate": "AMT-240",
+      "fields": {
+        "Update / clinical context": {
+          "expected": "Preclinical public disclosure; may have changed since source date",
+          "new": "Reported as preclinical. No current public confirmation of its status was found when checked on 29 December 2026."
+        },
+        "Modality (indicative)": {
+          "expected": "Small molecule / other",
+          "new": "Gene therapy / editing"
+        }
+      }
+    }
+  ],
+  "additions": [
+    {
+      "Program ID": "AD-0198",
+      "Candidate / asset": "Auvelity (AXS-05)",
+      "Developer / company": "Axsome Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "NMDA receptor / sigma-1",
+      "Mode of action (summary)": "NMDA receptor antagonist and sigma-1 agonist (dextromethorphan with bupropion)",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Combination / other",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Approved for AD",
+      "Program status": "Approved (AD)",
+      "Stage/status source date": "2026-04-30",
+      "NCT IDs": "NCT03226522; NCT04797715; NCT04947553; NCT05557409; NCT06736509",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT03226522",
+      "Stage evidence URL": "https://fda.gov/news-events/press-announcements/fda-approves-first-non-antipsychotic-drug-treat-agitation-associated-dementia",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "Dextromethorphan and bupropion. FDA-approved on 30 April 2026 for agitation associated with dementia due to Alzheimer’s disease. It treats a symptom and does not slow the disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Axsome Therapeutics: AXSM"
+    },
+    {
+      "Program ID": "AD-0199",
+      "Candidate / asset": "Brexpiprazole (Rexulti)",
+      "Developer / company": "Otsuka / Lundbeck",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Serotonin / dopamine receptors",
+      "Mode of action (summary)": "Serotonin-dopamine activity modulation",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Approved for AD",
+      "Program status": "Approved (AD)",
+      "Stage/status source date": "2023-05-11",
+      "NCT IDs": "NCT03620981; NCT03548584; NCT03594123",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT03620981",
+      "Stage evidence URL": "https://fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-agitation-symptoms-associated-dementia-due-alzheimers-disease",
+      "Source classification": "Company / regulatory record",
+      "Update / clinical context": "FDA-approved in May 2023 for agitation associated with dementia due to Alzheimer’s disease. It treats a symptom and does not slow the disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0200",
+      "Candidate / asset": "Rivastigmine (Exelon)",
+      "Developer / company": "Generic drug (academically studied)",
+      "Organization category": "Academic / generic",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Acetylcholinesterase / butyrylcholinesterase",
+      "Mode of action (summary)": "Cholinesterase inhibition",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Approved for AD",
+      "Program status": "Approved (AD)",
+      "Stage/status source date": "2026-12-04",
+      "NCT IDs": null,
+      "ClinicalTrials.gov": null,
+      "Stage evidence URL": "https://www.brightfocus.org/wp-content/uploads/2026/12/FDA-Approved-Infographic-WEB-WCAG-120426.pdf",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "FDA-approved in 2000. It treats symptoms and does not slow the disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0201",
+      "Candidate / asset": "Galantamine (Razadyne)",
+      "Developer / company": "Generic drug (academically studied)",
+      "Organization category": "Academic / generic",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Acetylcholinesterase / nicotinic receptors",
+      "Mode of action (summary)": "Cholinesterase inhibition with nicotinic modulation",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Approved for AD",
+      "Program status": "Approved (AD)",
+      "Stage/status source date": "2026-12-04",
+      "NCT IDs": null,
+      "ClinicalTrials.gov": null,
+      "Stage evidence URL": "https://www.brightfocus.org/wp-content/uploads/2026/12/FDA-Approved-Infographic-WEB-WCAG-120426.pdf",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "FDA-approved in 2001. It treats symptoms and does not slow the disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0202",
+      "Candidate / asset": "Benzgalantamine (Zunveyl)",
+      "Developer / company": "Alpha Cognition",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Acetylcholinesterase / nicotinic receptors",
+      "Mode of action (summary)": "Galantamine prodrug; cholinesterase inhibition",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Approved for AD",
+      "Program status": "Approved (AD)",
+      "Stage/status source date": "2024-07-29",
+      "NCT IDs": "NCT07633470",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07633470",
+      "Stage evidence URL": "https://www.businesswire.com/news/home/20240729327804/en",
+      "Source classification": "Company / regulatory record",
+      "Update / clinical context": "FDA-approved in July 2024 for mild to moderate Alzheimer’s dementia. A post-approval study is recruiting.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Alpha Cognition: ACOG"
+    },
+    {
+      "Program ID": "AD-0203",
+      "Candidate / asset": "Memantine + donepezil (Namzaric)",
+      "Developer / company": "Generic drug (academically studied)",
+      "Organization category": "Academic / generic",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "NMDA receptor / acetylcholinesterase",
+      "Mode of action (summary)": "NMDA receptor antagonist plus cholinesterase inhibitor",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Combination / other",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Approved for AD",
+      "Program status": "Approved (AD)",
+      "Stage/status source date": "2026-12-04",
+      "NCT IDs": null,
+      "ClinicalTrials.gov": null,
+      "Stage evidence URL": "https://www.brightfocus.org/wp-content/uploads/2026/12/FDA-Approved-Infographic-WEB-WCAG-120426.pdf",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "FDA-approved fixed combination (2014). It treats symptoms and does not slow the disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0204",
+      "Candidate / asset": "Sodium oligomannate (GV-971)",
+      "Developer / company": "Green Valley Pharmaceuticals",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Gut microbiome / inflammation",
+      "Mode of action (summary)": "Oligosaccharide proposed to act on gut bacteria and inflammation",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Botanical / natural product",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 3",
+      "Program status": "In development",
+      "Stage/status source date": "2025-08-14",
+      "NCT IDs": "NCT05908695",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05908695",
+      "Stage evidence URL": "https://www.fiercepharma.com/pharma/china-did-not-renew-approval-controversial-alzheimers-drug",
+      "Source classification": "Company / regulatory record",
+      "Update / clinical context": "China’s 2019 conditional approval was not renewed in 2025. Fosun Pharma has taken control of Green Valley and a new trial in China is recruiting.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Inflammation / immune",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0205",
+      "Candidate / asset": "Aducanumab (Aduhelm)",
+      "Developer / company": "Biogen",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta",
+      "Mode of action (summary)": "Anti-Aβ aggregate antibody",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Antibody",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 3 (stopped)",
+      "Program status": "Discontinued",
+      "Stage/status source date": "2024-01-31",
+      "NCT IDs": "NCT05310071",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05310071",
+      "Stage evidence URL": "https://www.neurologylive.com/view/biogen-walks-away-from-aducanumab-prioritize-lecanemab-alzheimer-disease-pipeline",
+      "Source classification": "Company / regulatory record",
+      "Update / clinical context": "It had FDA accelerated approval from 2021. Biogen discontinued it in 2024 and ended the confirmatory ENVISION study.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Biogen: BIIB"
+    },
+    {
+      "Program ID": "AD-0206",
+      "Candidate / asset": "Blarcamesine (ANAVEX2-73)",
+      "Developer / company": "Anavex Life Sciences",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Sigma-1 receptor",
+      "Mode of action (summary)": "Sigma-1 receptor agonism",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2/3",
+      "Program status": "Next trial planned",
+      "Stage/status source date": "2026-08-25",
+      "NCT IDs": "NCT04314934",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT04314934",
+      "Stage evidence URL": "https://finviz.com/news/385201/anavex-life-sciences-reports-third-fiscal-quarter-2026-financial-results-and-business-update",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "The company withdrew its European application in March 2026 after a negative opinion. It plans a new Phase 3 study and is preparing talks with the FDA.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Anavex Life Sciences: AVXL"
+    },
+    {
+      "Program ID": "AD-0207",
+      "Candidate / asset": "Simufilam (PTI-125)",
+      "Developer / company": "Filana Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Filamin A",
+      "Mode of action (summary)": "Filamin A binding",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 3 (stopped)",
+      "Program status": "Discontinued",
+      "Stage/status source date": "2025-03-25",
+      "NCT IDs": "NCT04994483; NCT05026177",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT04994483",
+      "Stage evidence URL": "https://www.nasdaq.com/press-release/cassava-sciences-reports-topline-phase-3-refocus-alz-data-2025-03-25",
+      "Source classification": "Company / regulatory record",
+      "Update / clinical context": "Both Phase 3 studies missed their endpoints. The company, then named Cassava Sciences, ended Alzheimer’s development.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0208",
+      "Candidate / asset": "Bepranemab (UCB0107)",
+      "Developer / company": "UCB",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Tau",
+      "Mode of action (summary)": "Anti-tau (mid-region) antibody",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Antibody",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "Next trial planned",
+      "Stage/status source date": "2026-07-30",
+      "NCT IDs": "NCT04867616",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT04867616",
+      "Stage evidence URL": "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "UCB’s pipeline lists another Phase 2 study, planned to start in the first half of 2027.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Tau / MAPT",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0209",
+      "Candidate / asset": "Deramciclane (EXV-801)",
+      "Developer / company": "Exciva",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Serotonin 5-HT2A / 5-HT2C",
+      "Mode of action (summary)": "Serotonin 5-HT2 receptor antagonism",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2/3",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-06",
+      "NCT IDs": "NCT07284472",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07284472",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07284472",
+      "Source classification": "Registry record",
+      "Update / clinical context": "Tested alone and with dextromethorphan for agitation in Alzheimer’s disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0210",
+      "Candidate / asset": "Dextromethorphan + EXV-801 (EXV-802)",
+      "Developer / company": "Exciva",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "NMDA / sigma-1 / serotonin 5-HT2",
+      "Mode of action (summary)": "Dextromethorphan plus deramciclane",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Combination / other",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2/3",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-06",
+      "NCT IDs": "NCT07284472",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07284472",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07284472",
+      "Source classification": "Registry record",
+      "Update / clinical context": "Combination of dextromethorphan and deramciclane for agitation in Alzheimer’s disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0211",
+      "Candidate / asset": "Dronabinol",
+      "Developer / company": "Benuvia Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Cannabinoid receptors",
+      "Mode of action (summary)": "Cannabinoid receptor agonism for agitation",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2/3",
+      "Program status": "registry",
+      "Stage/status source date": "2026-02-25",
+      "NCT IDs": "NCT07422311",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07422311",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07422311",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0212",
+      "Candidate / asset": "Combined metabolic activators",
+      "Developer / company": "ScandiBio Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Mitochondria / NAD metabolism",
+      "Mode of action (summary)": "Combination of metabolic cofactors",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Combination / other",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 3",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-30",
+      "NCT IDs": "NCT07062198",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07062198",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07062198",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Metabolism",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0213",
+      "Candidate / asset": "Atomoxetine",
+      "Developer / company": "University College London",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Norepinephrine transporter",
+      "Mode of action (summary)": "Norepinephrine reuptake inhibition",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 3",
+      "Program status": "registry",
+      "Stage/status source date": "2026-07-23",
+      "NCT IDs": "NCT07724132",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07724132",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07724132",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0214",
+      "Candidate / asset": "Estradiol + progesterone",
+      "Developer / company": "University of Southern California",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Estrogen / progesterone receptors",
+      "Mode of action (summary)": "Hormone therapy",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Combination / other",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2/3",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-24",
+      "NCT IDs": "NCT07956650",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07956650",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07956650",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0215",
+      "Candidate / asset": "NBI-1117567",
+      "Developer / company": "Neurocrine Biosciences",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "M1/M4 muscarinic",
+      "Mode of action (summary)": "M1-preferring M1/M4 muscarinic agonism",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "In development",
+      "Stage/status source date": "2026-10-20",
+      "NCT IDs": "NCT07832383",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07832383",
+      "Stage evidence URL": "https://www.psychiatrictimes.com/view/phase-2-clinical-study-initiated-evaluating-nbi--567-for-the-treatment-of-adults-with-alzheimer-disease",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "Phase 2 study started in October 2026 as an add-on to a cholinesterase inhibitor.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Neurocrine Biosciences: NBIX"
+    },
+    {
+      "Program ID": "AD-0216",
+      "Candidate / asset": "Ketamine",
+      "Developer / company": "Vanderbilt University Medical Center",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "NMDA receptor",
+      "Mode of action (summary)": "NMDA receptor antagonism for depression",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-15",
+      "NCT IDs": "NCT07943741",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07943741",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07943741",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0217",
+      "Candidate / asset": "Empagliflozin + insulin",
+      "Developer / company": "Wake Forest University",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "SGLT2 / insulin signaling",
+      "Mode of action (summary)": "SGLT2 inhibitor plus insulin, added to anti-amyloid therapy",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Combination / other",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-15",
+      "NCT IDs": "NCT07756294",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07756294",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07756294",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Metabolism",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0218",
+      "Candidate / asset": "Lithium orotate",
+      "Developer / company": "Johns Hopkins University",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Lithium salt",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-11",
+      "NCT IDs": "NCT07459959",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07459959",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07459959",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0219",
+      "Candidate / asset": "RB-ADSC",
+      "Developer / company": "Regeneration Biomedical",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Autologous fat-derived stem cells given into the brain ventricles",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Cell therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-07",
+      "NCT IDs": "NCT07205601",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07205601",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07205601",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0220",
+      "Candidate / asset": "XytriX",
+      "Developer / company": "TricelX",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Umbilical cord mesenchymal stem cells",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Cell therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-04",
+      "NCT IDs": "NCT07976423",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07976423",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07976423",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0221",
+      "Candidate / asset": "50561",
+      "Developer / company": "Beijing Joekai Biotechnology",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "RAC1",
+      "Mode of action (summary)": "RAC1 inhibition (reported by a drug database)",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-03",
+      "NCT IDs": "NCT07963462; NCT05811442",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07963462",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07963462",
+      "Source classification": "Registry record",
+      "Update / clinical context": "The target comes from a public drug database (patsnap), not from a company statement.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0222",
+      "Candidate / asset": "adMSC",
+      "Developer / company": "Paul E Schulz (investigator)",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Adipose-derived mesenchymal stem cells",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Cell therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-24",
+      "NCT IDs": "NCT06775964",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06775964",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT06775964",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0223",
+      "Candidate / asset": "XBD173",
+      "Developer / company": "Imperial College London",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "TSPO",
+      "Mode of action (summary)": "TSPO ligand",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-19",
+      "NCT IDs": "NCT07191821",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07191821",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07191821",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Inflammation / immune",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0224",
+      "Candidate / asset": "Simenafil",
+      "Developer / company": "Vigonvita Life Sciences",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "PDE5",
+      "Mode of action (summary)": "PDE5 inhibition",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-10-29",
+      "NCT IDs": "NCT07905352",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07905352",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07905352",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0225",
+      "Candidate / asset": "Troculeucel (SNK01)",
+      "Developer / company": "NKGen Biotech",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Natural killer cells",
+      "Mode of action (summary)": "Autologous natural killer cell therapy",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Cell therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "In development",
+      "Stage/status source date": "2026-11-17",
+      "NCT IDs": "NCT06189963; NCT07228078",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06189963",
+      "Stage evidence URL": "https://www.rttnews.com/3715411/nkgen-reports-24-month-troculeucel-observations-phase-2a-interim-analysis-due-in-2027.aspx",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "A placebo-controlled Phase 2a study is running. An interim analysis is expected in the second half of 2027.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Inflammation / immune",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0226",
+      "Candidate / asset": "RP902",
+      "Developer / company": "Risen Pharma",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta oligomers",
+      "Mode of action (summary)": "Oral drug reported to reduce toxic Aβ oligomers; exact target not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "In development",
+      "Stage/status source date": "2026-05-19",
+      "NCT IDs": "NCT07579884",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07579884",
+      "Stage evidence URL": "https://www.biospace.com/press-releases/risen-pharma-announces-initiation-of-phase-2-clinical-trial-of-rp902-for-mild-cognitive-impairment-due-to-alzheimers-disease",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "Phase 2 study in APOE4 carriers with mild cognitive impairment due to Alzheimer’s disease.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0227",
+      "Candidate / asset": "ALZN002",
+      "Developer / company": "Alzamend Neuro",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta",
+      "Mode of action (summary)": "Autologous dendritic cells primed with an Aβ peptide",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Cell therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-09-30",
+      "NCT IDs": "NCT05834296",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05834296",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT05834296",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0228",
+      "Candidate / asset": "ABBV-1758",
+      "Developer / company": "AbbVie",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Pyroglutamate amyloid-beta + TfR",
+      "Mode of action (summary)": "Brain-shuttled anti-pyroglutamate Aβ antibody",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Antibody",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-09-18",
+      "NCT IDs": "NCT07599670",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07599670",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07599670",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "AbbVie: ABBV"
+    },
+    {
+      "Program ID": "AD-0229",
+      "Candidate / asset": "Terazosin",
+      "Developer / company": "Qiang Zhang (investigator)",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "PGK1 / energy metabolism",
+      "Mode of action (summary)": "Alpha-1 blocker tested for effects on energy metabolism",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-09-01",
+      "NCT IDs": "NCT07796308",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07796308",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07796308",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Metabolism",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0230",
+      "Candidate / asset": "GAL-101",
+      "Developer / company": "Galimedix Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta",
+      "Mode of action (summary)": "Aβ aggregation modulation",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-08-27",
+      "NCT IDs": "NCT07789873",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07789873",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07789873",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0231",
+      "Candidate / asset": "NPI-001 (AT-001)",
+      "Developer / company": "Arctic Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Oxidative stress",
+      "Mode of action (summary)": "N-acetylcysteine amide; antioxidant",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-08-03",
+      "NCT IDs": "NCT07741526",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07741526",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07741526",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0232",
+      "Candidate / asset": "CellREADY",
+      "Developer / company": "University Hospital, Toulouse",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Donor adipose-derived stem cells",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Cell therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-06-23",
+      "NCT IDs": "NCT07367815",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07367815",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07367815",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0233",
+      "Candidate / asset": "Gut-X-001",
+      "Developer / company": "Beijing Tiantan Hospital",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Gut microbiome",
+      "Mode of action (summary)": "Oral biologic aimed at gut metabolism",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Live biotherapeutic",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-06-11",
+      "NCT IDs": "NCT07591727",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07591727",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07591727",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0234",
+      "Candidate / asset": "TML-6",
+      "Developer / company": "Merry Life Biomedical",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Autophagy / inflammation",
+      "Mode of action (summary)": "Synthetic curcumin derivative; autophagy and inflammation modulation",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-05-28",
+      "NCT IDs": "NCT07612150",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07612150",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07612150",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0235",
+      "Candidate / asset": "hMSC",
+      "Developer / company": "Bernard (Barry) Baumel (investigator)",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Human mesenchymal stem cells",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Cell therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-05-28",
+      "NCT IDs": "NCT06781333; NCT07512362",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06781333",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT06781333",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0236",
+      "Candidate / asset": "Leronlimab",
+      "Developer / company": "Weill Medical College of Cornell University",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "CCR5",
+      "Mode of action (summary)": "Anti-CCR5 antibody",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Antibody",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-05-22",
+      "NCT IDs": "NCT07553338",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07553338",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07553338",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Inflammation / immune",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0237",
+      "Candidate / asset": "CB-Exo-A600",
+      "Developer / company": "Xuanwu Hospital, Beijing",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Exosomes from umbilical cord stem cells, given through the nose",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Exosome therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1/2",
+      "Program status": "registry",
+      "Stage/status source date": "2026-05-22",
+      "NCT IDs": "NCT07457125",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07457125",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07457125",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0238",
+      "Candidate / asset": "NeuroEPO",
+      "Developer / company": "University of Saskatchewan",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Erythropoietin",
+      "Mode of action (summary)": "Intranasal low-sialic-acid erythropoietin",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Peptide / protein",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2025-09-17",
+      "NCT IDs": "NCT07178678",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07178678",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07178678",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0239",
+      "Candidate / asset": "Lamivudine",
+      "Developer / company": "Fundación FLS",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "LINE-1 / reverse transcriptase",
+      "Mode of action (summary)": "Nucleoside reverse transcriptase inhibition",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 2",
+      "Program status": "registry",
+      "Stage/status source date": "2025-12-04",
+      "NCT IDs": "NCT06519357",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06519357",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT06519357",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Inflammation / immune",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0240",
+      "Candidate / asset": "Emtricitabine + tenofovir disoproxil fumarate",
+      "Developer / company": "Brigham and Women’s Hospital",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "LINE-1 / reverse transcriptase",
+      "Mode of action (summary)": "Combination nucleoside reverse transcriptase inhibitors",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Combination / other",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-08-31",
+      "NCT IDs": "NCT07795307",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07795307",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07795307",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Inflammation / immune",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0241",
+      "Candidate / asset": "E2511",
+      "Developer / company": "Eisai",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "TrkA",
+      "Mode of action (summary)": "TrkA positive allosteric modulation",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-27",
+      "NCT IDs": "NCT07768592",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07768592",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07768592",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Eisai: 4523 (Tokyo)"
+    },
+    {
+      "Program ID": "AD-0242",
+      "Candidate / asset": "BMS-984923 (ALX-001)",
+      "Developer / company": "Allyx Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "mGluR5",
+      "Mode of action (summary)": "Silent allosteric modulation of mGluR5; synapse protection",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2025-11-06",
+      "NCT IDs": "NCT05804383; NCT06632990",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05804383",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT05804383",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0243",
+      "Candidate / asset": "LY03020",
+      "Developer / company": "Luye Pharma",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "TAAR1 / 5-HT2C",
+      "Mode of action (summary)": "TAAR1 and 5-HT2C agonism",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2025-11-19",
+      "NCT IDs": "NCT07230652; NCT07292233",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07230652",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07230652",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0244",
+      "Candidate / asset": "PF-08161842",
+      "Developer / company": "Pfizer",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Undisclosed",
+      "Mode of action (summary)": "Target and mechanism not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Not disclosed",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-14",
+      "NCT IDs": "NCT07897708",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07897708",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07897708",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Pfizer: PFE"
+    },
+    {
+      "Program ID": "AD-0245",
+      "Candidate / asset": "LY4405094",
+      "Developer / company": "Eli Lilly",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta",
+      "Mode of action (summary)": "Amyloid-targeting therapy; exact mechanism not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Not disclosed",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-04",
+      "NCT IDs": "NCT07787182; NCT07787169",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07787182",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07787182",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Eli Lilly: LLY"
+    },
+    {
+      "Program ID": "AD-0246",
+      "Candidate / asset": "LY4560736",
+      "Developer / company": "Eli Lilly",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta",
+      "Mode of action (summary)": "Amyloid-targeting therapy; exact mechanism not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Not disclosed",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-04",
+      "NCT IDs": "NCT07843459",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07843459",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07843459",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Eli Lilly: LLY"
+    },
+    {
+      "Program ID": "AD-0247",
+      "Candidate / asset": "LY3439539",
+      "Developer / company": "Eli Lilly",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Undisclosed",
+      "Mode of action (summary)": "Target and mechanism not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Not disclosed",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-04",
+      "NCT IDs": "NCT07598370",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07598370",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07598370",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Eli Lilly: LLY"
+    },
+    {
+      "Program ID": "AD-0248",
+      "Candidate / asset": "SHR 3201",
+      "Developer / company": "Hengrui Pharmaceuticals",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Undisclosed",
+      "Mode of action (summary)": "Target and mechanism not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Not disclosed",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-03",
+      "NCT IDs": "NCT07889349",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07889349",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07889349",
+      "Source classification": "Registry record",
+      "Update / clinical context": "The registry sponsor is Beijing Suncadia, a Hengrui company.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0249",
+      "Candidate / asset": "GSM-779690T",
+      "Developer / company": "Acta Pharmaceuticals",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Gamma-secretase",
+      "Mode of action (summary)": "Gamma-secretase modulation",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-11-12",
+      "NCT IDs": "NCT07690228",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07690228",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07690228",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0250",
+      "Candidate / asset": "CGB3002",
+      "Developer / company": "ChainGen Biopharma",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Undisclosed",
+      "Mode of action (summary)": "Target and mechanism not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Not disclosed",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-07-08",
+      "NCT IDs": "NCT07660341",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07660341",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07660341",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0251",
+      "Candidate / asset": "8M2D",
+      "Developer / company": "Cenna Biosciences",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta production",
+      "Mode of action (summary)": "Peptide reported to lower Aβ production",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Peptide / protein",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-05-05",
+      "NCT IDs": "NCT07568041",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07568041",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07568041",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0252",
+      "Candidate / asset": "QLH2405",
+      "Developer / company": "Qilu Pharmaceutical",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Undisclosed",
+      "Mode of action (summary)": "Target and mechanism not disclosed",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Not disclosed",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-03-24",
+      "NCT IDs": "NCT07489599",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07489599",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07489599",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0253",
+      "Candidate / asset": "Fecal microbiota transplantation",
+      "Developer / company": "University Hospital of North Norway",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Gut microbiome",
+      "Mode of action (summary)": "Transfer of donor gut bacteria",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Live biotherapeutic",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-04-22",
+      "NCT IDs": "NCT07332260",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07332260",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07332260",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0254",
+      "Candidate / asset": "hUC-MSC-sEV-001",
+      "Developer / company": "Xuanwu Hospital, Beijing",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Stem-cell vesicles given through the nose",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Exosome therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2025-07-08",
+      "NCT IDs": "NCT06607900",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06607900",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT06607900",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0255",
+      "Candidate / asset": "NSC-EVs",
+      "Developer / company": "Shanghai Mental Health Center",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Multi-target",
+      "Mode of action (summary)": "Neural stem cell-derived vesicles",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Exosome therapy",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-12-16",
+      "NCT IDs": "NCT07554872",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07554872",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07554872",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0256",
+      "Candidate / asset": "Galcanezumab",
+      "Developer / company": "Xuanwu Hospital, Beijing",
+      "Organization category": "Academic / hospital",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "CGRP",
+      "Mode of action (summary)": "Anti-CGRP antibody",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Antibody",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-01-07",
+      "NCT IDs": "NCT07323927",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT07323927",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT07323927",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Other / multidomain",
+      "Developer listing status": "Academic / non-company",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0257",
+      "Candidate / asset": "NMRA-511 (NMRA-323511)",
+      "Developer / company": "Neumora Therapeutics",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Vasopressin V1a receptor",
+      "Mode of action (summary)": "V1a receptor antagonism for agitation",
+      "Therapeutic goal": "Symptomatic",
+      "Modality (indicative)": "Small molecule",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "Next trial planned",
+      "Stage/status source date": "2026-01-05",
+      "NCT IDs": "NCT06546995",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT06546995",
+      "Stage evidence URL": "https://ir.neumoratx.com/news-releases/news-release-details/neumora-therapeutics-announces-positive-results-nmra-511-phase",
+      "Source classification": "Company / regulatory / 2026 update",
+      "Update / clinical context": "The Phase 1b study is complete. It was not designed to prove efficacy. The company plans higher-dose and Phase 2/3 studies.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Neurotransmission / synapses",
+      "Developer listing status": "Public listed — verify",
+      "Ticker / listing identifier": "Neumora Therapeutics: NMRA"
+    },
+    {
+      "Program ID": "AD-0258",
+      "Candidate / asset": "ALZ-101",
+      "Developer / company": "Alzinova",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "Amyloid-beta oligomers",
+      "Mode of action (summary)": "Active anti-Aβ oligomer vaccine",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Vaccine",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "Next trial planned",
+      "Stage/status source date": "2025-09-09",
+      "NCT IDs": "NCT05328115",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05328115",
+      "Stage evidence URL": "https://www.genengnews.com/topics/translational-medicine/alzheimers-vaccine-candidate-alz-101-begins-phase-ii-clinical-study/",
+      "Source classification": "Company / regulatory record",
+      "Update / clinical context": "The FDA cleared a Phase 2 study of about 240 people. No confirmation that it has started was found.",
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Amyloid-beta",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    },
+    {
+      "Program ID": "AD-0259",
+      "Candidate / asset": "IBC-Ab002",
+      "Developer / company": "ImmunoBrain Checkpoint",
+      "Organization category": "Company / partner",
+      "Pipeline segment": "Clinical",
+      "Primary target / pathway": "PD-L1",
+      "Mode of action (summary)": "Anti-PD-L1 antibody",
+      "Therapeutic goal": "Disease-modifying",
+      "Modality (indicative)": "Antibody",
+      "Jan 2026 baseline phase": "Not in Jan 2026 index",
+      "Latest documented stage": "Phase 1",
+      "Program status": "registry",
+      "Stage/status source date": "2026-08-07",
+      "NCT IDs": "NCT05551741",
+      "ClinicalTrials.gov": "https://clinicaltrials.gov/study/NCT05551741",
+      "Stage evidence URL": "https://clinicaltrials.gov/study/NCT05551741",
+      "Source classification": "Registry record",
+      "Update / clinical context": null,
+      "Review priority": "Routine — source checked",
+      "Next catalyst / notes": null,
+      "Mechanism family": "Inflammation / immune",
+      "Developer listing status": "Unknown / verify",
+      "Ticker / listing identifier": "—"
+    }
+  ],
+  "registry_status": [
+    "AD-0001",
+    "AD-0002",
+    "AD-0007",
+    "AD-0010",
+    "AD-0011",
+    "AD-0012",
+    "AD-0017",
+    "AD-0019",
+    "AD-0020",
+    "AD-0021",
+    "AD-0022",
+    "AD-0023",
+    "AD-0027",
+    "AD-0028",
+    "AD-0030",
+    "AD-0031",
+    "AD-0032",
+    "AD-0034",
+    "AD-0035",
+    "AD-0036",
+    "AD-0038",
+    "AD-0039",
+    "AD-0040",
+    "AD-0041",
+    "AD-0042",
+    "AD-0045",
+    "AD-0048",
+    "AD-0049",
+    "AD-0050",
+    "AD-0052",
+    "AD-0053",
+    "AD-0054",
+    "AD-0056",
+    "AD-0058",
+    "AD-0061",
+    "AD-0062",
+    "AD-0065",
+    "AD-0067",
+    "AD-0068",
+    "AD-0069",
+    "AD-0071",
+    "AD-0072",
+    "AD-0073",
+    "AD-0074",
+    "AD-0077",
+    "AD-0079",
+    "AD-0080",
+    "AD-0081",
+    "AD-0083",
+    "AD-0084",
+    "AD-0085",
+    "AD-0088",
+    "AD-0089",
+    "AD-0090",
+    "AD-0091",
+    "AD-0092",
+    "AD-0095",
+    "AD-0096",
+    "AD-0098",
+    "AD-0099",
+    "AD-0100",
+    "AD-0101",
+    "AD-0102",
+    "AD-0103",
+    "AD-0104",
+    "AD-0105",
+    "AD-0106",
+    "AD-0107",
+    "AD-0108",
+    "AD-0109",
+    "AD-0110",
+    "AD-0112",
+    "AD-0113",
+    "AD-0114",
+    "AD-0115",
+    "AD-0116",
+    "AD-0117",
+    "AD-0118",
+    "AD-0119",
+    "AD-0121",
+    "AD-0124",
+    "AD-0125",
+    "AD-0126",
+    "AD-0127",
+    "AD-0128",
+    "AD-0129",
+    "AD-0130",
+    "AD-0131",
+    "AD-0132",
+    "AD-0134",
+    "AD-0135",
+    "AD-0136",
+    "AD-0137",
+    "AD-0138",
+    "AD-0139",
+    "AD-0140",
+    "AD-0141",
+    "AD-0142",
+    "AD-0143",
+    "AD-0144",
+    "AD-0145",
+    "AD-0147",
+    "AD-0148",
+    "AD-0149",
+    "AD-0150",
+    "AD-0152",
+    "AD-0154",
+    "AD-0155",
+    "AD-0156",
+    "AD-0157",
+    "AD-0158",
+    "AD-0209",
+    "AD-0210",
+    "AD-0211",
+    "AD-0212",
+    "AD-0213",
+    "AD-0214",
+    "AD-0216",
+    "AD-0217",
+    "AD-0218",
+    "AD-0219",
+    "AD-0220",
+    "AD-0221",
+    "AD-0222",
+    "AD-0223",
+    "AD-0224",
+    "AD-0227",
+    "AD-0228",
+    "AD-0229",
+    "AD-0230",
+    "AD-0231",
+    "AD-0232",
+    "AD-0233",
+    "AD-0234",
+    "AD-0235",
+    "AD-0236",
+    "AD-0237",
+    "AD-0238",
+    "AD-0239",
+    "AD-0240",
+    "AD-0241",
+    "AD-0242",
+    "AD-0243",
+    "AD-0244",
+    "AD-0245",
+    "AD-0246",
+    "AD-0247",
+    "AD-0248",
+    "AD-0249",
+    "AD-0250",
+    "AD-0251",
+    "AD-0252",
+    "AD-0253",
+    "AD-0254",
+    "AD-0255",
+    "AD-0256",
+    "AD-0259"
+  ],
+  "historical_baseline_ids": [
+    "AD-0001",
+    "AD-0002",
+    "AD-0007",
+    "AD-0008",
+    "AD-0009",
+    "AD-0010",
+    "AD-0011",
+    "AD-0012",
+    "AD-0016",
+    "AD-0017",
+    "AD-0019",
+    "AD-0020",
+    "AD-0021",
+    "AD-0022",
+    "AD-0023",
+    "AD-0024",
+    "AD-0026",
+    "AD-0027",
+    "AD-0028",
+    "AD-0030",
+    "AD-0031",
+    "AD-0032",
+    "AD-0033",
+    "AD-0034",
+    "AD-0035",
+    "AD-0036",
+    "AD-0037",
+    "AD-0038",
+    "AD-0039",
+    "AD-0040",
+    "AD-0041",
+    "AD-0042",
+    "AD-0043",
+    "AD-0045",
+    "AD-0046",
+    "AD-0047",
+    "AD-0048",
+    "AD-0049",
+    "AD-0050",
+    "AD-0052",
+    "AD-0053",
+    "AD-0054",
+    "AD-0056",
+    "AD-0057",
+    "AD-0058",
+    "AD-0059",
+    "AD-0060",
+    "AD-0061",
+    "AD-0062",
+    "AD-0065",
+    "AD-0066",
+    "AD-0067",
+    "AD-0068",
+    "AD-0069",
+    "AD-0070",
+    "AD-0071",
+    "AD-0072",
+    "AD-0073",
+    "AD-0074",
+    "AD-0075",
+    "AD-0076",
+    "AD-0077",
+    "AD-0078",
+    "AD-0079",
+    "AD-0080",
+    "AD-0081",
+    "AD-0082",
+    "AD-0083",
+    "AD-0084",
+    "AD-0085",
+    "AD-0086",
+    "AD-0087",
+    "AD-0088",
+    "AD-0089",
+    "AD-0090",
+    "AD-0091",
+    "AD-0092",
+    "AD-0093",
+    "AD-0094",
+    "AD-0095",
+    "AD-0096",
+    "AD-0097",
+    "AD-0098",
+    "AD-0099",
+    "AD-0100",
+    "AD-0101",
+    "AD-0102",
+    "AD-0103",
+    "AD-0104",
+    "AD-0105",
+    "AD-0106",
+    "AD-0107",
+    "AD-0108",
+    "AD-0109",
+    "AD-0110",
+    "AD-0111",
+    "AD-0112",
+    "AD-0113",
+    "AD-0114",
+    "AD-0115",
+    "AD-0116",
+    "AD-0117",
+    "AD-0118",
+    "AD-0119",
+    "AD-0120",
+    "AD-0121",
+    "AD-0123",
+    "AD-0124",
+    "AD-0125",
+    "AD-0126",
+    "AD-0127",
+    "AD-0128",
+    "AD-0129",
+    "AD-0130",
+    "AD-0131",
+    "AD-0132",
+    "AD-0133",
+    "AD-0134",
+    "AD-0135",
+    "AD-0136",
+    "AD-0137",
+    "AD-0138",
+    "AD-0139",
+    "AD-0140",
+    "AD-0141",
+    "AD-0142",
+    "AD-0143",
+    "AD-0144",
+    "AD-0145",
+    "AD-0146",
+    "AD-0147",
+    "AD-0148",
+    "AD-0149",
+    "AD-0150",
+    "AD-0151",
+    "AD-0152",
+    "AD-0153",
+    "AD-0154",
+    "AD-0155",
+    "AD-0156",
+    "AD-0157",
+    "AD-0158"
+  ]
+}

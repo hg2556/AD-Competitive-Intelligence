@@ -22,7 +22,7 @@ for p in drugs():
     leads.sort(key=lambda x:not bool(x.get('unified_signal_types')))
     phase_map={'EARLY_PHASE1':'Early Phase 1','PHASE1':'Phase 1','PHASE2':'Phase 2','PHASE3':'Phase 3','PHASE4':'Phase 4'}
     rank={'Early Phase 1':0,'Phase 1':1,'Phase 2':2,'Phase 3':3,'Phase 4':4}
-    baseline=re.search(r'Phase\s*([1-4])',str(p['Latest documented stage']),re.I)
+    baseline=re.search(r'Phase\s*(?:[1-4]/)?([1-4])',str(p['Latest documented stage']),re.I)
     for t in linked:
         phases=[phase_map[x] for x in t.get('phase',[]) if x in phase_map]
         if baseline and phases and max(rank[x] for x in phases)>int(baseline[1]) and t.get('status') in ('RECRUITING','ACTIVE_NOT_RECRUITING','ENROLLING_BY_INVITATION','NOT_YET_RECRUITING'):

@@ -128,6 +128,12 @@ def published(page,body,url):
     if len(set(page.published))==1 and date(page.published[0]):return date(page.published[0])
     if not NEWS.search(urlsplit(url).path):return ''
     # Prefer a dateline, not a generic year, modified date, or a scheduled event.
+    # Location-prefixed company datelines, never infer from an URL or modified time.
+    for part in page.text[:75]:
+        dateline=re.match(r"^[A-ZÀ-Ý][\wÀ-ÿ .,()/&'’–-]{1,55}?,\s+((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.? \d{1,2}, \d{4})\s*(?:[-–—]|\()",clean(part))
+        if dateline and not re.search('scheduled|conference|updated|meeting|will be',part[:55],re.I):
+            d=date(dateline[1].replace('.',''))
+            if d:return d
     for part in page.text[:55]:
         t=clean(part)
         if not t or re.search(r'modified|updated|webcast|scheduled|copyright',t,re.I):continue
@@ -189,12 +195,13 @@ def collect(c):
         items=list(feed_items(raw))
         for t,d,l,dt in items:
             if l:add(t,d,urljoin(base,l),dt,'RSS/Atom')
-        return len(items)
+        return sum(bool(t and l and host_ok(urljoin(base,l))) for t,d,l,dt in items)
     def queue(u,title='',hint=''):
         if host_ok(u) and u.startswith('https://') and not re.search(r'\.(pdf|jpg|png|zip|docx|mp4)(?:$|\?)',u,re.I):candidates.setdefault(norm(u),(title,hint))
     def index(raw,base):
         nonlocal rendered
         page=Page(raw); n=0
+        if re.search(br'please prove that you are human|verify you are human|<title>[^<]*(?:access denied|just a moment)',raw,re.I):raise ValueError('human verification required')
         if len(page.links)<2 and b'<script' in raw and len(' '.join(page.text))<200:
             status['render_candidate']=True
             if not rendered and urlsplit(base).hostname in os.getenv('ATLAS_RENDER_HOSTS','').split(',') and not re.search(b'captcha|paywall|access denied|subscribe to read',raw,re.I):
@@ -206,7 +213,11 @@ def collect(c):
             for article in json_articles(obj):
                 link=article.get('url')
                 if isinstance(link,str) and article.get('headline') and link!=base:
-                    queue(urljoin(base,link),article['headline'],article.get('datePublished',''))
+                    target=urljoin(base,link)
+                    queue(target,article['headline'],article.get('datePublished',''))
+                    when=date(article.get('datePublished',''))
+                    if when and when<=NOW[:10] and host_ok(target) and target.startswith('https://') and norm(target)!=norm(base) and len(str(article['headline']))>25:
+                        status.setdefault('index_metadata',{})[norm(target)]=dict(title=clean(str(article['headline']))[:240],date=when,index=base)
         for f in page.feeds[:2]:
             u=urljoin(base,f)
             if f and host_ok(u):attempt(u,'discovered feed',parsefeed)
@@ -235,11 +246,14 @@ def collect(c):
                 # lastmod is a prioritization hint, never a publication date.
                 queue(u,'',item.findtext('lastmod') or '');n+=1
         return n
+    # Recover from explicit article metadata on an official listing. Count only separately.
     for u in c.get('undated_urls',[]):queue(u,'', '')
     if c.get('rss'):attempt(c['rss'],'configured feed',parsefeed)
     indexes.extend([u for u in [c.get('source_page'),*c.get('news_sources',[])] if u])
     # A verified pipeline page can reveal a linked official news index; it is not a news article.
     if c.get('pipeline_url') and len(indexes)<3:indexes.append(c['pipeline_url'])
+    if c.get('recovery_priority'):
+        indexes=list(dict.fromkeys([*c.get('news_sources',[]),*indexes]))
     while indexes and len(done_indexes)<(8 if c.get('recovery_priority') else 5):
         u=indexes.pop(0)
         if u in done_indexes:continue
@@ -276,10 +290,12 @@ def collect(c):
             if not d:
                 m=re.search(r'\b((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.? \d{1,2}, \d{4})\s*\((?:GLOBE NEWSWIRE|BUSINESS WIRE|PR NEWSWIRE)\)',body[:700],re.I)
                 if m:d=m.group(1).replace('.','')
-            if not t or (not j and not date(d)):raise ValueError('Article identity/date not established')
+            if not t or not date(d) or date(d)>NOW[:10] or (not j and len(body)<180):raise ValueError('Article identity/date not established')
             if not NEWS.search(urlsplit(final).path) and not j and not p.meta.get('article:published_time') and not re.search(r'press release|news release|globe newswire|business wire|pr newswire|globenewswire',body[:2000],re.I):raise ValueError('No article evidence')
             add(t,desc,final,d,'official HTML',body,'article publication metadata or visible dateline');return 1
         attempt(u,'article',article)
+    # Keep verified article fetches distinct from date-stamped index leads.
+    status['index_metadata']={k:v for k,v in list(status.get('index_metadata',{}).items())[:20] if k not in seen}
     status['items_retrieved']=sum(a.get('items_retrieved',0) for a in status['attempts'] if a['method'] in ('configured feed','discovered feed','article'))
     status['relevant_items']=len(records);status['candidate_links']=len(candidates);status['budget_remaining']=budget
     status['status']='Success' if status['items_retrieved']>0 else ('Manual review required' if not status['attempts'] else ('Empty feed' if any(a['status']=='Success' and 'feed' in a['method'] for a in status['attempts']) else 'No article/feed retrieval confirmed'))

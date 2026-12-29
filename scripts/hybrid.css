@@ -225,3 +225,18 @@ body.hybrid{--book:Geist,Arial,sans-serif;--pine:#0b3532;background:#f6f8f5}
 @media(max-width:760px){.homeLanding .homeEvent,.homeLanding .homeSplit{display:block}.homeLanding .briefCard{margin-bottom:12px}.homeLanding .homeHeading,.homeLanding .homeControls{flex-wrap:wrap}.hybrid #folio .conciseHero{padding:24px 0;background:#0b3030}.homeLanding .mechanismGrid{grid-template-columns:1fr!important}.homeLanding .homeControls label{max-width:100%}.homeLanding .homeEvent h3{margin:6px 0}}
 #mast [hidden]{display:none!important}
 .hybrid #mast button[data-ed=compare]{color:white}
+
+/* Research shortcuts and compact mobile filters */
+.hybrid #folio .researchPaths{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0 9px}
+.hybrid #folio .researchPaths a{display:inline-flex;align-items:center;color:#f9fffd;background:#133d39;border:1px solid #7ba89f;border-radius:6px;text-decoration:none;padding:9px 14px;font-weight:600;font-size:15px}
+.hybrid #folio .researchPaths a:is(:hover,:focus-visible){background:#d8f1e6;color:#123c36}
+.hybrid #folio .homeEvent .eventContext{margin:4px 0 8px;grid-column:1/-1;max-width:85ch;font-size:.94rem;line-height:1.45}
+@media(max-width:760px){
+.hybrid #folio .homeLanding .homeControls:has(#homeTopic){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hybrid #folio .homeLanding .homeControls:has(#homeTopic) label{display:block;min-width:0;width:100%}
+.hybrid #folio .homeLanding .homeControls:has(#homeTopic) select{width:100%;display:block;margin-top:5px;min-height:44px}
+.hybrid #folio .researchPaths{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
+.hybrid #folio .researchPaths a{font-size:13px;line-height:1.25;text-align:center;justify-content:center;padding:7px 4px;min-height:46px}
+.hybrid #folio .homeBlock:first-child{padding-top:16px}
+.hybrid #folio .homeQuick{font-size:14px;margin:6px 0}
+}
