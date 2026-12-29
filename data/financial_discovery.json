@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T00:31:45.328405+00:00",
+  "last_updated": "2026-12-29T15:47:43.001171+00:00",
   "records": [
     {
       "company": "Biogen",
@@ -74,42 +74,6 @@
         "accn": "0000059478-26-000108",
         "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"
       }
-    },
-    {
-      "company": "Eisai",
-      "origins": [
-        "manual",
-        "monitored",
-        "registry"
-      ],
-      "tickers": [
-        "4523.T",
-        "4523 (TOKYO)"
-      ],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Public listed — verify",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "Roche",
-      "origins": [
-        "manual",
-        "monitored",
-        "registry"
-      ],
-      "tickers": [
-        "RHHBY",
-        "ROG (SIX)"
-      ],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Public listed — verify",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
     },
     {
       "company": "Novartis",
@@ -261,24 +225,6 @@
       }
     },
     {
-      "company": "BioArctic",
-      "origins": [
-        "manual",
-        "monitored",
-        "registry"
-      ],
-      "tickers": [
-        "BIOA-B.ST",
-        "BIOA B (NASDAQ STOCKHOLM)"
-      ],
-      "classification": "Active preclinical AD developer",
-      "listing": "Public listed",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
       "company": "Ionis Pharmaceuticals",
       "origins": [
         "manual",
@@ -314,21 +260,6 @@
         "accn": "0000874015-26-000271",
         "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
       }
-    },
-    {
-      "company": "Alzheon",
-      "origins": [
-        "manual",
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Active clinical-stage AD developer",
-      "listing": "Private / unlisted",
-      "parent": "",
-      "status": "review",
-      "reason": "review ownership or listing",
-      "candidates": []
     },
     {
       "company": "Cognition Therapeutics",
@@ -405,21 +336,6 @@
       }
     },
     {
-      "company": "Cassava Sciences",
-      "origins": [
-        "manual"
-      ],
-      "tickers": [
-        "SAVA"
-      ],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
       "company": "Sanofi",
       "origins": [
         "manual",
@@ -458,20 +374,6 @@
       }
     },
     {
-      "company": "AB Science",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
       "company": "AC Immune",
       "origins": [
         "monitored",
@@ -506,48 +408,6 @@
         "accn": "0001104659-26-027342",
         "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926027342/aciu-20251231x20f.htm"
       }
-    },
-    {
-      "company": "ADEL Pharma",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "ADvantage Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "APRINOIA Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
     },
     {
       "company": "AbbVie",
@@ -622,6 +482,974 @@
       }
     },
     {
+      "company": "Alnylam Pharmaceuticals",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1178670",
+          "title": "ALNYLAM PHARMACEUTICALS, INC.",
+          "tickers": [
+            "ALNY"
+          ]
+        }
+      ],
+      "cik": "1178670",
+      "ticker": "ALNY",
+      "issuer": "ALNYLAM PHARMACEUTICALS, INC.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1178670",
+      "metrics_available": 17,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-10-29",
+        "end": "2026-09-30",
+        "accn": "0001178670-26-000076",
+        "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000076/alny-20260930.htm"
+      }
+    },
+    {
+      "company": "Alpha Cognition",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1655923",
+          "title": "Alpha Cognition Inc.",
+          "tickers": [
+            "ACOG"
+          ]
+        }
+      ],
+      "cik": "1655923",
+      "ticker": "ACOG",
+      "issuer": "Alpha Cognition Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1655923",
+      "metrics_available": 18,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-12",
+        "end": "2026-09-30",
+        "accn": "0001213900-26-118702",
+        "url": "https://www.sec.gov/Archives/edgar/data/1655923/000121390026118702/ea0310541-10q_alpha.htm"
+      }
+    },
+    {
+      "company": "Annovis Bio",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [
+        "ANVS"
+      ],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Public listed — verify",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1477845",
+          "title": "Annovis Bio, Inc.",
+          "tickers": [
+            "ANVS"
+          ]
+        }
+      ],
+      "cik": "1477845",
+      "ticker": "ANVS",
+      "issuer": "Annovis Bio, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1477845",
+      "metrics_available": 15,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-13",
+        "end": "2026-09-30",
+        "accn": "0001104659-26-127105",
+        "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930x10q.htm"
+      }
+    },
+    {
+      "company": "Arrowhead Pharmaceuticals",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "879407",
+          "title": "ARROWHEAD PHARMACEUTICALS, INC.",
+          "tickers": [
+            "ARWR"
+          ]
+        }
+      ],
+      "cik": "879407",
+      "ticker": "ARWR",
+      "issuer": "ARROWHEAD PHARMACEUTICALS, INC.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=879407",
+      "metrics_available": 16,
+      "latest_filing": {
+        "form": "10-K",
+        "filed": "2026-11-12",
+        "end": "2026-09-30",
+        "accn": "0000879407-26-000078",
+        "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm"
+      }
+    },
+    {
+      "company": "Axsome Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1579428",
+          "title": "Axsome Therapeutics, Inc.",
+          "tickers": [
+            "AXSM"
+          ]
+        }
+      ],
+      "cik": "1579428",
+      "ticker": "AXSM",
+      "issuer": "Axsome Therapeutics, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1579428",
+      "metrics_available": 20,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-02",
+        "end": "2026-09-30",
+        "accn": "0001193125-26-443752",
+        "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/axsm-20260930.htm"
+      }
+    },
+    {
+      "company": "BioVie",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "1580149",
+          "title": "BIOVIE INC.",
+          "tickers": [
+            "BIVI",
+            "BIVIW"
+          ]
+        }
+      ],
+      "cik": "1580149",
+      "ticker": "BIVI",
+      "issuer": "BIOVIE INC.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1580149",
+      "metrics_available": 15,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "end": "2026-09-30",
+        "accn": "0001520138-26-000461",
+        "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/bivi-20260930_10q.htm"
+      }
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "14272",
+          "title": "BRISTOL MYERS SQUIBB CO",
+          "tickers": [
+            "BMY",
+            "CELG-RI"
+          ]
+        }
+      ],
+      "cik": "14272",
+      "ticker": "BMY",
+      "issuer": "BRISTOL MYERS SQUIBB CO",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=14272",
+      "metrics_available": 19,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-10-29",
+        "end": "2026-09-30",
+        "accn": "0000014272-26-000024",
+        "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+      }
+    },
+    {
+      "company": "Denali Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1714899",
+          "title": "Denali Therapeutics Inc.",
+          "tickers": [
+            "DNLI"
+          ]
+        }
+      ],
+      "cik": "1714899",
+      "ticker": "DNLI",
+      "issuer": "Denali Therapeutics Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1714899",
+      "metrics_available": 19,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-03",
+        "end": "2026-09-30",
+        "accn": "0001714899-26-000109",
+        "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000109/dnli-20260930.htm"
+      }
+    },
+    {
+      "company": "Editas Medicine",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1650664",
+          "title": "Editas Medicine, Inc.",
+          "tickers": [
+            "EDIT"
+          ]
+        }
+      ],
+      "cik": "1650664",
+      "ticker": "EDIT",
+      "issuer": "Editas Medicine, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1650664",
+      "metrics_available": 21,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-09",
+        "end": "2026-09-30",
+        "accn": "0001650664-26-000103",
+        "url": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/edit-20260930.htm"
+      }
+    },
+    {
+      "company": "Grifols",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "International annual figures, separate from current 10-Q/10-K",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "1438569",
+          "title": "Grifols SA",
+          "tickers": [
+            "GIFLF",
+            "GIFOF",
+            "GIKLY",
+            "GRFS"
+          ]
+        }
+      ],
+      "cik": "1438569",
+      "ticker": "GRFS",
+      "issuer": "Grifols SA",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1438569",
+      "metrics_available": 0,
+      "latest_filing": {
+        "form": "20-F",
+        "filed": "2026-04-17",
+        "end": "2025-12-31",
+        "accn": "0001104659-26-044901",
+        "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm"
+      }
+    },
+    {
+      "company": "IGC Pharma",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1326205",
+          "title": "IGC Pharma, Inc.",
+          "tickers": [
+            "IGC"
+          ]
+        }
+      ],
+      "cik": "1326205",
+      "ticker": "IGC",
+      "issuer": "IGC Pharma, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1326205",
+      "metrics_available": 18,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "end": "2026-09-30",
+        "accn": "0001185185-26-005237",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005237/igc10q093026.htm"
+      }
+    },
+    {
+      "company": "INmune Bio",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1711754",
+          "title": "Inmune Bio Inc.",
+          "tickers": [
+            "INMB"
+          ]
+        }
+      ],
+      "cik": "1711754",
+      "ticker": "INMB",
+      "issuer": "Inmune Bio Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1711754",
+      "metrics_available": 13,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "end": "2026-09-30",
+        "accn": "0001213900-26-116359",
+        "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/ea0309228-10q_inmune.htm"
+      }
+    },
+    {
+      "company": "Johnson & Johnson",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "200406",
+          "title": "JOHNSON & JOHNSON",
+          "tickers": [
+            "JNJ"
+          ]
+        }
+      ],
+      "cik": "200406",
+      "ticker": "JNJ",
+      "issuer": "JOHNSON & JOHNSON",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=200406",
+      "metrics_available": 18,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-10-21",
+        "end": "2026-09-27",
+        "accn": "0000200406-26-000197",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm"
+      }
+    },
+    {
+      "company": "Korsana Biosciences",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Unverified discovery lead",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1755237",
+          "title": "Korsana Biosciences, Inc.",
+          "tickers": [
+            "KRSA"
+          ]
+        }
+      ],
+      "cik": "1755237",
+      "ticker": "KRSA",
+      "issuer": "Korsana Biosciences, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1755237",
+      "metrics_available": 17,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "end": "2026-09-30",
+        "accn": "0001193125-26-448636",
+        "url": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526448636/krsa-20260930.htm"
+      }
+    },
+    {
+      "company": "Lexeo Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1907108",
+          "title": "Lexeo Therapeutics, Inc.",
+          "tickers": [
+            "LXEO"
+          ]
+        }
+      ],
+      "cik": "1907108",
+      "ticker": "LXEO",
+      "issuer": "Lexeo Therapeutics, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1907108",
+      "metrics_available": 17,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-16",
+        "end": "2026-09-30",
+        "accn": "0001193125-26-462020",
+        "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462020/lxeo-20260930.htm"
+      }
+    },
+    {
+      "company": "Lycia Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1806540",
+          "title": "Lycia Therapeutics, Inc.",
+          "tickers": [
+            "LYCA"
+          ]
+        }
+      ],
+      "cik": "1806540",
+      "ticker": "LYCA",
+      "issuer": "Lycia Therapeutics, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1806540",
+      "metrics_available": 20,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-12-02",
+        "end": "2026-09-30",
+        "accn": "0001628280-26-076820",
+        "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076820/lyca-20260930.htm"
+      }
+    },
+    {
+      "company": "MapLight Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1770069",
+          "title": "MapLight Therapeutics, Inc.",
+          "tickers": [
+            "MPLT"
+          ]
+        }
+      ],
+      "cik": "1770069",
+      "ticker": "MPLT",
+      "issuer": "MapLight Therapeutics, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1770069",
+      "metrics_available": 18,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-16",
+        "end": "2026-09-30",
+        "accn": "0001193125-26-462097",
+        "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/mplt-20260930.htm"
+      }
+    },
+    {
+      "company": "Merck",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "310158",
+          "title": "Merck & Co., Inc.",
+          "tickers": [
+            "MRK"
+          ]
+        }
+      ],
+      "cik": "310158",
+      "ticker": "MRK",
+      "issuer": "Merck & Co., Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=310158",
+      "metrics_available": 18,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-04",
+        "end": "2026-09-30",
+        "accn": "0000310158-26-000248",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm"
+      }
+    },
+    {
+      "company": "NeuroSense Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "International annual figures, separate from current 10-Q/10-K",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "1875091",
+          "title": "NeuroSense Therapeutics Ltd.",
+          "tickers": [
+            "NRSN",
+            "NRSNW"
+          ]
+        }
+      ],
+      "cik": "1875091",
+      "ticker": "NRSN",
+      "issuer": "NeuroSense Therapeutics Ltd.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1875091",
+      "metrics_available": 0,
+      "latest_filing": {
+        "form": "20-F",
+        "filed": "2026-03-31",
+        "end": "2025-12-31",
+        "accn": "0001213900-26-036970",
+        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/ea0283072-20f_neurosense.htm"
+      }
+    },
+    {
+      "company": "NewAmsterdam Pharma",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "1936258",
+          "title": "NewAmsterdam Pharma Co N.V.",
+          "tickers": [
+            "NAMS",
+            "NAMSW"
+          ]
+        }
+      ],
+      "cik": "1936258",
+      "ticker": "NAMS",
+      "issuer": "NewAmsterdam Pharma Co N.V.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1936258",
+      "metrics_available": 20,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-04",
+        "end": "2026-09-30",
+        "accn": "0001193125-26-446228",
+        "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/nams-20260930.htm"
+      }
+    },
+    {
+      "company": "Novo Nordisk",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [
+        "NVO"
+      ],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Public listed — verify",
+      "parent": "",
+      "status": "International annual figures, separate from current 10-Q/10-K",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "353278",
+          "title": "NOVO NORDISK A S",
+          "tickers": [
+            "NONOF",
+            "NVO"
+          ]
+        }
+      ],
+      "cik": "353278",
+      "ticker": "NVO",
+      "issuer": "NOVO NORDISK A S",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=353278",
+      "metrics_available": 0,
+      "latest_filing": {
+        "form": "20-F",
+        "filed": "2026-02-04",
+        "end": "2025-12-31",
+        "accn": "0000353278-26-000012",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm"
+      }
+    },
+    {
+      "company": "ProMIS Neurosciences",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "exact legal name",
+      "candidates": [
+        {
+          "cik": "1374339",
+          "title": "ProMIS Neurosciences Inc.",
+          "tickers": [
+            "PMN"
+          ]
+        }
+      ],
+      "cik": "1374339",
+      "ticker": "PMN",
+      "issuer": "ProMIS Neurosciences Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1374339",
+      "metrics_available": 16,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-12",
+        "end": "2026-09-30",
+        "accn": "0001104659-26-126263",
+        "url": "https://www.sec.gov/Archives/edgar/data/1374339/000110465926126263/pmn-20260930x10q.htm"
+      }
+    },
+    {
+      "company": "Voyager Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "1640266",
+          "title": "Voyager Therapeutics, Inc.",
+          "tickers": [
+            "VYGR"
+          ]
+        }
+      ],
+      "cik": "1640266",
+      "ticker": "VYGR",
+      "issuer": "Voyager Therapeutics, Inc.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1640266",
+      "metrics_available": 20,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "end": "2026-09-30",
+        "accn": "0001193125-26-449719",
+        "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449719/vygr-20260930.htm"
+      }
+    },
+    {
+      "company": "uniQure",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "current facts",
+      "reason": "approved CIK",
+      "candidates": [
+        {
+          "cik": "1590560",
+          "title": "uniQure N.V.",
+          "tickers": [
+            "QURE"
+          ]
+        }
+      ],
+      "cik": "1590560",
+      "ticker": "QURE",
+      "issuer": "uniQure N.V.",
+      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1590560",
+      "metrics_available": 18,
+      "latest_filing": {
+        "form": "10-Q",
+        "filed": "2026-11-04",
+        "end": "2026-09-30",
+        "accn": "0001104659-26-122367",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/qure-20260930x10q.htm"
+      }
+    },
+    {
+      "company": "Eisai",
+      "origins": [
+        "manual",
+        "monitored",
+        "registry"
+      ],
+      "tickers": [
+        "4523.T",
+        "4523 (TOKYO)"
+      ],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Public listed — verify",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Roche",
+      "origins": [
+        "manual",
+        "monitored",
+        "registry"
+      ],
+      "tickers": [
+        "RHHBY",
+        "ROG (SIX)"
+      ],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Public listed — verify",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "BioArctic",
+      "origins": [
+        "manual",
+        "monitored",
+        "registry"
+      ],
+      "tickers": [
+        "BIOA-B.ST",
+        "BIOA B (NASDAQ STOCKHOLM)"
+      ],
+      "classification": "Active preclinical AD developer",
+      "listing": "Public listed",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Alzheon",
+      "origins": [
+        "manual",
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Private / unlisted",
+      "parent": "",
+      "status": "review",
+      "reason": "review ownership or listing",
+      "candidates": []
+    },
+    {
+      "company": "Cassava Sciences",
+      "origins": [
+        "manual"
+      ],
+      "tickers": [
+        "SAVA"
+      ],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "AB Science",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "ADEL Pharma",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "ADvantage Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "APRINOIA Therapeutics",
+      "origins": [
+        "monitored",
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Actinogen Medical",
       "origins": [
         "monitored",
@@ -692,74 +1520,6 @@
       "candidates": []
     },
     {
-      "company": "Alnylam Pharmaceuticals",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Active clinical-stage AD developer",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1178670",
-          "title": "ALNYLAM PHARMACEUTICALS, INC.",
-          "tickers": [
-            "ALNY"
-          ]
-        }
-      ],
-      "cik": "1178670",
-      "ticker": "ALNY",
-      "issuer": "ALNYLAM PHARMACEUTICALS, INC.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1178670",
-      "metrics_available": 17,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-10-29",
-        "end": "2026-09-30",
-        "accn": "0001178670-26-000076",
-        "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000076/alny-20260930.htm"
-      }
-    },
-    {
-      "company": "Alpha Cognition",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Unverified discovery lead",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1655923",
-          "title": "Alpha Cognition Inc.",
-          "tickers": [
-            "ACOG"
-          ]
-        }
-      ],
-      "cik": "1655923",
-      "ticker": "ACOG",
-      "issuer": "Alpha Cognition Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1655923",
-      "metrics_available": 18,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-12",
-        "end": "2026-09-30",
-        "accn": "0001213900-26-118702",
-        "url": "https://www.sec.gov/Archives/edgar/data/1655923/000121390026118702/ea0310541-10q_alpha.htm"
-      }
-    },
-    {
       "company": "AltPep Corporation",
       "origins": [
         "monitored",
@@ -816,42 +1576,6 @@
       "candidates": []
     },
     {
-      "company": "Annovis Bio",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [
-        "ANVS"
-      ],
-      "classification": "Active clinical-stage AD developer",
-      "listing": "Public listed — verify",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1477845",
-          "title": "Annovis Bio, Inc.",
-          "tickers": [
-            "ANVS"
-          ]
-        }
-      ],
-      "cik": "1477845",
-      "ticker": "ANVS",
-      "issuer": "Annovis Bio, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1477845",
-      "metrics_available": 15,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-13",
-        "end": "2026-09-30",
-        "accn": "0001104659-26-127105",
-        "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930x10q.htm"
-      }
-    },
-    {
       "company": "Araclon Biotech",
       "origins": [
         "monitored",
@@ -878,40 +1602,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "Arrowhead Pharmaceuticals",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "879407",
-          "title": "ARROWHEAD PHARMACEUTICALS, INC.",
-          "tickers": [
-            "ARWR"
-          ]
-        }
-      ],
-      "cik": "879407",
-      "ticker": "ARWR",
-      "issuer": "ARROWHEAD PHARMACEUTICALS, INC.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=879407",
-      "metrics_available": 16,
-      "latest_filing": {
-        "form": "10-K",
-        "filed": "2026-11-12",
-        "end": "2026-09-30",
-        "accn": "0000879407-26-000078",
-        "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm"
-      }
     },
     {
       "company": "Artery Therapeutics",
@@ -956,40 +1646,6 @@
       "candidates": []
     },
     {
-      "company": "Axsome Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Unverified discovery lead",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1579428",
-          "title": "Axsome Therapeutics, Inc.",
-          "tickers": [
-            "AXSM"
-          ]
-        }
-      ],
-      "cik": "1579428",
-      "ticker": "AXSM",
-      "issuer": "Axsome Therapeutics, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1579428",
-      "metrics_available": 20,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-02",
-        "end": "2026-09-30",
-        "accn": "0001193125-26-443752",
-        "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526443752/axsm-20260930.htm"
-      }
-    },
-    {
       "company": "Beijing Joekai Biotechnology",
       "origins": [
         "monitored",
@@ -1032,41 +1688,6 @@
       "candidates": []
     },
     {
-      "company": "BioVie",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Unverified discovery lead",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "1580149",
-          "title": "BIOVIE INC.",
-          "tickers": [
-            "BIVI",
-            "BIVIW"
-          ]
-        }
-      ],
-      "cik": "1580149",
-      "ticker": "BIVI",
-      "issuer": "BIOVIE INC.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1580149",
-      "metrics_available": 15,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-06",
-        "end": "2026-09-30",
-        "accn": "0001520138-26-000461",
-        "url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000461/bivi-20260930_10q.htm"
-      }
-    },
-    {
       "company": "BnH Research",
       "origins": [
         "monitored",
@@ -1079,41 +1700,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "Bristol Myers Squibb",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "14272",
-          "title": "BRISTOL MYERS SQUIBB CO",
-          "tickers": [
-            "BMY",
-            "CELG-RI"
-          ]
-        }
-      ],
-      "cik": "14272",
-      "ticker": "BMY",
-      "issuer": "BRISTOL MYERS SQUIBB CO",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=14272",
-      "metrics_available": 19,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-10-29",
-        "end": "2026-09-30",
-        "accn": "0000014272-26-000024",
-        "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
-      }
     },
     {
       "company": "CLAIRIgene",
@@ -1156,74 +1742,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "Denali Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Active clinical-stage AD developer",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1714899",
-          "title": "Denali Therapeutics Inc.",
-          "tickers": [
-            "DNLI"
-          ]
-        }
-      ],
-      "cik": "1714899",
-      "ticker": "DNLI",
-      "issuer": "Denali Therapeutics Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1714899",
-      "metrics_available": 19,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-03",
-        "end": "2026-09-30",
-        "accn": "0001714899-26-000109",
-        "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000109/dnli-20260930.htm"
-      }
-    },
-    {
-      "company": "Editas Medicine",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1650664",
-          "title": "Editas Medicine, Inc.",
-          "tickers": [
-            "EDIT"
-          ]
-        }
-      ],
-      "cik": "1650664",
-      "ticker": "EDIT",
-      "issuer": "Editas Medicine, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1650664",
-      "metrics_available": 21,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-09",
-        "end": "2026-09-30",
-        "accn": "0001650664-26-000103",
-        "url": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/edit-20260930.htm"
-      }
     },
     {
       "company": "Elixiron Immunotherapeutics",
@@ -1333,43 +1851,6 @@
       "candidates": []
     },
     {
-      "company": "Grifols",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Unverified discovery lead",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "International annual figures, separate from current 10-Q/10-K",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "1438569",
-          "title": "Grifols SA",
-          "tickers": [
-            "GIFLF",
-            "GIFOF",
-            "GIKLY",
-            "GRFS"
-          ]
-        }
-      ],
-      "cik": "1438569",
-      "ticker": "GRFS",
-      "issuer": "Grifols SA",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1438569",
-      "metrics_available": 0,
-      "latest_filing": {
-        "form": "20-F",
-        "filed": "2026-04-17",
-        "end": "2025-12-31",
-        "accn": "0001104659-26-044901",
-        "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm"
-      }
-    },
-    {
       "company": "Halia Therapeutics",
       "origins": [
         "monitored",
@@ -1410,74 +1891,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "IGC Pharma",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1326205",
-          "title": "IGC Pharma, Inc.",
-          "tickers": [
-            "IGC"
-          ]
-        }
-      ],
-      "cik": "1326205",
-      "ticker": "IGC",
-      "issuer": "IGC Pharma, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1326205",
-      "metrics_available": 18,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-06",
-        "end": "2026-09-30",
-        "accn": "0001185185-26-005237",
-        "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005237/igc10q093026.htm"
-      }
-    },
-    {
-      "company": "INmune Bio",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1711754",
-          "title": "Inmune Bio Inc.",
-          "tickers": [
-            "INMB"
-          ]
-        }
-      ],
-      "cik": "1711754",
-      "ticker": "INMB",
-      "issuer": "Inmune Bio Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1711754",
-      "metrics_available": 13,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-05",
-        "end": "2026-09-30",
-        "accn": "0001213900-26-116359",
-        "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/ea0309228-10q_inmune.htm"
-      }
     },
     {
       "company": "Innovimmune",
@@ -1536,40 +1949,6 @@
       "candidates": []
     },
     {
-      "company": "Johnson & Johnson",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "200406",
-          "title": "JOHNSON & JOHNSON",
-          "tickers": [
-            "JNJ"
-          ]
-        }
-      ],
-      "cik": "200406",
-      "ticker": "JNJ",
-      "issuer": "JOHNSON & JOHNSON",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=200406",
-      "metrics_available": 18,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-10-21",
-        "end": "2026-09-27",
-        "accn": "0000200406-26-000197",
-        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm"
-      }
-    },
-    {
       "company": "KeifeRx",
       "origins": [
         "monitored",
@@ -1626,74 +2005,6 @@
       "candidates": []
     },
     {
-      "company": "Korsana Biosciences",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Unverified discovery lead",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1755237",
-          "title": "Korsana Biosciences, Inc.",
-          "tickers": [
-            "KRSA"
-          ]
-        }
-      ],
-      "cik": "1755237",
-      "ticker": "KRSA",
-      "issuer": "Korsana Biosciences, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1755237",
-      "metrics_available": 17,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-05",
-        "end": "2026-09-30",
-        "accn": "0001193125-26-448636",
-        "url": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526448636/krsa-20260930.htm"
-      }
-    },
-    {
-      "company": "Lexeo Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1907108",
-          "title": "Lexeo Therapeutics, Inc.",
-          "tickers": [
-            "LXEO"
-          ]
-        }
-      ],
-      "cik": "1907108",
-      "ticker": "LXEO",
-      "issuer": "Lexeo Therapeutics, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1907108",
-      "metrics_available": 17,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-16",
-        "end": "2026-09-30",
-        "accn": "0001193125-26-462020",
-        "url": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462020/lxeo-20260930.htm"
-      }
-    },
-    {
       "company": "Lighthouse Pharmaceuticals",
       "origins": [
         "monitored",
@@ -1722,40 +2033,6 @@
       "candidates": []
     },
     {
-      "company": "Lycia Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1806540",
-          "title": "Lycia Therapeutics, Inc.",
-          "tickers": [
-            "LYCA"
-          ]
-        }
-      ],
-      "cik": "1806540",
-      "ticker": "LYCA",
-      "issuer": "Lycia Therapeutics, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1806540",
-      "metrics_available": 20,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-12-02",
-        "end": "2026-09-30",
-        "accn": "0001628280-26-076820",
-        "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076820/lyca-20260930.htm"
-      }
-    },
-    {
       "company": "MTI Biotech",
       "origins": [
         "monitored",
@@ -1768,74 +2045,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "MapLight Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1770069",
-          "title": "MapLight Therapeutics, Inc.",
-          "tickers": [
-            "MPLT"
-          ]
-        }
-      ],
-      "cik": "1770069",
-      "ticker": "MPLT",
-      "issuer": "MapLight Therapeutics, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1770069",
-      "metrics_available": 18,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-16",
-        "end": "2026-09-30",
-        "accn": "0001193125-26-462097",
-        "url": "https://www.sec.gov/Archives/edgar/data/1770069/000119312526462097/mplt-20260930.htm"
-      }
-    },
-    {
-      "company": "Merck",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "310158",
-          "title": "Merck & Co., Inc.",
-          "tickers": [
-            "MRK"
-          ]
-        }
-      ],
-      "cik": "310158",
-      "ticker": "MRK",
-      "issuer": "Merck & Co., Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=310158",
-      "metrics_available": 18,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-04",
-        "end": "2026-09-30",
-        "accn": "0000310158-26-000248",
-        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm"
-      }
     },
     {
       "company": "Moleac",
@@ -1922,41 +2131,6 @@
       "candidates": []
     },
     {
-      "company": "NeuroSense Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "International annual figures, separate from current 10-Q/10-K",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "1875091",
-          "title": "NeuroSense Therapeutics Ltd.",
-          "tickers": [
-            "NRSN",
-            "NRSNW"
-          ]
-        }
-      ],
-      "cik": "1875091",
-      "ticker": "NRSN",
-      "issuer": "NeuroSense Therapeutics Ltd.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1875091",
-      "metrics_available": 0,
-      "latest_filing": {
-        "form": "20-F",
-        "filed": "2026-03-31",
-        "end": "2025-12-31",
-        "accn": "0001213900-26-036970",
-        "url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026036970/ea0283072-20f_neurosense.htm"
-      }
-    },
-    {
       "company": "NeuroTherapia",
       "origins": [
         "monitored",
@@ -1969,41 +2143,6 @@
       "status": "review",
       "reason": "review ownership or listing",
       "candidates": []
-    },
-    {
-      "company": "NewAmsterdam Pharma",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Active clinical-stage AD developer",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "1936258",
-          "title": "NewAmsterdam Pharma Co N.V.",
-          "tickers": [
-            "NAMS",
-            "NAMSW"
-          ]
-        }
-      ],
-      "cik": "1936258",
-      "ticker": "NAMS",
-      "issuer": "NewAmsterdam Pharma Co N.V.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1936258",
-      "metrics_available": 20,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-04",
-        "end": "2026-09-30",
-        "accn": "0001193125-26-446228",
-        "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446228/nams-20260930.htm"
-      }
     },
     {
       "company": "NextCure",
@@ -2032,43 +2171,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "Novo Nordisk",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [
-        "NVO"
-      ],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Public listed — verify",
-      "parent": "",
-      "status": "International annual figures, separate from current 10-Q/10-K",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "353278",
-          "title": "NOVO NORDISK A S",
-          "tickers": [
-            "NONOF",
-            "NVO"
-          ]
-        }
-      ],
-      "cik": "353278",
-      "ticker": "NVO",
-      "issuer": "NOVO NORDISK A S",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=353278",
-      "metrics_available": 0,
-      "latest_filing": {
-        "form": "20-F",
-        "filed": "2026-02-04",
-        "end": "2025-12-31",
-        "accn": "0000353278-26-000012",
-        "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm"
-      }
     },
     {
       "company": "Nuravax",
@@ -2181,40 +2283,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "ProMIS Neurosciences",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "exact legal name",
-      "candidates": [
-        {
-          "cik": "1374339",
-          "title": "ProMIS Neurosciences Inc.",
-          "tickers": [
-            "PMN"
-          ]
-        }
-      ],
-      "cik": "1374339",
-      "ticker": "PMN",
-      "issuer": "ProMIS Neurosciences Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1374339",
-      "metrics_available": 16,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-12",
-        "end": "2026-09-30",
-        "accn": "0001104659-26-126263",
-        "url": "https://www.sec.gov/Archives/edgar/data/1374339/000110465926126263/pmn-20260930x10q.htm"
-      }
     },
     {
       "company": "Protgen",
@@ -2413,40 +2481,6 @@
       "candidates": []
     },
     {
-      "company": "Voyager Therapeutics",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Active clinical-stage AD developer",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "1640266",
-          "title": "Voyager Therapeutics, Inc.",
-          "tickers": [
-            "VYGR"
-          ]
-        }
-      ],
-      "cik": "1640266",
-      "ticker": "VYGR",
-      "issuer": "Voyager Therapeutics, Inc.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1640266",
-      "metrics_available": 20,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-05",
-        "end": "2026-09-30",
-        "accn": "0001193125-26-449719",
-        "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526449719/vygr-20260930.htm"
-      }
-    },
-    {
       "company": "Wanbangde Pharmaceutical",
       "origins": [
         "monitored",
@@ -2501,40 +2535,6 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "uniQure",
-      "origins": [
-        "monitored",
-        "registry"
-      ],
-      "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "parent": "",
-      "status": "current facts",
-      "reason": "approved CIK",
-      "candidates": [
-        {
-          "cik": "1590560",
-          "title": "uniQure N.V.",
-          "tickers": [
-            "QURE"
-          ]
-        }
-      ],
-      "cik": "1590560",
-      "ticker": "QURE",
-      "issuer": "uniQure N.V.",
-      "sec_url": "https://www.sec.gov/edgar/browse/?CIK=1590560",
-      "metrics_available": 18,
-      "latest_filing": {
-        "form": "10-Q",
-        "filed": "2026-11-04",
-        "end": "2026-09-30",
-        "accn": "0001104659-26-122367",
-        "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/qure-20260930x10q.htm"
-      }
     },
     {
       "company": "A2 Healthcare Taiwan Corporation",
