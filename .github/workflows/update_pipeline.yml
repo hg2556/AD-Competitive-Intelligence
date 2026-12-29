@@ -131,6 +131,7 @@ jobs:
         run: |
           python scripts/pipeline.py publication
           python Checks/atlas_integrity.py
+          python Checks/us_scope.py
           node --check site/edition.js
           node --check site/research-selection.js
           node lab/smoke.cjs
