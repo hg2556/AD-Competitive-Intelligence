@@ -8,7 +8,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       ATLAS_OFFLINE: '1'
       LAB_OFFLINE: '1'
@@ -26,6 +26,7 @@ jobs:
         run: |
           command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
           python tests/test_source_routes.py
+          python -c "import sys;sys.path.insert(0,'scripts');import fite_evidence;fite_evidence.import_observation()"
       - name: Check installation and run tests
         run: |
           python scripts/master_check.py
@@ -46,7 +47,9 @@ jobs:
           python scripts/pipeline.py check
           python scripts/launch.py --verify
           python scripts/source_dashboard.py --check
+          python Checks/source_quality.py
           python scripts/scientific_review.py
+          python Checks/program_release.py
           python Checks/atlas_integrity.py
           python Checks/us_scope.py
           node --check site/edition.js
