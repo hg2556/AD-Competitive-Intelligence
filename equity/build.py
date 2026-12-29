@@ -233,6 +233,8 @@ def build():
         x['portfolio_intel']=build_intel(x,by_name.get(name),[r for r in reviewed if r.get('company')==name],today)
     target=site/'equity'
     target.mkdir(exist_ok=True)
+    from exposure import integrate
+    integrate(out,db,today,target)
     template=(here/'view.html').read_text().replace('ASOF',today)
     (target/'market-chart.html').write_text((here/'market-chart.html').read_text())
     (target/'index.html').write_text(template.replace('/*DATA*/null','null'))

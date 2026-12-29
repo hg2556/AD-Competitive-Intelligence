@@ -314,6 +314,10 @@ def main():
             shift=misses%len(candidates)
             candidates=candidates[shift:]+candidates[:shift]
         c['news_sources']=candidates
+    history=Path("data/us_listing_history.json")
+    if history.exists():
+        scope=json.loads(history.read_text())
+        sources.sort(key=lambda c:not scope.get(c["company"],[{"state":""}])[-1]["state"].startswith(("NASDAQ /","NYSE /")))
     with ThreadPoolExecutor(max_workers=6) as pool:
         for st,rows in pool.map(collect,sources):
             prior=previous.get(st['company'],{})

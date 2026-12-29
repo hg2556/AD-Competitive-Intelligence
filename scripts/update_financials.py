@@ -437,6 +437,8 @@ def run(get,preview=False):
     except Exception:
         listings=None
         print('::warning::SEC exchange index unavailable; retain dated listing evidence only')
+    if listings:
+        rows.sort(key=lambda p:not bool((match(listings,p.get("cik"),p.get("ticker"),TODAY) or {}).get("exchange")))
     for p in rows:
         i=p.get('cik')
         if i and i not in issuers:
