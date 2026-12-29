@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T00:13:58.286532+00:00",
-  "total_records": 246,
+  "last_updated": "2026-12-29T00:33:59.840410+00:00",
+  "total_records": 247,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -4250,6 +4250,22 @@
       "match_scope": "title"
     },
     {
+      "id": "a6f19989dc63eeaeaba6",
+      "title": "Task-related prefrontal HbO during verbal fluency in mild-to-moderate Alzheimer's disease: a secondary analysis of a randomized controlled trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43247798/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026",
+      "first_detected": null,
+      "categories": [
+        "Clinical evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
       "id": "4c68f50476c2f29a9f70",
       "title": "AC Immune Partner LMI Progresses Tau PET Tracer PI-2620 into Late-stage Development in Alzheimer’s Disease",
       "source": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-partner-lmi-progresses-tau-pet-tracer-pi-2620-late",
@@ -4453,39 +4469,39 @@
   "source_health": {
     "clinical_trials.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:02:24.988299+00:00"
+      "timestamp": "2026-12-29T00:23:20.934777+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:05:33.671416+00:00"
+      "timestamp": "2026-12-29T00:27:18.426814+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "timestamp": "2026-12-28T17:14:43.546138+00:00"
+      "timestamp": "2026-12-29T00:23:44.385468+00:00"
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:12:37.655561+00:00"
+      "timestamp": "2026-12-29T00:33:55.323924+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-28T21:30:24.183024+00:00"
+      "timestamp": "2026-12-29T00:13:58.286532+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-28T21:30:24.183024+00:00"
+      "timestamp": "2026-12-29T00:13:58.286532+00:00"
     },
     "fda.json": {
       "status": "available",
-      "timestamp": "2026-12-28T17:14:48.039212+00:00"
+      "timestamp": "2026-12-29T00:24:16.737346+00:00"
     },
     "sec_filings.json": {
       "status": "available",
-      "timestamp": "2026-12-28T17:14:53.500731+00:00"
+      "timestamp": "2026-12-29T00:24:21.699098+00:00"
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-29T00:13:58.246529+00:00"
+      "timestamp": "2026-12-29T00:33:59.800117+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T00:12:36.030636+00:00",
+  "last_updated": "2026-12-29T00:31:45.085557+00:00",
   "records": [
     {
       "company": "Actinogen Medical",
@@ -19,7 +19,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 40,
+      "news_failures": 41,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.actinogen.com.au/activity-updates",
@@ -55,7 +55,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 40,
+      "news_failures": 41,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.biogen.com/news/news-releases",
@@ -100,7 +100,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 40,
+      "news_failures": 41,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.novartis.com/investors",
@@ -138,7 +138,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://akesobio.com/en/media/akeso-news",
@@ -176,7 +176,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.allyxthera.com/",
@@ -212,7 +212,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://bigespas.com/",
@@ -247,7 +247,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://cerecin.com/news",
@@ -289,7 +289,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.nsctherapeutics.com/",
@@ -330,7 +330,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investors.abbvie.com/",
@@ -366,7 +366,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investor.lilly.com/rss-news-feeds",
@@ -402,7 +402,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.lexeotx.com/news-events/news-releases",
@@ -445,7 +445,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.maplightrx.com/news-events/news-releases",
@@ -485,7 +485,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 4,
+      "news_failures": 5,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://investors.alnylam.com/press-releases",
@@ -548,7 +548,7 @@
         "Check aliases"
       ],
       "review": null,
-      "news_failures": 4,
+      "news_failures": 5,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://news.bms.com/news/default.aspx",
@@ -565,48 +565,6 @@
         "error": "maxlag"
       },
       "errors": [
-        "Article identity/date not established"
-      ]
-    },
-    {
-      "company": "GSK",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Needs verification",
-      "ticker": null,
-      "parent": null,
-      "ongoing_trials": 2,
-      "aliases": [],
-      "homepage": "https://www.gsk.com/en-gb/media/",
-      "news_status": "failed",
-      "pipeline_status": "checked",
-      "relevant_news": 0,
-      "issues": [
-        "News failed"
-      ],
-      "review": null,
-      "news_failures": 1,
-      "last_news_success": "2026-12-28T20:32:57.322698+00:00",
-      "source_links": {
-        "source_page": "https://www.gsk.com/en-gb/media/press-releases/",
-        "rss": null,
-        "news_sources": [
-          "https://www.gsk.com/en-gb/media/",
-          "https://www.gsk.com/en-gb/investors/"
-        ],
-        "pipeline_url": "https://www.gsk.com/en-gb/innovation/pipeline/"
-      },
-      "related_source_evidence": null,
-      "external_links": [],
-      "website_lookup": {
-        "attempted_at": "2026-12-18T05:08:59.316416+00:00",
-        "suggestions": [],
-        "status": "unavailable",
-        "error": "maxlag"
-      },
-      "errors": [
-        "Article identity/date not established",
-        "Article identity/date not established",
         "Article identity/date not established"
       ]
     },
@@ -628,7 +586,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://investors.acumenpharm.com/news-events/news-releases/",
         "rss": "https://acumenpharm.com/feed/",
@@ -670,7 +628,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://investors.alector.com/news-events/news-releases",
         "rss": "https://alector.com/feed/",
@@ -712,7 +670,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://arrowheadpharma.com/en-us/newsroom",
         "rss": null,
@@ -754,7 +712,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://ir.cogrx.com/press-releases/",
         "rss": "https://cogrx.com/feed/",
@@ -862,7 +820,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://ir.newamsterdampharma.com/news-events/press-releases",
         "rss": null,
@@ -926,7 +884,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://ir.voyagertherapeutics.com/press-releases/",
         "rss": "https://www.voyagertherapeutics.com/feed/",
@@ -973,7 +931,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 40,
+      "news_failures": 41,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.axon-neuroscience.eu/",
@@ -1005,7 +963,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 40,
+      "news_failures": 41,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://investors.bioviepharma.com/news/default.aspx",
@@ -1041,7 +999,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 40,
+      "news_failures": 41,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.novonordisk.com/investors.html",
@@ -1078,7 +1036,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 40,
+      "news_failures": 41,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://oligomerix.com/news-category/news/",
@@ -1116,7 +1074,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://aprinoia.com/news/",
@@ -1148,7 +1106,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://amyloidsolution.com/",
@@ -1182,7 +1140,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.araclon.com/en/home",
@@ -1214,7 +1172,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.arterytx.com/news",
@@ -1249,7 +1207,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.beyondbio.co.kr/",
@@ -1283,7 +1241,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://cennabiosciences.com/",
@@ -1314,7 +1272,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://elixiron.com/about.php",
@@ -1346,7 +1304,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.grifols.com/en/press-releases",
@@ -1362,7 +1320,7 @@
       "external_links": [],
       "website_lookup": null,
       "errors": [
-        "The read operation timed out",
+        "Article identity/date not established",
         "Article identity/date not established",
         "Article identity/date not established"
       ]
@@ -1386,7 +1344,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://inventagelab.com/en/press-room",
@@ -1428,7 +1386,7 @@
         "Check aliases"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.jnj.com/latest-news",
@@ -1472,7 +1430,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.keiferx.com/media",
@@ -1502,7 +1460,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://en.keymedbio.com/en/news.html",
@@ -1536,7 +1494,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.klothosciences.com/subPage/reference/index.jsp",
@@ -1570,7 +1528,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.lighthousepharma.com",
@@ -1603,7 +1561,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.luye.cn/lvye_en/news.php",
@@ -1629,15 +1587,14 @@
       "aliases": [],
       "homepage": "https://neurobiogen.com/eng/main/",
       "news_status": "failed",
-      "pipeline_status": "failed",
+      "pipeline_status": "checked",
       "relevant_news": 0,
       "issues": [
         "News failed",
-        "Pipeline failed",
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://neurobiogen.com/eng/communication/news.php",
@@ -1651,9 +1608,9 @@
       "external_links": [],
       "website_lookup": null,
       "errors": [
-        "robots.txt unavailable",
-        "Origin paused after robots access failure",
-        "Origin paused after robots access failure"
+        "HTTP Error 404: Not Found",
+        "Article identity/date not established",
+        "Article identity/date not established"
       ]
     },
     {
@@ -1674,7 +1631,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://neuropro.io/news/",
@@ -1707,7 +1664,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.neurotherapia.com/press-releases",
@@ -1739,7 +1696,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://noah-pharma.com/",
@@ -1771,7 +1728,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://nuravax.com/",
@@ -1806,7 +1763,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.perha-pharma.com/",
@@ -1840,7 +1797,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.protgen.com/news_list.html",
@@ -1878,7 +1835,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.rznomics.com/",
@@ -1911,7 +1868,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.sspharm.co.kr/new/sub_customer/news.php",
@@ -1948,7 +1905,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.auzonebio.com/news",
@@ -1985,7 +1942,7 @@
         "Pipeline failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.suven.com/newsandevents.aspx",
@@ -2020,7 +1977,7 @@
         "Pipeline unconfigured"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.wanbang.com.cn/News.html",
@@ -2057,7 +2014,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.remynd.com/news-2",
@@ -2087,7 +2044,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 39,
+      "news_failures": 40,
       "last_news_success": null,
       "source_links": {
         "source_page": "https://www.uniqure.com/investors-media/press-releases",
@@ -2120,7 +2077,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.acimmune.com/",
@@ -2168,7 +2125,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investors.denalitherapeutics.com/",
@@ -2204,7 +2161,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://www.editasmedicine.com/newsroom/",
@@ -2247,7 +2204,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://www.eisai.com/ir/",
@@ -2288,7 +2245,7 @@
         "Check aliases"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.ionis.com/",
@@ -2323,7 +2280,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://investors.korsana.com/news-events/news-releases",
@@ -2361,7 +2318,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.lyciatx.com/news-events/press-releases",
@@ -2411,7 +2368,7 @@
         "Homepage unavailable"
       ],
       "review": null,
-      "news_failures": 14,
+      "news_failures": 15,
       "last_news_success": "2026-12-22T02:41:01.355146+00:00",
       "source_links": {
         "source_page": "https://ir.nextcure.com/news-releases",
@@ -2447,7 +2404,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 9,
+      "news_failures": 10,
       "last_news_success": null,
       "source_links": {
         "source_page": "",
@@ -2484,7 +2441,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 6,
+      "news_failures": 7,
       "last_news_success": "2026-12-25T16:58:24.421808+00:00",
       "source_links": {
         "source_page": "https://www.bioarctic.com/media/press-releases/",
@@ -2520,7 +2477,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 4,
+      "news_failures": 5,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://www.alphacognition.com/investors/news/",
@@ -2557,7 +2514,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 4,
+      "news_failures": 5,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://arexeratx.com/news/",
@@ -2594,7 +2551,7 @@
         "Review linked domains"
       ],
       "review": null,
-      "news_failures": 4,
+      "news_failures": 5,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://www.gene.com/media/press-releases",
@@ -2634,7 +2591,7 @@
         "News failed"
       ],
       "review": null,
-      "news_failures": 4,
+      "news_failures": 5,
       "last_news_success": "2026-12-26T16:50:23.662788+00:00",
       "source_links": {
         "source_page": "https://www.ono-pharma.com/en/news",
@@ -2644,42 +2601,6 @@
           "https://www.ono-pharma.com/en/news?article_id=211&years_id=396&news_id=All"
         ],
         "pipeline_url": "https://www.ono-pharma.com/en/ir/library/pipeline"
-      },
-      "related_source_evidence": null,
-      "external_links": [],
-      "website_lookup": null,
-      "errors": [
-        "Article identity/date not established",
-        "Article identity/date not established",
-        "Article identity/date not established"
-      ]
-    },
-    {
-      "company": "Roche",
-      "collector_entry": true,
-      "classification": "Curated developer / partner — status unverified",
-      "listing": "Public listed — verify",
-      "ticker": "ROG (SIX)",
-      "parent": null,
-      "ongoing_trials": 0,
-      "aliases": [],
-      "homepage": "https://www.roche.com/media/releases",
-      "news_status": "failed",
-      "pipeline_status": "checked",
-      "relevant_news": 0,
-      "issues": [
-        "News failed"
-      ],
-      "review": null,
-      "news_failures": 1,
-      "last_news_success": "2026-12-28T20:32:57.322698+00:00",
-      "source_links": {
-        "source_page": "https://www.roche.com/investors",
-        "rss": null,
-        "news_sources": [
-          "https://www.roche.com/media/releases"
-        ],
-        "pipeline_url": "https://www.roche.com/solutions/pipeline"
       },
       "related_source_evidence": null,
       "external_links": [],
@@ -2708,7 +2629,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://ir.acadia.com/",
         "rss": null,
@@ -2827,7 +2748,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://www.alzinova.com/news/",
         "rss": null,
@@ -2866,7 +2787,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://aribio.aribiogroup.com/irpr/pressRelease",
         "rss": "https://aribio.aribiogroup.com/rss.xml",
@@ -3005,7 +2926,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://generalbiophysics.com/blog/",
         "rss": "https://generalbiophysics.com/feed/",
@@ -3038,7 +2959,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://www.helse-stavanger.no/",
         "rss": null,
@@ -3068,7 +2989,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://www.hengrui.com/",
         "rss": null,
@@ -3098,7 +3019,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://igcpharma.com/category/news/",
         "rss": "https://igcpharma.com/feed/",
@@ -3151,7 +3072,7 @@
       },
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-23T17:58:32.534095+00:00",
+        "attempted_at": "2026-12-29T00:24:21.849205+00:00",
         "suggestions": [],
         "status": "unavailable",
         "error": "maxlag",
@@ -3165,8 +3086,8 @@
             "evidence": "https://en.wikipedia.org/wiki/Johnson_%26_Johnson"
           },
           {
-            "title": "List of biotech and pharmaceutical companies in the New York metropolitan area",
-            "evidence": "https://en.wikipedia.org/wiki/List_of_biotech_and_pharmaceutical_companies_in_the_New_York_metropolitan_area"
+            "title": "Stem-cell therapy",
+            "evidence": "https://en.wikipedia.org/wiki/Stem-cell_therapy"
           }
         ],
         "fallback_status": "review"
@@ -3202,9 +3123,10 @@
       "related_source_evidence": null,
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-28T20:32:29.837761+00:00",
+        "attempted_at": "2026-12-29T00:24:39.648169+00:00",
         "suggestions": [],
-        "status": "no match",
+        "status": "unavailable",
+        "error": "maxlag",
         "reference_leads": [],
         "fallback_status": "no match"
       },
@@ -3228,7 +3150,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://www.mtibiotech.com/news",
         "rss": null,
@@ -3260,7 +3182,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://neurosense.investorroom.com/",
         "rss": null,
@@ -3304,21 +3226,22 @@
       "related_source_evidence": null,
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-28T20:32:32.387291+00:00",
+        "attempted_at": "2026-12-29T00:24:57.258522+00:00",
         "suggestions": [],
-        "status": "no match",
+        "status": "unavailable",
+        "error": "maxlag",
         "reference_leads": [
           {
             "title": "Biological and Pharmaceutical Bulletin",
             "evidence": "https://en.wikipedia.org/wiki/Biological_and_Pharmaceutical_Bulletin"
           },
           {
-            "title": "11-Hydroxy-Δ8-THC",
-            "evidence": "https://en.wikipedia.org/wiki/11-Hydroxy-%CE%948-THC"
-          },
-          {
             "title": "Amfenac",
             "evidence": "https://en.wikipedia.org/wiki/Amfenac"
+          },
+          {
+            "title": "11-Hydroxy-Δ8-THC",
+            "evidence": "https://en.wikipedia.org/wiki/11-Hydroxy-%CE%948-THC"
           }
         ],
         "fallback_status": "review"
@@ -3343,7 +3266,7 @@
       ],
       "review": null,
       "news_failures": 0,
-      "last_news_success": "2026-12-29T00:05:33.671416+00:00",
+      "last_news_success": "2026-12-29T00:27:18.426814+00:00",
       "source_links": {
         "source_page": "https://ir.prothena.com/investors/press-releases/default.aspx",
         "rss": "https://www.prothena.com/feed/",
@@ -3406,9 +3329,10 @@
       "related_source_evidence": null,
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-28T20:32:36.227591+00:00",
+        "attempted_at": "2026-12-29T00:25:14.853726+00:00",
         "suggestions": [],
-        "status": "no match",
+        "status": "unavailable",
+        "error": "maxlag",
         "reference_leads": [
           {
             "title": "Bayer",
@@ -3489,9 +3413,10 @@
       "related_source_evidence": null,
       "external_links": [],
       "website_lookup": {
-        "attempted_at": "2026-12-28T20:32:39.911091+00:00",
+        "attempted_at": "2026-12-29T00:25:32.465955+00:00",
         "suggestions": [],
-        "status": "no match",
+        "status": "unavailable",
+        "error": "maxlag",
         "reference_leads": [
           {
             "title": "Hypidone",
@@ -8118,7 +8043,14 @@
       },
       "related_source_evidence": null,
       "external_links": [],
-      "website_lookup": null,
+      "website_lookup": {
+        "attempted_at": "2026-12-29T00:25:50.094475+00:00",
+        "suggestions": [],
+        "status": "unavailable",
+        "error": "maxlag",
+        "reference_leads": [],
+        "fallback_status": "no match"
+      },
       "errors": []
     },
     {
@@ -8149,7 +8081,14 @@
       },
       "related_source_evidence": null,
       "external_links": [],
-      "website_lookup": null,
+      "website_lookup": {
+        "attempted_at": "2026-12-29T00:26:07.702429+00:00",
+        "suggestions": [],
+        "status": "unavailable",
+        "error": "maxlag",
+        "reference_leads": [],
+        "fallback_status": "no match"
+      },
       "errors": []
     },
     {
@@ -8180,7 +8119,27 @@
       },
       "related_source_evidence": null,
       "external_links": [],
-      "website_lookup": null,
+      "website_lookup": {
+        "attempted_at": "2026-12-29T00:26:25.334212+00:00",
+        "suggestions": [],
+        "status": "unavailable",
+        "error": "maxlag",
+        "reference_leads": [
+          {
+            "title": "Pfizer",
+            "evidence": "https://en.wikipedia.org/wiki/Pfizer"
+          },
+          {
+            "title": "Eli Lilly and Company",
+            "evidence": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company"
+          },
+          {
+            "title": "Amgen",
+            "evidence": "https://en.wikipedia.org/wiki/Amgen"
+          }
+        ],
+        "fallback_status": "review"
+      },
       "errors": []
     },
     {
@@ -8211,7 +8170,27 @@
       },
       "related_source_evidence": null,
       "external_links": [],
-      "website_lookup": null,
+      "website_lookup": {
+        "attempted_at": "2026-12-29T00:26:43.070513+00:00",
+        "suggestions": [],
+        "status": "unavailable",
+        "error": "maxlag",
+        "reference_leads": [
+          {
+            "title": "Abbott Laboratories",
+            "evidence": "https://en.wikipedia.org/wiki/Abbott_Laboratories"
+          },
+          {
+            "title": "Takeda Pharmaceutical Company",
+            "evidence": "https://en.wikipedia.org/wiki/Takeda_Pharmaceutical_Company"
+          },
+          {
+            "title": "List of largest biomedical companies by revenue",
+            "evidence": "https://en.wikipedia.org/wiki/List_of_largest_biomedical_companies_by_revenue"
+          }
+        ],
+        "fallback_status": "review"
+      },
       "errors": []
     },
     {
@@ -8242,7 +8221,14 @@
       },
       "related_source_evidence": null,
       "external_links": [],
-      "website_lookup": null,
+      "website_lookup": {
+        "attempted_at": "2026-12-29T00:27:00.708129+00:00",
+        "suggestions": [],
+        "status": "unavailable",
+        "error": "maxlag",
+        "reference_leads": [],
+        "fallback_status": "no match"
+      },
       "errors": []
     },
     {

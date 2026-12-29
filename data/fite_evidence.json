@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T00:02:35.386203+00:00",
+  "checked": "2026-12-29T00:24:14.993422+00:00",
   "records": {
     "S01": {
       "claim_sha256": "e0a5eaf528d0e4636a8f59e9689187c8dfb30f76b9272c8776bd03f5d4223aa3",
@@ -43,7 +43,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -84,7 +84,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [
         {
           "pmid": "43127839",
@@ -142,7 +142,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -184,7 +184,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -225,7 +225,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -267,7 +267,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -310,7 +310,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -352,7 +352,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -398,7 +398,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -435,7 +435,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -476,14 +476,14 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
     },
     "S13": {
       "claim_sha256": "043a7905a70cadf4f0c1b57d2282f594f841f89201e237b0aa4a316f9a023636",
-      "signature": "6d8b00718e8fa5603b767ddaebaf3b0ff467456a21ef19e9afa90bb165892bd6",
+      "signature": "4ac3a38ccc1ef4ffbcdb0ad0be95aefdcf48332af2455e909190f65d994f3863",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/20733306/",
@@ -492,7 +492,7 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11713541",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         }
       ],
       "claims": [
@@ -518,19 +518,19 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
     },
     "S15": {
       "claim_sha256": "f39a001892f3ac45e93ba16ad8d1d497fa4b67e9e170d52b77aee10691218f83",
-      "signature": "c7e4c8cc48b64a4e2bb0bdb6b765b0a08bdbb4f1105003472fc4898a96d5a155",
+      "signature": "9436f06df2dd11d02f622bf953b16397d02d4fa0c4fd2ac34d92892f86a519f0",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/20376313/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         },
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/40394335/",
@@ -561,7 +561,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [
         {
           "pmid": "43239668",
@@ -609,7 +609,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -654,7 +654,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -700,7 +700,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -737,7 +737,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
@@ -774,7 +774,7 @@
         }
       ],
       "changes": [],
-      "initial": true,
+      "initial": false,
       "literature_leads": [],
       "history": [],
       "last_successful_sources": {}
