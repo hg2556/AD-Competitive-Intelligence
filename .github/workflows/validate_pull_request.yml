@@ -43,6 +43,7 @@ jobs:
           python scripts/launch.py --verify
           python scripts/scientific_review.py
           python Checks/atlas_integrity.py
+          python Checks/us_scope.py
           node --check site/edition.js
           node --check site/research-selection.js
           python -m unittest discover -s tests -p test_evidence_navigation.py
@@ -53,3 +54,4 @@ jobs:
           python -m pip install playwright==1.62.0
           python -m playwright install --with-deps chromium
           python Checks/atlas_layout.py
+          python Checks/us_browser.py
