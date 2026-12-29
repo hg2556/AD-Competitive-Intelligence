@@ -38,7 +38,7 @@
 .pi-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}.pi-kpis>div{background:#f7f9f8;border:1px solid #e4ebe7;border-radius:8px;padding:15px}.pi-kpis span{display:block;color:#52676a;font-size:13px}.pi-kpis strong{display:block;font-size:23px;font-variant-numeric:tabular-nums;margin-top:5px}.pi-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;margin:14px 0}.pi-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}.pi-blue{background:#4189dc}.pi-green{background:#59b979}.pi-chart-scroll{overflow-x:auto}.pi-chart{display:grid;grid-template-columns:35px 1fr;gap:4px;min-height:290px}.pi-axis{display:flex;flex-direction:column;justify-content:space-between;height:240px;font-size:12px;color:#52676a;text-align:right;padding-right:5px}.pi-groups{display:grid;gap:10px;min-width:0}.pi-group{text-align:center;font-size:12px;min-width:0}.pi-bars{display:flex;align-items:end;justify-content:center;gap:5px;height:240px;border-bottom:1px solid #b8c9c1;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#e4ebe7 calc(25% - 1px),#e4ebe7 25%);padding:0 5px}.pi-bars>div{width:40%;position:relative;border-radius:5px 5px 0 0;min-height:0}.pi-bars span{position:absolute;top:-20px;left:0;right:0;font-size:11px;color:#183438}.pi-group>span{display:block;padding-top:7px}.pi-empty{padding:24px;background:#f6f8f7;border-radius:8px;color:#52676a}.pi-scenario{border-top:1px solid #d8e4dd;padding-top:10px}.pi-scenario h4{margin:5px 0}@media(max-width:560px){.pi-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pi-groups{min-width:max-content}.pi-group{min-width:85px}.pi-kpis>div{padding:10px}.pi-kpis strong{font-size:20px}}
 </style>
 <header><a href="https://neurodrugatlas.com/">← NeuroDrug Atlas</a><h1>Company research</h1>Reported earnings, commercial markets and clinical development · Built ASOF UTC</header>
-<main><div id="status" role="status"></div><section id="directory" hidden><h2>Find a company</h2><div class="bar"><label>Search companies or tickers<input type="search" id="directory-query" placeholder="Search name, ticker or alias" autocomplete="off"></label><div class="research-action"><a class="primary-link" href="?mode=compare">Compare companies →</a></div></div><div id="directory-results"></div></section>
+<main><div id="status" role="status"></div><section id="directory" hidden><h2>Company research</h2><p id="scope-summary"></p><label>Coverage<select id="scope-filter"><option>All global organizations</option><option>US listed</option><option>Acquired</option><option>Academic / nonprofit</option><option>Private / unlisted</option><option>Global / unresolved</option></select></label><div class="bar"><label>Search companies or tickers<input type="search" id="directory-query" placeholder="Search name, ticker or alias" autocomplete="off"></label><div class="research-action"><a class="primary-link" href="?mode=compare">Compare companies →</a></div></div><div id="directory-results"></div></section>
 <nav id="profile-nav" class="research-nav" hidden><a href="?">← Company directory</a><a id="profile-compare" class="primary-link" href="?mode=compare">Compare this company →</a></nav>
 <div id="comparison-workspace" hidden><nav class="research-nav"><a href="?">← Company directory</a></nav><section><h2>Compare companies</h2><p class="note">Search and add 2–6 organizations. The comparison URL is shareable.</p><label>Search companies or tickers<input type="search" id="cmp-query" placeholder="Type a company, ticker or alias" autocomplete="off"></label><div id="cmp-matches"></div><p id="cmp-selection-count" role="status" class="note"></p><div id="cmp-selected"></div></section><div id="cmp-output"></div></div><article id="profile"></article></main>
 <script>
@@ -428,6 +428,39 @@ function mountPortfolio(n,x){
 }
 
 let ownershipData;
+let scopes={};
+function adPanel(x){
+ const c=x.coverage;if(!c)return '';
+ const company=n=>'<a href="'+esc(companyURL(n))+'">'+esc(n)+'</a>';
+ const history='<details><summary>Listing observations and ownership</summary>'+c.history.map(z=>'<p>'+esc(z.date+' · '+z.state)+' '+(z.source?link(z.source,'Evidence'):'')+'</p>').join('')+'<p>Build dates reflect observations. Confirm IPOs, ticker changes and delistings separately.</p></details>';
+ const parent=c.parent?'<p>Recorded acquirer · '+(c.parent_profile?company(c.parent):esc(c.parent))+' '+link(c.source,'Transaction')+'. See the acquirer for consolidated financials. Asset rights may differ.</p>':'';
+ const kids=c.children.length?'<p>Acquired companies · '+c.children.map(company).join(' · ')+'</p>':'';
+ if(!x.ad_context)return '<section><h2>'+esc(c.tier)+'</h2>'+parent+kids+history+'</section>';
+ const p=portfolioData(x),line=x.portfolio_intel?.ad_reported_line,m=x.firm.finance||{},r=m.current&&m.runway,ad=p.totals['AD-related']+p.totals['Mixed / AD-related'],known=p.lead-p.totals.Unclassified;
+ const d=(x.calendar||[]).filter(y=>/^\d{4}-\d\d-\d\d$/.test(y.day)&&y.day>='ASOF'&&y.source&&y.trial&&(x.rows[y.trial]||[])[0]==='Lead'&&portfolioActive.has(x.rows[y.trial][5])&&['AD-related','Mixed / AD-related'].includes(portfolioClass(x.rows[y.trial][3]))).sort((a,b)=>a.day.localeCompare(b.day))[0];
+ const cashEnd=r?new Date(Date.parse(r.end)+r.months*30.4375*86400000).toISOString().slice(0,10):null;
+ const tile=(a,b,t)=>'<div style="border-top:2px solid #23786d;padding-top:10px"><small>'+a+'</small><strong style="display:block;font-size:1.25rem">'+esc(String(b))+'</strong>'+t+'</div>';
+ const {peers,prior}=x.ad_context,o=x.market_listing;
+ return '<section id="ad-focus"><small>'+esc(o.exchange+' · '+o.ticker+' · CIK '+o.cik+' · '+o.date)+' '+link(o.source,'Listing evidence')+'</small><h2>Alzheimer’s exposure</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:18px">'+
+ tile('Lead studies involving AD',known?(100*ad/known).toFixed(1)+'%':'Unknown',ad+' of '+known+' classified lead studies, including mixed indications. '+p.totals.Unclassified+' unclassified. Historical studies included.')+
+ tile('Recorded AD programs',x.programs.length,'Includes historical programs. <a href="#snapshot">Check status</a>')+
+ tile('Reported AD-related revenue line',line?(100*line.share).toFixed(2)+'%':'Unavailable',line?esc(line.label+' · '+line.start+' to '+line.end)+' '+link(line.source,'Filing'):'No separate line identified. Missing values do not imply zero sales.')+
+ tile('Estimated cash horizon',cashEnd||'Unavailable',r?esc(r.months+' months from '+r.end+' at historical burn. ')+cite(m.cash):'Requires matching cash and cash flow.')+'</div>'+
+ '<h3>Can cash reach the next milestone?</h3>'+(d?link(d.source,d.day+' · '+d.kind+' · '+d.trial)+' '+(cashEnd?(cashEnd>=d.day?'Within':'Beyond')+' estimated runway.':'Runway unknown.'):'No qualifying dated AD milestone in the linked calendar sample.')+' Registry completion estimates do not predict the results announcement. Future financing and changes in spending are excluded.'+
+ '<details open><summary>What if the lead AD program fails?</summary><p>Enter estimates in USD millions using one valuation date. Include the lead program within the AD total.</p><div class="bar">'+['Company equity value','All AD programs · risk-adjusted value','Lead AD program · risk-adjusted value'].map((s,i)=>'<label>'+s+'<input type="number" step="any" min="0" id="ad-v'+i+'"></label>').join('')+'</div><p id="ad-result" aria-live="polite">Enter three estimates to calculate exposure.</p><small>Illustrative loss of the lead contribution, holding all else constant. Excludes cost savings, restructuring and effects on related assets.</small> <a href="#valuation">Valuation model</a></details>'+
+ '<details><summary>Other revenue and products</summary><p>Company revenue · '+usd(m.revenue)+' '+cite(m.revenue)+'</p>'+((x.portfolio_intel?.revenue_lines||[]).slice(0,5).map(z=>'<p>'+esc(z.label+' · '+z.currency+' '+z.amount+' · '+z.end)+' '+link(z.source,'Filing')+'</p>').join('')||'Product breakdown unavailable.')+' <a href="#portfolio-intelligence">Full portfolio and non-AD assets</a></details>'+
+ '<details><summary>Potential competitors · '+peers.length+' other programs with overlapping mechanisms</summary><p>Includes historical programs. Confirm indication, stage and commercial overlap separately.</p>'+peers.map(z=>'<p><a href="/drugs/'+encodeURIComponent(z.id)+'/">'+esc(z.name)+'</a> · '+esc([z.company_label,z.stage,z.status].join(' · '))+'</p>').join('')+'</details>'+
+ '<details><summary>Related FITE comparisons · '+prior.length+'</summary>'+prior.map(z=>'<p><a href="'+esc(z.page)+'">'+esc(z.earlier)+'</a> · '+esc(z.review)+'<br>'+esc(z.observed)+'<br>'+esc(z.uncertainty)+'</p>').join('')+'</details>'+kids+history+'</section>'
+}
+function bindAD(){
+ const el=$('ad-result');if(!el)return;
+ const fields=[0,1,2].map(i=>$('ad-v'+i));
+ for(const field of fields)field.oninput=()=>{
+ const [v,a,l]=fields.map(i=>i.valueAsNumber);
+ el.textContent=v>0&&a>=l&&l>=0&&[v,a,l].every(Number.isFinite)?'AD share of equity value '+(100*a/v).toFixed(1)+'% · Lead failure downside '+(100*l/v).toFixed(1)+'% · Remaining modeled equity $'+(v-l).toFixed(2)+'m':'Use positive equity value and nonnegative contributions. Lead value cannot exceed total AD value.'
+ }
+}
+
 function show(n,x){
  (ownershipData ||= fetch('/data/ownership-review.json').then(r=>r.json())).then(rows=>{
  const el=document.getElementById('ownershipHistory');
@@ -443,6 +476,7 @@ function show(n,x){
  const t=studies(x),f=facts(x),conditions=count(t,3),countries=count(t,8),reg='https://clinicaltrials.gov/search?spons='+encodeURIComponent(n),trurl=i=>'https://clinicaltrials.gov/study/'+i
  const recent=new Set((x.events||[]).flatMap(v=>v.sources.map(s=>s.url)));const events=[...x.windows,...x.deals,...x.news.filter(v=>!recent.has(v.source||v.links?.[0]))].sort(dateSort),seen=new Set()
  $('profile').innerHTML=`<section><small>ORGANIZATION PROFILE</small><h1>${esc(n)}</h1><div id="ownershipHistory"></div>${esc([x.ticker,x.issuer,x.country,x.classification,x.parent_company&&'Parent · '+x.parent_company].filter(Boolean).join('  ·  '))}<p>${link(x.official_source,'Corporate source')} ${link(x.pipeline_url,'Pipeline')} ${link(reg,'Full registry search')} ${link('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(n),'EDGAR search')}</p><nav><a href="#snapshot">At a glance</a><a href="#portfolio-intelligence">Portfolio intelligence</a><a href="#company-portfolio">AD &amp; other assets</a><a href="#company-timeline">Timeline</a><a href="#stock-history">Stock &amp; events</a><a href="#valuation">Valuation &amp; forecasts</a><a href="#sales">Revenue & markets</a><a href="#clinical">Disease areas & trials</a><a href="#events">Deals & developments</a></nav><div class="metrics">${[[docs(x).length,'Parsed filings'],[t.length,'Linked studies'],[conditions.length,'Condition labels'],[countries.length,'Trial countries']].map(([v,s])=>'<div><strong>'+v+'</strong>'+s+'</div>').join('')}</div><p class="note">Missing figures are unknown. Directory classifications and sponsor matches require confirmation. Subsidiary and parent results are kept separate.</p></section>
+ ${adPanel(x)}
  ${snapshot(x)}
  ${(x.withheld_financial_facts||[]).length?'<details><summary>Historical / withheld financial evidence · '+x.withheld_financial_facts.length+' facts</summary><p class="note">These past reporting periods are not current figures and are excluded from current comparisons and runway calculations. '+esc(x.financial_freshness?.state||x.financial_status||'')+'</p>'+table(['Metric','Original reported value','Period end','Reason','Evidence'],x.withheld_financial_facts.map(r=>[esc(pretty(r.metric)),esc(r.fact?.unit||'')+' '+fmt(r.fact?.val),esc(r.fact?.end),esc(r.reason),link(r.fact?.filing_url,'Filing')||esc(r.fact?.accn||'Source unavailable')]))+'</details>':''}
  <section id="portfolio-intelligence" aria-label="Company portfolio intelligence"></section>
@@ -464,7 +498,7 @@ function show(n,x){
  $('export').onclick=()=>csv(n+' trials',[['Company','NCT','Role','Lead','Title','Conditions','Phase','Status','Primary completion','Updated','Countries','Interventions','Source'],...a.map(([i,r])=>[n,i,...r.map(list),trurl(i)])])}
  for(let id of ['period','group','term'])$(id).oninput=finance
  for(let id of ['condition','phase','search'])$(id).oninput=clinical
- finance();clinical();mountPortfolioIntel(n,x);mountPortfolio(n,x);mountTimeline(n,x);mountPriceHistory(n,x)
+ bindAD();finance();clinical();mountPortfolioIntel(n,x);mountPortfolio(n,x);mountTimeline(n,x);mountPriceHistory(n,x)
  const capButton=$('cap-evidence-button');if(capButton)capButton.onclick=()=>{const e=$('market-cap-evidence');if(e){e.open=true;e.scrollIntoView({block:'nearest',behavior:'smooth'});e.querySelector('summary')?.focus({preventScroll:true})}}
  valuation(n,x)
  document.querySelectorAll('a[href="#valuation"]').forEach(a=>a.onclick=e=>{e.preventDefault();$('valuation').open=true;$('valuation').scrollIntoView()})
@@ -516,11 +550,18 @@ function readProfile(n){
  return profiles.get(n);
 }
 function directory(){
+ $('scope-filter').onchange=drawDirectory;
+ if(!all)get('scope.json').then(s=>{
+ scopes=s.companies;
+ $('scope-filter').value=researchParams.get('scope')==='global'?'All global organizations':'US listed';
+ $('scope-summary').textContent=(s.counts['US listed']||0)+' matched NYSE or Nasdaq profiles · '+names.length+' global organizations · '+s.asof+'. Foreign issuers included. Dated SEC matches within 30 days. Switch to global coverage to search all organizations.';
+ drawDirectory()
+ }).catch(()=>{$('scope-summary').textContent='Scope unavailable. Showing global directory.'});
  $('directory').hidden=false;$('directory-query').oninput=drawDirectory;
  drawDirectory();
 }
 function drawDirectory(){
- const q=$('directory-query').value.trim(),matches=names.filter(n=>matchName(n,q)),limit=q?60:24;
+ const q=$('directory-query').value.trim(),matches=names.filter(n=>matchName(n,q)&&($('scope-filter').selectedIndex===0||scopes[n]?.tier===$('scope-filter').value)),limit=q?60:50;
  $('directory-results').innerHTML='<p class="note">'+matches.length+' matching organizations'+(matches.length>limit?' · showing '+limit+'; narrow your search or use the screener':'')+'</p>'+(!matches.length?'<p>No matching organizations.</p>':'<div class="company-results">'+matches.slice(0,limit).map(n=>'<div><a class="company-name" href="'+esc(companyURL(n))+'">'+esc(n)+'</a>'+(tickers[n]?'<small>'+esc(tickers[n])+'</small>':'')+' <a class="text-link" href="'+esc(comparisonURL([n]))+'">Compare</a></div>').join('')+'</div>');
 }
 const cmpMetrics={
