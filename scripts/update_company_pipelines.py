@@ -54,6 +54,8 @@ def check(c,old,read_page):
 def main(read_page=fetch):
     old={r['id']:r for r in read('company_pipeline_monitor.json')}
     companies=read('source_directory.json',required=True) if (DATA/'source_directory.json').exists() else config('company_sources.json',[])
+    import source_routes
+    companies=[source_routes.apply(c) for c in companies]
     # One request at a time per host. Different hosts run side by side.
     hosts=defaultdict(list)
     for i,c in enumerate(companies): hosts[urlsplit(target(c)[0] or '').netloc].append(i)

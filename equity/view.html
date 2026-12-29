@@ -427,7 +427,7 @@ function mountPortfolio(n,x){
  $('portfolio-more').onclick=()=>{limit+=25;draw()};draw();
 }
 
-let ownershipData;
+let ownershipData, sourceStatus;
 let scopes={};
 function adPanel(x){
  const c=x.coverage;if(!c)return '';
@@ -462,12 +462,27 @@ function bindAD(){
 }
 
 function show(n,x){
+ (sourceStatus ||= fetch('/data/source-monitor.json').then(r=>r.json())).then(({rows})=>{
+ const root=document.getElementById('ownershipHistory');
+ if(!root||root.previousElementSibling.textContent!==n)return;
+ for(const r of rows.filter(v=>v.company===n||v.owner===n)){
+ const panel=document.createElement('details'), heading=document.createElement('summary');
+ heading.textContent=r.company+' · '+(r.owner?r.relationship+' · '+r.owner:'Source coverage');
+ panel.append(heading);
+ const para=document.createElement('p');
+ para.textContent='News · '+r.news+' | Pipeline · '+r.pipeline+' · '+r.notes;
+ panel.append(para);
+ for(const [label,url] of Object.entries(r.links)){
+ if(!url.startsWith('https://'))continue;
+ const a=document.createElement('a');a.href=url;a.textContent=label+' ↗ ';panel.append(a,document.createTextNode(' '))}
+ root.append(panel)}
+ }).catch(()=>{sourceStatus=null});
  (ownershipData ||= fetch('/data/ownership-review.json').then(r=>r.json())).then(rows=>{
  const el=document.getElementById('ownershipHistory');
  if(!el||el.previousElementSibling.textContent!==n)return;
  for(const row of rows.filter(v=>v.company===n||v.parent===n)){
  const box=document.createElement('p');
- box.textContent=row.company+' · '+(row.parent?'Acquired by '+row.parent+' '+(row.closed||''):'Ownership unresolved')+' · '+(row.alias?row.alias+' → '+row.asset+' · ':'')+'Pipeline monitor: '+row.pipeline+' ';
+ box.textContent=row.company+' · '+(row.parent?'Acquired by '+row.parent+' '+(row.closed||''):'Historical source check')+' · '+(row.alias?row.alias+' → '+row.asset+' · ':'')+'Pipeline monitor: '+row.pipeline+' ';
  for(const [k,label] of [['url','Transaction'],['alias_source','Drug names'],['parent_pipeline','Parent pipeline']]){
  if(!row[k]?.startsWith('https://'))continue;
  const a=document.createElement('a');a.href=row[k];a.textContent=label+' ↗ ';box.append(a)}

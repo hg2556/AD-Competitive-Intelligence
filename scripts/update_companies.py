@@ -22,9 +22,10 @@ def allowed(u,base):
     return a.scheme in ('http','https') and a.hostname and b.hostname and a.hostname.removeprefix('www.')==b.hostname.removeprefix('www.') and not a.username and not a.password
 
 def once(u):
+    limit=12000000 if urlsplit(u).path.lower().endswith('.pdf') else LIMIT
     with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':UA}),timeout=15) as r:
-        data=r.read(LIMIT+1)
-        if len(data)>LIMIT: raise ValueError('Response exceeds size limit')
+        data=r.read(limit+1)
+        if len(data)>limit: raise ValueError('Response exceeds size limit')
         return data,r.geturl()
 
 def fetch(u):
@@ -136,6 +137,13 @@ def published(page,body,url):
     return ''
 
 def collect(c):
+    import sys
+    sys.path.insert(0,str(Path(__file__).resolve().parent))
+    import source_routes as routes
+    c=routes.apply(c)
+    found={}
+    documents=[]
+    rendered=False
     name=c['company']; canonical=c.get('canonical_company') or name
     status={'company':name,'source':c.get('source_page') or c.get('rss') or c.get('pipeline_url') or next(iter(c.get('news_sources',[])),None),'attempts':[]}; records=[]; seen=set(); robots={}; cache={}; candidates={}; indexes=[]; done_indexes=set(); budget=48 if c.get('recovery_priority') else 36; start=time.monotonic()
     keywords=list(dict.fromkeys(c.get('keywords',[])+['Alzheimer','Alzheimer’s','Alzheimer disease','amyloid','tau']+c.get('candidate_keywords',[])))
@@ -185,7 +193,15 @@ def collect(c):
     def queue(u,title='',hint=''):
         if host_ok(u) and u.startswith('https://') and not re.search(r'\.(pdf|jpg|png|zip|docx|mp4)(?:$|\?)',u,re.I):candidates.setdefault(norm(u),(title,hint))
     def index(raw,base):
+        nonlocal rendered
         page=Page(raw); n=0
+        if len(page.links)<2 and b'<script' in raw and len(' '.join(page.text))<200:
+            status['render_candidate']=True
+            if not rendered and urlsplit(base).hostname in os.getenv('ATLAS_RENDER_HOSTS','').split(',') and not re.search(b'captcha|paywall|access denied|subscribe to read',raw,re.I):
+                rendered=True
+                page=Page(routes.render(raw,base,get))
+        for kind,u in routes.discover(page.links,base,host_ok,c.get('candidate_keywords',[])+routes.rules.get(name,{}).get('terms',[])):
+            if len(found)<45:found[u]=kind
         for obj in page.structured:
             for article in json_articles(obj):
                 link=article.get('url')
@@ -228,6 +244,16 @@ def collect(c):
         u=indexes.pop(0)
         if u in done_indexes:continue
         done_indexes.add(u);attempt(u,'HTML index',index)
+    def save_document(raw,url):
+        doc=routes.document(raw,url)
+        documents.append(doc)
+        return len(doc['rows'])
+    for kind,method,fn,count in [('feed','discovered feed',parsefeed,2),('news','HTML index',index,1),('pipeline','HTML index',index,1),('document','PDF review',save_document,2)]:
+        tried={a['url'] for a in status['attempts']}
+        for u in [v for v,k in found.items() if k==kind and v not in tried][:count]:
+            if budget>10:attempt(u,method,fn)
+    status['source_candidates']=found
+    status['document_review']=documents
     if roots:
         # Prefer sitemap URLs advertised in robots.txt. Fall back to conventional sitemap.xml on an approved host.
         origins=list(dict.fromkeys(f'{urlsplit(u).scheme}://{urlsplit(u).netloc}' for u in roots))
@@ -264,6 +290,7 @@ def collect(c):
         error=a['error'].split(':')[0]
         status['error_counts'][error]=status['error_counts'].get(error,0)+1
     status['successful_indexes']=[a['url'] for a in status['attempts'] if a['method']=='HTML index' and a.get('items_retrieved',0)>0]
+    status['access_detail']=routes.access(' '.join(str(a.get('error','')) for a in status['attempts']))
     return status,records
 
 def enrich(sources):
