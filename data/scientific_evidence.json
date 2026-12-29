@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T15:48:32.761574+00:00",
-  "total_records": 247,
+  "last_updated": "2026-12-29T18:16:48.705858+00:00",
+  "total_records": 249,
   "records": [
     {
       "id": "4500ec34264465795747",
@@ -3005,6 +3005,26 @@
       "match_scope": "summary or unresolved"
     },
     {
+      "id": "53e8f3f85680dbd3b577",
+      "title": "Pipeline Overview",
+      "source": "https://www.inmunebio.com/pipeline/pipeline-overview/pipeline-overview-content",
+      "source_type": "Company announcement",
+      "company": "INmune Bio",
+      "date": "2026-11-25",
+      "first_detected": "2026-12-29T18:08:17.420925+00:00",
+      "categories": [
+        "Preclinical lead",
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0070"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved"
+    },
+    {
       "id": "55772ebed9751c9ac4b8",
       "title": "Bidirectional interplay of the gut microbiota and herbal medicine in Alzheimer's disease: Mechanisms and therapeutic prospects.",
       "source": "https://pubmed.ncbi.nlm.nih.gov/43045019/",
@@ -4326,6 +4346,26 @@
       "related_primary_source": null
     },
     {
+      "id": "d27bbb771193c3fe05db",
+      "title": "Artery Therapeutics — pipeline-page signal",
+      "source": "https://www.arterytx.com/",
+      "source_type": "Company pipeline page",
+      "company": "Artery Therapeutics",
+      "date": null,
+      "first_detected": "2026-12-29T18:16:45.208156+00:00",
+      "categories": [
+        "Mechanistic evidence lead"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Unified cross-source screening; not a verified outcome",
+      "unified_event_ids": [
+        "94e5f4537c959c094f2c96b6",
+        "de9114fa7c1a1b70ba5f7ec2"
+      ],
+      "related_primary_source": null
+    },
+    {
       "id": "1d09a6b04cbc61f20488",
       "title": "Korsana Biosciences — pipeline-page signal",
       "source": "https://korsana.com/pipeline/",
@@ -4473,7 +4513,7 @@
     },
     "company_news.json": {
       "status": "available",
-      "timestamp": "2026-12-29T15:40:53.414731+00:00"
+      "timestamp": "2026-12-29T18:08:17.420925+00:00"
     },
     "pubmed.json": {
       "status": "available",
@@ -4481,15 +4521,15 @@
     },
     "unified_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-29T15:48:27.233899+00:00"
+      "timestamp": "2026-12-29T18:16:45.208156+00:00"
     },
     "moa_failure_intelligence.json": {
       "status": "available",
-      "timestamp": "2026-12-29T01:51:14.783833+00:00"
+      "timestamp": "2026-12-29T15:48:32.761574+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "timestamp": "2026-12-29T01:51:14.783833+00:00"
+      "timestamp": "2026-12-29T15:48:32.761574+00:00"
     },
     "fda.json": {
       "status": "available",
@@ -4501,7 +4541,7 @@
     },
     "review_queue.json": {
       "status": "available",
-      "timestamp": "2026-12-29T15:48:32.712427+00:00"
+      "timestamp": "2026-12-29T18:16:48.669093+00:00"
     }
   }
 }

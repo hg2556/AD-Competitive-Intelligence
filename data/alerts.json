@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T15:48:32.761574+00:00",
-  "total_records": 328,
+  "last_updated": "2026-12-29T18:16:48.705858+00:00",
+  "total_records": 329,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -9387,6 +9387,27 @@
         "ddaee111eb3c6b3980c9ef6b"
       ],
       "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "53e8f3f85680dbd3b577",
+      "title": "Pipeline Overview",
+      "source": "https://www.inmunebio.com/pipeline/pipeline-overview/pipeline-overview-content",
+      "source_type": "Company announcement",
+      "company": "INmune Bio",
+      "date": "2026-11-25",
+      "first_detected": "2026-12-29T18:08:17.420925+00:00",
+      "categories": [
+        "Preclinical lead",
+        "Clinical evidence lead",
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [
+        "AD-0070"
+      ],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved",
       "priority": "Review promptly; not confirmed"
     }
   ],

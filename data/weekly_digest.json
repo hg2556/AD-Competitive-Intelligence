@@ -1,6 +1,75 @@
 {
-  "last_updated": "2026-12-29T15:48:41.807610+00:00",
+  "last_updated": "2026-12-29T18:16:53.833954+00:00",
   "records": [
+    {
+      "id": "88ae2a0573b5c973aa0c6181",
+      "category": "Company announcement",
+      "date": "2026-12-29T18:08:17.420925+00:00",
+      "title": "[Newly discovered historical source] Pipeline Overview",
+      "source": "https://www.inmunebio.com/pipeline/pipeline-overview/pipeline-overview-content",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "b71bf11d83714fb37b8d",
+        "company": "INmune Bio",
+        "title": "Pipeline Overview",
+        "published": "2026-11-25",
+        "published_raw": "Wed, 25 Nov 2026 08:32:57 +0000",
+        "first_detected": "2026-12-29T18:08:17.420925+00:00",
+        "matched_keywords": [
+          "XPro1595"
+        ],
+        "source": "https://www.inmunebio.com/pipeline/pipeline-overview/pipeline-overview-content",
+        "review_status": "Pending review",
+        "collection_method": "RSS/Atom",
+        "date_status": "reported publication date",
+        "summary": "Program / indication Preclinical Phase 1 Phase 2 Phase 3 Submissions Regulatory Recessive dystrophic EB pobistrocel · Cell therapy Explore Ebstrocel → Late-stage development Preclinical Phase 1 Phase 2 Phase 3 Filings Pivotal study Completed UK MAA Q1 2027 US BLA Mid-2027 --> Regulatory designations FDA Orphan Drug Designation FDA Rare Pediatric Disease Designation Undisclosed rare disease pegipanermin · DN-TNF Explore XPro1595 → IND planning Preclinical Phase 1 Phase 2 Phase 3 Filings Selective soluble TNF neutralization Regulatory planning RPD / ODD Designation planning Completed development Planned submissions IND planning Bars indicate broad development stages, not elapsed time or percentage completion. All programs are investigational. Submission targets are forward-looking and subject to agency feedback, funding and completion of required work.",
+        "relevance_basis": "headline or description",
+        "candidate_matches": [
+          "XPro1595"
+        ]
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-11-25T00:00:00+00:00",
+      "first_detected": "2026-12-29T18:08:17.420925+00:00",
+      "source_type": ""
+    },
+    {
+      "id": "01fead4c60b9383ecc2848dc",
+      "category": "Screened alert",
+      "date": "2026-12-29T18:08:17.420925+00:00",
+      "title": "[Newly discovered historical source] Pipeline Overview",
+      "source": "https://www.inmunebio.com/pipeline/pipeline-overview/pipeline-overview-content",
+      "review_status": "Pending scientific review",
+      "detail": {
+        "id": "53e8f3f85680dbd3b577",
+        "title": "Pipeline Overview",
+        "source": "https://www.inmunebio.com/pipeline/pipeline-overview/pipeline-overview-content",
+        "source_type": "Company announcement",
+        "company": "INmune Bio",
+        "date": "2026-11-25",
+        "first_detected": "2026-12-29T18:08:17.420925+00:00",
+        "categories": [
+          "Preclinical lead",
+          "Clinical evidence lead",
+          "Potential regulatory event"
+        ],
+        "possible_program_ids": [
+          "AD-0070"
+        ],
+        "review_status": "Pending scientific review",
+        "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+        "match_scope": "summary or unresolved",
+        "priority": "Review promptly; not confirmed"
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-11-25T00:00:00+00:00",
+      "first_detected": "2026-12-29T18:08:17.420925+00:00",
+      "source_type": "company announcement"
+    },
     {
       "id": "f536d2064c5bde141638ce00",
       "category": "Company announcement",
@@ -1010,12 +1079,12 @@
     "weekly_digest.json": {
       "status": "available",
       "count": 29,
-      "source_date": "2026-12-29T01:51:20.014167+00:00"
+      "source_date": "2026-12-29T15:48:41.807610+00:00"
     },
     "company_news.json": {
       "status": "available",
-      "count": 480,
-      "source_date": "2026-12-29T15:40:53.414731+00:00"
+      "count": 481,
+      "source_date": "2026-12-29T18:08:17.420925+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
@@ -1025,18 +1094,18 @@
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-29T15:48:41.740077+00:00"
+      "source_date": "2026-12-29T18:16:53.786155+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 328,
-      "source_date": "2026-12-29T15:48:32.761574+00:00"
+      "count": 329,
+      "source_date": "2026-12-29T18:16:48.705858+00:00"
     }
   },
-  "window_start": "2026-12-22T15:48:41.807643+00:00",
-  "window_end": "2026-12-29T15:48:41.807643+00:00",
+  "window_start": "2026-12-22T18:16:53.833983+00:00",
+  "window_end": "2026-12-29T18:16:53.833983+00:00",
   "classification_counts": {
-    "Newly discovered historical source": 27,
+    "Newly discovered historical source": 29,
     "Undated source lead": 2
   },
   "first_seen_ledger": {
@@ -1853,7 +1922,9 @@
     "f105d6f330fb80d679c6ab55": "2026-12-24T17:50:10.757505+00:00",
     "f102d0fc232bb7e77006959a": "2026-12-24T17:50:10.757505+00:00",
     "7655fec72633cc36a505f577": "2026-12-24T17:50:10.757505+00:00",
-    "97e86c89299003373b1a4ee3": "2026-12-24T17:50:10.757505+00:00"
+    "97e86c89299003373b1a4ee3": "2026-12-24T17:50:10.757505+00:00",
+    "88ae2a0573b5c973aa0c6181": "2026-12-29T18:08:17.420925+00:00",
+    "01fead4c60b9383ecc2848dc": "2026-12-29T18:08:17.420925+00:00"
   },
   "note": "Rolling seven days. Publication, explicit event and detection dates are distinct. Deal leads remain unverified; missing transaction dates never inferred from SEC filing dates. No notification delivery."
 }
