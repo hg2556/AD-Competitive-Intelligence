@@ -45,8 +45,15 @@ def document(url):
         raw=fetch(API+pmc+'/fullTextXML')
         if b'<!ENTITY' in raw.upper():raise ValueError('XML entity rejected')
         root=ET.fromstring(raw)
-        ids=[(''.join(e.itertext())).strip() for e in root.findall('.//article-id') if e.get('pub-id-type')=='pmc']
+        ids=[(''.join(e.itertext())).strip() for e in root.findall('./front/article-meta/article-id') if e.get('pub-id-type') in ('pmc','pmcid','pmcaid')]
         if not any(x.removeprefix('PMC')==pmc[3:] for x in ids):raise ValueError('Article identifier mismatch')
+        for tag in root.findall('./front/article-meta/article-id'):
+            key=tag.get('pub-id-type')
+            expected=r.get(key) if key in ('pmid','doi') else None
+            if expected and str(expected).casefold()!=str(tag.text or '').strip().casefold():
+                raise ValueError('Article metadata conflict')
+        if root.get('article-type') in ('retraction','correction','expression-of-concern'):
+            return {'url':url,'status':'correction or retraction review'},[]
         body=root.find('body')
         if body is None:raise ValueError('No article body')
         paragraphs=[]

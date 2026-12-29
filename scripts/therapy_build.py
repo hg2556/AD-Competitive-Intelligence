@@ -41,6 +41,7 @@ def build(site,master,cases):
     data=prepare(master,cases)
     import evolution_sync
     evolution_sync.enrich(data,site)
+    (site/'data'/'mechanism-members.json').write_text(json.dumps({z['key']:sorted(x['id'] for x in data['programs'] if x['groups'].get(z['key'])) for z in data['paths']}))
     dest=site/'therapies';dest.mkdir(exist_ok=True)
     (dest/'index.html').write_text(render(data))
     for folder,records in [('failures',data['cases']),('drugs',data['programs'])]:

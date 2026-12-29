@@ -9,16 +9,42 @@
     "NextCure": "https://www.nextcure.com/home/pipeline/",
     "NeuroSense Therapeutics": "https://www.neurosense-tx.com/pipeline/",
     "Editas Medicine": "https://www.editasmedicine.com/gene-editing-pipeline/",
-    "MapLight Therapeutics": "https://maplightrx.com/pipeline/"
+    "MapLight Therapeutics": "https://maplightrx.com/pipeline/",
+    "Inventage Lab": "https://inventagelab.com/en/pipeline",
+    "AriBio": "https://lab.aribiogroup.com/modules/board/bd_list.html?id=pipeline&mc_code=3111"
   },
   "related_sources": {
     "Aliada Therapeutics": {
       "relationship": "Acquired by AbbVie; historical acquisition evidence, not independent newsroom or pipeline",
-      "url": "https://news.abbvie.com/2024-12-11-AbbVie-Completes-Acquisition-of-Aliada-Therapeutics"
+      "url": "https://news.abbvie.com/2024-12-11-AbbVie-Completes-Acquisition-of-Aliada-Therapeutics",
+      "parent": "AbbVie",
+      "terms": [
+        "Aliada",
+        "ALIA-1758",
+        "ABBV-1758"
+      ],
+      "asset": "ABBV-1758",
+      "alias": "ALIA-1758",
+      "alias_source": "https://www.alzforum.org/therapeutics/abbv-1758",
+      "closed": "2024-12-11",
+      "news": "https://news.abbvie.com/"
     },
     "Intra-Cellular Therapies": {
       "relationship": "Acquired by Johnson & Johnson; historical acquisition evidence, not independent newsroom or pipeline",
-      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-closes-landmark-intra-cellular-therapies-acquisition-to-solidify-neuroscience-leadership"
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-closes-landmark-intra-cellular-therapies-acquisition-to-solidify-neuroscience-leadership",
+      "parent": "Johnson & Johnson",
+      "terms": [
+        "Intra-Cellular Therapies",
+        "Intra-Cellular Therapies, Inc."
+      ]
+    },
+    "Perha Pharmaceuticals": {
+      "parent": "Ritzey Therapeutics",
+      "relationship": "Acquisition completion reported by Ritzey",
+      "terms": [
+        "Perha Pharmaceuticals"
+      ],
+      "url": "https://rss.globenewswire.com/news-release/2026/11/23/3408203/0/en/ritzey-therapeutics-launches-to-develop-medicines-for-the-treatment-of-chronic-metabolic-and-neurologic-conditions.html"
     }
   },
   "publication_dates": {
@@ -32,5 +58,50 @@
       "https://www.fiercebiotech.com/rss/xml"
     ]
   },
-  "secondary_feed_directory": "https://www.fiercebiotech.com/fiercebiotechcom/rss-feeds"
+  "secondary_feed_directory": "https://www.fiercebiotech.com/fiercebiotechcom/rss-feeds",
+  "ownership_cohort": [
+    "APRINOIA Therapeutics",
+    "Akeso",
+    "Aliada Therapeutics",
+    "Alzinova",
+    "Amyloid Solution",
+    "Araclon Biotech",
+    "AriBio",
+    "Artery Therapeutics",
+    "Beijing Joekai Biotechnology",
+    "BeyondBio",
+    "Bigespas LTD",
+    "Bristol Myers Squibb",
+    "CLAIRIgene",
+    "Cenna Biosciences",
+    "Elixiron Immunotherapeutics",
+    "Epoch Biotech",
+    "Excelsior",
+    "General Biophysics",
+    "Grifols",
+    "Helse Stavanger HF",
+    "Hengrui Pharmaceuticals",
+    "Intra-Cellular Therapies",
+    "Inventage Lab",
+    "Kisbee Therapeutics",
+    "Luye Pharma",
+    "MTI Biotech",
+    "NSC Therapeutics",
+    "NeuroPro Therapeutics",
+    "NeuroTherapia",
+    "NewAmsterdam Pharma",
+    "Nuravax",
+    "Perha Pharmaceuticals",
+    "Pharmacobio",
+    "Protgen",
+    "RAMO",
+    "Rznomics",
+    "Samsung Pharmaceutical",
+    "Selonterra",
+    "Shanghai Auzone Biological",
+    "Shanghai Synergy Pharmaceutical",
+    "Sichuan Jishengtang Pharma",
+    "Wanbangde Pharmaceutical",
+    "Zaparackas and Knepper LTD"
+  ]
 }

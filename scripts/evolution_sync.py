@@ -57,6 +57,13 @@ def get(base,params):
     req=Request(base+('?'+urlencode(params) if params else ''),headers={'User-Agent':'NeuroDrugAtlas/2 contact@neurodrugatlas.com'})
     with urlopen(req,timeout=12 if 'europepmc' in base else 25) as f:return json.load(f)
 def norm(s):return re.sub('[^a-z0-9]','',s.lower())
+def extra_category(x):
+    for line in MAP.splitlines():
+        num,key,label=line.split('|')
+        if key and x['id']=='AD-'+num and [x['asset'],x['target'],x['moa']]==IDENTITIES[num]:
+            return key
+    return None
+
 def enrich(d,site=None):
     paths={p['key']:p for p in d['paths']}
     index={x['id']:x for x in d['programs']}

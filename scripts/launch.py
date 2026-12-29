@@ -270,6 +270,8 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     runpy.run_path('equity/build.py',run_name='__main__')
     import release_contract
     release_contract.build(site)
+    import source_coverage
+    source_coverage.ownership_review(site)
     import hub
     hub.build(site,beacon)
     import insights

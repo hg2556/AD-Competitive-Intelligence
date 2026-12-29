@@ -427,10 +427,22 @@ function mountPortfolio(n,x){
  $('portfolio-more').onclick=()=>{limit+=25;draw()};draw();
 }
 
+let ownershipData;
 function show(n,x){
+ (ownershipData ||= fetch('/data/ownership-review.json').then(r=>r.json())).then(rows=>{
+ const el=document.getElementById('ownershipHistory');
+ if(!el||el.previousElementSibling.textContent!==n)return;
+ for(const row of rows.filter(v=>v.company===n||v.parent===n)){
+ const box=document.createElement('p');
+ box.textContent=row.company+' · '+(row.parent?'Acquired by '+row.parent+' '+(row.closed||''):'Ownership unresolved')+' · '+(row.alias?row.alias+' → '+row.asset+' · ':'')+'Pipeline monitor: '+row.pipeline+' ';
+ for(const [k,label] of [['url','Transaction'],['alias_source','Drug names'],['parent_pipeline','Parent pipeline']]){
+ if(!row[k]?.startsWith('https://'))continue;
+ const a=document.createElement('a');a.href=row[k];a.textContent=label+' ↗ ';box.append(a)}
+ el.append(box)}
+ }).catch(()=>{ownershipData=null});
  const t=studies(x),f=facts(x),conditions=count(t,3),countries=count(t,8),reg='https://clinicaltrials.gov/search?spons='+encodeURIComponent(n),trurl=i=>'https://clinicaltrials.gov/study/'+i
  const recent=new Set((x.events||[]).flatMap(v=>v.sources.map(s=>s.url)));const events=[...x.windows,...x.deals,...x.news.filter(v=>!recent.has(v.source||v.links?.[0]))].sort(dateSort),seen=new Set()
- $('profile').innerHTML=`<section><small>ORGANIZATION PROFILE</small><h1>${esc(n)}</h1>${esc([x.ticker,x.issuer,x.country,x.classification,x.parent_company&&'Parent · '+x.parent_company].filter(Boolean).join('  ·  '))}<p>${link(x.official_source,'Corporate source')} ${link(x.pipeline_url,'Pipeline')} ${link(reg,'Full registry search')} ${link('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(n),'EDGAR search')}</p><nav><a href="#snapshot">At a glance</a><a href="#portfolio-intelligence">Portfolio intelligence</a><a href="#company-portfolio">AD &amp; other assets</a><a href="#company-timeline">Timeline</a><a href="#stock-history">Stock &amp; events</a><a href="#valuation">Valuation &amp; forecasts</a><a href="#sales">Revenue & markets</a><a href="#clinical">Disease areas & trials</a><a href="#events">Deals & developments</a></nav><div class="metrics">${[[docs(x).length,'Parsed filings'],[t.length,'Linked studies'],[conditions.length,'Condition labels'],[countries.length,'Trial countries']].map(([v,s])=>'<div><strong>'+v+'</strong>'+s+'</div>').join('')}</div><p class="note">Missing figures are unknown. Directory classifications and sponsor matches require confirmation. Subsidiary and parent results are kept separate.</p></section>
+ $('profile').innerHTML=`<section><small>ORGANIZATION PROFILE</small><h1>${esc(n)}</h1><div id="ownershipHistory"></div>${esc([x.ticker,x.issuer,x.country,x.classification,x.parent_company&&'Parent · '+x.parent_company].filter(Boolean).join('  ·  '))}<p>${link(x.official_source,'Corporate source')} ${link(x.pipeline_url,'Pipeline')} ${link(reg,'Full registry search')} ${link('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(n),'EDGAR search')}</p><nav><a href="#snapshot">At a glance</a><a href="#portfolio-intelligence">Portfolio intelligence</a><a href="#company-portfolio">AD &amp; other assets</a><a href="#company-timeline">Timeline</a><a href="#stock-history">Stock &amp; events</a><a href="#valuation">Valuation &amp; forecasts</a><a href="#sales">Revenue & markets</a><a href="#clinical">Disease areas & trials</a><a href="#events">Deals & developments</a></nav><div class="metrics">${[[docs(x).length,'Parsed filings'],[t.length,'Linked studies'],[conditions.length,'Condition labels'],[countries.length,'Trial countries']].map(([v,s])=>'<div><strong>'+v+'</strong>'+s+'</div>').join('')}</div><p class="note">Missing figures are unknown. Directory classifications and sponsor matches require confirmation. Subsidiary and parent results are kept separate.</p></section>
  ${snapshot(x)}
  ${(x.withheld_financial_facts||[]).length?'<details><summary>Historical / withheld financial evidence · '+x.withheld_financial_facts.length+' facts</summary><p class="note">These past reporting periods are not current figures and are excluded from current comparisons and runway calculations. '+esc(x.financial_freshness?.state||x.financial_status||'')+'</p>'+table(['Metric','Original reported value','Period end','Reason','Evidence'],x.withheld_financial_facts.map(r=>[esc(pretty(r.metric)),esc(r.fact?.unit||'')+' '+fmt(r.fact?.val),esc(r.fact?.end),esc(r.reason),link(r.fact?.filing_url,'Filing')||esc(r.fact?.accn||'Source unavailable')]))+'</details>':''}
  <section id="portfolio-intelligence" aria-label="Company portfolio intelligence"></section>

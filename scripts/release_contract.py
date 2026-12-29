@@ -320,6 +320,10 @@ def build(site=Path('site')):
     for z in paths:
         key=z['key']
         members=[pid for pid,x in p.items() if key in groups(' '.join(str(x.get(k) or '') for k in ['target','moa','family']))]
+        canonical=site/'data'/'mechanism-members.json'
+        if canonical.exists():
+            members=read(canonical)[key]
+            if set(members)-set(p):raise ValueError('Unknown mechanism member')
         curated=[x['comparison_id'] for x in f['curated_profiles'] if key in groups(x['curated_comparison']['Pathway'])]
         pairs=[dict(index=i,earlier=x['asset'],later=x['alternative'],difference=x['mechanisms'],reason=x['reason'],source=x['source'],links=x['studyLinks'],uncertainty='Check stop reason, exact intervention, comparator, population, dose and endpoint. Shared mechanism does not establish causal lineage.') for i,x in enumerate(m['pairs']) if key in groups(' '.join([x['family'],*map(str,x['targets']),*map(str,x['mechanisms'])])) and valid(x.get('source')) and any(valid(s) for s in x['studyLinks'])]
         categories.append(dict(key=key,name=z['name'],programs=members,curated=curated,screened=pairs))
@@ -327,11 +331,13 @@ def build(site=Path('site')):
     bykey={z['key']:z for z in db['mechanisms']}
     cby={c['id']:c for c in db['comparisons']}
     for c in categories:
-        z=bykey[c['key']];c['programs']=z['drugs']
+        z=bykey[c['key']]
+        if canonical.exists() and set(c['programs'])!=set(z['drugs']):raise ValueError('Atlas/database membership mismatch: '+c['key'])
+        c['programs']=z['drugs']
         c['curated']=[i for i in z['comparisons'] if cby[i]['review']=='curated']
         c['proposed']=[i for i in z['comparisons'] if cby[i]['review']!='curated']
     metrics=dict(programs=len(p),directory_names=len(u),registry_trials=len(t),baseline=len(baseline),baseline_exact=sum(x['evidence_state'].startswith('Exact') for x in baseline),baseline_linked=sum(bool(x['links']) for x in baseline),new_approvals=0,collector_entries=coverage['metrics']['collector_entries'],configured_news=coverage['metrics']['configured_news'],confirmed_news=coverage['metrics']['news_retrieved'],official_source=sum(valid(x.get('official_source')) for x in u.values()),finance=len(finance),original_briefing_records=original_count,original_briefing_unique=original_unique,feed_inputs=len(rows),feed_events=len(merged),feed_duplicates=len(rows)-len(merged),curated_fite=sum(c['review']=='curated' for c in db['comparisons']),proposed_fite=sum(c['review']!='curated' for c in db['comparisons']),marketcap_profiles=sum(bool(o.get('cap')) for o in orgs.values()),category_count=len(categories),categories_with_comparisons=sum(bool(x['curated'] or x['screened']) for x in categories),categories_with_any_comparison=sum(bool(x['curated'] or x['proposed']) for x in categories),validation_warnings=len(D('validation_report')['issues']),target_collector_95=(95*coverage['metrics']['collector_entries']+99)//100,target_all_names_95=(95*len(u)+99)//100)
-    metrics.update(filing_documents=len(canonical_feed.get('filings',[])),filings_with_source_notes=sum(bool(f.get('related_accessions')) for f in canonical_feed.get('filings',[])),categories_with_curated_fite=sum(bool(x['curated']) for x in categories),categories_with_proposed_fite=sum(bool(x['proposed']) for x in categories))
+    metrics.update(filing_documents=len(canonical_feed.get('filings',[])),filings_with_related_accessions=sum(bool(f.get('related_accessions')) for f in canonical_feed.get('filings',[])),categories_with_curated_fite=sum(bool(x['curated']) for x in categories),categories_with_proposed_fite=sum(bool(x['proposed']) for x in categories))
     out=dict(schema=1,updated=m['updated'],authoritative_inputs=refs,programs=programs,organizations=orgs,ownership=ownership,baseline=baseline,source_queue=source_queue,therapeutic_categories=categories,metrics=metrics,validation_issues=D('validation_report')['issues'])
     for name in ['scientific_assessments','pipeline_update_queue']:
         f=data/(name+'.json');refs[name]=dict(file='data/'+f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest())
