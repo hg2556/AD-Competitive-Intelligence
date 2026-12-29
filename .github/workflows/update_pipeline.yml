@@ -130,6 +130,7 @@ jobs:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
         run: |
           python scripts/pipeline.py publication
+          python Checks/atlas_integrity.py
           node --check site/edition.js
           node --check site/research-selection.js
           node lab/smoke.cjs
