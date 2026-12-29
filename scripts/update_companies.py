@@ -257,6 +257,7 @@ def collect(c):
     status['items_retrieved']=sum(a.get('items_retrieved',0) for a in status['attempts'] if a['method'] in ('configured feed','discovered feed','article'))
     status['relevant_items']=len(records);status['candidate_links']=len(candidates);status['budget_remaining']=budget
     status['status']='Success' if status['items_retrieved']>0 else ('Manual review required' if not status['attempts'] else ('Empty feed' if any(a['status']=='Success' and 'feed' in a['method'] for a in status['attempts']) else 'No article/feed retrieval confirmed'))
+    status['monitoring_state']=('relevant announcements' if records else 'parsed, no matching announcements' if status['items_retrieved'] else 'empty feed, needs confirmation' if status['status']=='Empty feed' else 'unconfigured' if not roots else 'retrieval unresolved')
     status['error_counts']={}
     for a in status['attempts']:
         if not a.get('error'):continue
@@ -300,11 +301,19 @@ def main():
         if not date(r.get('published')) and r.get('source'):undated.setdefault(aliases.get(r.get('company'),r.get('company')),[]).append(r['source'])
     for c in sources:
         extra=backups.get(c['company'],[])
+        for origin,event in recovery.get('related_sources',{}).items():
+            if event.get('parent')==c['company'] and event.get('news') in c.get('news_sources',[]):
+                extra=[event['news']]+extra
         c['undated_urls']=undated.get(c['company'],[])[:8]
         c['recovery_priority']=bool(previous.get(c['company']) and not previous[c['company']].get('items_retrieved'))
         roots=[x for x in [c.get('source_page'),c.get('rss'),c.get('pipeline_url'),*extra,*c.get('news_sources',[])] if x]
         good=[u for u in previous.get(c['company'],{}).get('successful_indexes',[]) if any(allowed(u,r) for r in roots)]
-        c['news_sources']=list(dict.fromkeys(extra+good+c.get('news_sources',[])))
+        candidates=list(dict.fromkeys(extra+good+c.get('news_sources',[])))
+        misses=previous.get(c['company'],{}).get('consecutive_misses',0)
+        if misses and candidates:
+            shift=misses%len(candidates)
+            candidates=candidates[shift:]+candidates[:shift]
+        c['news_sources']=candidates
     with ThreadPoolExecutor(max_workers=6) as pool:
         for st,rows in pool.map(collect,sources):
             prior=previous.get(st['company'],{})

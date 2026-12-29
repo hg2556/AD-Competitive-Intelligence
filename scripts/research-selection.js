@@ -13,7 +13,7 @@
   const tray=document.createElement('div');tray.className='ndaSelectionTray';header.append(tray);
   const profile=location.pathname.match(/^\/drugs\/(AD-\d{4,})(?:\/|$)/)?.[1];
   const refresh=()=>{
-   tray.replaceChildren();const ids=read();
+   tray.replaceChildren();const ids=read();tray.hidden=!profile&&!ids.length;if(tray.hidden)return;
    if(profile){const b=document.createElement('button');b.type='button';b.textContent=ids.includes(profile)?'Remove this drug':'Select this drug';b.onclick=()=>{if(!toggle(profile))alert('Choose up to four drugs. Remove one first.')};tray.append(b)}
    const a=document.createElement('a');a.href='/#atlas/compare?ids='+encodeURIComponent(ids.join(','));a.textContent='Compare selected ('+ids.length+'/4)';tray.append(a);
    if(ids.length){const b=document.createElement('button');b.type='button';b.textContent='Clear selection';b.onclick=()=>write([]);tray.append(b)}

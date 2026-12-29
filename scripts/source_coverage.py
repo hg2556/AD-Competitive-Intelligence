@@ -2,7 +2,7 @@
 import argparse, json, os, re, time, urllib.request, urllib.robotparser, urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin,urlsplit,urlencode
+from urllib.parse import quote,urljoin,urlsplit,urlencode
 from concurrent.futures import ThreadPoolExecutor
 from update_companies import Page, UA
 ROOT=Path(__file__).resolve().parents[1]
@@ -154,6 +154,12 @@ def prepare(offline):
             sites.setdefault(n,urljoin(u,'/'))
     for n,r in recovery.get('related_sources',{}).items():
         if n in companies and host(r.get('url')):companies[n]['related_source_evidence']=r
+    for name,event in recovery.get('related_sources',{}).items():
+        owner=companies.get(event.get('parent'))
+        if not owner or reviews.get(name,{}).get('decision')=='rejected' or reviews.get(owner['company'],{}).get('decision')=='rejected':continue
+        owner['candidate_keywords']=sorted(set(owner.get('candidate_keywords',[])+event.get('terms',[])))
+        if event.get('news') and host(event['news']):
+            owner['news_sources']=list(dict.fromkeys([event['news']]+owner.get('news_sources',[])))
     old=read('data/source_directory.json',{});cache=old.get('discovery',{});previous=old.get('website_candidates',{})
     if not offline:
         with ThreadPoolExecutor(max_workers=5) as pool:
@@ -243,3 +249,29 @@ def report(offline):
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('mode',choices=['prepare','report']);parser.add_argument('--offline',action='store_true');args=parser.parse_args()
     (prepare if args.mode=='prepare' else report)(args.offline)
+
+def ownership_review(site):
+    from html import escape
+    recovery=read('config/source_recovery.json')
+    reports={x['company']:x for x in read('data/source_coverage.json')['records']}
+    pages={x['company']:x for x in read('data/company_pipeline_monitor.json')['records']}
+    news=read('data/company_news.json')['articles']
+    rows=[]
+    for name in sorted(set(recovery['ownership_cohort'])|{n for n,x in reports.items() if x['collector_entry'] and x['pipeline_status']=='unconfigured'}):
+        event=recovery['related_sources'].get(name,{})
+        parent=event.get('parent')
+        report=reports.get(name,{})
+        parent_report=reports.get(parent,{})
+        pipeline=parent_report.get('source_links',{}).get('pipeline_url')
+        page=pages.get(parent,{})
+        terms=event.get('terms',[])
+        def relevant(text):
+            return any(re.search(r'(?<!\w)'+re.escape(term)+r'(?!\w)',text,re.I) for term in terms)
+        matched=bool(parent and pipeline and page.get('source')==pipeline and page.get('status','').startswith('Page checked') and relevant(' '.join(page.get('keyword_excerpts',[]))))
+        related=sorted({a['source'] for a in news if parent and a.get('company')==parent and a.get('source') and relevant(str(a.get('title'))+' '+str(a.get('summary')))})
+        rows.append(dict(company=name,**{k:v for k,v in event.items() if k!='news'},pipeline=report.get('pipeline_status','unknown'),news=report.get('news_status','unknown'),parent_pipeline=pipeline,parent_text_match=matched,related_news=related,reported_parent=report.get('parent')))
+    (site/'data'/'ownership-review.json').write_text(json.dumps(rows,ensure_ascii=False))
+    body=''.join('<tr><td><a href="/equity/?company='+quote(x['company'],safe='')+'">'+escape(x['company'])+'</a></td><td>'+escape(x.get('parent','Unresolved'))+'</td><td>'+escape(x['pipeline'])+'</td><td>'+escape(x['news'])+'</td><td>'+('Term match' if x['parent_text_match'] else 'Unconfirmed')+'</td></tr>' for x in rows)
+    path=site/'quality'/'index.html'
+    block='<details><summary>Ownership and pipeline recovery · '+str(len(rows))+' organizations</summary><p>Acquisition evidence does not establish asset rights or development status. Parent matches are screening leads only.</p><div style="overflow:auto"><table><tr><th>Organization</th><th>Acquirer</th><th>Direct pipeline</th><th>News</th><th>Parent pipeline</th></tr>'+body+'</table></div></details>'
+    path.write_text(path.read_text().replace('</h1>','</h1>'+block,1))

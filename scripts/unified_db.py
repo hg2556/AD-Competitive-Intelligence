@@ -384,9 +384,11 @@ def build():
         ids = sorted(set(re.findall(r'NCT\d{8}', str(x['studyLinks']) + ' ' + str(x['trials']))))
         text = ' '.join(str(x.get(k) or '') for k in ('target', 'moa', 'family'))
         names = [a.strip() for a in re.findall(r'\(([^)]+)\)', x['asset']) if len(a.strip()) >= 4 and '/' not in a]
+        from evolution_sync import extra_category
+        extra=extra_category(x)
         row = dict(id=x['id'], name=x['asset'], aliases=[dict(name=a, source='') for a in names] + [dict(name=a['alias'], source=a['source']) for a in listed],
                    aliases_plain=sorted({a for a in names} | {a['match'] for a in listed}), companies=companies.split(x['company']), company_label=x['company'],
-                   target=x['target'], mechanism=x['moa'], modality=x['modality'], family=x['family'], categories=[p['key'] for p in paths if re.search(p['pattern'], text, re.I)],
+                   target=x['target'], mechanism=x['moa'], modality=x['modality'], family=x['family'], categories=[p['key'] for p in paths if extra==p['key'] or any(re.search(p['pattern'],x.get(k) or '',re.I) for k in ('target','moa','family'))],
                    stage=x['stage'], status='Status not confirmed' if x['baseline'] else x['status'], recorded_status=x['status'], baseline=x['baseline'], source=x['source'], source_date=c['Stage/status source date'],
                    trials=ids, verification={k: w for k, w in v.items() if k != 'proposal'}, comparisons=[z['id'] for z in comparisons if z['program'] == x['id']], context=x['context'])
         drugs.append(row)

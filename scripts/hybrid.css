@@ -197,3 +197,31 @@ body.hybrid{--book:Geist,Arial,sans-serif;--pine:#0b3532;background:#f6f8f5}
 /* Compact interactive research homepage; native controls and reduced motion. */
 #homeSearchForm{max-width:760px;margin:22px 0 0}.homeSearchLabel{display:block;font-size:.9rem;margin-bottom:8px}.homeSearchRow{display:flex;gap:8px}.homeSearchRow input{flex:1;min-width:0;padding:12px;border:1px solid #a7beb6;border-radius:6px;background:white;color:#163b38}.homeSearchRow button{padding:10px 18px;border:1px solid #acc8bb;border-radius:6px;background:#187265;color:white}.homeQuick a{color:inherit;text-decoration:underline}.homeQuick{font-size:.92rem}#homeSuggestions:not(:empty){background:#fff;color:#173c38;border-radius:8px;padding:12px;margin-top:8px;max-height:360px;overflow:auto}#homeSuggestions h4{margin:5px 0}#homeSuggestions div{padding:5px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}#homeSuggestions a{color:#075d51}.homeControls{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 14px;align-items:center}.homeSelect{display:flex;align-items:center;gap:6px;font-size:.85rem}.homeSelect select,.homeControls button,.homeHeading button,#homeCapLoad,#homeMechanism button,#homeSuggestions button{padding:7px 10px;border:1px solid #afc4bc;border-radius:5px;background:#fff;color:#164c43;font:inherit}.homeEvent{border-bottom:1px solid #d6e1dc;padding:14px 0}.homeEvent h3{margin:4px 0;font-size:1.1rem}.homeEvent p{margin:5px 0}.homeSplit{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}.homeTimeline{list-style:none;padding:0 0 0 12px;border-left:2px solid #b6d0c5}.homeTimeline li{position:relative;padding:8px 0 12px 9px}.homeTimeline li:before{content:'';position:absolute;left:-17px;top:14px;height:8px;width:8px;background:#187265;border-radius:50%}.homeTimeline strong,.homeTimeline span,.homeTimeline small{display:block}.homeMechanismMap{display:grid;grid-template-columns:minmax(125px,1fr) 3fr;gap:14px;align-items:stretch}.mapCenter{display:grid;place-content:center;text-align:center;background:#123e3c;color:#fff;border-radius:9px;font-size:1.2rem;padding:20px}.mapCenter small{font-size:.8rem}.homeMechanismMap .mechanismGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.homeMechanismMap button{display:flex;justify-content:space-between;gap:6px;text-align:left;padding:10px;background:#f0f6f2;border:1px solid #b9d1c5;border-radius:6px;color:#173d38;white-space:normal}.homeMechanismMap button[aria-pressed=true]{border:2px solid #176b58;background:#d9eee5}#homeMechanism{margin:12px 0;padding:12px;border-left:3px solid #187265;background:#f0f6f2}.ndaSelectionTray{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:4px 0;font-size:.8rem}.ndaSelectionTray button,.ndaSelectionTray a{padding:5px 9px;border:1px solid #a5bcb3;border-radius:5px;color:#125b4f;background:#fff;text-decoration:none}.ndaSelectionTray button:focus-visible,.homeLanding button:focus-visible{outline:3px solid #d0a04a;outline-offset:2px}
 @media(max-width:680px){.homeSplit,.homeMechanismMap{grid-template-columns:1fr}.mapCenter{padding:10px}.homeMechanismMap .mechanismGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.homeSearchRow button{padding:8px}.homeSearchRow input{font-size:16px}.homeSelect{flex-wrap:wrap}.homeEvent h3{overflow-wrap:anywhere}}
+
+/* Shared grid and readable actions */
+.hybrid #mast{position:relative;background:#0c3233}
+.hybrid #mast .edWrap{width:min(95%,1390px);min-height:68px;gap:10px}
+.hybrid #mast .edLogo{font-size:21px}
+.hybrid #mast .ndaSelectionTray a,.hybrid #folio .conciseHero a{color:white;text-decoration:underline;text-underline-offset:3px}
+.hybrid #folio .conciseHero{min-height:0;height:auto;padding:36px 0;background-color:#0b3030}
+.hybrid #folio .conciseHero h1{font-size:clamp(30px,3.3vw,48px);line-height:1.08;max-width:740px}
+.hybrid #folio .conciseHero p{margin:12px 0;max-width:600px}
+.hybrid #folio #homeSearchForm button{background:#f4c48e;color:#103435;font-weight:600}
+.hybrid #folio #homeSuggestions a{color:#103435}
+.homeLanding .homeSplit{align-items:start;gap:24px}
+.homeLanding .briefCard{border-radius:4px;box-shadow:none;height:auto;min-height:0}
+.homeLanding .homeControls label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:auto;white-space:nowrap;word-break:normal;overflow-wrap:normal}
+.homeLanding .homeControls :is(input,select){max-width:100%;min-width:72px;width:auto;padding:8px}
+.homeLanding .homeMechanismMap{display:block}
+.homeLanding .mechanismGrid button[aria-pressed=true]{background:#103c38;color:white}
+.homeLanding .homeEvent{padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px}
+.homeEvent .briefmeta,.homeEvent h3,.homeEvent details{grid-column:1}
+.homeLanding .homeEvent h3{margin:0;font-size:18px;line-height:1.35}
+.homeEvent summary{cursor:pointer;color:#175e56;font-size:14px}
+.homeLanding .overviewBars a{grid-template-columns:minmax(130px,20%) 1fr 36px}
+.homeLanding .homeBlock{padding-block:20px}
+@media(min-width:1251px){.hybrid #mast nav,.hybrid #mast #edActions{flex-wrap:nowrap;white-space:nowrap}.hybrid #mast nav a{font-size:13px!important}.hybrid #mast .edWrap{flex-wrap:nowrap}}
+@media(max-width:1250px){.hybrid #mast .edWrap{flex-wrap:wrap}.hybrid #mast nav{gap:15px}}
+@media(max-width:760px){.homeLanding .homeEvent,.homeLanding .homeSplit{display:block}.homeLanding .briefCard{margin-bottom:12px}.homeLanding .homeHeading,.homeLanding .homeControls{flex-wrap:wrap}.hybrid #folio .conciseHero{padding:24px 0;background:#0b3030}.homeLanding .mechanismGrid{grid-template-columns:1fr!important}.homeLanding .homeControls label{max-width:100%}.homeLanding .homeEvent h3{margin:6px 0}}
+#mast [hidden]{display:none!important}
+.hybrid #mast button[data-ed=compare]{color:white}
