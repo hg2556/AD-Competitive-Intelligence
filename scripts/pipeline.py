@@ -67,6 +67,7 @@ STEPS = [
 
     step('entities', 'financial freshness', 'scripts/update_financials.py --recover', timeout=400),
     step('entities', 'publication date recovery', 'scripts/update_companies.py --repair-dates'),
+    step('entities', 'program records', 'scripts/curate_programs.py'),
     step('entities', 'cross-source records', 'scripts/build_unified_intelligence.py'),
     step('entities', 'normalized entities', 'scripts/normalize_entities.py'),
 
@@ -89,6 +90,7 @@ STEPS = [
     step('quality', 'coverage snapshot', 'scripts/build_platform.py'),
     step('quality', 'public dataset', 'scripts/master_build.py'),
     step('quality', 'unified database', 'scripts/unified_db.py'),
+    step('quality', 'drug record gaps', 'scripts/curate_programs.py --gaps', critical=False),
     step('quality', 'review desk', 'scripts/review_center.py build'),
 
     step('publication', 'website', 'scripts/launch.py', timeout=1500),
@@ -97,7 +99,7 @@ STEPS = [
     step('publication', 'links and evidence', 'scripts/check_site.py'),
 ]
 # The checks a pull request can run without collecting anything.
-OFFLINE = ['dataset validation', 'coverage snapshot', 'public dataset', 'unified database', 'review desk']
+OFFLINE = ['dataset validation', 'coverage snapshot', 'public dataset', 'unified database', 'drug record gaps', 'review desk']
 
 
 def output_count(name):
@@ -369,6 +371,21 @@ def alert():
     return not stale
 
 
+def curated_changed():
+    """True when the curated table no longer matches the files built from it."""
+    import re
+    try:
+        page = (ROOT / 'index.html').read_text(encoding='utf-8')
+        sheet = json.loads(re.search(r'<script\b[^>]*\bid=["\']dataset["\'][^>]*>(.*?)</script', page, re.S)[1])['AD Pipeline']
+        rows = [dict(zip(sheet['headers'], r)) for r in sheet['rows']]
+        built = json.loads((ROOT / 'data/scientific_assessments.json').read_text())['records']
+        key = lambda r: (r['program'], r['asset'], r['company'], r['stage'], r['original_status'], r['trials'], r['curated_evidence'])
+        return {(r['Program ID'], r['Candidate / asset'], r['Developer / company'], r['Latest documented stage'], r['Program status'],
+                 ', '.join(sorted(set(re.findall(r'NCT[0-9]{8}', str(r['NCT IDs']))))), r['Stage evidence URL']) for r in rows} != {key(r) for r in built}
+    except (OSError, ValueError, KeyError, TypeError):
+        return True
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('task', choices=['plan', 'check', 'alert', *SERVICES])
@@ -378,7 +395,7 @@ def main(argv=None):
         return alert()
     if task == 'check':
         os.environ['AD_MODE']='offline'
-        return run_service('entities', 'offline', ['financial freshness','publication date recovery']) and run_service('quality', 'offline', OFFLINE) and run_service('publication', 'offline')
+        return run_service('entities', 'offline', ['financial freshness','publication date recovery','program records']) and (not curated_changed() or all(run_service(s,'offline') for s in ('entities','verification','intelligence'))) and run_service('quality', 'offline', OFFLINE) and run_service('publication', 'offline')
     if task == 'plan':
         reasons = plan(mode, record_run(mode))
         if os.getenv('GITHUB_ENV'):

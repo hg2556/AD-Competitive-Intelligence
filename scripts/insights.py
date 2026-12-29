@@ -73,7 +73,7 @@ def stage(drug):
     if text.startswith('Approved'):
         return 'Approved'
     found = re.search(r'Phase ([123])', text)
-    return 'Phase ' + max(re.findall(r'Phase ([123])',text)) if found else 'Preclinical'
+    return 'Phase ' + max(x for a in re.findall(r'Phase ([1-3](?:/[1-3])?)',text) for x in a.split('/')) if found else 'Preclinical'
 
 
 def stopped(drug):

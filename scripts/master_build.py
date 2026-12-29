@@ -54,6 +54,8 @@ def review(e,p):
     queue=unique(p['queue'],lambda x:x['id'])
     if set(prog)!=set(queue) or set(prog)!=set(unique(e['science'],lambda x:x['program'])):raise ValueError('Program scope mismatch')
     pubs=load('pubmed')['articles']
+    import entities
+    names=entities.drug_aliases()
     out=[];pairs=[]
     for r in e['science']:
         pid=r['program'];x=prog[pid];q=queue[pid];pat=pattern(r['asset'])
@@ -66,7 +68,7 @@ def review(e,p):
         dates=re.findall(r'\d{4}-\d\d-\d\d',r['updated'])
         if not dates or (TODAY-date.fromisoformat(min(dates))).days>365:issues.append('Missing or older posting')
         label='Investigate' if any(issues) else 'Matched + literature lead' if titles else 'Registry match'
-        row=dict(asset=r['asset'],company=r['company'],id=pid,stage=r['stage'],status=r['original_status'],baseline=r['baseline'],target=x['Primary target / pathway'],family=x['Mechanism family'] or 'Unknown',modality=x['Modality (indicative)'],moa=x['Mode of action (summary)'],priority=r['priority'],evidence=label,issues=[i for i in issues if i],trials=r['trial_status'],assessment=r['assessment'],posted=r['updated'],source=r['source'] or r['curated_evidence'],studyLinks=re.findall(r'https://[^ |]+',r['study_sources']),publications=titles[:10],context=r['supplement'])
+        row=dict(asset=r['asset'],company=r['company'],id=pid,stage=r['stage'],status=r['original_status'],baseline=r['baseline'],target=x['Primary target / pathway'],family=x['Mechanism family'] or 'Unknown',modality=x['Modality (indicative)'],moa=x['Mode of action (summary)'],priority=r['priority'],evidence=label,issues=[i for i in issues if i],trials=r['trial_status'],assessment=r['assessment'],posted=r['updated'],source=r['source'] or r['curated_evidence'],studyLinks=re.findall(r'https://[^ |]+',r['study_sources']),publications=titles[:10],context=r['supplement'] or x.get('Update / clinical context') or '',aliases=sorted({a['alias'] for a in names.get(pid,[])}))
         out.append(row)
     active=set(e['metrics']['confirmed_registry_links'])
     for a in out:

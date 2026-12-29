@@ -174,7 +174,7 @@ def homepage_briefing(feed, stamp):
         score=science+commercial+trust[tier]+round(15*(30-age)/30)+novel
         key=tuple(r.get('event_key') or r.get('signature') or []) or re.sub(r'[^a-z0-9]','',title.lower())
         candidates.append((score,str(d),title,key,dict(title=title,date=str(d),category=cat,tier=tier,basis=r.get('basis') or 'Source date',source=urls[0]['url'],source_label=urls[0].get('label') or r.get('channel') or 'Source',company=r.get('company') or '',drugs=r.get('drugs',[]),why=why,next=next_step,score=score)))
-    candidates.sort(key=lambda x:(x[0],x[1],x[2]),reverse=True)
+    candidates.sort(key=lambda x:(x[4]['tier'] in ('primary','registry'),x[0],x[1],x[2]),reverse=True)
     selected=[]
     for _,_,_,k,r in candidates:
         if k in seen or r['source'] in seen:continue

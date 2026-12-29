@@ -50,8 +50,8 @@ def fingerprint(r):
 
 def main():
     today=date.fromisoformat(NOW[:10])
-    from search_order import patch
-    h=patch((ROOT/'index.html').read_text())
+    from search_order import patch,program_groups
+    h=program_groups(patch((ROOT/'index.html').read_text()))
     src=Path(__file__).with_name('platform.js').read_text()
     src+='\n'+Path(__file__).with_name('evidence_center.js').read_text()
     h=h.replace('>Active / reported ongoing</span>','>Active · curated label</span>').replace("'Loaded registry trials','Trial monitor'","'Loaded trials incl. local','Trial monitor'")

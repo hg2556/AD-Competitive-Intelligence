@@ -13,15 +13,19 @@ DRUGS = [
     "memantine",
     "rivastigmine",
     "galantamine",
-    "brexpiprazole"
+    "brexpiprazole",
+    "benzgalantamine",
+    "auvelity"
 ]
+# Combination products are found by brand, because their ingredients have many other listings.
+BRANDS = {"auvelity"}
 
 records = []
 
 for drug in DRUGS:
 
     params = {
-        "search": f'openfda.generic_name:"{drug}"',
+        "search": f'openfda.{"brand" if drug in BRANDS else "generic"}_name:"{drug}"',
         "limit": 99
     }
 

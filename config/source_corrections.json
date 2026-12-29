@@ -1,12 +1,142 @@
 {
- "Artery Therapeutics":{"home":"https://www.arterytx.com/","news":["https://www.arterytx.com/"],"reason":"Legacy /news returned 404. Inspect homepage sections."},
- "Eli Lilly":{"links":{"Trial search":"https://trials.lilly.com/en-US"}},
- "Grifols":{"links":{"Neurology":"https://www.grifols.com/en/neurology"},"news":["https://www.grifols.com/en/"]},
- "Araclon Biotech":{"parent":"Grifols","relationship":"Subsidiary","evidence":"https://www.araclon.com/en/home","terms":["ABvac40","Araclon"],"links":{"Phase 2 announcement · 2023":"https://www.grifols.com/en/view-news/-/news/araclon-biotech-presents-positive-final-results-from-phase-2-clinical-study-of-abvac40-alzheimer-s-vaccine-at-ctad","ABvac40 study":"https://clinicaltrials.gov/study/NCT03461276"}},
- "NeuroBiogen":{"home":"https://neurobiogen.com/eng/main/","alternates":["https://neurobiogen.com/kor/business/pipeline.php"],"links":{"Tisolagiline":"https://www.neurobiogen.com/eng/business/tisolagiline.php"},"terms":["KDS2010","Tisolagiline"]},
- "Zaparackas and Knepper LTD":{"exclude_commercial":true,"reason":"Clinical practice closed 2026-12-01. Research may continue. Retain all study records.","evidence":"https://zkeyecare.com/"},
- "Perha Pharmaceuticals":{"parent":"Ritzey Therapeutics","relationship":"Reported acquisition","evidence":"https://rss.globenewswire.com/news-release/2026/11/23/3408203/0/en/ritzey-therapeutics-launches-to-develop-medicines-for-the-treatment-of-chronic-metabolic-and-neurologic-conditions.html"},
- "AbbVie":{"news":["https://news.abbvie.com/"],"terms":["ABBV-1758"]},
- "Ionis Pharmaceuticals":{"news":["https://www.ionis.com/"]},
- "Novartis":{"news":["https://www.novartis.com/news/media-releases"]}
+  "Artery Therapeutics": {
+    "home": "https://www.arterytx.com/",
+    "news": [
+      "https://www.arterytx.com/"
+    ],
+    "reason": "Legacy /news returned 404. Inspect homepage sections."
+  },
+  "Eli Lilly": {
+    "links": {
+      "Trial search": "https://trials.lilly.com/en-US"
+    },
+    "retry_news": true,
+    "news": [
+      "https://investor.lilly.com/news-releases",
+      "https://www.lilly.com/news"
+    ]
+  },
+  "Grifols": {
+    "links": {
+      "Neurology": "https://www.grifols.com/en/neurology"
+    },
+    "news": [
+      "https://www.grifols.com/en/",
+      "https://www.grifols.com/en/newsroom"
+    ],
+    "retry_news": true
+  },
+  "Araclon Biotech": {
+    "parent": "Grifols",
+    "relationship": "Subsidiary",
+    "evidence": "https://www.araclon.com/en/home",
+    "terms": [
+      "ABvac40",
+      "Araclon"
+    ],
+    "links": {
+      "Phase 2 announcement · 2023": "https://www.grifols.com/en/view-news/-/news/araclon-biotech-presents-positive-final-results-from-phase-2-clinical-study-of-abvac40-alzheimer-s-vaccine-at-ctad",
+      "ABvac40 study": "https://clinicaltrials.gov/study/NCT03461276"
+    }
+  },
+  "NeuroBiogen": {
+    "home": "https://neurobiogen.com/eng/main/",
+    "alternates": [
+      "https://neurobiogen.com/kor/business/pipeline.php"
+    ],
+    "links": {
+      "Tisolagiline": "https://www.neurobiogen.com/eng/business/tisolagiline.php"
+    },
+    "terms": [
+      "KDS2010",
+      "Tisolagiline"
+    ]
+  },
+  "Zaparackas and Knepper LTD": {
+    "exclude_commercial": true,
+    "reason": "Clinical practice closed 2026-12-01. Research may continue. Retain all study records.",
+    "evidence": "https://zkeyecare.com/"
+  },
+  "Perha Pharmaceuticals": {
+    "parent": "Ritzey Therapeutics",
+    "relationship": "Reported acquisition",
+    "evidence": "https://rss.globenewswire.com/news-release/2026/11/23/3408203/0/en/ritzey-therapeutics-launches-to-develop-medicines-for-the-treatment-of-chronic-metabolic-and-neurologic-conditions.html"
+  },
+  "AbbVie": {
+    "news": [
+      "https://news.abbvie.com/",
+      "https://news.abbvie.com/press-releases"
+    ],
+    "terms": [
+      "ABBV-1758"
+    ],
+    "retry_news": true
+  },
+  "Ionis Pharmaceuticals": {
+    "news": [
+      "https://www.ionis.com/",
+      "https://ir.ionis.com/news-releases"
+    ],
+    "retry_news": true
+  },
+  "Novartis": {
+    "news": [
+      "https://www.novartis.com/news/media-releases"
+    ],
+    "retry_news": true
+  },
+  "AC Immune": {
+    "retry_news": true
+  },
+  "Alnylam Pharmaceuticals": {
+    "retry_news": true
+  },
+  "Alpha Cognition": {
+    "retry_news": true
+  },
+  "BioVie": {
+    "retry_news": true
+  },
+  "Biogen": {
+    "retry_news": true,
+    "news": [
+      "https://www.biogen.com/"
+    ]
+  },
+  "Denali Therapeutics": {
+    "retry_news": true,
+    "news": [
+      "https://www.denalitherapeutics.com/"
+    ]
+  },
+  "Editas Medicine": {
+    "retry_news": true
+  },
+  "Johnson & Johnson": {
+    "retry_news": true
+  },
+  "Korsana Biosciences": {
+    "retry_news": true
+  },
+  "Lexeo Therapeutics": {
+    "retry_news": true
+  },
+  "Lycia Therapeutics": {
+    "retry_news": true
+  },
+  "MapLight Therapeutics": {
+    "retry_news": true,
+    "news": [
+      "https://maplightrx.com/"
+    ],
+    "alternates": [
+      "https://maplightrx.com/pipeline/"
+    ]
+  },
+  "Novo Nordisk": {
+    "retry_news": true
+  },
+  "uniQure": {
+    "retry_news": true
+  }
 }

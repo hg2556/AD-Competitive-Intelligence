@@ -36,7 +36,7 @@
       (!$('kind').value || r.kind === $('kind').value) &&
       (tier === 'all' || (tier ? r.tier === tier : r.tier === 'primary' || r.tier === 'registry')) &&
       ($('broad').checked || r.relevant) &&
-      has([r.title, ...r.companies, ...r.drugs, ...r.drugs.map(name), r.channel, r.kind].join(' ')));
+      has([r.title, ...r.companies, ...r.drugs, ...r.drugs.map(name), r.channel, r.kind].join(' '))).sort((a,b)=>String(b.date).localeCompare(String(a.date))||Number(a.tier==='secondary')-Number(b.tier==='secondary'));
   }
 
   const question = {Company:'What changed in development? Check the underlying announcement.',Regulatory:'Check jurisdiction, indication and label before interpreting impact.',Financial:'Check reporting period, cash use and other products.',Deal:'Check deal terms, closing conditions and rights.',Publication:'Check methods, study population and limitations.', 'Clinical trial':'Check intervention, design and registry change.'};

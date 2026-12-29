@@ -351,7 +351,11 @@ def build(site=Path('site')):
     if (data/'fite_evidence.json').exists():
         evidence=data/'fite_evidence.json';refs['fite_evidence']=dict(file='data/'+evidence.name,sha256=hashlib.sha256(evidence.read_bytes()).hexdigest())
     out['scientific_review']=adjudication['summary']
-    home=D('home');home['scientific_review']=adjudication['summary'];write(data/'home.json',home)
+    from program_integrity import approved_info
+    from collections import Counter
+    home=D('home');home['scientific_review']=adjudication['summary']
+    home['approved_treatment_types']=dict(Counter(r['category'] for p in D('master')['science'] if (r:=approved_info(p))))
+    write(data/'home.json',home)
     print('Autonomous scientific review',json.dumps(adjudication['summary'],sort_keys=True))
     write(data/'release-quality.json',out)
     health(site,out)
