@@ -22,6 +22,10 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
+      - name: Check PDF tools and source corrections
+        run: |
+          command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          python tests/test_source_routes.py
       - name: Check installation and run tests
         run: |
           python scripts/master_check.py
@@ -41,6 +45,7 @@ jobs:
           python scripts/review_center.py apply
           python scripts/pipeline.py check
           python scripts/launch.py --verify
+          python scripts/source_dashboard.py --check
           python scripts/scientific_review.py
           python Checks/atlas_integrity.py
           python Checks/us_scope.py

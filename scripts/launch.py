@@ -278,6 +278,8 @@ html.ndaStarting body:not(.edition)::before{content:"NeuroDrug Atlas";position:f
     insights.build(site,beacon)
     import shell
     shell.apply(site)
+    import source_dashboard
+    source_dashboard.build(site)
     from master_check import stamp_release
     stamp_release(site)
     (site/'manifest.json').write_text(json.dumps(hashes(),indent=2))
