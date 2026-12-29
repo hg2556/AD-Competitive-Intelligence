@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T00:34:17.963553+00:00",
+  "last_updated": "2026-12-29T01:51:20.014167+00:00",
   "records": [
     {
       "id": "f536d2064c5bde141638ce00",
@@ -1004,52 +1004,18 @@
       "publication_date": "2026-12-22T00:00:00+00:00",
       "first_detected": "2026-12-23T17:58:50.226355+00:00",
       "source_type": ""
-    },
-    {
-      "id": "837b1ad65f3198d765b05317",
-      "category": "Screened alert",
-      "date": "2026-12-22T01:31:59.491456+00:00",
-      "title": "[Undated source lead] Time for adversarial collaboration in Alzheimer's disease and related dementia?",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43135776/",
-      "review_status": "Pending scientific review",
-      "detail": {
-        "id": "cea9484f5fe91f284aa1",
-        "title": "Time for adversarial collaboration in Alzheimer's disease and related dementia?",
-        "source": "https://pubmed.ncbi.nlm.nih.gov/43135776/",
-        "source_type": "PubMed",
-        "company": null,
-        "date": null,
-        "first_detected": "2026-12-22T01:31:59.491456+00:00",
-        "categories": [
-          "Potential corporate event"
-        ],
-        "possible_program_ids": [],
-        "review_status": "Pending scientific review",
-        "method": "Unified cross-source screening; not a verified outcome",
-        "unified_event_ids": [
-          "becb3bd9207e0fc02fc403f7"
-        ],
-        "related_primary_source": null,
-        "priority": "Review promptly; not confirmed"
-      },
-      "classification": "Undated source lead",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": null,
-      "first_detected": "2026-12-22T01:31:59.491456+00:00",
-      "source_type": "pubmed"
     }
   ],
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
       "count": 30,
-      "source_date": "2026-12-29T00:14:05.197015+00:00"
+      "source_date": "2026-12-29T00:34:17.963553+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 480,
-      "source_date": "2026-12-29T00:27:18.426814+00:00"
+      "source_date": "2026-12-29T01:46:45.379744+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
@@ -1059,19 +1025,19 @@
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-29T00:34:17.906409+00:00"
+      "source_date": "2026-12-29T01:51:19.971408+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 328,
-      "source_date": "2026-12-29T00:33:59.840410+00:00"
+      "source_date": "2026-12-29T01:51:14.783833+00:00"
     }
   },
-  "window_start": "2026-12-22T00:34:17.963580+00:00",
-  "window_end": "2026-12-29T00:34:17.963580+00:00",
+  "window_start": "2026-12-22T01:51:20.014182+00:00",
+  "window_end": "2026-12-29T01:51:20.014182+00:00",
   "classification_counts": {
     "Newly discovered historical source": 27,
-    "Undated source lead": 3
+    "Undated source lead": 2
   },
   "first_seen_ledger": {
     "aaf45c6eec2b220665cf925a": "2026-12-12T22:23:41.628687+00:00",

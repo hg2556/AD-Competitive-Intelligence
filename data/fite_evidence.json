@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T00:24:14.993422+00:00",
+  "checked": "2026-12-29T01:43:49.231400+00:00",
   "records": {
     "S01": {
       "claim_sha256": "e0a5eaf528d0e4636a8f59e9689187c8dfb30f76b9272c8776bd03f5d4223aa3",
-      "signature": "8208a0a420b39abb5292cf8c1b0e8367be9be99473e66c52a2df599bf37148f7",
+      "signature": "c83e32897f7ae455189d8959d69dd01391592b87caf78e7f3d087d9351a3462a",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/0001576885/000162828026080412/acumen_altitude-adxtlrx2.htm",
@@ -149,12 +149,15 @@
     },
     "S04": {
       "claim_sha256": "bff14aaba27890ebbd164a9d7f99b6dd6990c10f666afcaface03a00e9a3600a",
-      "signature": "da5bc781140754bcdaa9fcac2afb7427cb6b6da9c08933780d9de3b7c439e451",
+      "signature": "6f8ee85b1e30930bff83c8b5ca0146f340642cd989910f4bf2319389bfef6ebc",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/35696185/",
-          "status": "retrieval failed",
-          "error": "ValueError"
+          "status": "retrieved",
+          "pmcid": "PMC9194753",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9194753/",
+          "body_sha256": "bbe7cde023f8b12cc71bd4044e1260654aed0abe7c98c47efffa0426c7ac57b5",
+          "paragraphs": 25
         },
         {
           "url": "https://www.alzheimer-europe.org/news/johnson-johnson-discontinues-autonomy-tau-antibody-study-ad",
@@ -164,15 +167,15 @@
       "claims": [
         {
           "field": "observed",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "hypothesis",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "difference",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         },
         {
           "field": "later_result",
@@ -180,14 +183,34 @@
         },
         {
           "field": "uncertainty",
-          "status": "full text unavailable"
+          "status": "no matching passage"
         }
       ],
-      "changes": [],
+      "changes": [
+        "Source access/check status changed: https://pubmed.ncbi.nlm.nih.gov/35696185/",
+        "Claim-level passage screening changed; scientific direction not established."
+      ],
       "initial": false,
       "literature_leads": [],
-      "history": [],
-      "last_successful_sources": {}
+      "history": [
+        {
+          "checked": "2026-12-29T01:43:49.174648+00:00",
+          "changes": [
+            "Source access/check status changed: https://pubmed.ncbi.nlm.nih.gov/35696185/",
+            "Claim-level passage screening changed; scientific direction not established."
+          ]
+        }
+      ],
+      "last_successful_sources": {
+        "https://pubmed.ncbi.nlm.nih.gov/35696185/": {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35696185/",
+          "status": "retrieved",
+          "pmcid": "PMC9194753",
+          "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9194753/",
+          "body_sha256": "bbe7cde023f8b12cc71bd4044e1260654aed0abe7c98c47efffa0426c7ac57b5",
+          "paragraphs": 25
+        }
+      }
     },
     "S05": {
       "claim_sha256": "afba1af999afdf6dc3c3dce07621bb8629465e1ef1c3f485a05ff1b8396d4b36",
@@ -232,7 +255,7 @@
     },
     "S07": {
       "claim_sha256": "e84956a9ddf3eeb6009a12b7205ea473d49af3e55da3ead96bc1393f4c28bf9f",
-      "signature": "822bec01cc469d53850358cc327f7e0bca6e9ed5b4dc7003a42a5975024d5cba",
+      "signature": "de1a16f0de5486285a74543a8b5ed41ba7ec798f921fe31f44eadeb00aabfeac",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149154/",
@@ -241,7 +264,7 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12725711/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         }
       ],
       "claims": [
@@ -274,17 +297,17 @@
     },
     "S08": {
       "claim_sha256": "3e665b0c3ac9f36987c9657510a1e7669430c674460afd28aa67b797dd8ab736",
-      "signature": "9dd731bffdda68caa628322a191dcf8dad3b7bc8b45f4ba702f2dd48951fc8a7",
+      "signature": "d1d013f50b84340e94f800b0810102419aadbd9cf140c46dd628197d3e0c1009",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/26822146/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         },
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12739747/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         }
       ],
       "claims": [
@@ -317,7 +340,7 @@
     },
     "S09": {
       "claim_sha256": "c253d2696b4aaaa34485c4223ea84303a0b376433975b169921b3de1f866ebef",
-      "signature": "ec7c151a27b050f2c4b909d3e26f1567dc14acb8729b7145a4edad13042e0122",
+      "signature": "15c54886697e299dbdef217270afeec7b27c21938c7aa95be4dbfb95a1ba8cff",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159618/",
@@ -326,7 +349,7 @@
         {
           "url": "https://link.springer.com/article/10.1007/s40265-025-02250-5",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         }
       ],
       "claims": [
@@ -359,7 +382,7 @@
     },
     "S10": {
       "claim_sha256": "d56a6077ff2f401b6c008dc0d0923ae8b555a9db15900ebd5454abeae251a2ee",
-      "signature": "04c4a67f316a1ac3923327de2d09d664cab5f44bc4594de2b5d4b41eeecd47f2",
+      "signature": "8d87d81b5db376e048f370fb1cc0a462fccafa7f73dd8f3ec884f4339ef0dcc7",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/9109749/",
@@ -368,7 +391,7 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         },
         {
           "url": "https://finviz.com/news/424703/bristol-myers-squibb-presents-first-clinical-data-from-two-phase-3-studies-in-the-adept-program-evaluating-karxt-for-psychosis-associated-with-alzheimers-disease",
@@ -525,7 +548,7 @@
     },
     "S15": {
       "claim_sha256": "f39a001892f3ac45e93ba16ad8d1d497fa4b67e9e170d52b77aee10691218f83",
-      "signature": "9436f06df2dd11d02f622bf953b16397d02d4fa0c4fd2ac34d92892f86a519f0",
+      "signature": "f62b0733622361d04e7321a00266d734e6f614f83fd5f3ef57a853834bafa848",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/20376313/",
@@ -535,7 +558,7 @@
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/40394335/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         }
       ],
       "claims": [
@@ -661,7 +684,7 @@
     },
     "S20": {
       "claim_sha256": "4ec8c70a5aeca75ecd585a5a2a600c8f961f08682566205676fa84d511c80ba0",
-      "signature": "2952c259bcc29783baa783cd029accabbf38252aa7b0c5e059e6361c8685a435",
+      "signature": "0ee45668da6924e60862d59908b753cd653c3eab1defe326c96fb5c9be36a681",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5885277",
@@ -670,7 +693,7 @@
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12740129/",
           "status": "retrieval failed",
-          "error": "ValueError"
+          "error": "TimeoutError"
         },
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7194314",
@@ -782,8 +805,8 @@
   },
   "health": {
     "comparisons": 18,
-    "retrieved_articles": 0,
-    "retrieval_failures": 11,
+    "retrieved_articles": 1,
+    "retrieval_failures": 10,
     "unsupported_or_unavailable": 26
   }
 }
