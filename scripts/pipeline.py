@@ -53,6 +53,7 @@ STEPS = [
     collect('trials', 'scripts/update_clinical_trials.py', 900),
     collect('discovery', 'scripts/discover_companies.py', 600, ['config/company_classification_reviews.json']),
     collect('pubmed', 'scripts/update_pubmed.py'),
+    collect('FITE full-text evidence', 'scripts/fite_evidence.py', 480, ['config/therapy_comparisons.json']),
     collect('fda', 'scripts/update_fda.py'),
     collect('sec', 'scripts/update_sec.py', 900),
     collect('source discovery', 'scripts/source_coverage.py prepare', 900, SOURCES, 'sources'),

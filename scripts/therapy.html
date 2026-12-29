@@ -260,7 +260,7 @@ function startDiscovery(view){
  <div class="row" data-discovery-view="mechanisms"><div><h2>Explore by mechanism</h2></div><div><button id="prev" aria-label="Previous mechanisms">←</button> <button id="next" aria-label="Next mechanisms">→</button>　<a href="evolution/">All comparisons</a></div></div>
  <p data-discovery-view="mechanisms">Follow a target from early experiments to clinical trials. Switch mechanisms to compare approaches.</p>
  <div class="rail" id="rail" data-discovery-view="mechanisms">${list.map(card).join('')}</div>
- <p class="smallnote" data-discovery-view="mechanisms">Stages include unverified records. Programs can appear under several mechanisms. Proposed comparisons await expert review; curated and proposed counts are separate. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
+ <p class="smallnote" data-discovery-view="mechanisms">Stages include unverified records. Programs can appear under several mechanisms. Proposed comparisons are machine-reviewed reasoning where eligible, not expert-approved findings; curated and proposed counts are separate. New coverage means a matching headline in the seven days through ${esc(today)}.</p>
  <div id="recent" data-discovery-view="workspace"></div>
  <div class="grid features" data-discovery-view="research">
  ${tile('Drug of the day','<h3>'+drugLink(drug)+'</h3><p>'+esc(drug.moa)+'</p><small>'+esc(drug.company)+' · '+esc(drug.stage)+' · '+esc(drug.marks)+'</small>')}
@@ -274,7 +274,7 @@ function startDiscovery(view){
  ${tile('Trending mechanisms','<p class="smallnote">Dated records over 30 days vs the previous 30. Ranked by change. Several topics may match one record.</p><select aria-label="Trend category" id="category" style="width:100%"></select><div id="trends"></div><small id="trendStatus"></small>')}
  </div>
  <details id="personal" data-discovery-view="workspace" open><summary>My research feed and account sync</summary><div class="row"><button data-ed="account" id="account">Account &amp; email alerts</button></div><p>Choose topics without changing email subscriptions.</p><div id="sync" class="row"></div><p id="syncStatus" class="smallnote" role="status"></p><div id="choices" class="picks"></div><div id="mine" aria-live="polite"></div></details>
- <details id="compare" data-discovery-view="compare" open><summary>Compare two drugs</summary><p class="smallnote">Explore differences in reported mechanisms and development stages. These records do not establish relative effectiveness.</p><div class="row"><select id="first" aria-label="First drug">${options}</select><select id="second" aria-label="Second drug">${options}</select></div><div id="pair" aria-live="polite"></div></details>
+ <details id="compare" data-discovery-view="compare" open><summary>Compare drugs, targets and trial stages</summary><p class="smallnote">Search by drug, target or sponsor; choose two records. These records do not establish relative effectiveness.</p><div class="row"><label>Find first drug <input id="findFirst" type="search" placeholder="Drug, target or sponsor"></label><label>Find second drug <input id="findSecond" type="search" placeholder="Drug, target or sponsor"></label></div><div class="row"><select id="first" aria-label="First drug">${options}</select><select id="second" aria-label="Second drug">${options}</select></div><p id="compareStatus" role="status" class="smallnote"></p><div id="pair" aria-live="polite"></div></details>
  <details id="quiz" data-discovery-view="research"><summary>Test your knowledge · scientific quiz</summary><div id="questionBox"></div></details>
  <p class="smallnote" data-discovery-view="research">Daily and weekly selections rotate with dataset updates. Coverage reflects dated records available through ${esc(today)}.</p>
  </div>`;
@@ -318,6 +318,16 @@ function startDiscovery(view){
  }
  $('first').value=(programs.find(x=>/^lecanemab/i.test(x.asset))||programs[0]).id;$('second').value=(programs.find(x=>/^donanemab/i.test(x.asset))||programs[1]).id;
  $('first').onchange=$('second').onchange=compare;
+ function filterCompare(inputId,selectId){
+   const input=$(inputId),select=$(selectId),chosen=select.value,q=input.value.trim().toLowerCase();
+   const results=programs.filter(x=>[x.asset,x.target,x.company,x.moa,x.stage].some(v=>String(v||'').toLowerCase().includes(q)));
+   const keep=programs.find(x=>x.id===chosen);
+   const rows=keep&&!results.includes(keep)?[keep,...results]:results;
+   select.replaceChildren(...rows.map(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.asset;return o}));
+   if(rows.some(x=>x.id===chosen))select.value=chosen;
+   $('compareStatus').textContent=results.length+' matching records; choose a drug in the list.'+(keep&&!results.includes(keep)?' Current selection retained.':'');
+ }
+ $('findFirst').oninput=()=>filterCompare('findFirst','first');$('findSecond').oninput=()=>filterCompare('findSecond','second');
  let index=day;
  function quiz(){
   const p=pick(list,index),r=pick(p.quiz,Math.floor(index/list.length)),choices=[p,pick(list,index+3),pick(list,index+7)];

@@ -4,7 +4,8 @@ import argparse, hashlib, json, os, re, tempfile, time, urllib.error, urllib.req
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
-from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode, urljoin
+from html.parser import HTMLParser
 from collections import defaultdict, Counter
 import xml.etree.ElementTree as ET
 
@@ -76,12 +77,43 @@ def fetch_feed(u):
             if not delay.isdigit() or int(delay)>10:raise
             time.sleep(max(2,int(delay)))
 
+def publisher_candidates(directory, original):
+    """Use published same-origin RSS links; no invented URLs or access bypass."""
+    if not directory or urlsplit(directory).scheme!='https' or urlsplit(directory).hostname!=urlsplit(original).hostname:return []
+    class Links(HTMLParser):
+        def __init__(self):super().__init__();self.urls=[]
+        def handle_starttag(self,tag,attrs):
+            a=dict(attrs);u=urljoin(directory,a.get('href',''))
+            p=urlsplit(u)
+            if tag in ('a','link') and p.scheme=='https' and p.hostname==urlsplit(directory).hostname and re.search(r'/rss(?:/|$)|\.xml$',p.path,re.I) and 'biotech' in p.path.lower():self.urls.append(u)
+    raw=fetch_feed(directory)
+    if len(raw)>2_000_000:raise ValueError('Oversized directory')
+    parser=Links();parser.feed(raw.decode('utf-8','replace'))
+    return list(dict.fromkeys(parser.urls))[:3]
+
 def collect_feeds(config, match, now):
     articles=[]; health=[]
     for f in config.get('secondary_feeds',[]):
         if not f.get('enabled'):continue
         item={'publisher':f['publisher'],'source':f['url'],'attempted_at':now,'attempts':[]}
-        for u in list(dict.fromkeys([f['url'],*f.get('alternates',[])]))[:3]:
+        candidates=list(dict.fromkeys([f['url'],*f.get('alternates',[])]))[:3]
+        # Discover only after configured publisher endpoints fail.
+        for u in candidates+[None]:
+            if u is None:
+                try:
+                    discovered=publisher_candidates(f.get('directory'),f['url'])
+                    candidates2=[v for v in discovered if v not in candidates]
+                except Exception as exc:
+                    item['attempts'].append(dict(url=f.get('directory'),status='unavailable',error=str(exc)[:200]))
+                    candidates2=[]
+                # The normal parser below is used for any recovered endpoint.
+                for v in candidates2:
+                    recovered,recovery_health=collect_feeds({'secondary_feeds':[dict(publisher=f['publisher'],url=v,enabled=True)]},match,now)
+                    result=recovery_health[0];item['attempts'].extend(result['attempts'])
+                    if result['status']=='available':
+                        articles.extend(recovered);item.update(status='available',source=v,items=result['items'],relevant=result['relevant'],fallback_used=True)
+                        break
+                break
             try:
                 if not u.startswith('https://'):raise ValueError('HTTPS feed required')
                 raw=fetch_feed(u)
@@ -138,6 +170,7 @@ def run(root, offline=False):
     if corrections:print('Original publication dates restored:',corrections)
     for f in config.get('secondary_feeds',[]):
         f['alternates']=recovery.get('secondary_feed_alternates',{}).get(f['publisher'],[])
+        if f['publisher']=='Fierce Biotech':f['directory']=recovery.get('secondary_feed_directory')
     feed,feed_health=([],[]) if offline else collect_feeds(config,match,now)
     seen={canonical(x.get('source')):x for x in news if canonical(x.get('source'))}
     added=0

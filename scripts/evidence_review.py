@@ -3,6 +3,7 @@ from ad_common import ROOT,DATA,NOW,drugs,read,write,ncts,norm,config,fetch
 from pathlib import Path
 from datetime import date,timedelta
 import re,json,time,csv,os
+from registry_identity import details
 from collections import defaultdict,Counter
 from concurrent.futures import ThreadPoolExecutor
 
@@ -20,6 +21,7 @@ def study(raw,n):
     iv=p.get('armsInterventionsModule',{}).get('interventions',[])
     return dict(nct_id=n,title=ident['briefTitle'],status=st['overallStatus'],reason=st.get('whyStopped',''),
         phase=p.get('designModule',{}).get('phases',[]),conditions=p.get('conditionsModule',{}).get('conditions',[]),
+        intervention_details=details(p.get('armsInterventionsModule',{})),
         interventions=[x['name'] for x in iv],synonyms=[a for x in iv for a in x.get('otherNames',[])],
         descriptions=[x.get('description','')[:260] for x in iv],sponsor=sponsor.get('leadSponsor',{}).get('name'),
         partners=[x.get('name') for x in sponsor.get('collaborators',[])],posted=posted,
@@ -32,7 +34,7 @@ def resolve(ids,local=None):
     def get(n):
         prior=cache.get(n,{})
         cur=snap.get(n,{})
-        if not local and prior and prior['checked'][:10]>=str(TODAY-timedelta(days=6)) and prior['posted']>=str(cur.get('last_update') or '') and not prior.get('error'):return prior
+        if not local and prior and prior.get('intervention_details') and prior.get('checked','')[:10]>=str(TODAY-timedelta(days=6)) and prior['posted']>=str(cur.get('last_update') or '') and not prior.get('error'):return prior
         try:
             if local:raw=json.loads((Path(local)/n).read_bytes())
             else:

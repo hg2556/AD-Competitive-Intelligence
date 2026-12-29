@@ -55,7 +55,19 @@ def inspect(site):
             robots.allow_all=True
         if not robots.can_fetch(UA,site):raise ValueError('Robots restriction')
         raw,base=get(site)
-        return {'checked_at':now(),'links':links(raw,base),'status':'checked'}
+        found=links(raw,base)
+        # A homepage may only link to Investor Relations. Follow at most one same-origin
+        # investor page to find real newsroom/pipeline links rather than inventing a URL.
+        if not any(x['field']=='pipeline_url' for x in found) or not any(x['field'] in ('rss','source_page') for x in found):
+            candidate=next((x['url'] for x in found if x['field']=='investor' and host(x['url'])==host(base) and x['url']!=base),None)
+            if candidate and robots.can_fetch(UA,candidate):
+                try:
+                    follow,origin=get(candidate)
+                    if host(origin)==host(base):
+                        combined={(x['field'],x['url']):x for x in [*found,*links(follow,origin)]}
+                        found=list(combined.values())[:40]
+                except Exception:pass
+        return {'checked_at':now(),'links':found,'status':'checked'}
     except Exception as e:return {'status':'unavailable','error':str(e)[:140],'checked_at':now(),'links':[]}
 def lookup(name):
     def api(**kw):

@@ -59,11 +59,13 @@ def header(path):
             + '</div><div id="ndaContent" tabindex="-1"></div>')
 
 
-def insert(text, path, version):
+def insert(text, path, version, selection_version=None):
     """Replace an old template header with the shared one."""
     for pattern in OLD:
         text = re.sub(pattern, '', text, count=1, flags=re.S)
     css = '<link rel="stylesheet" href="/shell.css?v=%s">' % version
+    if selection_version:
+        css += '<script defer src="/research-selection.js?v=%s"></script>' % selection_version
     if '</head>' in text:
         text = text.replace('</head>', css + '</head>', 1)
         start = re.search(r'<body[^>]*>', text).end()
@@ -78,12 +80,13 @@ def insert(text, path, version):
 def apply(site):
     shutil.copy(Path(__file__).with_name('shell.css'), site / 'shell.css')
     version = hashlib.sha256((site / 'shell.css').read_bytes()).hexdigest()[:12]
+    selection_version = hashlib.sha256((site / "research-selection.js").read_bytes()).hexdigest()[:12] if (site / "research-selection.js").exists() else None
     done = 0
     for page in sorted(site.rglob('*.html')):
         path = page.relative_to(site).as_posix()
         text = page.read_text()
         if path in ('index.html','equity/market-chart.html') or path.startswith('data/') or 'http-equiv="refresh"' in text or 'id="ndaBar"' in text:
             continue
-        page.write_text(insert(text, path, version))
+        page.write_text(insert(text, path, version, selection_version))
         done += 1
     print('Shared header on', done, 'pages')

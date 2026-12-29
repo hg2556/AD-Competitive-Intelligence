@@ -109,7 +109,7 @@ def make(k,y,name,title,url,kind,level,score,reason,branch,step=None,mode='Disco
 def paper(p,it):
     title=clean(it.get('title',''));abstract=clean(it.get('abstractText',''))
     types=str(it.get('pubTypeList',''));pmid=str(it.get('pmid',''));year=str(it.get('pubYear',''))
-    if not pmid.isdigit() or not year.isdigit() or not has('alzheimer',title) or has(BAD,title+' '+types) or str(it.get('isRetracted','')).lower() in ('y','true'):return
+    if not pmid.isdigit() or not year.isdigit() or not (has('alzheimer',title) or (p['key']=='bbb' and has('alzheimer',abstract) and has('blood.brain barrier|focused ultrasound|transferrin receptor|brain shuttle|neurovascular',title))) or has(BAD,title+' '+types) or str(it.get('isRetracted','')).lower() in ('y','true'):return
     hits=[r for r in p['history'] if has(r'(?<!\w)'+re.escape(r[1])+r'(?!\w)',title)]
     terms=[s for s in TERMS[p['key']] if has(r'(?<!\w)'+r'[\W_]*'.join(map(re.escape,s.split()))+r'(?!\w)',title)]
     if not hits and not terms:return
@@ -118,8 +118,9 @@ def paper(p,it):
     trial=has('clinical trial|randomi[sz]ed|phase [123i]+',title+' '+types)
     intervention=has('treatment|delivery|improves?|protects?|restores?|inhibit|modulat|therap|targeting|reduces?|stimulat|agonist|reverses?|antibody',title)
     if not (trial or intervention or r or terms):return
-    reason=['Alzheimer title +20','named intervention +25' if r else 'pathway phrase +15']
-    score=20+(25 if r else 15)
+    adscore=20 if has('alzheimer',title) else 10
+    reason=['Alzheimer title +20' if adscore==20 else 'Alzheimer abstract +10','named intervention +25' if r else 'pathway phrase +15']
+    score=adscore+(25 if r else 15)
     for flag,value,tag in [(trial,20,'trial language'),(intervention,15,'intervention language'),(bool(abstract),10,'abstract'),(level in ('Cell','Animal','Human'),10,'model identified')]:
         if flag:score+=value;reason.append(tag+' +'+str(value))
     failure=''
@@ -160,11 +161,12 @@ def search(p,assets):
     names=list(TERMS[p['key']])+[r[1] for r in p['history']]+assets[:4]
     errors=[]
     for mode,terms,size in [('core',names,8),('lite',names[:3],16)]:
-        q='SRC:MED AND TITLE:alzheimer* AND ('+' OR '.join('TITLE:"'+t+'"' for t in dict.fromkeys(terms) if re.fullmatch(r'[A-Za-z0-9 -]{3,48}',t))+')'
+        q='SRC:MED AND '+(' (TITLE:alzheimer* OR ABSTRACT:alzheimer*) AND (' if p['key']=='bbb' and mode=='core' else 'TITLE:alzheimer* AND (')+' OR '.join('TITLE:"'+t+'"' for t in dict.fromkeys(terms) if re.fullmatch(r'[A-Za-z0-9 -]{3,48}',t))+')'
         try:
             res=get(base,dict(query=q,format='json',resultType=mode,pageSize=size))
             if 'hitCount' not in res:raise ValueError('No hit count')
             rows=scan(p,assets,res['resultList']['result'])
+            if p['key']=='bbb' and mode=='core' and not rows:continue
             return rows,mode,errors
         except Exception as exc:
             errors.append(str(getattr(exc,'code',type(exc).__name__)))
@@ -307,7 +309,7 @@ def refresh(d,site,prior=None,fixture=None):
         if online:ARCHIVE.write_text(json.dumps(dict(schema=3,updated=d['updated'],archive=audit['archive']),ensure_ascii=False)+'\n')
         message=d['sync']+' • '+str(errors)+' source issues • '+str(len(d['cases']))+' comparisons including proposals'
         if degraded:print('::warning::Europe PMC incomplete on '+', '.join(degraded)+'. Check PubMed fallback in audit.')
-        if gaps:print('::warning::No selected automatic records for '+', '.join(gaps))
+        if gaps:print('::notice::No new records met selection criteria for '+', '.join(gaps)+'; curated and related evidence retained. See audit for source failures.')
         print(('::warning::' if errors else '')+message)
         if os.getenv('GITHUB_STEP_SUMMARY'):
             with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write('\n### Evolution Atlas\n'+message+'\n\n'+json.dumps(health)+'\n')

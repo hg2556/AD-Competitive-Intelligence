@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'), vm=require('node:vm'), fs=require('node:fs');
+let storage={},listeners={},events=0;
+const context={window:{addEventListener:(k,fn)=>listeners[k]=fn,dispatchEvent:()=>events++},document:{readyState:'loading',addEventListener(){}},localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>storage[k]=v},Event:class {}};
+vm.runInNewContext(fs.readFileSync('scripts/research-selection.js','utf8'),context);
+const s=context.window.AtlasSelection;
+assert.equal(s.read().length,0);
+assert.equal(s.toggle('bad'),false);
+for(let i=1;i<=4;i++)assert.equal(s.toggle('AD-000'+i),true);
+assert.equal(s.toggle('AD-0005'),false);
+assert.equal(s.read().join(','),'AD-0001,AD-0002,AD-0003,AD-0004');
+assert.equal(s.toggle('AD-0002',false),true);
+assert.equal(s.toggle('AD-0005'),true);
+assert.equal(s.read().length,4);
+s.write(['AD-0001','AD-0001','x']);assert.equal(s.read().join(','),'AD-0001');
+s.write([]);assert.equal(s.read().length,0);assert.ok(events>=7);
+console.log('Shared comparison selection: identifier, deduplication, limit, removal, persistence and clear checks passed');

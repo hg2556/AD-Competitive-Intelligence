@@ -10,8 +10,10 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 import verification
+from registry_identity import identity
+import fite_evidence
 
-VERSION = '1.0'
+VERSION = '1.1'
 DISCLAIMER = ('Automated evidence review using deterministic rules; no expert approval or independent AI '
               'peer review is implied. Registry facts describe individual studies, not drug efficacy, '
               'commercial prospects or the current fate of the entire program. FITE explanations are '
@@ -34,25 +36,19 @@ def safe(u):
 def direct(t, tid):
     return t.get('source') == 'https://clinicaltrials.gov/study/'+tid
 def exact_identity(asset, aliases, t):
-    terms={norm(x) for x in (t.get('interventions') or [])}
-    parts=asset.split('+')
-    for part in parts:
-        options=[part.split('(')[0], *re.findall(r'\(([^)]+)\)',part)]
-        if len(parts)==1: options += aliases
-        if not any(len(norm(x))>=4 and norm(x) in terms for x in options): return False
-    return True
+    return identity(asset, aliases, t)
 def program_review(row, canonical, dbdrug, registry, trials, asof):
-    claims=[]; holds=[]
+    claims=[]; historical=[]; holds=[]
     if any(v.get('correction') for v in row['publications']):
         holds.append('Correction notice linked; interpretation must not be promoted.')
     for link in canonical['registry']:
         tid=link['id']; t=registry.get(tid); other=trials.get(tid)
-        if not t or not direct(t,tid):
+        if not t or t.get('error') or not direct(t,tid):
             holds.append(tid+': no direct collected registry check');continue
         if not exact_identity(row['asset'],canonical['aliases'],t) or not verification.alzheimer(t):
             holds.append(tid+': exact intervention/combination or Alzheimer indication not established');continue
-        if not good_date(t.get('posted'),asof,365) or not good_date(t.get('checked'),asof,90):
-            holds.append(tid+': missing, future or stale source/check date');continue
+        if not good_date(t.get('posted'),asof,36500) or not good_date(t.get('checked'),asof,90):
+            holds.append(tid+': missing, future or stale collection date; refresh required');continue
         if t.get('status') not in verification.ONGOING | verification.STOPPED | {'COMPLETED','AVAILABLE','NO_LONGER_AVAILABLE','APPROVED_FOR_MARKETING','TEMPORARILY_NOT_AVAILABLE','WITHHELD'}:
             holds.append(tid+': status unavailable');continue
         # Independent consistency check against the separately collected trial-list snapshot.
@@ -65,7 +61,11 @@ def program_review(row, canonical, dbdrug, registry, trials, asof):
         if link.get('conflict') or (other and not check):
             holds.append(tid+': registry collections differ or lack exact agreement; retain recorded state')
             continue
-        claims.append(dict(trial=tid,source=t['source'],date=t['posted'],checked=t['checked'][:10],
+        destination=claims if good_date(t.get('posted'),asof,365) else historical
+        if destination is historical:
+            holds.append(tid+': registry posting older than one year; historical facts only')
+            if not check:continue
+        destination.append(dict(trial=tid,source=t['source'],date=t['posted'],checked=t['checked'][:10],
                            fields=dict(status=t['status'],phase=t.get('phase') or [],conditions=t.get('conditions') or [],interventions=t.get('interventions') or []),
                            level=LABELS[2] if check else LABELS[1],
                            rationale='Exact named intervention, AD indication, dated direct record; '+('status, phase and update date agree across two registry snapshots.' if check else 'second registry snapshot unavailable; direct record only.')))
@@ -75,7 +75,7 @@ def program_review(row, canonical, dbdrug, registry, trials, asof):
              verification.stage_phases(row['stage']) & verification.phases(x['fields'])]
     return dict(asset=row['asset'],baseline=row['baseline'],level=level,recorded_stage=row['stage'],
                 recorded_status=row['status'],registry_assessment=dbdrug['verification']['state'],
-                authorized_review=dbdrug['verification']['state']=='verified',claims=claims,
+                authorized_review=dbdrug['verification']['state']=='verified',claims=claims,historical_trial_facts=historical,
                 stage_corroborated=bool(matches),program_status_verified=False,
                 interpretation='A matching study phase corroborates the recorded phase, not current program-wide status.' if matches else 'No qualifying matching phase established in this review.',
                 holds=list(dict.fromkeys(holds)),dated_leads=sum(bool(x['date']) for x in row['publications']),
@@ -90,7 +90,7 @@ def comparison_review(c, config, asof):
     if not sources or not all(safe(s) for s in sources): reasons.append('Missing or invalid source link')
     if not open_question and (len(sources)<2 or sources[0]==sources[1]): reasons.append('Distinct historical and comparison sources required')
     if not good_date(c.get('checked'),asof,365): reasons.append('Source-check date is missing, future or older than one year')
-    if config and (config['earlier_source']!=sources[0] or (not open_question and (len(sources)<2 or config['later_source']!=sources[1]))): reasons.append('Source mapping mismatch')
+    if config and (not sources or config['earlier_source']!=sources[0] or (not open_question and (len(sources)<2 or config['later_source']!=sources[1]))): reasons.append('Source mapping mismatch')
     if norm(c['earlier'])==norm(c['later']): reasons.append('Identical approaches')
     level=LABELS[0] if reasons else LABELS[3]
     return dict(id=c['id'],categories=c['categories'],level=level,legacy_review=c['review'],
@@ -105,7 +105,7 @@ def comparison_review(c, config, asof):
 def summarize(programs, comparisons):
     base=[x for x in programs.values() if x['baseline']]
     proposed=[x for x in comparisons.values() if x['legacy_review']!='curated']
-    return dict(programs=len(programs),baseline_cohort=len(base),
+    result=dict(programs=len(programs),baseline_cohort=len(base),
                 baseline_with_checked_trial_facts=sum(bool(x['claims']) for x in base),
                 baseline_source_verified_trial_facts=sum(x['level']==LABELS[2] for x in base),
                 baseline_registry_only=sum(x['level']==LABELS[1] for x in base),
@@ -117,6 +117,13 @@ def summarize(programs, comparisons):
                 comparisons=len(comparisons),proposed_comparisons=len(proposed),
                 proposed_machine_reviewed=sum(x['level']==LABELS[3] for x in proposed),
                 proposed_held=sum(x['level']!=LABELS[3] for x in proposed))
+    if any('historical_trial_facts' in x for x in base):
+        result['baseline_with_historical_trial_facts']=sum(bool(x.get('historical_trial_facts')) for x in base)
+    if any('full_text' in x for x in comparisons.values()):
+        result.update(proposed_with_full_text=sum(any(z.get('status')=='retrieved' for z in x.get('full_text',{}).get('sources',[])) for x in proposed),
+                      proposed_with_exact_claim_match=sum(any(z.get('status')=='exact sentence match' for z in x.get('full_text',{}).get('claims',[])) for x in proposed),
+                      proposed_evidence_changes=sum(bool(x.get('full_text',{}).get('changes')) for x in proposed))
+    return result
 def calculate(site,out):
     d=site/'data';db=read(d/'atlas_db.json');asof=day(out['updated'])
     registry={x['nct_id']:x for x in read(d/'registry_checks.json')['records']}
@@ -125,6 +132,10 @@ def calculate(site,out):
     config={x['id']:x for x in read(Path('config/therapy_comparisons.json'))['records']}
     programs={k:program_review(r,out['programs'][k],drugs[k],registry,trials,asof) for k,r in out['recovery']['programs'].items()}
     comparisons={c['id']:comparison_review(c,config.get(c['id']),asof) for c in db['comparisons']}
+    snapshot=fite_evidence.load(d/'fite_evidence.json')
+    for cid,c in comparisons.items():
+        c['full_text']=fite_evidence.public_record(snapshot,config.get(cid),cid)
+        c['limitations'][0]='Full-text screening results, where available, are shown separately; text overlap does not establish claim entailment or causality.'
     return dict(schema=1,rule_version=VERSION,asof=str(asof),method='Deterministic rule-based review; no LLM or human approval',disclaimer=DISCLAIMER,
                 summary=summarize(programs,comparisons),programs=programs,comparisons=comparisons)
 def validate(report,out):
@@ -134,6 +145,9 @@ def validate(report,out):
     for p in report['programs'].values():
         for c in p['claims']:
             if c['level'] not in LABELS[1:3] or c['source']!='https://clinicaltrials.gov/study/'+c['trial'] or not good_date(c['date'],day(report['asof']),365) or not good_date(c['checked'],day(report['asof']),90): raise ValueError('Unsupported trial claim')
+    for p in report['programs'].values():
+        for c in p.get('historical_trial_facts',[]):
+            if c['level']!=LABELS[2] or not good_date(c['checked'],day(report['asof']),90) or not good_date(c['date'],day(report['asof']),36500) or good_date(c['date'],day(report['asof']),365) or c['source']!='https://clinicaltrials.gov/study/'+c['trial']:raise ValueError('Invalid historical fact')
     for c in report['comparisons'].values():
         if c['level']==LABELS[3] and (c['holds'] or not c['sources'] or not all(safe(s['url']) for s in c['sources'])): raise ValueError('Unsupported FITE review')
 def link(u,label):
@@ -149,12 +163,16 @@ def append(path,body):
     path.write_text(s.replace(marker,section(body)+marker,1))
 def program_body(r):
     claims=''.join('<li>'+link(c['source'],c['trial'])+' · '+h(c['level'])+' · '+h(c['fields']['status'])+' · '+h(', '.join(c['fields']['phase']) or 'Phase not reported')+' · updated '+h(c['date'])+'; collected '+h(c['checked'])+'<p>'+h(c['rationale'])+'</p></li>' for c in r['claims'])
+    historical=''.join('<li>'+link(c['source'],c['trial'])+' — '+h(c['fields']['status'])+' (registry posting '+h(c['date'])+'; collected '+h(c['checked'])+')</li>' for c in r.get('historical_trial_facts',[]))
+    if historical:claims+= '<li><b>Historical registry facts (not current status)</b><ul>'+historical+'</ul></li>'
     return '<p><b>'+h(r['level'])+'</b> · '+h(r['interpretation'])+'</p><p>Recorded status: '+h(r['recorded_status'])+'. Program-wide status is not established by automated review.</p><ul>'+claims+'</ul>'+('' if claims else '<p>No eligible exact, current registry claim.</p>')+'<p>Dated evidence leads: '+str(r['dated_leads'])+' · Open-text links: '+str(r['open_text'])+' (not independently interpreted).</p>'+(' <details><summary>Unresolved checks</summary><ul>'+''.join('<li>'+h(x)+'</li>' for x in r['holds'])+'</ul></details>' if r['holds'] else '')
 def comparison_body(r):
-    return '<p><b>'+h(r['level'])+'</b> · '+h(r['source_checked'])+' (recorded source-check date)</p><dl>'+''.join('<dt><b>'+h(k)+'</b></dt><dd>'+h(v)+'</dd>' for k,v in [('Why the comparison makes sense',r['logic']),('What remains unresolved',r['remaining_uncertainty'])])+'</dl><p>'+ ' · '.join(link(s['url'],s['role']) for s in r['sources'])+'</p><ul>'+''.join('<li>'+h(x)+'</li>' for x in r['limitations']+r['holds'])+'</ul>'
+    evidence=fite_evidence.render(r.get('full_text',{}))
+    return evidence+ '<p><b>'+h(r['level'])+'</b> · '+h(r['source_checked'])+' (recorded source-check date)</p><dl>'+''.join('<dt><b>'+h(k)+'</b></dt><dd>'+h(v)+'</dd>' for k,v in [('Why the comparison makes sense',r['logic']),('What remains unresolved',r['remaining_uncertainty'])])+'</dl><p>'+ ' · '.join(link(s['url'],s['role']) for s in r['sources'])+'</p><ul>'+''.join('<li>'+h(x)+'</li>' for x in r['limitations']+r['holds'])+'</ul>'
 def render(site,report):
     s=report['summary']
     summary=f'<p><b>{s["baseline_cohort"]}</b> historical baseline records · <b>{s["baseline_with_checked_trial_facts"]}</b> with checked trial facts ({s["baseline_source_verified_trial_facts"]} cross-snapshot verified) · <b>{s["baseline_no_qualifying_trial_facts"]}</b> without qualifying trial facts. {s["baseline_stage_corroborated"]} have corroborating study phase; {s["baseline_program_status_unresolved"]} program-wide status conclusions remain unverified by this method.</p><p>{s["proposed_machine_reviewed"]}/{s["proposed_comparisons"]} proposed FITE comparisons machine-reviewed for structure and source mapping; {s["proposed_held"]} held. No expert approvals issued.</p>'
+    summary+=f'<p>{s.get("baseline_with_historical_trial_facts",0)} baseline programs have separately labeled historical registry facts; they do not count as current. {s.get("proposed_with_full_text",0)}/{s["proposed_comparisons"]} proposed comparisons have at least one retrieved open article; {s.get("proposed_with_exact_claim_match",0)} have an exact sentence match, not independent scientific verification. {s.get("proposed_evidence_changes",0)} have detected evidence changes in the most recent collection.</p>'
     rows=''.join('<li><a href="/drugs/'+h(k)+'/">'+h(r['asset'])+'</a> · '+h(r['level'])+'</li>' for k,r in report['programs'].items() if r['baseline'])
     append(site/'quality/index.html',summary+'<details><summary>Baseline program results</summary><ul>'+rows+'</ul></details><p><a href="/data/scientific-adjudication.json">Reproducible evidence and review records</a></p>')
     append(site/'evolution/index.html',summary+'<p>Open each FITE comparison for the reasoning, source roles, limitations and unresolved questions.</p>')
@@ -171,15 +189,20 @@ def verify_site(site):
     trials={x['nct_id']:x for x in read(d/'clinical_trials.json')['trials']}
     drugs={x['id']:x for x in db['drugs']}
     asof=day(report['asof'])
-    if report['rule_version']!=VERSION or asof!=day(out['updated']): raise ValueError('Review version or snapshot mismatch')
+    if report['rule_version'] not in ('1.0',VERSION) or asof!=day(out['updated']): raise ValueError('Review version or snapshot mismatch')
     for pid,r in report['programs'].items():
         expected=program_review(out['recovery']['programs'][pid],out['programs'][pid],drugs[pid],registry,trials,asof)
-        if expected!=r: raise ValueError('Scientific claim cannot be reproduced: '+pid)
+        if report['rule_version']==VERSION and expected!=r: raise ValueError('Scientific claim cannot be reproduced: '+pid)
         if (site/'drugs'/pid/'index.html').read_text().count('id="autonomous-scientific-review"')!=1: raise ValueError('Missing/duplicate review page: '+pid)
     cases={c['id']:c for c in db['comparisons']}
     if set(cases)!=set(report['comparisons']): raise ValueError('Comparison scope mismatch')
     for cid,r in report['comparisons'].items():
         c=cases[cid]
+        ft=r.get('full_text',{})
+        if report['rule_version']==VERSION and ft.get('state')=='automated passage screening only':
+            stored=fite_evidence.load(d/'fite_evidence.json')['records'].get(cid,{})
+            if any(ft.get(k)!=v for k,v in stored.items()) or not stored:raise ValueError('FITE evidence snapshot mismatch: '+cid)
+            if any(x['url'] not in c['sources'] for x in ft.get('sources',[])):raise ValueError('Unlinked literature evidence: '+cid)
         if [x['url'] for x in r['sources']]!=c['sources'] or r['legacy_review']!=c['review']: raise ValueError('Comparison source or authorization mismatch: '+cid)
         for key,name in [('historical_observation','observed'),('possible_explanation','hypothesis'),('design_difference','difference'),('later_result','result'),('remaining_uncertainty','uncertainty')]:
             if r[key]!=c[name]: raise ValueError('Comparison claim changed: '+cid)

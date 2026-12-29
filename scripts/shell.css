@@ -22,3 +22,5 @@
 @media(max-width:900px){.ndaBar .ndaMain{margin:0;width:100%}.ndaBar .ndaLogo{padding-bottom:0}}
 @media(max-width:560px){.ndaBar .ndaMain{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 12px}.ndaBar .ndaMain a{font-size:14px;padding:8px 0}.ndaBar .ndaSub div{flex-wrap:nowrap;overflow-x:auto;gap:20px}}
 @media print{.ndaBar{display:none}}
+.ndaSelectionTray{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px max(12px,calc((100% - 1160px)/2));background:#f4f8f5;font-size:13px}.ndaSelectionTray button,.ndaSelectionTray a{padding:5px 9px;border:1px solid #aac4b8;border-radius:5px;background:#fff;color:#125b4f;text-decoration:none;font:inherit;cursor:pointer}
+.ndaInlinePick{font:inherit;font-size:.72rem;margin-inline:5px;padding:2px 5px;color:#125b4f;background:#f4f8f5;border:1px solid #a9beb5;border-radius:4px;cursor:pointer}.ndaInlinePick[aria-pressed=true]{background:#d5ece1;border-color:#176b58}

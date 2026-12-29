@@ -101,7 +101,8 @@ def integrated(site,text,data):
 
 def signals(stamp):
     """Only day-resolved, source-linked observations in two full 30-day windows."""
-    from datetime import date
+    from datetime import date, timedelta
+    import calendar
     end=date.fromisoformat(stamp[:10])
     def load(key,collection):
         try:return json.loads((Path('data')/(key+'.json')).read_text())[collection]
@@ -130,7 +131,8 @@ def signals(stamp):
 
 def homepage_briefing(feed, stamp):
     """Read-only selection from the unified feed. Scores are editorial heuristics, not verification."""
-    from datetime import date
+    from datetime import date, timedelta
+    import calendar
     end=date.fromisoformat(stamp[:10])
     def day(v):
         try:return date.fromisoformat(v)
@@ -186,6 +188,7 @@ def homepage_briefing(feed, stamp):
         if by and d and d<=end<=by and (by-end).days<=180 and (end-d).days<=180 and source(r.get('source')) and re.search(r'(?:topline|top-line|results|readout)',r.get('title',''),re.I):
             catalysts.append(dict(title=r['title'],date=r.get('window') or str(by),sort=str(by),company=r.get('company',''),basis='Company guidance · not reconfirmed',source=r['source'],source_date=str(d)))
     catalysts.sort(key=lambda r:r['sort'])
+    timeline=[dict(r,kind='Company guidance',precision='window',earliest=str(end),latest=r['sort']) for r in catalysts]
     catalysts=catalysts[:1]
     rows=[]
     for r in feed.get('calendar',[]):
@@ -198,4 +201,22 @@ def homepage_briefing(feed, stamp):
         rows.append(dict(title=r['title'],date=str(d) if d else month,sort=str(d) if d else month+'-31',company=r.get('company',''),basis='Registry estimated primary completion · not readout',source=r['source'],phase=' / '.join(r['phase']),trial=trial))
     rows.sort(key=lambda r:(r['sort'],0 if 'Phase 3' in r['phase'] else 1,r['trial']))
     catalysts.extend(rows[:3-len(catalysts)])
-    return dict(asof=str(end),development=development,catalysts=catalysts,eligible=len(selected))
+    for r in rows:
+        d=day(r['date'])
+        if d:
+            earliest=latest=d
+        else:
+            try:
+                year,month=map(int,r['date'].split('-'))
+                earliest=date(year,month,1);latest=date(year,month,calendar.monthrange(year,month)[1])
+            except (ValueError,TypeError):continue
+        if latest>=end and earliest<=end+timedelta(days=90):
+            timeline.append(dict(r,kind='Clinical completion',precision='day' if d else 'month',earliest=str(earliest),latest=str(latest)))
+    timeline=[r for r in timeline if day(r['earliest'])<=end+timedelta(days=90) and day(r['latest'])>=end]
+    # Guidance is a window, not a point estimate. Keep its original deadline visible.
+    def category(r):
+        if r['category']=='Scientific publication':return 'Scientific'
+        if r['category'] in ('Transaction','Financing or strategy'):return 'Commercial'
+        return 'Clinical'
+    developments=[dict(r,topic=category(r)) for r in sorted(selected,key=lambda r:(r['date'],r['score'],r['title']),reverse=True)]
+    return dict(asof=str(end),development=development,catalysts=catalysts,eligible=len(selected),developments=developments,timeline=timeline)
