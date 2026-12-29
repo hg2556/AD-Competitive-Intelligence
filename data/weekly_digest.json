@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:30:41.453227+00:00",
+  "last_updated": "2026-12-29T00:14:05.197015+00:00",
   "records": [
     {
       "id": "f536d2064c5bde141638ce00",
@@ -973,6 +973,39 @@
       "source_type": ""
     },
     {
+      "id": "dd6b5234cb1be71036dba8e1",
+      "category": "Company announcement",
+      "date": "2026-12-23T17:58:50.226355+00:00",
+      "title": "[Newly discovered historical source] Acadia Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027",
+      "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-present-at-the-45th-annual-j-p--morgan-healthcare-conference-on-january-12-2027",
+      "review_status": "Pending review",
+      "detail": {
+        "id": "b01901ecd2bb94ad81d7",
+        "company": "Acadia Pharmaceuticals",
+        "title": "Acadia Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027",
+        "published": "2026-12-22",
+        "published_raw": "2026-12-22T21:05:00.000Z",
+        "first_detected": "2026-12-23T17:58:50.226355+00:00",
+        "matched_keywords": [
+          "Alzheimer",
+          "Alzheimer’s"
+        ],
+        "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-present-at-the-45th-annual-j-p--morgan-healthcare-conference-on-january-12-2027",
+        "review_status": "Pending review",
+        "collection_method": "official HTML",
+        "date_status": "article publication metadata or visible dateline",
+        "summary": "Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced that it will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, CA. Catherine Owen Adams, Chief Executive Officer, will represent the company during a session scheduled on Tuesday, January 12, 2027, at 9:45 a.m. Pacific Time / 12:45 p.m. Eastern Time. A live webcast of Acadia’s presentation will be accessible on the company’s website, acadia.com , under the investors section, and an archived recording will be available on the website for approximately one month following the presentation. About Acadia Pharmaceuticals Acadia is committed to turning scientific promise into meaningful innovation that makes the difference for underserved neurological and rare disease communities around the world. Our commercial portfolio includes the first and only FDA-approved treatments for Parkinson’s disease psychosis and Rett syndrome. We are developing the next wave of therapeutic advancements with a robust and",
+        "relevance_basis": "article body only; review relevance",
+        "candidate_matches": []
+      },
+      "classification": "Newly discovered historical source",
+      "date_basis": "Detection date only; not a recent event",
+      "event_date": null,
+      "publication_date": "2026-12-22T00:00:00+00:00",
+      "first_detected": "2026-12-23T17:58:50.226355+00:00",
+      "source_type": ""
+    },
+    {
       "id": "837b1ad65f3198d765b05317",
       "category": "Screened alert",
       "date": "2026-12-22T01:31:59.491456+00:00",
@@ -1005,51 +1038,18 @@
       "publication_date": null,
       "first_detected": "2026-12-22T01:31:59.491456+00:00",
       "source_type": "pubmed"
-    },
-    {
-      "id": "dd6b5234cb1be71036dba8e1",
-      "category": "Company announcement",
-      "date": "2026-12-22T00:00:00+00:00",
-      "title": "[Recent publication] Acadia Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027",
-      "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-present-at-the-45th-annual-j-p--morgan-healthcare-conference-on-january-12-2027",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "b01901ecd2bb94ad81d7",
-        "company": "Acadia Pharmaceuticals",
-        "title": "Acadia Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027",
-        "published": "2026-12-22",
-        "published_raw": "2026-12-22T21:05:00.000Z",
-        "first_detected": "2026-12-23T17:58:50.226355+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s"
-        ],
-        "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-present-at-the-45th-annual-j-p--morgan-healthcare-conference-on-january-12-2027",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced that it will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, CA. Catherine Owen Adams, Chief Executive Officer, will represent the company during a session scheduled on Tuesday, January 12, 2027, at 9:45 a.m. Pacific Time / 12:45 p.m. Eastern Time. A live webcast of Acadia’s presentation will be accessible on the company’s website, acadia.com , under the investors section, and an archived recording will be available on the website for approximately one month following the presentation. About Acadia Pharmaceuticals Acadia is committed to turning scientific promise into meaningful innovation that makes the difference for underserved neurological and rare disease communities around the world. Our commercial portfolio includes the first and only FDA-approved treatments for Parkinson’s disease psychosis and Rett syndrome. We are developing the next wave of therapeutic advancements with a robust and",
-        "relevance_basis": "article body only; review relevance",
-        "candidate_matches": []
-      },
-      "classification": "Recent publication",
-      "date_basis": "Source publication date; underlying event not independently verified",
-      "event_date": null,
-      "publication_date": "2026-12-22T00:00:00+00:00",
-      "first_detected": "2026-12-23T17:58:50.226355+00:00",
-      "source_type": ""
     }
   ],
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
       "count": 30,
-      "source_date": "2026-12-28T21:27:12.516162+00:00"
+      "source_date": "2026-12-28T21:30:41.453227+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 480,
-      "source_date": "2026-12-28T20:32:57.322698+00:00"
+      "source_date": "2026-12-29T00:05:33.671416+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
@@ -1059,20 +1059,19 @@
     "pipeline_history.json": {
       "status": "available",
       "count": 197,
-      "source_date": "2026-12-28T21:30:41.398429+00:00"
+      "source_date": "2026-12-29T00:14:05.139170+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 328,
-      "source_date": "2026-12-28T21:30:24.183024+00:00"
+      "source_date": "2026-12-29T00:13:58.286532+00:00"
     }
   },
-  "window_start": "2026-12-21T21:30:41.453247+00:00",
-  "window_end": "2026-12-28T21:30:41.453247+00:00",
+  "window_start": "2026-12-22T00:14:05.197045+00:00",
+  "window_end": "2026-12-29T00:14:05.197045+00:00",
   "classification_counts": {
-    "Newly discovered historical source": 26,
-    "Undated source lead": 3,
-    "Recent publication": 1
+    "Newly discovered historical source": 27,
+    "Undated source lead": 3
   },
   "first_seen_ledger": {
     "aaf45c6eec2b220665cf925a": "2026-12-12T22:23:41.628687+00:00",

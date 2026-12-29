@@ -1,0 +1,789 @@
+{
+  "schema": 1,
+  "checked": "2026-12-29T00:02:35.386203+00:00",
+  "records": {
+    "S01": {
+      "claim_sha256": "e0a5eaf528d0e4636a8f59e9689187c8dfb30f76b9272c8776bd03f5d4223aa3",
+      "signature": "8208a0a420b39abb5292cf8c1b0e8367be9be99473e66c52a2df599bf37148f7",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486635/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001576885/000162828026080412/acumen_altitude-adxtlrx2.htm",
+          "status": "not a supported literature identifier"
+        },
+        {
+          "url": "https://www.neurologylive.com/view/alzheimer-agent-sabirnetug-misses-primary-endpoint-acumen-halts-development",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S02": {
+      "claim_sha256": "02334e5da06b6a9401057f741ba3e4160ae96a9e32211d86f13c349a446d6e32",
+      "signature": "33ede8c37ad68e31c04a792cf7ca7cda968c63fbcb6e3d1ce45e71fc2515dfbd",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35542991/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37459141/",
+          "status": "open full text unavailable"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [
+        {
+          "pmid": "43127839",
+          "date": "2026 Dec",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43127839/",
+          "title": "Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation."
+        },
+        {
+          "pmid": "43195436",
+          "date": "2026",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
+          "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy."
+        }
+      ],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S03": {
+      "claim_sha256": "befcfaeaa50268ae8204b8b568f50aeebb1927f367760bb7a980820f2123e0fb",
+      "signature": "4feeb168eb5edbfc20f3f55c8e90e339d1dc2ce2860ffa60e2026d3bede2c6c2",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27863809/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://investors.biogen.com/node/30601",
+          "status": "not a supported literature identifier"
+        },
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/11/17/3405221/0/en/biogen-s-diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-early-alzheimer-s-disease.html",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S04": {
+      "claim_sha256": "bff14aaba27890ebbd164a9d7f99b6dd6990c10f666afcaface03a00e9a3600a",
+      "signature": "da5bc781140754bcdaa9fcac2afb7427cb6b6da9c08933780d9de3b7c439e451",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35696185/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        },
+        {
+          "url": "https://www.alzheimer-europe.org/news/johnson-johnson-discontinues-autonomy-tau-antibody-study-ad",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S05": {
+      "claim_sha256": "afba1af999afdf6dc3c3dce07621bb8629465e1ef1c3f485a05ff1b8396d4b36",
+      "signature": "37fa3cc11043d4bba5b200e9980057cd7dfa3a412e8647c4c8376022185b931a",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2925195/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://www.neurologylive.com/view/soluble-tnf-inhibitor-xpro-shows-mixed-results-phase-2-mindful-trial-alzheimers",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S07": {
+      "claim_sha256": "e84956a9ddf3eeb6009a12b7205ea473d49af3e55da3ead96bc1393f4c28bf9f",
+      "signature": "822bec01cc469d53850358cc327f7e0bca6e9ed5b4dc7003a42a5975024d5cba",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149154/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12725711/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S08": {
+      "claim_sha256": "3e665b0c3ac9f36987c9657510a1e7669430c674460afd28aa67b797dd8ab736",
+      "signature": "9dd731bffdda68caa628322a191dcf8dad3b7bc8b45f4ba702f2dd48951fc8a7",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26822146/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12739747/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S09": {
+      "claim_sha256": "c253d2696b4aaaa34485c4223ea84303a0b376433975b169921b3de1f866ebef",
+      "signature": "ec7c151a27b050f2c4b909d3e26f1567dc14acb8729b7145a4edad13042e0122",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159618/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s40265-025-02250-5",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S10": {
+      "claim_sha256": "d56a6077ff2f401b6c008dc0d0923ae8b555a9db15900ebd5454abeae251a2ee",
+      "signature": "04c4a67f316a1ac3923327de2d09d664cab5f44bc4594de2b5d4b41eeecd47f2",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9109749/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102054/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        },
+        {
+          "url": "https://finviz.com/news/424703/bristol-myers-squibb-presents-first-clinical-data-from-two-phase-3-studies-in-the-adept-program-evaluating-karxt-for-psychosis-associated-with-alzheimers-disease",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S11": {
+      "claim_sha256": "ee291188674d927146d7e3e479787618c47293171b5ac14d5f5ca92ad9f29189",
+      "signature": "a3d146a79d67de5e16a6ad37fdafe5f6f8d3a213b70fd768401aacec1d79f31e",
+      "sources": [
+        {
+          "url": "https://www.fiercebiotech.com/biotech/merck-halts-ph-2-alzheimers-trial-after-neuphoria-small-molecule-underwhelms",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S12": {
+      "claim_sha256": "40876c88bf07c3d21b6048433f4e07123d34dd01c655ad0746a3db5e9a70e7dc",
+      "signature": "a9e453c809b3c9c958f8be19db1e2594a3e4e7e7e5da9439c15648d42129c283",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7388906/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10828186/",
+          "status": "open full text unavailable"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S13": {
+      "claim_sha256": "043a7905a70cadf4f0c1b57d2282f594f841f89201e237b0aa4a316f9a023636",
+      "signature": "6d8b00718e8fa5603b767ddaebaf3b0ff467456a21ef19e9afa90bb165892bd6",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20733306/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11713541",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S15": {
+      "claim_sha256": "f39a001892f3ac45e93ba16ad8d1d497fa4b67e9e170d52b77aee10691218f83",
+      "signature": "c7e4c8cc48b64a4e2bb0bdb6b765b0a08bdbb4f1105003472fc4898a96d5a155",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20376313/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40394335/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [
+        {
+          "pmid": "43239668",
+          "date": "2027 Feb 1",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43239668/",
+          "title": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model."
+        }
+      ],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S16": {
+      "claim_sha256": "fa52f3f62196c2d9648f589ecec45f8afda40f9d51c4252b830d56139a3a86e6",
+      "signature": "5b6e7c8017f499983ea65cd9e93e408929ef7e51d0f4c46c4dababec3e6f3fcd",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32568367/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://www.eurekalert.org/news-releases/1102216",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S19": {
+      "claim_sha256": "1964610401d03534c11c0948c369576ad8b082355ec68b00b16726c7390f0193",
+      "signature": "d1eaa197ec6768561f103f2d91af634ed095063a267b6b2ee00df90e0e1e7e20",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35542991/",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://physicsworld.com/a/focused-ultrasound-plus-plaque-reducing-drugs-could-slow-alzheimers-progression/",
+          "status": "not a supported literature identifier"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38169490/",
+          "status": "open full text unavailable"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S20": {
+      "claim_sha256": "4ec8c70a5aeca75ecd585a5a2a600c8f961f08682566205676fa84d511c80ba0",
+      "signature": "2952c259bcc29783baa783cd029accabbf38252aa7b0c5e059e6361c8685a435",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5885277",
+          "status": "open full text unavailable"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12740129/",
+          "status": "retrieval failed",
+          "error": "ValueError"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7194314",
+          "status": "open full text unavailable"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S21": {
+      "claim_sha256": "cc7421436757b7b50cda8a83ca168a5b770ce10530c47d856ab31c7e3c359e56",
+      "signature": "f9150b33ac3267ecf02d697e18b78e940ef9235d14e8380ef76cd7216a98d62e",
+      "sources": [
+        {
+          "url": "https://neurologylive.com/view/synaptic-agent-fosgonimeton-falls-short-phase-2-3-lift-ad-trial-mild-moderate-alzheimers",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    },
+    "S22": {
+      "claim_sha256": "ef7bf527831c65fc5d1de2c80434d752bb875bf99b0192cb42fe3da1d854d62d",
+      "signature": "146986c5eb5c08283179a4592c7ef5533c0cbaedde8329e92d0e9aa3b2ed5693",
+      "sources": [
+        {
+          "url": "https://www.neurologylive.com/view/simufilam-fails-meet-key-end-points-phase-3-ad-trial",
+          "status": "not a supported literature identifier"
+        }
+      ],
+      "claims": [
+        {
+          "field": "observed",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "hypothesis",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "difference",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "later_result",
+          "status": "full text unavailable"
+        },
+        {
+          "field": "uncertainty",
+          "status": "full text unavailable"
+        }
+      ],
+      "changes": [],
+      "initial": true,
+      "literature_leads": [],
+      "history": [],
+      "last_successful_sources": {}
+    }
+  },
+  "health": {
+    "comparisons": 18,
+    "retrieved_articles": 0,
+    "retrieval_failures": 11,
+    "unsupported_or_unavailable": 26
+  }
+}

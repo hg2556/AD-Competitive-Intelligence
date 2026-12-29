@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:30:29.257881+00:00",
+  "last_updated": "2026-12-29T00:14:03.419644+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -30,6 +30,37 @@
             "Placebo",
             "Masitinib (4.5)",
             "Standard of care"
+          ],
+          "intervention_details": [
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "Placebo Oral Tablet"
+              ],
+              "groups": [
+                "Placebo & SOC"
+              ]
+            },
+            {
+              "name": "Masitinib (4.5)",
+              "type": "DRUG",
+              "aliases": [
+                "AB1010"
+              ],
+              "groups": [
+                "Masitinib (4.5) & SOC"
+              ]
+            },
+            {
+              "name": "Standard of care",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Masitinib (4.5) & SOC",
+                "Placebo & SOC"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-12",
@@ -192,6 +223,26 @@
             "GnRH, gonadorelin acetate",
             "0.9% NaCl"
           ],
+          "intervention_details": [
+            {
+              "name": "GnRH, gonadorelin acetate",
+              "type": "DRUG",
+              "aliases": [
+                "Lutrelef"
+              ],
+              "groups": [
+                "Pulsatile GnRH pump treatment"
+              ]
+            },
+            {
+              "name": "0.9% NaCl",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Pulsatile placebo pump treatment"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-12",
             "type": "ESTIMATED"
@@ -247,6 +298,25 @@
             "ACP-204",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "ACP-204",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "ACP-204 30 mg",
+                "ACP-204 60 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-01",
             "type": "ESTIMATED"
@@ -290,6 +360,16 @@
           "status": "TERMINATED",
           "interventions": [
             "Experimental: ALZ-801"
+          ],
+          "intervention_details": [
+            {
+              "name": "Experimental: ALZ-801",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Experimental: ALZ-801"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-03-11",
@@ -335,6 +415,24 @@
           "interventions": [
             "buntanetap/posiphen",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "buntanetap/posiphen",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "buntanetap"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-12",
@@ -542,6 +640,24 @@
             "AR1001",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "AR1001",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Group A - Active Comparator"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Group B - Placebo Comparator"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-06-29",
             "type": "ACTUAL"
@@ -585,6 +701,38 @@
             "DMB-I (INN: Latrepirdine)",
             "Memantine Hydrochloride 20 MG",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "DMB-I (INN: Latrepirdine)",
+              "type": "DRUG",
+              "aliases": [
+                "Latrepirdine, Dimebon®"
+              ],
+              "groups": [
+                "DMB-I (INN: Latrepirdine)",
+                "DMB-I (INN: Latrepirdine) + Memantine Hydrochloride"
+              ]
+            },
+            {
+              "name": "Memantine Hydrochloride 20 MG",
+              "type": "DRUG",
+              "aliases": [
+                "Akatinol Memantine®"
+              ],
+              "groups": [
+                "DMB-I (INN: Latrepirdine) + Memantine Hydrochloride",
+                "Placebo + Memantine Hydrochloride"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo + Memantine Hydrochloride"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-05",
@@ -658,6 +806,24 @@
           "interventions": [
             "KarXT",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "KarXT",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "KarXT"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-11-19",
@@ -739,6 +905,28 @@
             "KarXT",
             "KarX-EC"
           ],
+          "intervention_details": [
+            {
+              "name": "KarXT",
+              "type": "DRUG",
+              "aliases": [
+                "Xanomeline and Trospium Chloride capsule, BMS-986510"
+              ],
+              "groups": [
+                "KarXT+KarX-EC"
+              ]
+            },
+            {
+              "name": "KarX-EC",
+              "type": "DRUG",
+              "aliases": [
+                "Xanomeline enteric capsules, BMS-986519"
+              ],
+              "groups": [
+                "KarXT+KarX-EC"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2029-06-22",
             "type": "ESTIMATED"
@@ -779,6 +967,24 @@
           "interventions": [
             "Tricaprilin",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Tricaprilin",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Tricaprilin"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2030-01",
@@ -829,6 +1035,28 @@
           "interventions": [
             "Placebo oral tablet",
             "extended release metformin"
+          ],
+          "intervention_details": [
+            {
+              "name": "Placebo oral tablet",
+              "type": "DRUG",
+              "aliases": [
+                "Placebo"
+              ],
+              "groups": [
+                "metformin non-users"
+              ]
+            },
+            {
+              "name": "extended release metformin",
+              "type": "DRUG",
+              "aliases": [
+                "Metformin"
+              ],
+              "groups": [
+                "metformin users"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-04-23",
@@ -966,6 +1194,35 @@
             "Lecanemab",
             "Matching Placebo (E2814)"
           ],
+          "intervention_details": [
+            {
+              "name": "E2814",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "E2814 plus lecanemab"
+              ]
+            },
+            {
+              "name": "Lecanemab",
+              "type": "DRUG",
+              "aliases": [
+                "BAN2401"
+              ],
+              "groups": [
+                "E2814 plus lecanemab",
+                "Matching placebo (E2814) plus lecanemab"
+              ]
+            },
+            {
+              "name": "Matching Placebo (E2814)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching placebo (E2814) plus lecanemab"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-04",
             "type": "ESTIMATED"
@@ -995,6 +1252,42 @@
             "E2814",
             "Lecanemab",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "E2814",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "E2814 Dose A + Lecanemab",
+                "E2814 Dose B + Lecanemab",
+                "E2814 Dose C + Lecanemab",
+                "E2814 Dose D + Lecanemab"
+              ]
+            },
+            {
+              "name": "Lecanemab",
+              "type": "DRUG",
+              "aliases": [
+                "BAN2401",
+                "LEQEMBI"
+              ],
+              "groups": [
+                "E2814 Dose A + Lecanemab",
+                "E2814 Dose B + Lecanemab",
+                "E2814 Dose C + Lecanemab",
+                "E2814 Dose D + Lecanemab",
+                "Placebo + Lecanemab"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo + Lecanemab"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12-03",
@@ -1060,6 +1353,29 @@
           "interventions": [
             "Lecanemab",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Lecanemab",
+              "type": "DRUG",
+              "aliases": [
+                "BAN2401"
+              ],
+              "groups": [
+                "A3 Trial: Lecanemab 5 mg/kg + 10 mg/kg (Core Study)",
+                "A3 and A45 Trial: Lecanemab 10 mg/kg (Extension Phase)",
+                "A45 Trial: Lecanemab 5 mg/kg + 10 mg/kg (Core Study)"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "A3 Trial: Placebo (Core Study)",
+                "A45 Trial: Placebo (Core Study)"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-12-21",
@@ -1176,6 +1492,26 @@
             "Donanemab",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Donanemab",
+              "type": "DRUG",
+              "aliases": [
+                "LY3002813"
+              ],
+              "groups": [
+                "Donanemab"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-11",
             "type": "ESTIMATED"
@@ -1252,6 +1588,26 @@
           "interventions": [
             "Remternetug",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Remternetug",
+              "type": "DRUG",
+              "aliases": [
+                "LY3372993"
+              ],
+              "groups": [
+                "Remternetug"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2029-04",
@@ -1381,6 +1737,81 @@
             "Lecanemab",
             "Matching Placebo (E2814)"
           ],
+          "intervention_details": [
+            {
+              "name": "Gantenerumab",
+              "type": "DRUG",
+              "aliases": [
+                "RO4909832"
+              ],
+              "groups": [
+                "Gantenerumab"
+              ]
+            },
+            {
+              "name": "Solanezumab",
+              "type": "DRUG",
+              "aliases": [
+                "LY2062430"
+              ],
+              "groups": [
+                "Solanezumab"
+              ]
+            },
+            {
+              "name": "Matching Placebo (Gantenerumab)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching placebo (Gantenerumab)"
+              ]
+            },
+            {
+              "name": "Matching Placebo (Solanezumab)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching Placebo (Solanezumab)"
+              ]
+            },
+            {
+              "name": "Gantenerumab",
+              "type": "DRUG",
+              "aliases": [
+                "RO4909832"
+              ],
+              "groups": [
+                "Gantenerumab Open Label Extension"
+              ]
+            },
+            {
+              "name": "E2814",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "E2814 plus lecanemab"
+              ]
+            },
+            {
+              "name": "Lecanemab",
+              "type": "DRUG",
+              "aliases": [
+                "BAN2401"
+              ],
+              "groups": [
+                "E2814 plus lecanemab",
+                "Matching placebo (E2814) plus lecanemab"
+              ]
+            },
+            {
+              "name": "Matching Placebo (E2814)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching placebo (E2814) plus lecanemab"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-04",
             "type": "ESTIMATED"
@@ -1433,6 +1864,24 @@
             "Rotigotine 4Mg/24Hrs Patch",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Rotigotine 4Mg/24Hrs Patch",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Rotigotine 4 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-07",
             "type": "ESTIMATED"
@@ -1474,6 +1923,18 @@
           "status": "RECRUITING",
           "interventions": [
             "Donepezil"
+          ],
+          "intervention_details": [
+            {
+              "name": "Donepezil",
+              "type": "DRUG",
+              "aliases": [
+                "Aricept"
+              ],
+              "groups": [
+                "Cognitive remediation + Donepezil"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-08",
@@ -1551,6 +2012,24 @@
             "Levetiracetam 500mg",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Levetiracetam 500mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Levetiracetam 500 mg/12h"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-12",
             "type": "ESTIMATED"
@@ -1581,6 +2060,25 @@
           "interventions": [
             "Levetiracetam",
             "Placebo oral capsule"
+          ],
+          "intervention_details": [
+            {
+              "name": "Levetiracetam",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Early Alzheimer's Disease Group High Dose",
+                "Early Alzheimer's Disease Group Low Dose"
+              ]
+            },
+            {
+              "name": "Placebo oral capsule",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Early Alzheimer's Disease Group Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-02-16",
@@ -1632,6 +2130,24 @@
             "Guanfacine",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Guanfacine",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Guanfacine"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2024-08-05",
             "type": "ESTIMATED"
@@ -1682,6 +2198,28 @@
             "Escitalopram",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Escitalopram",
+              "type": "DRUG",
+              "aliases": [
+                "Lexapro"
+              ],
+              "groups": [
+                "Escitalopram"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "non-applicable"
+              ],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2024-04-05",
             "type": "ACTUAL"
@@ -1723,6 +2261,32 @@
             "Nilotinib BE 84mg",
             "Nilotinib BE 112 mg",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Nilotinib BE 84mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm B: Experimental Low Dose"
+              ]
+            },
+            {
+              "name": "Nilotinib BE 112 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm C: Experimental High Dose"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm A: Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-12-31",
@@ -1766,6 +2330,24 @@
           "interventions": [
             "MLC 901",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "MLC 901",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "MLC901"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2029-02",
@@ -1894,6 +2476,26 @@
             "Piromelatine 20 mg",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Piromelatine 20 mg",
+              "type": "DRUG",
+              "aliases": [
+                "Neu-P11"
+              ],
+              "groups": [
+                "Piromelatine 20 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2024-09-12",
             "type": "ACTUAL"
@@ -1984,6 +2586,24 @@
             "Semagludtide",
             "Placebo (semaglutide)"
           ],
+          "intervention_details": [
+            {
+              "name": "Semagludtide",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Oral Semaglutide"
+              ]
+            },
+            {
+              "name": "Placebo (semaglutide)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo (semagludtide)"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-09-16",
             "type": "ACTUAL"
@@ -2008,6 +2628,19 @@
           "status": "NOT_YET_RECRUITING",
           "interventions": [
             "Metformin combined with other interventions"
+          ],
+          "intervention_details": [
+            {
+              "name": "Metformin combined with other interventions",
+              "type": "DRUG",
+              "aliases": [
+                "Candesartan, multivitamin-mineral tablets containing vitamin D and calcium, increased oral hygiene and a tooth lozenge (CariGuard®)",
+                "Combination group"
+              ],
+              "groups": [
+                "Intervention - Metformin"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2031-09-30",
@@ -2135,6 +2768,81 @@
             "Lecanemab",
             "Matching Placebo (E2814)"
           ],
+          "intervention_details": [
+            {
+              "name": "Gantenerumab",
+              "type": "DRUG",
+              "aliases": [
+                "RO4909832"
+              ],
+              "groups": [
+                "Gantenerumab"
+              ]
+            },
+            {
+              "name": "Solanezumab",
+              "type": "DRUG",
+              "aliases": [
+                "LY2062430"
+              ],
+              "groups": [
+                "Solanezumab"
+              ]
+            },
+            {
+              "name": "Matching Placebo (Gantenerumab)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching placebo (Gantenerumab)"
+              ]
+            },
+            {
+              "name": "Matching Placebo (Solanezumab)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching Placebo (Solanezumab)"
+              ]
+            },
+            {
+              "name": "Gantenerumab",
+              "type": "DRUG",
+              "aliases": [
+                "RO4909832"
+              ],
+              "groups": [
+                "Gantenerumab Open Label Extension"
+              ]
+            },
+            {
+              "name": "E2814",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "E2814 plus lecanemab"
+              ]
+            },
+            {
+              "name": "Lecanemab",
+              "type": "DRUG",
+              "aliases": [
+                "BAN2401"
+              ],
+              "groups": [
+                "E2814 plus lecanemab",
+                "Matching placebo (E2814) plus lecanemab"
+              ]
+            },
+            {
+              "name": "Matching Placebo (E2814)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching placebo (E2814) plus lecanemab"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-04",
             "type": "ESTIMATED"
@@ -2191,6 +2899,46 @@
             "Donanemab placebo",
             "RG6289 placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Donanemab",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 1: Donanemab",
+                "Part 2: Donanemab + RG6289 placebo",
+                "Part 2: RG6289 plus donanemab"
+              ]
+            },
+            {
+              "name": "RG6289",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 2: RG6289 + Donanemab placebo",
+                "Part 2: RG6289 plus donanemab"
+              ]
+            },
+            {
+              "name": "Donanemab placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 1: Donanemab placebo",
+                "Part 2: RG6289 + Donanemab placebo",
+                "Part 2: RG6289 placebo plus donanemab placebo"
+              ]
+            },
+            {
+              "name": "RG6289 placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 2: Donanemab + RG6289 placebo",
+                "Part 2: RG6289 placebo plus donanemab placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2030-06-01",
             "type": "ESTIMATED"
@@ -2244,6 +2992,46 @@
             "RG6289",
             "Donanemab placebo",
             "RG6289 placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Donanemab",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 1: Donanemab",
+                "Part 2: Donanemab + RG6289 placebo",
+                "Part 2: RG6289 plus donanemab"
+              ]
+            },
+            {
+              "name": "RG6289",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 2: RG6289 + Donanemab placebo",
+                "Part 2: RG6289 plus donanemab"
+              ]
+            },
+            {
+              "name": "Donanemab placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 1: Donanemab placebo",
+                "Part 2: RG6289 + Donanemab placebo",
+                "Part 2: RG6289 placebo plus donanemab placebo"
+              ]
+            },
+            {
+              "name": "RG6289 placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 2: Donanemab + RG6289 placebo",
+                "Part 2: RG6289 placebo plus donanemab placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2030-06-01",
@@ -2304,6 +3092,26 @@
           "interventions": [
             "Trontinemab"
           ],
+          "intervention_details": [
+            {
+              "name": "Trontinemab",
+              "type": "DRUG",
+              "aliases": [
+                "RO7126209"
+              ],
+              "groups": [
+                "Trontinemab"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-02-14",
             "type": "ESTIMATED"
@@ -2351,6 +3159,46 @@
             "RO7126209",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "RO7126209",
+              "type": "DRUG",
+              "aliases": [
+                "Trontinemab",
+                "RG6102"
+              ],
+              "groups": [
+                "Part 1 (Dose Finding) Cohort 1: Dose Level 1 of RO7126209",
+                "Part 1 (Dose Finding) Cohort 2: Dose Level 2 of RO7126209",
+                "Part 1 (Dose Finding) Cohort 3: Dose Level 3 of RO7126209",
+                "Part 1 (Dose Finding) Cohort 4: Dose Level 4 of RO7126209",
+                "Part 1 (Dose Finding) Cohort 5: Dose Level 5 of RO7126209",
+                "Part 2 (Expansion) Cohort 1: Dose Level 3 of RO7126209",
+                "Part 2 (Expansion) Cohort 2: Dose Level 4 of RO7126209",
+                "Part 2 (Expansion) Cohort 3: Dose Level 5 of RO7126209",
+                "Part 3 (Dose/Frequency/Pharmacodynamic (PD) Relationship): Dose Level 1: RO7126209",
+                "Part 3 Dose/Frequency/PD Relationship: Dose Level 2: RO7126209",
+                "Part 4: Open Label Extension (OLE)"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "RO727-5887, F01-01"
+              ],
+              "groups": [
+                "Part 1 (Dose Finding) Cohort 1: Placebo",
+                "Part 1 (Dose Finding) Cohort 2: Placebo",
+                "Part 1 (Dose Finding) Cohort 3: Placebo",
+                "Part 1 (Dose Finding) Cohort 4: Placebo",
+                "Part 1 (Dose Finding) Cohort 5: Placebo",
+                "Part 2 (Expansion) Cohort 1: Placebo",
+                "Part 2 (Expansion) Cohort 2: Placebo",
+                "Part 2 (Expansion) Cohort 3: Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-07-31",
             "type": "ESTIMATED"
@@ -2391,6 +3239,30 @@
           "interventions": [
             "GV1001 Placebo",
             "GV1001 1.12mg"
+          ],
+          "intervention_details": [
+            {
+              "name": "GV1001 Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "Normal saline"
+              ],
+              "groups": [
+                "GV1001 1.12 mg",
+                "GV1001 Placebo"
+              ]
+            },
+            {
+              "name": "GV1001 1.12mg",
+              "type": "DRUG",
+              "aliases": [
+                "Tertomotide 1.68mg"
+              ],
+              "groups": [
+                "GV1001 1.12 mg",
+                "GV1001 Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-01",
@@ -2435,6 +3307,24 @@
             "Wujia Yizhi granules",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Wujia Yizhi granules",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Wujia Yizhi Granules"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-08-31",
             "type": "ESTIMATED"
@@ -2477,6 +3367,26 @@
           "status": "RECRUITING",
           "interventions": [
             "Nabilone"
+          ],
+          "intervention_details": [
+            {
+              "name": "Nabilone",
+              "type": "DRUG",
+              "aliases": [
+                "Cesamet"
+              ],
+              "groups": [
+                "Nabilone Arm"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo Arm"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-12",
@@ -2531,6 +3441,36 @@
             "Masupirdine 100 mg",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Masupirdine 50 mg",
+              "type": "DRUG",
+              "aliases": [
+                "SUVN-502"
+              ],
+              "groups": [
+                "Low Dose Masupirdine Arm"
+              ]
+            },
+            {
+              "name": "Masupirdine 100 mg",
+              "type": "DRUG",
+              "aliases": [
+                "SUVN-502"
+              ],
+              "groups": [
+                "High Dose Masupirdine Arm"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-12",
             "type": "ESTIMATED"
@@ -2573,6 +3513,24 @@
           "status": "NOT_YET_RECRUITING",
           "interventions": [
             "T3D-959"
+          ],
+          "intervention_details": [
+            {
+              "name": "T3D-959",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "30mg T3D-959"
+              ]
+            },
+            {
+              "name": "Placebo Comparator",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo, matching T3D-959 active capsules"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2031-04",
@@ -2695,6 +3653,24 @@
             "Caffeine",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Caffeine",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Caffeine"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-12",
             "type": "ESTIMATED"
@@ -2739,6 +3715,32 @@
             "Huperzine A Controlled-Release Tablets",
             "Donepezil hydrochloride tablets",
             "Huperzine A controlled-release tablets placebo; Donepezil hydrochloride tablets placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Huperzine A Controlled-Release Tablets",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Huperzine A controlled-release tablets"
+              ]
+            },
+            {
+              "name": "Donepezil hydrochloride tablets",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Donepezil hydrochloride tablets"
+              ]
+            },
+            {
+              "name": "Huperzine A controlled-release tablets placebo; Donepezil hydrochloride tablets placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Huperzine A controlled-release tablets placebo; Donepezil hydrochloride tablets placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-08-15",
@@ -2808,6 +3810,96 @@
             "ACI-24.060 at Dose C in Study Part 2",
             "Placebo (Study Part 1b)",
             "ACI-24.060 with an additional adjuvant at Dose E in Study Part 1b"
+          ],
+          "intervention_details": [
+            {
+              "name": "Placebo (Study Part 1a)",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Placebo for Study Part 1a (Prodromal AD)"
+              ]
+            },
+            {
+              "name": "ACI-24.060 at Dose A in Study Part 1a",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 at Dose A in Prodromal AD"
+              ]
+            },
+            {
+              "name": "ACI-24.060 at Dose B in Study Part 1a",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 at Dose B in Prodromal AD"
+              ]
+            },
+            {
+              "name": "ACI-24.060 at Dose C in Study Part 1a",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 at Dose C in Prodromal AD"
+              ]
+            },
+            {
+              "name": "ACI-24.060 with an additional adjuvant at Dose D in Study Part 1b",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 with an additional adjuvant at Dose D in Prodromal AD"
+              ]
+            },
+            {
+              "name": "Placebo (Study Part 2)",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Placebo for Study Part 2 (Down syndrome)"
+              ]
+            },
+            {
+              "name": "ACI-24.060 at Dose A in Study Part 2",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 at Dose A in Down syndrome"
+              ]
+            },
+            {
+              "name": "ACI-24.060 at Dose B in Study Part 2",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 at Dose B in Down syndrome"
+              ]
+            },
+            {
+              "name": "ACI-24.060 at Dose C in Study Part 2",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 at Dose C in Down syndrome"
+              ]
+            },
+            {
+              "name": "Placebo (Study Part 1b)",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Placebo for Study Part 1b (Prodromal AD)"
+              ]
+            },
+            {
+              "name": "ACI-24.060 with an additional adjuvant at Dose E in Study Part 1b",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "ACI-24.060 with an additional adjuvant at Dose E in Prodromal AD"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2029-04",
@@ -2880,6 +3972,28 @@
             "Proleukin",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Proleukin",
+              "type": "DRUG",
+              "aliases": [
+                "Interleukin 2"
+              ],
+              "groups": [
+                "Treatment"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "Sodium chloride solution"
+              ],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-06-08",
             "type": "ESTIMATED"
@@ -2919,6 +4033,19 @@
           "status": "NOT_YET_RECRUITING",
           "interventions": [
             "Metformin combined with other interventions"
+          ],
+          "intervention_details": [
+            {
+              "name": "Metformin combined with other interventions",
+              "type": "DRUG",
+              "aliases": [
+                "Candesartan, multivitamin-mineral tablets containing vitamin D and calcium, increased oral hygiene and a tooth lozenge (CariGuard®)",
+                "Combination group"
+              ],
+              "groups": [
+                "Intervention - Metformin"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2031-09-30",
@@ -2971,6 +4098,24 @@
           "interventions": [
             "Angiotensin II Receptor Blockers (ARBs, losartan) and Calcium Channel Blockers (CCB, amlodipine)"
           ],
+          "intervention_details": [
+            {
+              "name": "Angiotensin II Receptor Blockers (ARBs, losartan) and Calcium Channel Blockers (CCB, amlodipine)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Intensive Treatment (IT)"
+              ]
+            },
+            {
+              "name": "PCP",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Usual Care (UC)"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-06-01",
             "type": "ESTIMATED"
@@ -3013,6 +4158,24 @@
           "interventions": [
             "Ozanimod",
             "Conventional medication"
+          ],
+          "intervention_details": [
+            {
+              "name": "Ozanimod",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Ozanimod Group"
+              ]
+            },
+            {
+              "name": "Conventional medication",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Control Group"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-06-30",
@@ -3058,6 +4221,24 @@
           "interventions": [
             "Rifaximin SSD 40 mg IR tablet",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Rifaximin SSD 40 mg IR tablet",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Rifaximin SSD 40mg IR BID"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-10-30",
@@ -3105,6 +4286,27 @@
           "interventions": [
             "Xanamem",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Xanamem",
+              "type": "DRUG",
+              "aliases": [
+                "UE2343"
+              ],
+              "groups": [
+                "10 mg Xanamem",
+                "Open label phase"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-09-22",
@@ -3158,6 +4360,26 @@
           "interventions": [
             "sabirnetug",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "sabirnetug",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "DBT Period: sabirnetug 50 mg/kg",
+                "Double-blind Treatment (DBT) Period: sabirnetug 35 mg/kg",
+                "Open-Label Extension (OLE) Period: sabirnetug 35 mg/kg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "DBT Period: Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-10-29",
@@ -3221,6 +4443,32 @@
             "High Dose Benfotiamine",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Low Dose Benfotiamine",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Low Dose Benfotiamine"
+              ]
+            },
+            {
+              "name": "High Dose Benfotiamine",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "High Dose Benfotiamine"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-12-01",
             "type": "ESTIMATED"
@@ -3264,6 +4512,24 @@
           "interventions": [
             "AD04",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "AD04",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "1ml AD04"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "1ml PBS"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12",
@@ -3315,6 +4581,24 @@
             "ARO-MAPT-SC",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "ARO-MAPT-SC",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "ARO-MAPT-SC"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-06",
             "type": "ESTIMATED"
@@ -3365,6 +4649,28 @@
           "interventions": [
             "AADvac1",
             "Donanemab"
+          ],
+          "intervention_details": [
+            {
+              "name": "AADvac1",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "AADvac1 monotherapy",
+                "Combination AADvac1 therapy with donanemab"
+              ]
+            },
+            {
+              "name": "Donanemab",
+              "type": "DRUG",
+              "aliases": [
+                "Kisunla"
+              ],
+              "groups": [
+                "Combination AADvac1 therapy with donanemab",
+                "Donanemab active control"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-08-31",
@@ -3419,6 +4725,28 @@
             "AADvac1",
             "Donanemab"
           ],
+          "intervention_details": [
+            {
+              "name": "AADvac1",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "AADvac1 monotherapy",
+                "Combination AADvac1 therapy with donanemab"
+              ]
+            },
+            {
+              "name": "Donanemab",
+              "type": "DRUG",
+              "aliases": [
+                "Kisunla"
+              ],
+              "groups": [
+                "Combination AADvac1 therapy with donanemab",
+                "Donanemab active control"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-08-31",
             "type": "ESTIMATED"
@@ -3462,6 +4790,25 @@
           "interventions": [
             "BEY2153",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "BEY2153",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BEY2153 dose 1",
+                "BEY2153 dose 2"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-07",
@@ -3529,6 +4876,32 @@
             "Diranersen",
             "Diranersen-matching placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Diranersen",
+              "type": "DRUG",
+              "aliases": [
+                "ISIS 814907",
+                "BIIB080"
+              ],
+              "groups": [
+                "Diranersen High Dose Q12W",
+                "Diranersen High Dose Q24W",
+                "Diranersen Low Dose Q24W",
+                "Placebo Q12W"
+              ]
+            },
+            {
+              "name": "Diranersen-matching placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Diranersen High Dose Q24W",
+                "Diranersen Low Dose Q24W",
+                "Placebo Q12W"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-03-11",
             "type": "ACTUAL"
@@ -3580,6 +4953,24 @@
             "MIB-626",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "MIB-626",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "MIB-626"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo Tablet"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-12-15",
             "type": "ACTUAL"
@@ -3607,6 +4998,24 @@
           "interventions": [
             "MIB-626",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "MIB-626",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Safety and pharmacokinetic ascending dose intervention group"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo tablets"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-02-29",
@@ -3661,6 +5070,27 @@
             "BMS-986368",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "BMS-986368",
+              "type": "DRUG",
+              "aliases": [
+                "CC-97489"
+              ],
+              "groups": [
+                "BMS-986368 Dose 1",
+                "BMS-986368 Dose 2"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-11-26",
             "type": "ESTIMATED"
@@ -3713,6 +5143,33 @@
             "X/T + X-EC",
             "Placebo",
             "Lecanemab 10 mg/kg"
+          ],
+          "intervention_details": [
+            {
+              "name": "X/T + X-EC",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm A- Lecanemab + X/T + X-EC"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm B- Lecanemab + Placebo"
+              ]
+            },
+            {
+              "name": "Lecanemab 10 mg/kg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm A- Lecanemab + X/T + X-EC",
+                "Arm B- Lecanemab + Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-04-01",
@@ -3776,6 +5233,25 @@
           "interventions": [
             "BMS-986446"
           ],
+          "intervention_details": [
+            {
+              "name": "BMS-986446",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BMS-986446 Dose A",
+                "BMS-986446 Dose B"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-12-17",
             "type": "ESTIMATED"
@@ -3819,6 +5295,24 @@
           "interventions": [
             "DAOIB plus AO",
             "DAOIB plus placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "DAOIB plus AO",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Experimental"
+              ]
+            },
+            {
+              "name": "DAOIB plus placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo Comparator"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-05",
@@ -3868,6 +5362,29 @@
           "interventions": [
             "CT1812",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "CT1812",
+              "type": "DRUG",
+              "aliases": [
+                "Study Drug Active"
+              ],
+              "groups": [
+                "CT1812 100 mg",
+                "CT1812 200 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "Matching Placebo"
+              ],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-05-31",
@@ -3991,6 +5508,24 @@
             "Daridorexant 50 mg",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Daridorexant 50 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Daridorexant 50 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-12",
             "type": "ESTIMATED"
@@ -4041,6 +5576,27 @@
             "Mevidalen",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Mevidalen",
+              "type": "DRUG",
+              "aliases": [
+                "LY3154207"
+              ],
+              "groups": [
+                "Mevidalen (high dose)",
+                "Mevidalen (low dose)"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-05-01",
             "type": "ACTUAL"
@@ -4089,6 +5645,16 @@
           "interventions": [
             "EI-1071 tablet, oral"
           ],
+          "intervention_details": [
+            {
+              "name": "EI-1071 tablet, oral",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "EI-1071 dose"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-03-06",
             "type": "ACTUAL"
@@ -4131,6 +5697,25 @@
           "interventions": [
             "EX039",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "EX039",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "1000 mg",
+                "750 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12-31",
@@ -4175,6 +5760,34 @@
             "10g Astragalus",
             "20g Astragalus"
           ],
+          "intervention_details": [
+            {
+              "name": "10g Astragalus",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "10g Astragalus membranaceus"
+              ]
+            },
+            {
+              "name": "Routine treatment",
+              "type": "BEHAVIORAL",
+              "aliases": [],
+              "groups": [
+                "10g Astragalus membranaceus",
+                "20g Astragalus membranaceus",
+                "Routine treatment"
+              ]
+            },
+            {
+              "name": "20g Astragalus",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "20g Astragalus membranaceus"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-07-30",
             "type": "ESTIMATED"
@@ -4217,6 +5830,24 @@
           "interventions": [
             "Memantine Hydrochloride Tablets",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Memantine Hydrochloride Tablets",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Memantine hydrochloride"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12",
@@ -4288,6 +5919,25 @@
           "interventions": [
             "GSK4527226"
           ],
+          "intervention_details": [
+            {
+              "name": "GSK4527226",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "GSK4527226 Dose 1",
+                "GSK4527226 Dose 2"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-05-14",
             "type": "ACTUAL"
@@ -4341,6 +5991,24 @@
             "Fasudil",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Fasudil",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Fasudil"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-01-01",
             "type": "ESTIMATED"
@@ -4383,6 +6051,24 @@
           "interventions": [
             "SHR-1707",
             "SHR-1707 placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "SHR-1707",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "SHR-1707"
+              ]
+            },
+            {
+              "name": "SHR-1707 placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "SHR-1707 placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-01-30",
@@ -4434,6 +6120,28 @@
           "interventions": [
             "IGC-AD1-Active",
             "IGC-AD1-Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "IGC-AD1-Active",
+              "type": "DRUG",
+              "aliases": [
+                "Active"
+              ],
+              "groups": [
+                "Active Comparator: IGC-AD1Active"
+              ]
+            },
+            {
+              "name": "IGC-AD1-Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "Placebo"
+              ],
+              "groups": [
+                "Placebo Comparator: IGC-AD1 Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-11",
@@ -4489,6 +6197,24 @@
             "tadalafil",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "tadalafil",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Active drug: PDE5 inhibitor"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-08",
             "type": "ESTIMATED"
@@ -4532,6 +6258,26 @@
           "interventions": [
             "Placebo Comparator",
             "Extended Release Niacin"
+          ],
+          "intervention_details": [
+            {
+              "name": "Placebo Comparator",
+              "type": "DRUG",
+              "aliases": [
+                "microcrystalline cellulose tablets"
+              ],
+              "groups": [
+                "Placebo"
+              ]
+            },
+            {
+              "name": "Extended Release Niacin",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Extended -Release Niacin"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12",
@@ -4582,6 +6328,20 @@
           "status": "TERMINATED",
           "interventions": [
             "XPro1595"
+          ],
+          "intervention_details": [
+            {
+              "name": "XPro1595",
+              "type": "DRUG",
+              "aliases": [
+                "INB03/XPro™",
+                "XENP1595",
+                "DN-TNF"
+              ],
+              "groups": [
+                "Experimental: 1.0 mg/kg XPro1595"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2024-06-05",
@@ -4636,6 +6396,24 @@
             "ITI-1284",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "ITI-1284",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "ITI-1284"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-09-30",
             "type": "ESTIMATED"
@@ -4681,6 +6459,35 @@
             "IVL3003",
             "IVL3003"
           ],
+          "intervention_details": [
+            {
+              "name": "Aricept Tablet",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Aricept Tablet"
+              ]
+            },
+            {
+              "name": "IVL3003",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "IVL3003 (A mg)",
+                "IVL3003 (B mg)",
+                "IVL3003 (C mg)"
+              ]
+            },
+            {
+              "name": "IVL3003",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "IVL3003 (Dmg)",
+                "IVL3003 (Emg)"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-11-13",
             "type": "ESTIMATED"
@@ -4725,6 +6532,26 @@
           "interventions": [
             "CORT108297",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "CORT108297",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cognitively Normal",
+                "MCI"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cognitively Normal",
+                "MCI"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-11-30",
@@ -4775,6 +6602,28 @@
           "interventions": [
             "Trazodone",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Trazodone",
+              "type": "DRUG",
+              "aliases": [
+                "Desyrel"
+              ],
+              "groups": [
+                "Placebo First",
+                "Trazodone First"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo First",
+                "Trazodone First"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-07-30",
@@ -5108,6 +6957,25 @@
             "JNJ-63733657",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "JNJ-63733657",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "JNJ-63733657 High-dose",
+                "JNJ-63733657 Low-dose"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-10-17",
             "type": "ACTUAL"
@@ -5167,6 +7035,24 @@
             "JNJ-64042056",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "JNJ-64042056",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm A: JNJ-64042056"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm B: Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-12-22",
             "type": "ESTIMATED"
@@ -5211,6 +7097,36 @@
             "LHP588",
             "LHP588",
             "Placebo Drug"
+          ],
+          "intervention_details": [
+            {
+              "name": "LHP588",
+              "type": "DRUG",
+              "aliases": [
+                "Low dose"
+              ],
+              "groups": [
+                "LHP588 25 mg"
+              ]
+            },
+            {
+              "name": "LHP588",
+              "type": "DRUG",
+              "aliases": [
+                "High dose"
+              ],
+              "groups": [
+                "LHP588 50 mg"
+              ]
+            },
+            {
+              "name": "Placebo Drug",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2029-01-31",
@@ -5273,6 +7189,24 @@
           "interventions": [
             "ML-007C-MA",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "ML-007C-MA",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "ML-007C-MA"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-12",
@@ -5352,6 +7286,20 @@
           "interventions": [
             "Baricitinib"
           ],
+          "intervention_details": [
+            {
+              "name": "Baricitinib",
+              "type": "DRUG",
+              "aliases": [
+                "Olumiant",
+                "INCB28050",
+                "LY3009104"
+              ],
+              "groups": [
+                "Baricitinib"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-04-24",
             "type": "ACTUAL"
@@ -5414,6 +7362,24 @@
           "status": "RECRUITING",
           "interventions": [
             "dimethyl fumarate"
+          ],
+          "intervention_details": [
+            {
+              "name": "dimethyl fumarate",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Assessment of the degree of improvement in cognitive functions in diagnosed patients MCI and AD.",
+                "Assessment of the impact of therapy on patients' daily functioning",
+                "Assessment of the impact of therapy on the presence of symptoms neuropsychiatric/behavioral disorder",
+                "Assessment of the safety of therapy",
+                "Effect of therapy on peripheral markers of oxidative stress and pro-inflammatory markers",
+                "degree of improvement in cognitive functions using the MMSE and CDR scales",
+                "degree of reduction in the rate of progression from MCI to dementia after completion",
+                "impact of therapy on improvement in functional connections assessed in rs-fMRI rs-EEG",
+                "reducing the degree of brain atrophy in patients - MRI examination"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-12-31",
@@ -5487,6 +7453,26 @@
           "interventions": [
             "MK-1167",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "MK-1167",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "MK-1167 0.3 mg",
+                "MK-1167 1 mg",
+                "MK-1167 3 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-06-05",
@@ -5562,6 +7548,24 @@
             "MK-2214",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "MK-2214",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Base and Open-Label Extension Period: MK-2214"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Base Period: Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2029-04-30",
             "type": "ESTIMATED"
@@ -5619,6 +7623,28 @@
           "interventions": [
             "2-hydroxybenzylamine acetate"
           ],
+          "intervention_details": [
+            {
+              "name": "2-hydroxybenzylamine acetate",
+              "type": "DRUG",
+              "aliases": [
+                "2-HOBA"
+              ],
+              "groups": [
+                "250 mg 2-HOBA acetate BID",
+                "250 mg 2-HOBA acetate TID",
+                "500 mg 2-HOBA acetate"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-12-30",
             "type": "ESTIMATED"
@@ -5670,6 +7696,25 @@
             "KDS2010",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "KDS2010",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Treatment Group 1_KDS2010 60 mg",
+                "Treatment Group 2_KDS2010 120 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Control Group_Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-06-30",
             "type": "ESTIMATED"
@@ -5712,6 +7757,24 @@
           "interventions": [
             "PrimeC",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "PrimeC",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "PrimeC"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-09-30",
@@ -5764,6 +7827,26 @@
             "NTRX-07",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "NTRX-07",
+              "type": "DRUG",
+              "aliases": [
+                "MDA7"
+              ],
+              "groups": [
+                "QD Dosing"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-02-15",
             "type": "ACTUAL"
@@ -5805,6 +7888,17 @@
           "status": "COMPLETED",
           "interventions": [
             "MAR"
+          ],
+          "intervention_details": [
+            {
+              "name": "MAR",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "MAR COMBO",
+                "MAR PLACEBO"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-11-05",
@@ -5854,6 +7948,32 @@
             "ExPlas",
             "Octaplasma",
             "Saline"
+          ],
+          "intervention_details": [
+            {
+              "name": "ExPlas",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Exercised plasma (ExPlas)"
+              ]
+            },
+            {
+              "name": "Octaplasma",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Octaplasma"
+              ]
+            },
+            {
+              "name": "Saline",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Saline"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-03-01",
@@ -5912,6 +8032,32 @@
             "VHB937",
             "VHB937"
           ],
+          "intervention_details": [
+            {
+              "name": "VHB937",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "VHB937 Low Dose"
+              ]
+            },
+            {
+              "name": "VHB937",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "VHB937 High Dose"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-09-14",
             "type": "ESTIMATED"
@@ -5960,6 +8106,25 @@
           "status": "RECRUITING",
           "interventions": [
             "NSC001"
+          ],
+          "intervention_details": [
+            {
+              "name": "NSC001",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm 1",
+                "Arm 2"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Arm 3"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-07-30",
@@ -6010,6 +8175,25 @@
           "interventions": [
             "NSC001"
           ],
+          "intervention_details": [
+            {
+              "name": "NSC001",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm 1",
+                "Arm 2"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Arm 3"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-07-30",
             "type": "ESTIMATED"
@@ -6058,6 +8242,24 @@
           "interventions": [
             "ONO-2020",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "ONO-2020",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "ONO-2020"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12-31",
@@ -6115,6 +8317,27 @@
             "PRI-002",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "PRI-002",
+              "type": "DRUG",
+              "aliases": [
+                "Contraloid"
+              ],
+              "groups": [
+                "PRI-002, dosage arm 1",
+                "PRI-002, dosage arm 2"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-04-15",
             "type": "ACTUAL"
@@ -6168,6 +8391,24 @@
             "RO7269162",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "RO7269162",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "RO7269162"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-11-17",
             "type": "ACTUAL"
@@ -6213,6 +8454,32 @@
             "TTYP01 tables 90mg",
             "TTYP01 tables 0mg"
           ],
+          "intervention_details": [
+            {
+              "name": "TTYP01 tables 60mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Low-dose group"
+              ]
+            },
+            {
+              "name": "TTYP01 tables 90mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "High-dose group"
+              ]
+            },
+            {
+              "name": "TTYP01 tables 0mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo group"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-10-23",
             "type": "ESTIMATED"
@@ -6255,6 +8522,25 @@
           "interventions": [
             "SPG302",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "SPG302",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part A: Active SPG302 to be administered to adult participants with AD",
+                "Part B: Expansion Cohort"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part A: Placebo comparator to be administered to adult participants with AD"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-12",
@@ -6306,6 +8592,19 @@
           "status": "NOT_YET_RECRUITING",
           "interventions": [
             "Lenalidomide 10 mg"
+          ],
+          "intervention_details": [
+            {
+              "name": "Lenalidomide 10 mg",
+              "type": "DRUG",
+              "aliases": [
+                "Lenalid"
+              ],
+              "groups": [
+                "Lenalidomide",
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-01-02",
@@ -6359,6 +8658,26 @@
             "Siponimod",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Siponimod",
+              "type": "DRUG",
+              "aliases": [
+                "Mayzent"
+              ],
+              "groups": [
+                "Drug Arm"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo Arm"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2029-10",
             "type": "ESTIMATED"
@@ -6401,6 +8720,27 @@
           "interventions": [
             "Bumetanide",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Bumetanide",
+              "type": "DRUG",
+              "aliases": [
+                "Bumex"
+              ],
+              "groups": [
+                "Bumetanide high dose",
+                "Bumetanide low dose"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12-15",
@@ -6449,6 +8789,25 @@
           "interventions": [
             "Methylphenidate (MPH)"
           ],
+          "intervention_details": [
+            {
+              "name": "intermittent theta burst stimulation (iTBS)",
+              "type": "DEVICE",
+              "aliases": [],
+              "groups": [
+                "Methylphenidate + iTBS",
+                "iTBS only"
+              ]
+            },
+            {
+              "name": "Methylphenidate (MPH)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Methylphenidate + iTBS"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-10-01",
             "type": "ESTIMATED"
@@ -6489,6 +8848,24 @@
           "interventions": [
             "Sodium Pentaborate Pentahydrate",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Sodium Pentaborate Pentahydrate",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Intervention"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-01-30",
@@ -6533,6 +8910,32 @@
             "12 cm2 - 2 Active DMTS Patches",
             "6 cm2 - 1 Active and 1 Placebo DMTS Patches",
             "Placebo - 2 Placebo DMTS Patches"
+          ],
+          "intervention_details": [
+            {
+              "name": "12 cm2 - 2 Active DMTS Patches",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "12 cm2 - 2 Active DMTS Patches"
+              ]
+            },
+            {
+              "name": "6 cm2 - 1 Active and 1 Placebo DMTS Patches",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "6 cm2 - 1 Active and 1 Placebo DMTS Patches"
+              ]
+            },
+            {
+              "name": "Placebo - 2 Placebo DMTS Patches",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo - 2 Placebo DMTS Patches"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-05",
@@ -6585,6 +8988,24 @@
             "Foralumab TZLS-401 50 µg",
             "Foralumab TZLS-401 100 µg"
           ],
+          "intervention_details": [
+            {
+              "name": "Foralumab TZLS-401 50 µg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm B: This cohort of subjects will receive 50µg/dosing day vs. placebo throughout the study."
+              ]
+            },
+            {
+              "name": "Foralumab TZLS-401 100 µg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Arm A: This cohort of subjects will receive 100µg/dosing day vs. placebo throughout the study."
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-06",
             "type": "ESTIMATED"
@@ -6627,6 +9048,26 @@
           "status": "RECRUITING",
           "interventions": [
             "Senicapoc"
+          ],
+          "intervention_details": [
+            {
+              "name": "Senicapoc",
+              "type": "DRUG",
+              "aliases": [
+                "TRAM-34"
+              ],
+              "groups": [
+                "10 mg daily Senicapoc"
+              ]
+            },
+            {
+              "name": "Placebo Tablet",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo Group"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-12",
@@ -6671,6 +9112,19 @@
           "status": "NOT_YET_RECRUITING",
           "interventions": [
             "Brivaracetam"
+          ],
+          "intervention_details": [
+            {
+              "name": "Brivaracetam",
+              "type": "DRUG",
+              "aliases": [
+                "Briviact",
+                "Brivajoy"
+              ],
+              "groups": [
+                "BRIV Experimental"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2029-06-01",
@@ -6722,6 +9176,26 @@
           "interventions": [
             "Allopregnanolone"
           ],
+          "intervention_details": [
+            {
+              "name": "Allopregnanolone",
+              "type": "DRUG",
+              "aliases": [
+                "Allo"
+              ],
+              "groups": [
+                "Allo group"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Control group"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-11-18",
             "type": "ACTUAL"
@@ -6771,6 +9245,29 @@
             "Sargramostim",
             "Saline - placebo comparator"
           ],
+          "intervention_details": [
+            {
+              "name": "Sargramostim",
+              "type": "DRUG",
+              "aliases": [
+                "Leukine",
+                "Granulocyte Macrophage Colony Stimulating Factor"
+              ],
+              "groups": [
+                "Sargramostim"
+              ]
+            },
+            {
+              "name": "Saline - placebo comparator",
+              "type": "DRUG",
+              "aliases": [
+                "Sterile solution of sodium chloride in water"
+              ],
+              "groups": [
+                "Placebo Control - Saline"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-05",
             "type": "ESTIMATED"
@@ -6813,6 +9310,27 @@
           "interventions": [
             "Cannabidiol"
           ],
+          "intervention_details": [
+            {
+              "name": "Cannabidiol",
+              "type": "DRUG",
+              "aliases": [
+                "CBD"
+              ],
+              "groups": [
+                "Broad Spectrum Cannabidiol",
+                "Full Spectrum Cannabidiol"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Hemp Seed Oil"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-04",
             "type": "ESTIMATED"
@@ -6842,6 +9360,16 @@
           "status": "ACTIVE_NOT_RECRUITING",
           "interventions": [
             "high CBD/low THC sublingual solution"
+          ],
+          "intervention_details": [
+            {
+              "name": "high CBD/low THC sublingual solution",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "All subjects"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12",
@@ -6885,6 +9413,28 @@
           "status": "ACTIVE_NOT_RECRUITING",
           "interventions": [
             "Rapamycin"
+          ],
+          "intervention_details": [
+            {
+              "name": "Rapamycin",
+              "type": "DRUG",
+              "aliases": [
+                "Sirolimus, RAPA"
+              ],
+              "groups": [
+                "RAPA (rapamycin) treatment group"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [
+                "Placebo capsule"
+              ],
+              "groups": [
+                "Placebo group"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-03-05",
@@ -6930,6 +9480,28 @@
           "interventions": [
             "VY7523",
             "Placebo Comparator"
+          ],
+          "intervention_details": [
+            {
+              "name": "VY7523",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 1 active",
+                "Cohort 2 active",
+                "Cohort 3 active"
+              ]
+            },
+            {
+              "name": "Placebo Comparator",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 1 placebo",
+                "Cohort 2 placebo",
+                "Cohort 3 placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-10-13",
@@ -7007,6 +9579,36 @@
             "Lemborexant 20mg",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Lemborexant 10 mg",
+              "type": "DRUG",
+              "aliases": [
+                "DAYVIGO"
+              ],
+              "groups": [
+                "Lemborexant 10 mg"
+              ]
+            },
+            {
+              "name": "Lemborexant 20mg",
+              "type": "DRUG",
+              "aliases": [
+                "DAYVIGO"
+              ],
+              "groups": [
+                "Lemborexant 20 mg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2030-03-31",
             "type": "ESTIMATED"
@@ -7051,6 +9653,29 @@
             "Suvorexant 20 mg",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Suvorexant 20 mg",
+              "type": "DRUG",
+              "aliases": [
+                "Belsomra"
+              ],
+              "groups": [
+                "Poor sleep treatment group"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "inactive pill",
+                "sugar pill"
+              ],
+              "groups": [
+                "Poor sleep control grop"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-05",
             "type": "ESTIMATED"
@@ -7094,6 +9719,24 @@
           "status": "ACTIVE_NOT_RECRUITING",
           "interventions": [
             "Dasatinib + Quercetin"
+          ],
+          "intervention_details": [
+            {
+              "name": "Dasatinib + Quercetin",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Treatment"
+              ]
+            },
+            {
+              "name": "Placebo Capsules",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-01",
@@ -7145,6 +9788,24 @@
             "Placebo",
             "Eligard 22.5Mg Suspension for Injection"
           ],
+          "intervention_details": [
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            },
+            {
+              "name": "Eligard 22.5Mg Suspension for Injection",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Leuprolide"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-07-25",
             "type": "ACTUAL"
@@ -7189,6 +9850,26 @@
           "interventions": [
             "Resveratrol, Quercetin, and Curcumin (RQC)",
             "Curcumin"
+          ],
+          "intervention_details": [
+            {
+              "name": "Resveratrol, Quercetin, and Curcumin (RQC)",
+              "type": "DRUG",
+              "aliases": [
+                "Resveratrol, Quercetin, and Curcumin"
+              ],
+              "groups": [
+                "Resveratrol, Quercetin, and Curcumin (RQC)"
+              ]
+            },
+            {
+              "name": "Curcumin",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Curcumin"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-07",
@@ -7235,6 +9916,27 @@
             "J4",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "J4",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "J4 Cohort 1",
+                "J4 Cohort 2",
+                "J4 Cohort 3",
+                "J4 Cohort 4"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-12-31",
             "type": "ESTIMATED"
@@ -7277,6 +9979,16 @@
           "interventions": [
             "BCG vaccine"
           ],
+          "intervention_details": [
+            {
+              "name": "BCG vaccine",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "BCG vaccinated patients"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-12-31",
             "type": "ESTIMATED"
@@ -7318,6 +10030,19 @@
           "status": "COMPLETED",
           "interventions": [
             "Choline"
+          ],
+          "intervention_details": [
+            {
+              "name": "Choline",
+              "type": "DRUG",
+              "aliases": [
+                "Choline Bitartrate",
+                "VitaCholine(R)"
+              ],
+              "groups": [
+                "Choline"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-07-01",
@@ -7363,6 +10088,52 @@
             "Placebo - Healthy Participants",
             "ADEL-Y01 - MCI/AD",
             "Placebo - MCI/AD"
+          ],
+          "intervention_details": [
+            {
+              "name": "ADEL-Y01 - healty participants",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "SAD Cohort 1: ADEL Y-01 antibody at a dose of 2.5mg/Kg",
+                "SAD Cohort 2: ADEL Y-01 antibody at a dose of 7.5mg/Kg",
+                "SAD Cohort 3: ADEL Y-01 antibody at a dose of 20mg/Kg",
+                "SAD Cohort 4: ADEL Y-01 antibody at a dose of 50mg/Kg",
+                "SAD Cohort 5: ADEL Y-01 antibody at a dose of 100mg/Kg"
+              ]
+            },
+            {
+              "name": "Placebo - Healthy Participants",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "SAD Cohort 1: Placebo at a dose of 2.5mg/Kg",
+                "SAD Cohort 2: Placebo at a dose of 7.5mg/Kg",
+                "SAD Cohort 3: Placebo at a dose of 20mg/Kg",
+                "SAD Cohort 4: Placebo at a dose of 50mg/Kg",
+                "SAD Cohort 5: Placebo at a dose of 100mg/Kg"
+              ]
+            },
+            {
+              "name": "ADEL-Y01 - MCI/AD",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "MAD Cohort 1: ADEL Y-01 antibody at a dose of 7.5mg/Kg",
+                "MAD Cohort 2: ADEL Y-01 antibody at a dose of 20mg/Kg",
+                "MAD Cohort 3: ADEL Y-01 antibody at a dose of 50mg/Kg"
+              ]
+            },
+            {
+              "name": "Placebo - MCI/AD",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "MAD Cohort 1: Placebo at a dose of 7.5mg/Kg",
+                "MAD Cohort 2: Placebo at a dose of 20mg/Kg",
+                "MAD Cohort 3: Placebo at a dose of 50mg/Kg"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-01-07",
@@ -7416,6 +10187,24 @@
             "AK152",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "AK152",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "AK152 regimen"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-06",
             "type": "ESTIMATED"
@@ -7466,6 +10255,25 @@
           "interventions": [
             "ALN-5288",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "ALN-5288",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "ALN-5288",
+                "Placebo + ALN-5288"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo + ALN-5288"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2030-03-06",
@@ -7519,6 +10327,27 @@
             "ALN-APP",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "ALN-APP",
+              "type": "DRUG",
+              "aliases": [
+                "mivelsiran"
+              ],
+              "groups": [
+                "Part A: ALN-APP",
+                "Part B:"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part A: Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2029-01-11",
             "type": "ESTIMATED"
@@ -7561,6 +10390,24 @@
           "interventions": [
             "AS-S603",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "AS-S603",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Test group (AS-S603)"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo group (Placebo of AS-S603)"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12-31",
@@ -7615,6 +10462,104 @@
             "BnH-015B 80 mg (Part II)",
             "BnH-015B Placebo (Part II)"
           ],
+          "intervention_details": [
+            {
+              "name": "BnH-015B 5 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 5 mg"
+              ]
+            },
+            {
+              "name": "BnH-015B 10 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 10 mg"
+              ]
+            },
+            {
+              "name": "BnH-015B 20 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 20 mg"
+              ]
+            },
+            {
+              "name": "BnH-015B 40 mg (Dietary impact)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 40 mg (Dietary impact)"
+              ]
+            },
+            {
+              "name": "BnH-015B 40 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 40 mg"
+              ]
+            },
+            {
+              "name": "BnH-015B 80 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 80 mg"
+              ]
+            },
+            {
+              "name": "BnH-015B 160 mg",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 160 mg"
+              ]
+            },
+            {
+              "name": "BnH-015B 40 mg (MAD)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 40 mg (MAD)"
+              ]
+            },
+            {
+              "name": "BnH-015B 80 mg (MAD)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 80 mg (MAD)"
+              ]
+            },
+            {
+              "name": "BnH-015B 40 mg (Part II)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 40 mg (Part II)"
+              ]
+            },
+            {
+              "name": "BnH-015B 80 mg (Part II)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B 80 mg (Part II)"
+              ]
+            },
+            {
+              "name": "BnH-015B Placebo (Part II)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "BnH-015B Placebo (Part II)"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-04",
             "type": "ESTIMATED"
@@ -7659,6 +10604,28 @@
           "interventions": [
             "Emtriva Capsule",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "Emtriva Capsule",
+              "type": "DRUG",
+              "aliases": [
+                "Emtricitabine"
+              ],
+              "groups": [
+                "Group 1"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [
+                "Capsule manufactured to mimic Emtriva"
+              ],
+              "groups": [
+                "Group 2"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-03-31",
@@ -7722,6 +10689,37 @@
             "Placebo",
             "Flortaucipir F18"
           ],
+          "intervention_details": [
+            {
+              "name": "LY3954068",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "LY3954068 (Part A)",
+                "LY3954068 (Part B)"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo (Part A)",
+                "Placebo (Part B)"
+              ]
+            },
+            {
+              "name": "Flortaucipir F18",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "LY3954068 (Part A)",
+                "LY3954068 (Part B)",
+                "Placebo (Part A)",
+                "Placebo (Part B)"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-07",
             "type": "ESTIMATED"
@@ -7772,6 +10770,26 @@
           "interventions": [
             "LY4006895",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "LY4006895",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "LY4006895 of Part A (SAD)",
+                "LY4006895 of Part B (MAD)"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo Part A",
+                "Placebo Part B"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-11",
@@ -7825,6 +10843,21 @@
           "status": "RECRUITING",
           "interventions": [
             "Xenon gas inhalation"
+          ],
+          "intervention_details": [
+            {
+              "name": "Xenon gas inhalation",
+              "type": "DRUG",
+              "aliases": [
+                "Inhalation of xenon gas"
+              ],
+              "groups": [
+                "10 minute inhalation",
+                "20 minute inhalation",
+                "30 minute inhalation",
+                "45 minute inhalation"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-12-31",
@@ -7913,6 +10946,24 @@
             "Phenserine",
             "Donepezil (Aricept®)"
           ],
+          "intervention_details": [
+            {
+              "name": "Phenserine",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Phenserine"
+              ]
+            },
+            {
+              "name": "Donepezil (Aricept®)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Donepezil"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-12-01",
             "type": "ACTUAL"
@@ -7961,6 +11012,26 @@
           "interventions": [
             "AV-1959D",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "AV-1959D",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "AV-1959D 1000 μg",
+                "AV-1959D 2000 μg",
+                "AV-1959D 500 μg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-08-02",
@@ -8014,6 +11085,40 @@
             "AV-1980R 20 µg",
             "AV-1980R 60 µg",
             "AV-1980R 180 µg"
+          ],
+          "intervention_details": [
+            {
+              "name": "AV-1980R 20 µg",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "AV-1980R 20 µg Arm"
+              ]
+            },
+            {
+              "name": "AV-1980R 60 µg",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "AV-1980R 60 µg Arm"
+              ]
+            },
+            {
+              "name": "AV-1980R 180 µg",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "AV-1980R 180 µg Arm"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Placebo Arm"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2029-06-15",
@@ -8071,6 +11176,18 @@
           "interventions": [
             "ION269"
           ],
+          "intervention_details": [
+            {
+              "name": "ION269",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 1",
+                "Cohort 2",
+                "Cohort 3"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-12-03",
             "type": "ACTUAL"
@@ -8116,6 +11233,16 @@
           "interventions": [
             "Psilocybin"
           ],
+          "intervention_details": [
+            {
+              "name": "Psilocybin",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Psilocybin"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-06-30",
             "type": "ESTIMATED"
@@ -8157,6 +11284,34 @@
           "status": "UNKNOWN",
           "interventions": [
             "CM383"
+          ],
+          "intervention_details": [
+            {
+              "name": "CM383",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Group 1",
+                "Group 2",
+                "Group 3",
+                "Group 4",
+                "Group 5",
+                "Group 6"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "OTHER",
+              "aliases": [],
+              "groups": [
+                "Group 1",
+                "Group 2",
+                "Group 3",
+                "Group 4",
+                "Group 5",
+                "Group 6"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-06-30",
@@ -8208,6 +11363,48 @@
             "Part 2 without food",
             "Part 3 KS101"
           ],
+          "intervention_details": [
+            {
+              "name": "Part 1 KS101",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 1 KS101"
+              ]
+            },
+            {
+              "name": "Part 1 Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 1 Placebo"
+              ]
+            },
+            {
+              "name": "Part 2 with Food",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 2 KS101 with Food"
+              ]
+            },
+            {
+              "name": "Part 2 without food",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 2 KS101 without Food"
+              ]
+            },
+            {
+              "name": "Part 3 KS101",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 3 KS101"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-04-01",
             "type": "ESTIMATED"
@@ -8249,6 +11446,18 @@
           "status": "ACTIVE_NOT_RECRUITING",
           "interventions": [
             "LX1001"
+          ],
+          "intervention_details": [
+            {
+              "name": "LX1001",
+              "type": "BIOLOGICAL",
+              "aliases": [
+                "AAVrh.10hAPOE2"
+              ],
+              "groups": [
+                "Previously administered LX1001"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2028-11",
@@ -8294,6 +11503,26 @@
           "interventions": [
             "LY03017",
             "LY03017-Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "LY03017",
+              "type": "DRUG",
+              "aliases": [
+                "LPM526000133 Fumarate Capsules"
+              ],
+              "groups": [
+                "LY03017"
+              ]
+            },
+            {
+              "name": "LY03017-Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-03-30",
@@ -8344,6 +11573,18 @@
           "interventions": [
             "Nicotinamide riboside"
           ],
+          "intervention_details": [
+            {
+              "name": "Nicotinamide riboside",
+              "type": "DRUG",
+              "aliases": [
+                "Chromadex NIAGEN"
+              ],
+              "groups": [
+                "Mild Cognitive Impairment and Alzheimer's Dementia"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-04-29",
             "type": "ACTUAL"
@@ -8390,6 +11631,42 @@
             "Placebo to Match Emtricitabine 200mg/Tenofovir Alafenamide 25 mg.",
             "Placebo Capsules to Match Emtricitabine Capsules, 200mg."
           ],
+          "intervention_details": [
+            {
+              "name": "Emtricitabine (FTC)",
+              "type": "DRUG",
+              "aliases": [
+                "Emtriva"
+              ],
+              "groups": [
+                "Emtricitabine (Emtriva)"
+              ]
+            },
+            {
+              "name": "Descovy® (TAF/FTC)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Descovy"
+              ]
+            },
+            {
+              "name": "Placebo to Match Emtricitabine 200mg/Tenofovir Alafenamide 25 mg.",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo to Match Descovy"
+              ]
+            },
+            {
+              "name": "Placebo Capsules to Match Emtricitabine Capsules, 200mg.",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo to match Emtricitabine (Emtriva)"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-09",
             "type": "ESTIMATED"
@@ -8435,6 +11712,32 @@
             "NPT 2042 (Reference formula/Formulation 1)",
             "NPT 2042 (Test formula/Formulation 2)",
             "NPT 2042 (Test formula/Formulation 2)"
+          ],
+          "intervention_details": [
+            {
+              "name": "NPT 2042 (Reference formula/Formulation 1)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NPT 2042 80mg (Reference formulation) in Fasted State"
+              ]
+            },
+            {
+              "name": "NPT 2042 (Test formula/Formulation 2)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NPT 2042 80mg (Test formulation) in Fasted State"
+              ]
+            },
+            {
+              "name": "NPT 2042 (Test formula/Formulation 2)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NPT 2042 80mg (Test Formulation) in Fasted State with co-administered agent"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-11-04",
@@ -8493,6 +11796,65 @@
             "NIO752",
             "NIO752",
             "Matching placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "NIO752",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NIO752 - Dose A - Cohort 1"
+              ]
+            },
+            {
+              "name": "NIO752",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NIO752 Dose B - Cohort 2"
+              ]
+            },
+            {
+              "name": "Matching placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching placebo - Cohort 1",
+                "Matching placebo - Cohort 2"
+              ]
+            },
+            {
+              "name": "NIO752",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NIO752 OLE - Cohorts 1 and 2"
+              ]
+            },
+            {
+              "name": "NIO752",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NIO752 - Dose C - Cohort 3"
+              ]
+            },
+            {
+              "name": "NIO752",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "NIO752 OLE - Cohort 3"
+              ]
+            },
+            {
+              "name": "Matching placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Matching Placebo - Cohort 3"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-07-30",
@@ -8571,6 +11933,22 @@
           "interventions": [
             "AV-1959R (Abeta vaccine)"
           ],
+          "intervention_details": [
+            {
+              "name": "AV-1959R (Abeta vaccine)",
+              "type": "BIOLOGICAL",
+              "aliases": [
+                "Beta-amyloid vaccine",
+                "Aβ vaccine"
+              ],
+              "groups": [
+                "Arm 1: AV-1959R (100 µg) + Adjuvant - Cohort 1",
+                "Arm 2: Placebo (Adjuvant Only) - Cohort 1",
+                "Arm 3: AV-1959R (300 µg) + Adjuvant - Cohort 2",
+                "Arm 4: Placebo (Adjuvant Only) - Cohort 2"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-12-01",
             "type": "ACTUAL"
@@ -8625,6 +12003,32 @@
             "DUVAX 400 µg",
             "Placebo (Adjuvant only)"
           ],
+          "intervention_details": [
+            {
+              "name": "DUVAX 200 µg",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Active - DUVAX 200 µg"
+              ]
+            },
+            {
+              "name": "DUVAX 400 µg",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Active - DUVAX 400 µg"
+              ]
+            },
+            {
+              "name": "Placebo (Adjuvant only)",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Placebo (Adjuvant only)"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-04-01",
             "type": "ESTIMATED"
@@ -8671,6 +12075,40 @@
             "CpG1018",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "CpG1018",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "CpG 1018 0.1 mg/kg"
+              ]
+            },
+            {
+              "name": "CpG1018",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "CpG 1018 0.25 mg/kg"
+              ]
+            },
+            {
+              "name": "CpG1018",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "CpG 1018 0.5 mg/kg"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-11",
             "type": "ESTIMATED"
@@ -8713,6 +12151,24 @@
           "interventions": [
             "OLX-07010 Active",
             "OLX-07010 Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "OLX-07010 Active",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Active"
+              ]
+            },
+            {
+              "name": "OLX-07010 Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-05-11",
@@ -8760,6 +12216,26 @@
             "Centella asiatica product",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "Centella asiatica product",
+              "type": "DRUG",
+              "aliases": [
+                "CAP"
+              ],
+              "groups": [
+                "Centella asiatica water extract product (CAP) 4g"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-11-30",
             "type": "ESTIMATED"
@@ -8801,6 +12277,16 @@
           "status": "UNKNOWN",
           "interventions": [
             "Plasma exchenge"
+          ],
+          "intervention_details": [
+            {
+              "name": "Plasma exchenge",
+              "type": "BIOLOGICAL",
+              "aliases": [],
+              "groups": [
+                "Plasma exchange"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2024-12-31",
@@ -8851,6 +12337,21 @@
           "interventions": [
             "Leucettinib-21"
           ],
+          "intervention_details": [
+            {
+              "name": "Leucettinib-21",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Part 1 : Single Ascending Doses in Healthy Volunteers",
+                "Part 2 : Food-Effect in Healthy Volunteers",
+                "Part 3 : Multiple Ascending Doses over 14 days in Healthy Volunteers",
+                "Part 4 : Single Dose in People with Down Syndrome and Alzheimer's Disease",
+                "Part 5 : Single Ascending Doses in Healthy Volunteers",
+                "Part 6 : Single dose over 14 days in Healthy Volunteers"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-06-25",
             "type": "ACTUAL"
@@ -8896,6 +12397,40 @@
             "Placebo (SAD)",
             "Placebo (MAD)"
           ],
+          "intervention_details": [
+            {
+              "name": "DDN-A-0101 (SAD)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Experimental: DDN-A-0101 for PART 1"
+              ]
+            },
+            {
+              "name": "DDN-A-0101 (MAD)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Experimental: DDN-A-0101 for PART 2"
+              ]
+            },
+            {
+              "name": "Placebo (SAD)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo Comparator: Placebo for PART 1"
+              ]
+            },
+            {
+              "name": "Placebo (MAD)",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo Comparator: Placebo for PART 2"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2025-05",
             "type": "ESTIMATED"
@@ -8940,6 +12475,28 @@
           "interventions": [
             "PMN310",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "PMN310",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 1 PMN310 350 mg or placebo",
+                "Cohort 2 PMN310 700 mg or placebo",
+                "Cohort 3 PMN310 1400 mg or placebo"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 1 PMN310 350 mg or placebo",
+                "Cohort 2 PMN310 700 mg or placebo",
+                "Cohort 3 PMN310 1400 mg or placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2026-12",
@@ -9023,6 +12580,18 @@
           "interventions": [
             "Recombinant Human Serum Albumin"
           ],
+          "intervention_details": [
+            {
+              "name": "Recombinant Human Serum Albumin",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "20g dose group",
+                "30g dose group",
+                "40g dose group"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2026-04-14",
             "type": "ACTUAL"
@@ -9090,6 +12659,24 @@
             "RO7812653",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "RO7812653",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "RO7812653"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2027-03-31",
             "type": "ESTIMATED"
@@ -9131,6 +12718,23 @@
           "status": "UNKNOWN",
           "interventions": [
             "Donepezil Dihydroxynaphthalate for Injection"
+          ],
+          "intervention_details": [
+            {
+              "name": "Donepezil Dihydroxynaphthalate for Injection",
+              "type": "DRUG",
+              "aliases": [
+                "HHT201"
+              ],
+              "groups": [
+                "Group 1",
+                "Group 2",
+                "Group 3",
+                "Group 4",
+                "Group 5",
+                "Group 6"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-03-31",
@@ -9182,6 +12786,44 @@
             "Placebo",
             "THN391",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "THN391",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 1",
+                "Cohort 2",
+                "Cohort 3"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 1",
+                "Cohort 2",
+                "Cohort 3"
+              ]
+            },
+            {
+              "name": "THN391",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 4"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Cohort 4"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2027-03-31",
@@ -9264,6 +12906,26 @@
             "AAV2-BDNF Gene Therapy",
             "AAV2-BDNF Gene Therapy"
           ],
+          "intervention_details": [
+            {
+              "name": "AAV2-BDNF Gene Therapy",
+              "type": "GENETIC",
+              "aliases": [],
+              "groups": [
+                "Gene transfer of AAV2-BDNF"
+              ]
+            },
+            {
+              "name": "AAV2-BDNF Gene Therapy",
+              "type": "BIOLOGICAL",
+              "aliases": [
+                "Growth Factor Gene Therapy"
+              ],
+              "groups": [
+                "Gene transfer of AAV2-BDNF"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2028-07-01",
             "type": "ESTIMATED"
@@ -9306,6 +12968,19 @@
           "status": "RECRUITING",
           "interventions": [
             "Probiotic Blend Capsule"
+          ],
+          "intervention_details": [
+            {
+              "name": "Probiotic Blend Capsule",
+              "type": "DRUG",
+              "aliases": [
+                "Ultrabiotique Equilibre 30 Vitavea"
+              ],
+              "groups": [
+                "Placebo",
+                "Probiotics"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2025-07-01",
@@ -9462,6 +13137,25 @@
             "RO7568282",
             "Placebo"
           ],
+          "intervention_details": [
+            {
+              "name": "RO7568282",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "RO7568282 High Dose",
+                "RO7568282 Low Dose"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
+          ],
           "primary_completion": {
             "date": "2029-11-01",
             "type": "ESTIMATED"
@@ -9523,6 +13217,24 @@
           "interventions": [
             "SAR448851",
             "Placebo"
+          ],
+          "intervention_details": [
+            {
+              "name": "SAR448851",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "SAR448851"
+              ]
+            },
+            {
+              "name": "Placebo",
+              "type": "DRUG",
+              "aliases": [],
+              "groups": [
+                "Placebo"
+              ]
+            }
           ],
           "primary_completion": {
             "date": "2029-07-31",
@@ -10499,12 +14211,12 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1745,
-      "timestamp": "2026-12-28T17:14:25.675582+00:00"
+      "timestamp": "2026-12-29T00:02:24.988299+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 480,
-      "timestamp": "2026-12-28T20:32:57.322698+00:00"
+      "timestamp": "2026-12-29T00:05:33.671416+00:00"
     },
     "pubmed.json": {
       "status": "available",
@@ -10519,7 +14231,7 @@
     "alerts.json": {
       "status": "available",
       "count": 328,
-      "timestamp": "2026-12-28T21:30:24.183024+00:00"
+      "timestamp": "2026-12-29T00:13:58.286532+00:00"
     },
     "latest_changes.json": {
       "status": "available",
@@ -10529,7 +14241,7 @@
     "fite_intelligence.json": {
       "status": "available",
       "count": 297,
-      "timestamp": "2026-12-28T21:30:29.160815+00:00"
+      "timestamp": "2026-12-29T00:14:03.311659+00:00"
     },
     "company_universe.json": {
       "status": "available",
