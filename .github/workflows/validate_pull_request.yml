@@ -31,6 +31,7 @@ jobs:
           test "$status" = 0
           node Checks/worker.mjs
           node Checks/model.cjs
+          node Checks/home_selection.cjs
           python Checks/test_extras.py
       - name: Check financial freshness, validate datasets and build from saved data
         env:
@@ -42,4 +43,6 @@ jobs:
           python scripts/launch.py --verify
           python scripts/scientific_review.py
           node --check site/edition.js
+          node --check site/research-selection.js
+          python -m unittest discover -s tests -p test_evidence_navigation.py
           node lab/smoke.cjs
