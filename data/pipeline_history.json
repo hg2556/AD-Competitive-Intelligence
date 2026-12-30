@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T22:42:32.846372+00:00",
+  "last_updated": "2026-12-30T18:28:12.189115+00:00",
   "records": [
     {
       "id": "AD-0001",
@@ -5988,8 +5988,26 @@
       "recorded_at": "2026-12-29T22:42:32.846372+00:00",
       "event": "Baseline observed",
       "previous": null
+    },
+    {
+      "id": "AD-0031",
+      "candidate": "Wujia Yizhi",
+      "stage": "Phase 3",
+      "status": "No trial update in over a year",
+      "company": "Sichuan Jishengtang Pharma",
+      "source": "https://clinicaltrials.gov/study/NCT06534723",
+      "evidence_date": "2025-12-29",
+      "recorded_at": "2026-12-30T18:28:12.189115+00:00",
+      "event": "Curated record changed",
+      "previous": {
+        "stage": "Phase 3",
+        "status": "Trial ongoing",
+        "company": "Sichuan Jishengtang Pharma",
+        "source": "https://clinicaltrials.gov/study/NCT06534723",
+        "evidence_date": "2025-12-29"
+      }
     }
   ],
-  "new_events": 222,
+  "new_events": 1,
   "note": "Records observed changes after installation; no retroactive history inferred"
 }

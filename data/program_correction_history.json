@@ -8462,6 +8462,18 @@
         }
       ],
       "kind": "apply"
+    },
+    {
+      "at": "2026-12-30T18:27:38.448750+00:00",
+      "changes": [
+        {
+          "id": "AD-0031",
+          "field": "Program status",
+          "before": "Trial ongoing",
+          "after": "No trial update in over a year"
+        }
+      ],
+      "kind": "apply"
     }
   ]
 }

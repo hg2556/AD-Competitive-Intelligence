@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-29T22:42:32.919748+00:00",
+  "last_updated": "2026-12-30T18:28:12.240718+00:00",
   "records": [
+    {
+      "id": "9d17d1139e31da864aa45bea",
+      "category": "Curated change",
+      "date": "2026-12-30T18:28:12.189115+00:00",
+      "title": "[Observed curated record change] Wujia Yizhi",
+      "source": "https://clinicaltrials.gov/study/NCT06534723",
+      "review_status": "Review required",
+      "detail": {
+        "id": "AD-0031",
+        "candidate": "Wujia Yizhi",
+        "stage": "Phase 3",
+        "status": "No trial update in over a year",
+        "company": "Sichuan Jishengtang Pharma",
+        "source": "https://clinicaltrials.gov/study/NCT06534723",
+        "evidence_date": "2025-12-29",
+        "recorded_at": "2026-12-30T18:28:12.189115+00:00",
+        "event": "Curated record changed",
+        "previous": {
+          "stage": "Phase 3",
+          "status": "Trial ongoing",
+          "company": "Sichuan Jishengtang Pharma",
+          "source": "https://clinicaltrials.gov/study/NCT06534723",
+          "evidence_date": "2025-12-29"
+        }
+      },
+      "classification": "Observed curated record change",
+      "date_basis": "Record observation date; not necessarily development event date",
+      "event_date": null,
+      "publication_date": null,
+      "first_detected": "2026-12-30T18:28:12.189115+00:00",
+      "source_type": ""
+    },
     {
       "id": "fc5a045923a5ec8ccc898906",
       "category": "Curated change",
@@ -6800,46 +6832,13 @@
       "publication_date": "2026-07-15T00:00:00+00:00",
       "first_detected": "2026-12-24T04:19:16.979720+00:00",
       "source_type": ""
-    },
-    {
-      "id": "dd6b5234cb1be71036dba8e1",
-      "category": "Company announcement",
-      "date": "2026-12-23T17:58:50.226355+00:00",
-      "title": "[Newly discovered historical source] Acadia Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027",
-      "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-present-at-the-45th-annual-j-p--morgan-healthcare-conference-on-january-12-2027",
-      "review_status": "Pending review",
-      "detail": {
-        "id": "b01901ecd2bb94ad81d7",
-        "company": "Acadia Pharmaceuticals",
-        "title": "Acadia Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027",
-        "published": "2026-12-22",
-        "published_raw": "2026-12-22T21:05:00.000Z",
-        "first_detected": "2026-12-23T17:58:50.226355+00:00",
-        "matched_keywords": [
-          "Alzheimer",
-          "Alzheimer’s"
-        ],
-        "source": "https://acadia.com/en-us/media/news-releases/acadia-pharmaceuticals-to-present-at-the-45th-annual-j-p--morgan-healthcare-conference-on-january-12-2027",
-        "review_status": "Pending review",
-        "collection_method": "official HTML",
-        "date_status": "article publication metadata or visible dateline",
-        "summary": "Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced that it will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco, CA. Catherine Owen Adams, Chief Executive Officer, will represent the company during a session scheduled on Tuesday, January 12, 2027, at 9:45 a.m. Pacific Time / 12:45 p.m. Eastern Time. A live webcast of Acadia’s presentation will be accessible on the company’s website, acadia.com , under the investors section, and an archived recording will be available on the website for approximately one month following the presentation. About Acadia Pharmaceuticals Acadia is committed to turning scientific promise into meaningful innovation that makes the difference for underserved neurological and rare disease communities around the world. Our commercial portfolio includes the first and only FDA-approved treatments for Parkinson’s disease psychosis and Rett syndrome. We are developing the next wave of therapeutic advancements with a robust and",
-        "relevance_basis": "article body only; review relevance",
-        "candidate_matches": []
-      },
-      "classification": "Newly discovered historical source",
-      "date_basis": "Detection date only; not a recent event",
-      "event_date": null,
-      "publication_date": "2026-12-22T00:00:00+00:00",
-      "first_detected": "2026-12-23T17:58:50.226355+00:00",
-      "source_type": ""
     }
   ],
   "source_health": {
     "weekly_digest.json": {
       "status": "available",
-      "count": 31,
-      "source_date": "2026-12-29T18:51:07.090190+00:00"
+      "count": 209,
+      "source_date": "2026-12-29T22:42:32.919748+00:00"
     },
     "company_news.json": {
       "status": "available",
@@ -6853,20 +6852,20 @@
     },
     "pipeline_history.json": {
       "status": "available",
-      "count": 419,
-      "source_date": "2026-12-29T22:42:32.846372+00:00"
+      "count": 420,
+      "source_date": "2026-12-30T18:28:12.189115+00:00"
     },
     "alerts.json": {
       "status": "available",
       "count": 330,
-      "source_date": "2026-12-29T22:42:20.497544+00:00"
+      "source_date": "2026-12-30T18:27:53.340284+00:00"
     }
   },
-  "window_start": "2026-12-22T22:42:32.919784+00:00",
-  "window_end": "2026-12-29T22:42:32.919784+00:00",
+  "window_start": "2026-12-23T18:28:12.240746+00:00",
+  "window_end": "2026-12-30T18:28:12.240746+00:00",
   "classification_counts": {
-    "Observed curated record change": 160,
-    "Newly discovered historical source": 47,
+    "Observed curated record change": 161,
+    "Newly discovered historical source": 46,
     "Undated source lead": 2
   },
   "first_seen_ledger": {
@@ -7863,7 +7862,8 @@
     "b3796de958e9ecb3c470a2e9": "2026-12-29T22:42:32.846372+00:00",
     "79d6673730f8fd9bac1342aa": "2026-12-29T22:42:32.846372+00:00",
     "50696d6e7f7b9496b5ca0ee7": "2026-12-29T22:42:32.846372+00:00",
-    "3c40e7b596df3f237406d2a5": "2026-12-29T22:41:26.249560+00:00"
+    "3c40e7b596df3f237406d2a5": "2026-12-29T22:41:26.249560+00:00",
+    "9d17d1139e31da864aa45bea": "2026-12-30T18:28:12.189115+00:00"
   },
   "note": "Rolling seven days. Publication, explicit event and detection dates are distinct. Deal leads remain unverified; missing transaction dates never inferred from SEC filing dates. No notification delivery."
 }

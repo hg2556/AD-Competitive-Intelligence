@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-29T22:42:33.325318+00:00",
+  "updated": "2026-12-30T18:28:12.526368+00:00",
   "counts": {
     "No current comparable figures": 6,
-    "Potential missing trial link": 45,
+    "Potential missing trial link": 71,
     "Conflicting evidence": 3,
-    "News coverage gap": 73
+    "News coverage gap": 73,
+    "Financial snapshot not refreshed": 1
   },
   "issues": [
     [
@@ -39,6 +40,11 @@
     ],
     [
       "Potential missing trial link",
+      "AB Science",
+      "Masitinib NCT01872598"
+    ],
+    [
+      "Potential missing trial link",
       "Alzheon",
       "Valiltramiprosate (ALZ-801) NCT04157712"
     ],
@@ -59,8 +65,98 @@
     ],
     [
       "Potential missing trial link",
+      "Eli Lilly",
+      "Solanezumab NCT00749216"
+    ],
+    [
+      "Potential missing trial link",
+      "Eli Lilly",
+      "Solanezumab NCT01127633"
+    ],
+    [
+      "Potential missing trial link",
+      "Eli Lilly",
+      "Solanezumab NCT01148498"
+    ],
+    [
+      "Potential missing trial link",
+      "Eli Lilly",
+      "Solanezumab NCT01760005"
+    ],
+    [
+      "Potential missing trial link",
+      "Eli Lilly",
+      "Solanezumab NCT01900665"
+    ],
+    [
+      "Potential missing trial link",
+      "Johns Hopkins University",
+      "Escitalopram NCT00229333"
+    ],
+    [
+      "Potential missing trial link",
+      "Johns Hopkins University",
+      "Escitalopram NCT00488670"
+    ],
+    [
+      "Potential missing trial link",
+      "Johns Hopkins University",
+      "Escitalopram NCT00702780"
+    ],
+    [
+      "Potential missing trial link",
+      "Johns Hopkins University",
+      "Escitalopram NCT01119638"
+    ],
+    [
+      "Potential missing trial link",
+      "Johns Hopkins University",
+      "Escitalopram NCT01841125"
+    ],
+    [
+      "Potential missing trial link",
       "Moleac",
       "MLC901 NCT03038035"
+    ],
+    [
+      "Potential missing trial link",
+      "Roche",
+      "Gantenerumab NCT00531804"
+    ],
+    [
+      "Potential missing trial link",
+      "Roche",
+      "Gantenerumab NCT01224106"
+    ],
+    [
+      "Potential missing trial link",
+      "Roche",
+      "Gantenerumab NCT01656525"
+    ],
+    [
+      "Potential missing trial link",
+      "Roche",
+      "Gantenerumab NCT01760005"
+    ],
+    [
+      "Potential missing trial link",
+      "Roche",
+      "Gantenerumab NCT02051608"
+    ],
+    [
+      "Potential missing trial link",
+      "T3D Therapeutics",
+      "T3D-959 NCT02560753"
+    ],
+    [
+      "Potential missing trial link",
+      "T3D Therapeutics",
+      "T3D-959 NCT04251182"
+    ],
+    [
+      "Potential missing trial link",
+      "Centre Hospitalier St Anne",
+      "Aldesleukin NCT05821153"
     ],
     [
       "Potential missing trial link",
@@ -71,6 +167,11 @@
       "Potential missing trial link",
       "Acumen Pharmaceuticals",
       "Sabirnetug (ACU193) NCT06511570"
+    ],
+    [
+      "Potential missing trial link",
+      "Weill Medical College of Cornell University",
+      "Benfotiamine NCT02292238"
     ],
     [
       "Potential missing trial link",
@@ -119,6 +220,11 @@
     ],
     [
       "Potential missing trial link",
+      "Douglas Mental Health Institute",
+      "Daridorexant NCT05924425"
+    ],
+    [
+      "Potential missing trial link",
       "Hengrui Pharmaceuticals",
       "SHR-1707 NCT04745104"
     ],
@@ -159,8 +265,33 @@
     ],
     [
       "Potential missing trial link",
+      "Shanghai Auzone Biological",
+      "Edaravone NCT05323812"
+    ],
+    [
+      "Potential missing trial link",
       "Spinogenix",
       "SPG302 NCT06833281"
+    ],
+    [
+      "Potential missing trial link",
+      "Teikoku Pharma",
+      "Dexmedetomidine NCT04205539"
+    ],
+    [
+      "Potential missing trial link",
+      "Teikoku Pharma",
+      "Dexmedetomidine NCT07432997"
+    ],
+    [
+      "Potential missing trial link",
+      "UT Health San Antonio",
+      "Sirolimus NCT04200911"
+    ],
+    [
+      "Potential missing trial link",
+      "UT Health San Antonio",
+      "Sirolimus NCT06022068"
     ],
     [
       "Potential missing trial link",
@@ -641,19 +772,24 @@
       "News coverage gap",
       "uniQure",
       "failed"
+    ],
+    [
+      "Financial snapshot not refreshed",
+      "SEC",
+      "2026-12-29T15:47:43.001171+00:00"
     ]
   ],
   "source_dates": {
     "clinical_trials": "2026-12-29T22:31:48.215374+00:00",
     "company_universe": "2026-12-29T00:23:21.166797+00:00",
-    "clinical_results": "2026-12-29T22:42:30.157024+00:00",
-    "standardized_clinical_results": "2026-12-29T22:42:32.601771+00:00",
+    "clinical_results": "2026-12-30T18:27:59.397324+00:00",
+    "standardized_clinical_results": "2026-12-30T18:28:11.989426+00:00",
     "source_directory": "2026-12-29T22:35:30.688761+00:00",
     "company_pipeline_monitor": "2026-12-29T22:39:40.055359+00:00",
     "company_news": "2026-12-29T22:35:30.853781+00:00",
     "sec_filings": "2026-12-29T22:34:16.123515+00:00",
     "deal_intelligence": "2026-12-29T22:39:55.009645+00:00",
-    "unified_intelligence": "2026-12-29T22:41:26.249560+00:00",
+    "unified_intelligence": "2026-12-30T18:27:38.930835+00:00",
     "financial_discovery": "2026-12-29T15:47:43.001171+00:00",
     "company_financials": "2026-12-29T15:47:43.001171+00:00",
     "source_coverage": "2026-12-29T22:39:54.899261+00:00"

@@ -1,6 +1,864 @@
 {
-  "last_updated": "2026-12-29T22:41:30.950543+00:00",
+  "last_updated": "2026-12-30T18:27:42.039249+00:00",
   "records": [
+    {
+      "nct_id": "NCT00229333",
+      "title": "Study of Escitalopram Versus Placebo in the Treatment of Depressive Syndrome in Alzheimer's Disease, Vascular Dementia, and Mixed Vascular and Alzheimer's Dementia",
+      "status": "UNKNOWN",
+      "reason": "",
+      "phase": [
+        "PHASE4"
+      ],
+      "conditions": [
+        "Depressive Syndrome"
+      ],
+      "intervention_details": [
+        {
+          "name": "Escitalopram",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": []
+        }
+      ],
+      "interventions": [
+        "Escitalopram"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        ""
+      ],
+      "sponsor": "Sheba Medical Center",
+      "partners": [
+        "H. Lundbeck A/S"
+      ],
+      "posted": "2006-08-29",
+      "enrollment": {
+        "count": 40
+      },
+      "results": false,
+      "endpoints": [
+        "Cornell Scale for Depression in Dementia (CSDD) total score"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT00229333"
+    },
+    {
+      "nct_id": "NCT00488670",
+      "title": "Escitalopram and Depression in Elderly Alzheimer's Patients",
+      "status": "TERMINATED",
+      "reason": "Dr. Rabheru left VCH last year and the study was cancelled according to his research coordinator.",
+      "phase": [
+        "PHASE3"
+      ],
+      "conditions": [
+        "Depressive Disorder"
+      ],
+      "intervention_details": [
+        {
+          "name": "Escitalopram",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": []
+        }
+      ],
+      "interventions": [
+        "Escitalopram"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "See Detailed Description."
+      ],
+      "sponsor": "University of British Columbia",
+      "partners": [],
+      "posted": "2011-06-06",
+      "enrollment": {
+        "count": 50,
+        "type": "ESTIMATED"
+      },
+      "results": false,
+      "endpoints": [
+        "Change in Cornell Scale for Depression in Dementia (CSDD) from baseline."
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT00488670"
+    },
+    {
+      "nct_id": "NCT00531804",
+      "title": "A Multiple Ascending Dose Study of R1450 in Patients With Alzheimer Disease.",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE1"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "gantenerumab",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "1"
+          ]
+        }
+      ],
+      "interventions": [
+        "gantenerumab"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "Administered iv at escalating doses (7 cohorts)"
+      ],
+      "sponsor": "Hoffmann-La Roche",
+      "partners": [],
+      "posted": "2016-11-02",
+      "enrollment": {
+        "count": 60,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "AEs, laboratory parameters, vital signs.",
+        "Pharmacokinetic parameters of R1450 in plasma"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT00531804"
+    },
+    {
+      "nct_id": "NCT00702780",
+      "title": "Progression Delaying Effect of Escitalopram in Alzheimer's Disease",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "NA"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "escitalopram",
+          "type": "DRUG",
+          "aliases": [
+            "Lexapro"
+          ],
+          "groups": [
+            "Escitalopram"
+          ]
+        },
+        {
+          "name": "placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "escitalopram",
+        "placebo"
+      ],
+      "synonyms": [
+        "Lexapro"
+      ],
+      "descriptions": [
+        "5 mg/day for 2 weeks, 10 mg/day for 2 weeks and 20 mg/day for 48 weeks (maintaining donepezil at the previous stable dose during the whole trial period)",
+        "5mg/day for 2 weeks, 10mg/day for 2 weeks and 20mg/day for 48 weeks (maintaining donepezil at the previous stable dose during the whole trial period)"
+      ],
+      "sponsor": "Seoul National University Hospital",
+      "partners": [
+        "H. Lundbeck A/S"
+      ],
+      "posted": "2014-06-13",
+      "enrollment": {
+        "count": 74,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "% Change of Hippocampus Volume",
+        "% Change of Whole Brain Volume"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT00702780"
+    },
+    {
+      "nct_id": "NCT00749216",
+      "title": "Solanezumab Safety Study in Japanese Patients With Alzheimer's Disease",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Solanezumab",
+          "type": "DRUG",
+          "aliases": [
+            "LY2062430"
+          ],
+          "groups": [
+            "Q4W",
+            "Q8W",
+            "QW"
+          ]
+        }
+      ],
+      "interventions": [
+        "Solanezumab"
+      ],
+      "synonyms": [
+        "LY2062430"
+      ],
+      "descriptions": [
+        ""
+      ],
+      "sponsor": "Eli Lilly and Company",
+      "partners": [],
+      "posted": "2010-06-02",
+      "enrollment": {
+        "count": 33,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Adverse events"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT00749216"
+    },
+    {
+      "nct_id": "NCT01119638",
+      "title": "Escitalopram Treatment for BPSD in Alzheimer's Disease in Comparison to Risperidone",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE4"
+      ],
+      "conditions": [
+        "Agitation",
+        "Psychosis",
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Escitalopram",
+          "type": "DRUG",
+          "aliases": [
+            "Cipralex"
+          ],
+          "groups": [
+            "Escitalopram Drug"
+          ]
+        },
+        {
+          "name": "Risperidone",
+          "type": "DRUG",
+          "aliases": [
+            "Risperdal"
+          ],
+          "groups": [
+            "Risperidone Drug"
+          ]
+        }
+      ],
+      "interventions": [
+        "Escitalopram",
+        "Risperidone"
+      ],
+      "synonyms": [
+        "Cipralex",
+        "Risperdal"
+      ],
+      "descriptions": [
+        "Patients in the escitalopram group will receive 5 mgs/d for the first week and than 10 mgs/d till completion.",
+        "Patients in the risperidone group will receive 0.5 mgs/d for the first week and than 1.0 mg/d till completion."
+      ],
+      "sponsor": "Abarbanel Mental Health Center",
+      "partners": [],
+      "posted": "2015-06-24",
+      "enrollment": {
+        "count": 40,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Change in total score on the NPI."
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01119638"
+    },
+    {
+      "nct_id": "NCT01127633",
+      "title": "Continued Safety Monitoring of Solanezumab (LY2062430) in Alzheimer's Disease",
+      "status": "TERMINATED",
+      "reason": "Solanezumab did not meet the primary endpoint in study H8A-MC-LZAX.",
+      "phase": [
+        "PHASE3"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Solanezumab",
+          "type": "DRUG",
+          "aliases": [
+            "LY2062430"
+          ],
+          "groups": [
+            "Solanezumab"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "Solanezumab",
+        "Placebo"
+      ],
+      "synonyms": [
+        "LY2062430"
+      ],
+      "descriptions": [
+        "400 mg of solanezumab administered once every 4 weeks by intravenous infusion (IV) for up to 8 years.",
+        "Participants were from feeder studies (LZAM or LZAN). Placebo administered intravenously every 4 weeks through Week 80."
+      ],
+      "sponsor": "Eli Lilly and Company",
+      "partners": [],
+      "posted": "2019-10-08",
+      "enrollment": {
+        "count": 1457,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "Assess the Number of Participants With One or More Drug-Related Adverse Events (AEs) or Any Serious AEs (SAEs)"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01127633"
+    },
+    {
+      "nct_id": "NCT01148498",
+      "title": "A Biomarker Study of Solanezumab in Patients With and Without Alzheimer's",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "solanezumab",
+          "type": "DRUG",
+          "aliases": [
+            "LY2062430",
+            "A Beta Antibody"
+          ],
+          "groups": [
+            "Group 1",
+            "Group 2",
+            "Group 3",
+            "Group 4"
+          ]
+        }
+      ],
+      "interventions": [
+        "solanezumab"
+      ],
+      "synonyms": [
+        "LY2062430",
+        "A Beta Antibody"
+      ],
+      "descriptions": [
+        "400mg administered once intravenously"
+      ],
+      "sponsor": "Eli Lilly and Company",
+      "partners": [],
+      "posted": "2012-09-25",
+      "enrollment": {
+        "count": 55,
+        "type": "ESTIMATED"
+      },
+      "results": false,
+      "endpoints": [
+        "Mean change from baseline up to 112 days post drug administration in plasma levels of Aβ fragment-2 in (Group 1) and (Group 3)"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01148498"
+    },
+    {
+      "nct_id": "NCT01224106",
+      "title": "A Study of Gantenerumab in Participants With Prodromal Alzheimer's Disease",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE3"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Gantenerumab",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Gantenerumab 105 mg (Parts 1 and 2)",
+            "Gantenerumab 225 mg (Parts 1 and 2)",
+            "Gantenerumab Up to 1200 mg (Part 3 Open-Label Extension [OLE])",
+            "Placebo (Parts 1 and 2) switched to Gantenerumab Up to 1200mg (Part 3 Open-Label Extension [OLE])"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Placebo (Parts 1 and 2)"
+          ]
+        }
+      ],
+      "interventions": [
+        "Gantenerumab",
+        "Placebo"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "Participants received Gantenerumab at 105 mg , 225 mg, or at doses up to 1200 mg SC injection Q4W.",
+        "Participants received Placebo SC injection Q4W."
+      ],
+      "sponsor": "Hoffmann-La Roche",
+      "partners": [],
+      "posted": "2021-12-13",
+      "enrollment": {
+        "count": 799,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "Mean Change From Baseline in Clinical Dementia Rating Scale Sum of Boxes (CDR-SOB) Total Score at Week 104 (Double-Blind Treatment Phase)",
+        "Number of Participants With Adverse Events (AEs) or Serious Adverse Events (SAEs) (OLE Phase)"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01224106"
+    },
+    {
+      "nct_id": "NCT01656525",
+      "title": "A Multiple-dose Study of Gantenerumab in Japanese Alzheimer&Apos;s Disease Patients",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE1"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Gantenerumab",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "1"
+          ]
+        },
+        {
+          "name": "Gantenerumab",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "2"
+          ]
+        },
+        {
+          "name": "Gantenerumab",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "3"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "4"
+          ]
+        }
+      ],
+      "interventions": [
+        "Gantenerumab",
+        "Gantenerumab",
+        "Gantenerumab",
+        "Placebo"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "75 mg subcutaneous doses every 4 weeks for 24 weeks",
+        "105 mg subcutaneous doses every 4 weeks for 24 weeks",
+        "225 mg subcutaneous doses every 4 weeks for 24 weeks",
+        "subcutaneous doses every 4 weeks for 24 weeks"
+      ],
+      "sponsor": "Chugai Pharmaceutical",
+      "partners": [],
+      "posted": "2014-09-19",
+      "enrollment": {
+        "count": 28,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Number of participants with Adverse Events",
+        "Pharmacokinetic parameters of Gantenerumab in plasma",
+        "CSF/plasma ratios of Gantenerumab."
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01656525"
+    },
+    {
+      "nct_id": "NCT01760005",
+      "title": "Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation. Master Protocol DIAN-TU-001",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "reason": "",
+      "phase": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "conditions": [
+        "Alzheimers Disease",
+        "Dementia",
+        "Alzheimers Disease, Familial"
+      ],
+      "intervention_details": [
+        {
+          "name": "Gantenerumab",
+          "type": "DRUG",
+          "aliases": [
+            "RO4909832"
+          ],
+          "groups": [
+            "Gantenerumab"
+          ]
+        },
+        {
+          "name": "Solanezumab",
+          "type": "DRUG",
+          "aliases": [
+            "LY2062430"
+          ],
+          "groups": [
+            "Solanezumab"
+          ]
+        },
+        {
+          "name": "Matching Placebo (Gantenerumab)",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Matching placebo (Gantenerumab)"
+          ]
+        },
+        {
+          "name": "Matching Placebo (Solanezumab)",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Matching Placebo (Solanezumab)"
+          ]
+        },
+        {
+          "name": "Gantenerumab",
+          "type": "DRUG",
+          "aliases": [
+            "RO4909832"
+          ],
+          "groups": [
+            "Gantenerumab Open Label Extension"
+          ]
+        },
+        {
+          "name": "E2814",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "E2814 plus lecanemab"
+          ]
+        },
+        {
+          "name": "Lecanemab",
+          "type": "DRUG",
+          "aliases": [
+            "BAN2401"
+          ],
+          "groups": [
+            "E2814 plus lecanemab",
+            "Matching placebo (E2814) plus lecanemab"
+          ]
+        },
+        {
+          "name": "Matching Placebo (E2814)",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Matching placebo (E2814) plus lecanemab"
+          ]
+        }
+      ],
+      "interventions": [
+        "Gantenerumab",
+        "Solanezumab",
+        "Matching Placebo (Gantenerumab)",
+        "Matching Placebo (Solanezumab)",
+        "Gantenerumab",
+        "E2814",
+        "Lecanemab",
+        "Matching Placebo (E2814)"
+      ],
+      "synonyms": [
+        "RO4909832",
+        "LY2062430",
+        "RO4909832",
+        "BAN2401"
+      ],
+      "descriptions": [
+        "Subcutaneously every 4 weeks at escalating doses",
+        "Intravenous infusion every 4 weeks at escalating doses",
+        "Subcutaneous injection of placebo every 4 weeks",
+        "Intravenous infusion of placebo every 4 weeks",
+        "Open-label administered Subcutaneously every 4 weeks at escalating doses",
+        "Administered intravenously in a blinded fashion",
+        "Administered intravenously",
+        "Placebo administered intravenously in a blinded fashion."
+      ],
+      "sponsor": "Washington University School of Medicine",
+      "partners": [
+        "Eli Lilly and Company",
+        "Hoffmann-La Roche",
+        "Alzheimer's Association",
+        "National Institute on Aging (NIA)",
+        "Avid Radiopharmaceuticals",
+        "Accelerating Medicines Partnership (AMP)",
+        "Eisai Inc.",
+        "Janssen, LP"
+      ],
+      "posted": "2026-11-19",
+      "enrollment": {
+        "count": 490,
+        "type": "ESTIMATED"
+      },
+      "results": false,
+      "endpoints": [
+        "Assess cognitive efficacy in individuals with mutations causing dominantly inherited AD as measured by the change from baseline in the DIAN-Multivariate Cognitive Endpoint (DIAN-MCE)"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01760005"
+    },
+    {
+      "nct_id": "NCT01841125",
+      "title": "Escitalopram for the Treatment of Depression in Alzheimer's Disease",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE4"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "escitalopram",
+          "type": "DRUG",
+          "aliases": [
+            "lexacure Tab"
+          ],
+          "groups": [
+            "escitalopram"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "escitalopram",
+        "Placebo"
+      ],
+      "synonyms": [
+        "lexacure Tab"
+      ],
+      "descriptions": [
+        "escitalopram 15mg, QD(once a day), Oral medication, 24weeks",
+        "placebo 15mg, QD(once a day), Oral medication"
+      ],
+      "sponsor": "Konkuk University Medical Center",
+      "partners": [],
+      "posted": "2014-08-13",
+      "enrollment": {
+        "count": 84,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Change in CSDD(Cornell scale for depression in dementia) from baseline after 12 weeks of between treatment groups"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01841125"
+    },
+    {
+      "nct_id": "NCT01872598",
+      "title": "Masitinib in Patients With Mild to Moderate Alzheimer's Disease",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE3"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Masitinib",
+          "type": "DRUG",
+          "aliases": [
+            "AB1010"
+          ],
+          "groups": [
+            "Masitinib escalating dose",
+            "Masitinib fixed dose (3.0 mg/kg/day)",
+            "Masitinib fixed dose (4.5 mg/kg/day)"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [
+            "Placebo Oral Tablet"
+          ],
+          "groups": [
+            "Placebo (escalating dose)",
+            "Placebo (fixed dose)"
+          ]
+        },
+        {
+          "name": "Standard of care",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Masitinib escalating dose",
+            "Masitinib fixed dose (3.0 mg/kg/day)",
+            "Masitinib fixed dose (4.5 mg/kg/day)",
+            "Placebo (escalating dose)",
+            "Placebo (fixed dose)"
+          ]
+        }
+      ],
+      "interventions": [
+        "Masitinib",
+        "Placebo",
+        "Standard of care"
+      ],
+      "synonyms": [
+        "AB1010",
+        "Placebo Oral Tablet"
+      ],
+      "descriptions": [
+        "",
+        "",
+        "stable dose of cholinesterase inhibitor (donepezil, rivastigmine or galantamine) and/or memantine, as per standard practice."
+      ],
+      "sponsor": "AB Science",
+      "partners": [],
+      "posted": "2023-09-29",
+      "enrollment": {
+        "count": 721,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "ADCS-ADL",
+        "ADAS-Cog"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01872598"
+    },
+    {
+      "nct_id": "NCT01900665",
+      "title": "Progress of Mild Alzheimer's Disease in Participants on Solanezumab Versus Placebo",
+      "status": "TERMINATED",
+      "reason": "Solanezumab did not meet the study's primary endpoint.",
+      "phase": [
+        "PHASE3"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Solanezumab",
+          "type": "DRUG",
+          "aliases": [
+            "LY2062430",
+            "A Beta Antibody"
+          ],
+          "groups": [
+            "Solanezumab"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "Solanezumab",
+        "Placebo"
+      ],
+      "synonyms": [
+        "LY2062430",
+        "A Beta Antibody"
+      ],
+      "descriptions": [
+        "Administered Intravenously (IV)",
+        "Administered IV"
+      ],
+      "sponsor": "Eli Lilly and Company",
+      "partners": [],
+      "posted": "2019-10-09",
+      "enrollment": {
+        "count": 2129,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive 14 Item Subscore (ADAS-Cog14)"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT01900665"
+    },
     {
       "nct_id": "NCT02008357",
       "title": "Clinical Trial of Solanezumab for Older Individuals Who May be at Risk for Memory Loss",
@@ -62,6 +920,115 @@
       "source": "https://clinicaltrials.gov/study/NCT02008357"
     },
     {
+      "nct_id": "NCT02051608",
+      "title": "A Study of Gantenerumab in Participants With Mild Alzheimer Disease",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE3"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Part 1 (Double Blind treatment): Placebo",
+            "Part 2 (Open-Label Extension [OLE] treatment): Placebo switched to Gantenerumab Up to 1200 mg"
+          ]
+        },
+        {
+          "name": "Gantenerumab",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Part 1 (Double Blind treatment): Gantenerumab",
+            "Part 2 (OLE treatment): Gantenerumab up to 1200 mg"
+          ]
+        }
+      ],
+      "interventions": [
+        "Placebo",
+        "Gantenerumab"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "Participants received Placebo SC injection Q4W.",
+        "Participants received Gantenerumab at 105 mg , 225 mg, or at doses up to 1200 mg SC injection Q4W."
+      ],
+      "sponsor": "Hoffmann-La Roche",
+      "partners": [],
+      "posted": "2023-02-10",
+      "enrollment": {
+        "count": 389,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "Part 2: Percentage of Participants With Adverse Events (AEs) or Serious Adverse Events (SAEs)",
+        "Part 2: Percentage of Participants With Treatment Emergent Anti-Drug Antibodies (ADAs)",
+        "Part 2: Percentage of Participants With Adverse Events Leading to Discontinuation of Treatment"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT02051608"
+    },
+    {
+      "nct_id": "NCT02292238",
+      "title": "Benfotiamine in Alzheimer's Disease: A Pilot Study",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Benfotiamine",
+          "type": "DRUG",
+          "aliases": [
+            "S-[2-{[(4-amino-2- methylpyrimidin-5-yl)methyl] (formyl)amino}-5-(phosphonooxy)pent-2-en-3-yl] benzenecarbothioate"
+          ],
+          "groups": [
+            "Benfotiamine",
+            "Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "Benfotiamine"
+      ],
+      "synonyms": [
+        "S-[2-{[(4-amino-2- methylpyrimidin-5-yl)methyl] (formyl)amino}-5-(phosphonooxy)pent-2-en-3-yl] benzenecarbothioate"
+      ],
+      "descriptions": [
+        "* To test whether increasing brain thiamine by administering 600 mg per day (300 mg/morning and 300 mg/evening) of benfotiamine for one year can slow cognitive decline in these patients as measured with the Alzheimer's Disease Assessment Scale (ADAS-COG).\n* To"
+      ],
+      "sponsor": "Burke Medical Research Institute",
+      "partners": [
+        "Burke Rehabilitation Hospital",
+        "Columbia University",
+        "National Institute on Aging (NIA)",
+        "Alzheimer's Drug Discovery Foundation",
+        "Montefiore Medical Center"
+      ],
+      "posted": "2022-06-28",
+      "enrollment": {
+        "count": 71,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "Change From Baseline in ADAS-Cog Score"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT02292238"
+    },
+    {
       "nct_id": "NCT02293915",
       "title": "An Efficacy and Safety Study of Sodium Oligo-mannurarate (GV-971) Capsule for the Treatment of Alzheimer's Disease",
       "status": "COMPLETED",
@@ -117,6 +1084,53 @@
       ],
       "checked": "2026-12-29T22:41:30.950543+00:00",
       "source": "https://clinicaltrials.gov/study/NCT02293915"
+    },
+    {
+      "nct_id": "NCT02560753",
+      "title": "Feasibility Study in Subjects With Mild to Moderate Alzheimer's Disease",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "T3D-959",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "T3D-959 10mg",
+            "T3D-959 30mg",
+            "T3D-959 3mg",
+            "T3D-959 90mg"
+          ]
+        }
+      ],
+      "interventions": [
+        "T3D-959"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "The 3mg dosage is supplied as 1mg capsules (three capsules, taken once daily by mouth) The 10mg dosage is supplied as 5mg capsules (two capsules, taken once daily by mouth) The 30mg dosage is supplied as either 5mg or 15mg capsules (six 5mg capsules or two 15m"
+      ],
+      "sponsor": "T3D Therapeutics, Inc.",
+      "partners": [],
+      "posted": "2018-07-30",
+      "enrollment": {
+        "count": 36,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "Change From Baseline (End of Treatment - Baseline) for FDG-PET Imaging With Whole Brain and White Matter as Reference Region",
+        "The Effect of Treatment With T3D-959 on Changes in Resting State Blood Oxygen Level Dependent (BOLD) Signal in Functional Magnetic Resonance Imaging (fMRI) of the Brain Areas Associated With Cognitive Tasks."
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT02560753"
     },
     {
       "nct_id": "NCT02570997",
@@ -1801,6 +2815,195 @@
       ],
       "checked": "2026-12-29T00:12:40.719077+00:00",
       "source": "https://clinicaltrials.gov/study/NCT04157712"
+    },
+    {
+      "nct_id": "NCT04200911",
+      "title": "Cognition, Age, and RaPamycin Effectiveness - DownregulatIon of thE mTor Pathway",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "conditions": [
+        "Cognitive Impairment, Mild",
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Rapamune",
+          "type": "DRUG",
+          "aliases": [
+            "Sirolimus"
+          ],
+          "groups": [
+            "RAPA intervention"
+          ]
+        }
+      ],
+      "interventions": [
+        "Rapamune"
+      ],
+      "synonyms": [
+        "Sirolimus"
+      ],
+      "descriptions": [
+        "Sirolimus 1mg capsules"
+      ],
+      "sponsor": "The University of Texas Health Science Center at San Antonio",
+      "partners": [
+        "National Center for Advancing Translational Sciences (NCATS)"
+      ],
+      "posted": "2025-01-08",
+      "enrollment": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "results": true,
+      "endpoints": [
+        "Blood Brain Barrier Penetration of RAPA"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT04200911"
+    },
+    {
+      "nct_id": "NCT04205539",
+      "title": "Lymphatic System Health in Alzheimer's Disease",
+      "status": "WITHDRAWN",
+      "reason": "Pending COVID-19 pandemic",
+      "phase": [
+        "PHASE1"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Dexmedetomidine",
+          "type": "DRUG",
+          "aliases": [
+            "Precedex"
+          ],
+          "groups": [
+            "Dexmedetomidine"
+          ]
+        }
+      ],
+      "interventions": [
+        "Dexmedetomidine"
+      ],
+      "synonyms": [
+        "Precedex"
+      ],
+      "descriptions": [
+        "This medication will be administered sublingually using an LMA Intranasal Mucosal Atomization Device, which allows the medication to be administered in the form of a spray. Patients will be instructed to keep the medication in their mouth for about 2 minutes, "
+      ],
+      "sponsor": "Neurological Associates of West Los Angeles",
+      "partners": [],
+      "posted": "2022-09-28",
+      "enrollment": {
+        "count": 0,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "T1 fMRI Imaging",
+        "T1 fMRI Imagine",
+        "Diffusion Tensor Imaging",
+        "Diffusion Tensor Imaging"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT04205539"
+    },
+    {
+      "nct_id": "NCT04251182",
+      "title": "Clinical Study Evaluating Efficacy and Safety of T3D-959 in Mild-to-moderate AD Subjects",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "15mg T3D-959",
+          "type": "DRUG",
+          "aliases": [
+            "T3D-959"
+          ],
+          "groups": [
+            "15mg T3D-959"
+          ]
+        },
+        {
+          "name": "30 mg T3D-959",
+          "type": "DRUG",
+          "aliases": [
+            "T3D-959"
+          ],
+          "groups": [
+            "30mg T3D-959"
+          ]
+        },
+        {
+          "name": "45 mg T3D-959",
+          "type": "DRUG",
+          "aliases": [
+            "T3D-959"
+          ],
+          "groups": [
+            "45mg T3D-959"
+          ]
+        },
+        {
+          "name": "Placebos",
+          "type": "DRUG",
+          "aliases": [
+            "T3D-959 Placebo"
+          ],
+          "groups": [
+            "Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "15mg T3D-959",
+        "30 mg T3D-959",
+        "45 mg T3D-959",
+        "Placebos"
+      ],
+      "synonyms": [
+        "T3D-959",
+        "T3D-959",
+        "T3D-959",
+        "T3D-959 Placebo"
+      ],
+      "descriptions": [
+        "Oral administration once daily in the morning",
+        "Oral administration once daily in the morning",
+        "Oral administration once daily in the morning",
+        "Oral administration once daily in the morning"
+      ],
+      "sponsor": "T3D Therapeutics, Inc.",
+      "partners": [
+        "National Institute on Aging (NIA)",
+        "Clinilabs, Inc.",
+        "Alzheimer's Association"
+      ],
+      "posted": "2024-07-19",
+      "enrollment": {
+        "count": 250,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Efficacy of T3D-959 on cognition",
+        "Efficacy of T3D-959 on function",
+        "Safety and tolerability of T3D-959"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT04251182"
     },
     {
       "nct_id": "NCT04314934",
@@ -5155,6 +6358,64 @@
       "source": "https://clinicaltrials.gov/study/NCT05321498"
     },
     {
+      "nct_id": "NCT05323812",
+      "title": "ASURE: Alzheimer Study Using oRal Edaravone",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "TW001",
+          "type": "DRUG",
+          "aliases": [
+            "Edaravone"
+          ],
+          "groups": [
+            "TW001"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "TW001",
+        "Placebo"
+      ],
+      "synonyms": [
+        "Edaravone"
+      ],
+      "descriptions": [
+        "daily dose of 100 mg TW001/placebo",
+        "daily dose of 100 mg TW001/placebo"
+      ],
+      "sponsor": "Treeway B.V.",
+      "partners": [],
+      "posted": "2025-04-23",
+      "enrollment": {
+        "count": 61,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Nature, frequency and severity of adverse events",
+        "Plasma oxidative stress biomarkers",
+        "Cerebrospinal Fluid (CSF) oxidative stress biomarkers"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT05323812"
+    },
+    {
       "nct_id": "NCT05328115",
       "title": "A Study on the Safety, Tolerability and Immunogenicity of ALZ-101 in Participants With Early Alzheimer's Disease",
       "status": "COMPLETED",
@@ -7535,6 +8796,46 @@
       "source": "https://clinicaltrials.gov/study/NCT05817643"
     },
     {
+      "nct_id": "NCT05821153",
+      "title": "Low Dose IL2 Immunotherapy in AD",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE1"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Aldesleukin",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": []
+        }
+      ],
+      "interventions": [
+        "Aldesleukin"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "Low dose Interleukin-2 (Aldesleukin) administration to expand Regulatory T cells"
+      ],
+      "sponsor": "The Methodist Hospital Research Institute",
+      "partners": [],
+      "posted": "2023-04-20",
+      "enrollment": {
+        "count": 8,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "To assess the safety and the tolerability of IL-2 in AD patients"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT05821153"
+    },
+    {
       "nct_id": "NCT05822362",
       "title": "CBD for Individuals at Risk for Alzheimer's Disease",
       "status": "RECRUITING",
@@ -7805,6 +9106,128 @@
       "source": "https://clinicaltrials.gov/study/NCT05908695"
     },
     {
+      "nct_id": "NCT05924425",
+      "title": "Daridorexant to Treat Insomnia in Patients With Mild Cognitive Impairment and Mild to Moderate Alzheimer Disease",
+      "status": "RECRUITING",
+      "reason": "",
+      "phase": [
+        "PHASE4"
+      ],
+      "conditions": [
+        "Alzheimer Disease",
+        "Insomnia Disorder",
+        "Sleep"
+      ],
+      "intervention_details": [
+        {
+          "name": "Daridorexant 50 mg",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Daridorexant 50 mg"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Placebo-controlled arm"
+          ]
+        },
+        {
+          "name": "Polysomnography",
+          "type": "PROCEDURE",
+          "aliases": [],
+          "groups": [
+            "Daridorexant 50 mg",
+            "Placebo-controlled arm"
+          ]
+        },
+        {
+          "name": "Neuropsychological assessment",
+          "type": "BEHAVIORAL",
+          "aliases": [],
+          "groups": [
+            "Daridorexant 50 mg",
+            "Placebo-controlled arm"
+          ]
+        },
+        {
+          "name": "Questionnaires on sleep and behavioural problems",
+          "type": "BEHAVIORAL",
+          "aliases": [],
+          "groups": [
+            "Daridorexant 50 mg",
+            "Placebo-controlled arm"
+          ]
+        },
+        {
+          "name": "Actimetrics",
+          "type": "PROCEDURE",
+          "aliases": [],
+          "groups": [
+            "Daridorexant 50 mg",
+            "Placebo-controlled arm"
+          ]
+        },
+        {
+          "name": "24-hour Ambulatory Blood Pressure Monitoring (ABPM",
+          "type": "PROCEDURE",
+          "aliases": [],
+          "groups": [
+            "Daridorexant 50 mg",
+            "Placebo-controlled arm"
+          ]
+        },
+        {
+          "name": "Biomarker assay",
+          "type": "OTHER",
+          "aliases": [],
+          "groups": [
+            "Daridorexant 50 mg",
+            "Placebo-controlled arm"
+          ]
+        }
+      ],
+      "interventions": [
+        "Daridorexant 50 mg",
+        "Placebo",
+        "Polysomnography",
+        "Neuropsychological assessment",
+        "Questionnaires on sleep and behavioural problems",
+        "Actimetrics",
+        "24-hour Ambulatory Blood Pressure Monitoring (ABPM",
+        "Biomarker assay"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "Patients randomized in the experimental group will receive the treatment every evening within 30 minutes of going to bed during one month. The treatment period (Period A or Period B) will be followed by a one-week (range 5-12 days) washout period at home.",
+        "Patients randomized in the control group will receive the placebo every evening within 30 minutes of going to bed during one month. The treatment period (Period A or Period B) will be followed by a one-week (range 5-12 days) washout period at home.",
+        "A full-night polysomnography recording with blood pressure and heart rate monitoring will be performed at night in the Sleep Laboratory from 11 p.m. to 7 a.m. at baseline (before the randomization) and at the end of each period (Period A/M1, Period B/M2). The ",
+        "A full neuropsychological assessment will be performed at inclusion, M1, M2",
+        "Questionnaires on sleep and behavioural problems will be performed at inclusion, M1, M2",
+        "Measurement of actimetrics for seven days in average (with a minimum of three nights required) prior to the inclusion visit, M1 visit and M2 visit.",
+        "Evaluation of the 24-hour hemodynamic profile of a patient by multiple and regular blood pressure and heart rate measurements. The ABP will be monitored at inclusion, M1 and M2",
+        "Determination of AD biomarkers (Aβ42, Aβ40, Tau, P-Tau, neurofilament) and proinflammatory cytokines (TNFa, IL6) in serum and cerebrospinal fluid (CSF) and dosage of Orexin-A/hypocretin-1 in the CSF"
+      ],
+      "sponsor": "University Hospital, Montpellier",
+      "partners": [
+        "Idorsia Pharmaceuticals Ltd."
+      ],
+      "posted": "2026-06-25",
+      "enrollment": {
+        "count": 62,
+        "type": "ESTIMATED"
+      },
+      "results": false,
+      "endpoints": [
+        "Change in Total Sleep Time (TST)."
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT05924425"
+    },
+    {
       "nct_id": "NCT05980949",
       "title": "Open-Label Extension Study to Assess the Long-Term Safety and Tolerability of KarXT in Subjects With Psychosis Associated With Alzheimer's Disease (ADEPT-3)",
       "status": "RECRUITING",
@@ -7901,6 +9324,55 @@
       ],
       "checked": "2026-12-29T22:41:30.950543+00:00",
       "source": "https://clinicaltrials.gov/study/NCT06014424"
+    },
+    {
+      "nct_id": "NCT06022068",
+      "title": "Evaluating Rapamycin Treatment in Alzheimer's Disease Using Positron Emission Tomography",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Sirolimus",
+          "type": "DRUG",
+          "aliases": [
+            "Rapamycin"
+          ],
+          "groups": [
+            "Rapamycin"
+          ]
+        }
+      ],
+      "interventions": [
+        "Sirolimus"
+      ],
+      "synonyms": [
+        "Rapamycin"
+      ],
+      "descriptions": [
+        "7 mg taken once per week during 26 weeks."
+      ],
+      "sponsor": "Karolinska Institutet",
+      "partners": [
+        "Karolinska University Hospital"
+      ],
+      "posted": "2025-07-03",
+      "enrollment": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Change in cerebral glucose metabolism"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT06022068"
     },
     {
       "nct_id": "NCT06052163",
@@ -16562,6 +18034,76 @@
       ],
       "checked": "2026-12-29T22:41:30.950543+00:00",
       "source": "https://clinicaltrials.gov/study/NCT07422311"
+    },
+    {
+      "nct_id": "NCT07432997",
+      "title": "Pharmacological Enhancement of Glymphatic Function in Humans",
+      "status": "COMPLETED",
+      "reason": "",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "intervention_details": [
+        {
+          "name": "Dexmedetomidine",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Dexmedetomidine Cross-Over Treatment"
+          ]
+        },
+        {
+          "name": "Dexmedetomidine and Midodrine",
+          "type": "DRUG",
+          "aliases": [],
+          "groups": [
+            "Dexmedetomidine & Midodrine Cross-Over Treatment"
+          ]
+        },
+        {
+          "name": "Placebo",
+          "type": "OTHER",
+          "aliases": [],
+          "groups": [
+            "Dexmedetomidine & Midodrine Cross-Over Placebo",
+            "Dexmedetomidine Cross-Over Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        "Dexmedetomidine",
+        "Dexmedetomidine and Midodrine",
+        "Placebo"
+      ],
+      "synonyms": [],
+      "descriptions": [
+        "Treatment",
+        "Treatment",
+        "Placebo"
+      ],
+      "sponsor": "Applied Cognition",
+      "partners": [
+        "Stanford University",
+        "Washington State University"
+      ],
+      "posted": "2026-02-25",
+      "enrollment": {
+        "count": 31,
+        "type": "ACTUAL"
+      },
+      "results": false,
+      "endpoints": [
+        "Mean change from baseline in plasma Aβ42/Aβ40 ratio following dexmedetomidine treatment",
+        "Mean change from baseline in plasma Aβ42/Aβ40 ratio following dexmedetomidine and midodrine treatment",
+        "Mean change from baseline in plasma %p-tau217 following dexmedetomidine treatment",
+        "Mean change from baseline in plasma %p-tau217 following dexmedetomidine and midodrine treatment"
+      ],
+      "checked": "2026-12-30T18:27:42.039249+00:00",
+      "source": "https://clinicaltrials.gov/study/NCT07432997"
     },
     {
       "nct_id": "NCT07457125",

@@ -112876,18 +112876,11 @@
   "note": "USD US-GAAP 10-K/10-Q. Check reporting durations. Missing facts are not zero. International annual reports linked separately.",
   "freshness_limit_days": 180,
   "financial_freshness": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "policy_days": 180,
-    "attempted": 1,
-    "refreshed": 1,
+    "attempted": 0,
+    "refreshed": 0,
     "withheld": 0,
-    "issuers": [
-      {
-        "company": "Anavex Life Sciences",
-        "id": "1314052",
-        "metrics": [],
-        "state": "Refreshed"
-      }
-    ]
+    "issuers": []
   }
 }
