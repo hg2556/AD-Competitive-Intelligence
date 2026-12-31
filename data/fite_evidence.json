@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T22:34:07.381872+00:00",
+  "checked": "2026-12-31T18:48:05.518867+00:00",
   "records": {
     "S01": {
       "claim_sha256": "e0a5eaf528d0e4636a8f59e9689187c8dfb30f76b9272c8776bd03f5d4223aa3",
@@ -108,9 +108,25 @@
           "status": "full text unavailable"
         }
       ],
-      "changes": [],
+      "changes": [
+        "New exact-name Alzheimer literature lead(s); review before changing scientific interpretation."
+      ],
       "initial": false,
       "literature_leads": [
+        {
+          "pmid": "43255407",
+          "date": "2026 Dec 15",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+          "title": "[(125)I]Donanemab, [(125)I]Lecanemab, and [(125)I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [(125)I]Trontinemab.",
+          "screening": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+            "status": "retrieved",
+            "pmcid": "PMC13916835",
+            "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916835/",
+            "body_sha256": "ffa484f86125e30f580f70959dc7491009a744f1d7ad9baf70a8383499a98709",
+            "paragraphs": 50
+          }
+        },
         {
           "pmid": "43127839",
           "date": "2026 Dec",
@@ -121,26 +137,25 @@
             "status": "retrieved",
             "pmcid": "PMC13830904",
             "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830904/",
-            "body_sha256": "97356e6ac60281fd9de5b3f1909e7e61be9f3c941fe1d9b1559b6df5cda132bd",
-            "paragraphs": 24
+            "body_sha256": "7f8ac507c60d5586269cd02ceb5f6043adeb155d3aa8acbcbf7c484203b3d5ab",
+            "paragraphs": 27
           }
         },
         {
           "pmid": "43195436",
           "date": "2026",
           "source": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
-          "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
-          "screening": {
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
-            "status": "retrieved",
-            "pmcid": "PMC13870916",
-            "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13870916/",
-            "body_sha256": "98256c5df080421134c88fabf6518debc3091cedc38dcecf027eb7c8f75f464d",
-            "paragraphs": 86
-          }
+          "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy."
         }
       ],
-      "history": [],
+      "history": [
+        {
+          "checked": "2026-12-31T18:48:05.439551+00:00",
+          "changes": [
+            "New exact-name Alzheimer literature lead(s); review before changing scientific interpretation."
+          ]
+        }
+      ],
       "last_successful_sources": {}
     },
     "S03": {
@@ -398,7 +413,7 @@
     },
     "S09": {
       "claim_sha256": "c253d2696b4aaaa34485c4223ea84303a0b376433975b169921b3de1f866ebef",
-      "signature": "1d2b1128b4359a4d82a6a5edf64f2e1662a4162f175d3b249af4f554c6fc5092",
+      "signature": "90a77d0deccca724bfba6809a5406640ab34bcf5ab5b81350965940e8f852d99",
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159618/",
@@ -409,8 +424,8 @@
           "status": "retrieved",
           "pmcid": "PMC12572085",
           "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572085/",
-          "body_sha256": "e09e8e6a5cee316668ac5b532cc55e9eaf5a6da5dc68af8f784ec264e5b3fe6a",
-          "paragraphs": 45
+          "body_sha256": "d4f73078b3b609b5cdc8608372b3fdb7a785f9b45392ea9e3bdad3cdd4e7cf37",
+          "paragraphs": 53
         }
       ],
       "claims": [
@@ -453,6 +468,12 @@
           "changes": [
             "Source body changed: https://link.springer.com/article/10.1007/s40265-025-02250-5"
           ]
+        },
+        {
+          "checked": "2026-12-31T18:48:05.469233+00:00",
+          "changes": [
+            "Source body changed: https://link.springer.com/article/10.1007/s40265-025-02250-5"
+          ]
         }
       ],
       "last_successful_sources": {
@@ -461,8 +482,8 @@
           "status": "retrieved",
           "pmcid": "PMC12572085",
           "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572085/",
-          "body_sha256": "e09e8e6a5cee316668ac5b532cc55e9eaf5a6da5dc68af8f784ec264e5b3fe6a",
-          "paragraphs": 45
+          "body_sha256": "d4f73078b3b609b5cdc8608372b3fdb7a785f9b45392ea9e3bdad3cdd4e7cf37",
+          "paragraphs": 53
         }
       }
     },
@@ -659,7 +680,7 @@
     },
     "S15": {
       "claim_sha256": "f39a001892f3ac45e93ba16ad8d1d497fa4b67e9e170d52b77aee10691218f83",
-      "signature": "477878c9a1fe44f5031c26ca6ba73ea1d8ee04898e55c3118505561ea34ac401",
+      "signature": "c3ae977fa41745b96b61b60b5e4a38ab638a0a504fd62d6fee6f88001a752865",
       "sources": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/20376313/",
@@ -674,8 +695,8 @@
           "status": "retrieved",
           "pmcid": "PMC12092812",
           "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092812/",
-          "body_sha256": "2a7ddfed9eaf33ce905e036e1ed7f18291c2d8df4e553f518064b01915972ce7",
-          "paragraphs": 40
+          "body_sha256": "ca35d1f016b49011d37b6f619e59f6cd0362a7ef548e408f721d8c21b522013e",
+          "paragraphs": 46
         }
       ],
       "claims": [
@@ -730,6 +751,12 @@
           "changes": [
             "Source body changed: https://pubmed.ncbi.nlm.nih.gov/40394335/"
           ]
+        },
+        {
+          "checked": "2026-12-31T18:48:05.494225+00:00",
+          "changes": [
+            "Source body changed: https://pubmed.ncbi.nlm.nih.gov/40394335/"
+          ]
         }
       ],
       "last_successful_sources": {
@@ -746,8 +773,8 @@
           "status": "retrieved",
           "pmcid": "PMC12092812",
           "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092812/",
-          "body_sha256": "2a7ddfed9eaf33ce905e036e1ed7f18291c2d8df4e553f518064b01915972ce7",
-          "paragraphs": 40
+          "body_sha256": "ca35d1f016b49011d37b6f619e59f6cd0362a7ef548e408f721d8c21b522013e",
+          "paragraphs": 46
         }
       }
     },
@@ -831,10 +858,34 @@
           "status": "full text unavailable"
         }
       ],
-      "changes": [],
+      "changes": [
+        "New exact-name Alzheimer literature lead(s); review before changing scientific interpretation."
+      ],
       "initial": false,
-      "literature_leads": [],
-      "history": [],
+      "literature_leads": [
+        {
+          "pmid": "43255407",
+          "date": "2026 Dec 15",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+          "title": "[(125)I]Donanemab, [(125)I]Lecanemab, and [(125)I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [(125)I]Trontinemab.",
+          "screening": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+            "status": "retrieved",
+            "pmcid": "PMC13916835",
+            "open_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916835/",
+            "body_sha256": "ffa484f86125e30f580f70959dc7491009a744f1d7ad9baf70a8383499a98709",
+            "paragraphs": 50
+          }
+        }
+      ],
+      "history": [
+        {
+          "checked": "2026-12-31T18:48:05.506239+00:00",
+          "changes": [
+            "New exact-name Alzheimer literature lead(s); review before changing scientific interpretation."
+          ]
+        }
+      ],
       "last_successful_sources": {}
     },
     "S20": {

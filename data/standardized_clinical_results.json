@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:28:11.989426+00:00",
+  "last_updated": "2026-12-31T18:55:25.423900+00:00",
   "records": [
     {
       "id": "052077af8f372d8124fcf41c",
@@ -31023,13 +31023,104 @@
       "source": "https://clinicaltrials.gov/study/NCT05738486",
       "checked_at": "2026-12-30T18:27:59.397324+00:00",
       "review_status": "Reported registry data; arm mapping and clinical interpretation required"
+    },
+    {
+      "id": "f75a715de59b4bf2942654d8",
+      "nct_id": "NCT06736509",
+      "endpoint": "Other / unclassified",
+      "reported_title": "Long-Term Safety",
+      "outcome_type": "PRIMARY",
+      "time_frame": "Up to 25 weeks",
+      "units": "Participants",
+      "param_type": "COUNT_OF_PARTICIPANTS",
+      "dispersion_type": null,
+      "groups": [
+        {
+          "id": "OG000",
+          "title": "Open-Label",
+          "description": "Experimental: AXS-05 (dextromethorphan-bupropion) up to 25 weeks\n\nAXS-05 (dextromethorphan-bupropion): AXS-05 tablets, taken twice daily"
+        }
+      ],
+      "classes": [
+        {
+          "categories": [
+            {
+              "title": "Subjects with any TEAEs",
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "16"
+                }
+              ]
+            },
+            {
+              "title": "Subjects with suspected to be drug-related TEAEs",
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "7"
+                }
+              ]
+            },
+            {
+              "title": "Subjects with serious TEAEs",
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "title": "Subjects with TEAEs that led to drug withdrawal",
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "title": "Subjects with TEAEs that led to study discontinuation",
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "title": "Subjects with TEAEs that resulted in death",
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "title": "Subjects with no TEAEs",
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "116"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "analyses": [],
+      "source": "https://clinicaltrials.gov/study/NCT06736509",
+      "checked_at": "2026-12-31T18:55:16.281860+00:00",
+      "review_status": "Reported registry data; arm mapping and clinical interpretation required"
     }
   ],
   "source_health": {
     "clinical_results.json": {
       "status": "available",
-      "count": 202,
-      "source_date": "2026-12-30T18:27:59.397324+00:00"
+      "count": 242,
+      "source_date": "2026-12-31T18:55:16.281860+00:00"
     }
   },
   "note": "No cross-trial pooling or inferred treatment effects; adverse events remain in clinical_results.json"

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T15:47:43.001171+00:00",
+  "last_updated": "2026-12-31T18:52:55.989337+00:00",
   "records": [
     {
       "company": "Biogen",
@@ -271,7 +271,7 @@
       "tickers": [
         "CGTX"
       ],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -308,7 +308,7 @@
       "tickers": [
         "AVXL"
       ],
-      "classification": "Unverified discovery lead",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -345,7 +345,7 @@
       "tickers": [
         "SNY"
       ],
-      "classification": "Active clinical-stage AD developer",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Public listed — verify",
       "parent": "",
       "status": "International annual figures, separate from current 10-Q/10-K",
@@ -382,7 +382,7 @@
       "tickers": [
         "ACIU"
       ],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Public listed — verify",
       "parent": "",
       "status": "International annual figures, separate from current 10-Q/10-K",
@@ -522,7 +522,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Unverified discovery lead",
+      "classification": "Commercial-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -592,7 +592,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -626,7 +626,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Unverified discovery lead",
+      "classification": "Commercial-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -695,7 +695,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -1039,7 +1039,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -1214,7 +1214,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "current facts",
@@ -1512,7 +1512,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -1652,7 +1652,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Unverified discovery lead",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -1722,7 +1722,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Unverified discovery lead",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -1750,7 +1750,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -1857,7 +1857,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Active preclinical AD developer",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -2277,7 +2277,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Unverified discovery lead",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -2431,7 +2431,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Curated developer / partner — status unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -2649,7 +2649,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -2751,6 +2751,27 @@
           "title": "Alpha Cognition Inc.",
           "tickers": [
             "ACOG"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Alzamend Neuro",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "confirm relevance and identity",
+      "candidates": [
+        {
+          "cik": "1677077",
+          "title": "Alzamend Neuro, Inc.",
+          "tickers": [
+            "ALZN"
           ]
         }
       ]
@@ -2895,6 +2916,19 @@
           ]
         }
       ]
+    },
+    {
+      "company": "AmyriAD Therapeutics",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
     },
     {
       "company": "Anavex Australia Pty Ltd.",
@@ -3048,7 +3082,20 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Arexera Therapeutics",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -3431,6 +3478,19 @@
       "candidates": []
     },
     {
+      "company": "Benuvia Therapeutics",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Benuvia Therapeutics Inc.",
       "origins": [
         "registry"
@@ -3758,6 +3818,19 @@
       ],
       "tickers": [],
       "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "ChainGen Biopharma",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -4327,6 +4400,19 @@
       "candidates": []
     },
     {
+      "company": "Exciva",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Exciva GmbH",
       "origins": [
         "registry"
@@ -4351,6 +4437,27 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
+    },
+    {
+      "company": "Filana Therapeutics",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Historical / discontinued AD developer",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "confirm relevance and identity",
+      "candidates": [
+        {
+          "cik": "1069530",
+          "title": "FILANA THERAPEUTICS, INC.",
+          "tickers": [
+            "FLNA"
+          ]
+        }
+      ]
     },
     {
       "company": "Filana Therapeutics, Inc.",
@@ -4445,6 +4552,19 @@
       ],
       "tickers": [],
       "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Galimedix Therapeutics",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -4557,6 +4677,19 @@
       ],
       "tickers": [],
       "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Green Valley Pharmaceuticals",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -4845,12 +4978,12 @@
       "candidates": []
     },
     {
-      "company": "Immunobrain Checkpoint",
+      "company": "ImmunoBrain Checkpoint",
       "origins": [
         "registry"
       ],
       "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -5483,6 +5616,19 @@
       ]
     },
     {
+      "company": "Lundbeck",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Lundbeck Canada Inc.",
       "origins": [
         "registry"
@@ -5678,6 +5824,19 @@
       "candidates": []
     },
     {
+      "company": "Merry Life Biomedical",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Merry Life Biomedical Co., Ltd.",
       "origins": [
         "registry"
@@ -5834,6 +5993,27 @@
       "candidates": []
     },
     {
+      "company": "Neumora Therapeutics",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "confirm relevance and identity",
+      "candidates": [
+        {
+          "cik": "1885522",
+          "title": "Neumora Therapeutics, Inc.",
+          "tickers": [
+            "NMRA"
+          ]
+        }
+      ]
+    },
+    {
       "company": "Neumora Therapeutics, Inc.",
       "origins": [
         "registry"
@@ -5912,7 +6092,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -6021,6 +6201,19 @@
       ],
       "tickers": [],
       "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "NKGen Biotech",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -6318,6 +6511,19 @@
       "candidates": []
     },
     {
+      "company": "Otsuka",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Otsuka America Pharmaceutical",
       "origins": [
         "registry"
@@ -6427,7 +6633,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -6659,6 +6865,19 @@
       "candidates": []
     },
     {
+      "company": "Qilu Pharmaceutical",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Qilu Pharmaceutical Co., Ltd.",
       "origins": [
         "registry"
@@ -6717,6 +6936,19 @@
       ],
       "tickers": [],
       "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Regeneration Biomedical",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -6810,6 +7042,19 @@
       "candidates": []
     },
     {
+      "company": "Risen Pharma",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Active clinical-stage AD developer",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Roche Pharma AG",
       "origins": [
         "registry"
@@ -6868,6 +7113,19 @@
       ],
       "tickers": [],
       "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "ScandiBio Therapeutics",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -7411,6 +7669,19 @@
       "candidates": []
     },
     {
+      "company": "TricelX",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "TricelX Inc.",
       "origins": [
         "registry"
@@ -7430,6 +7701,19 @@
       ],
       "tickers": [],
       "classification": "Industry trial sponsor — developer unverified",
+      "listing": "Needs verification",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "UCB",
+      "origins": [
+        "registry"
+      ],
+      "tickers": [],
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -7528,7 +7812,7 @@
         "registry"
       ],
       "tickers": [],
-      "classification": "Industry trial sponsor — developer unverified",
+      "classification": "Curated developer / partner — status unverified",
       "listing": "Needs verification",
       "parent": "",
       "status": "review",
@@ -7739,19 +8023,6 @@
       "candidates": []
     },
     {
-      "company": "ADCS",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
       "company": "AJANTA PHARMA LTD",
       "origins": [
         "website lead"
@@ -7804,6 +8075,19 @@
       "candidates": []
     },
     {
+      "company": "AXSOME",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Aaron Ritter, MD",
       "origins": [
         "website lead"
@@ -7844,32 +8128,6 @@
     },
     {
       "company": "Academia Sinica, Taiwan",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "Academic consortium",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "Academic investigator",
       "origins": [
         "website lead"
       ],
@@ -8021,19 +8279,6 @@
     },
     {
       "company": "Alzheimer's Disease Cooperative Study (ADCS)",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "AmyriAD Therapeutics",
       "origins": [
         "website lead"
       ],
@@ -8255,6 +8500,19 @@
     },
     {
       "company": "Bernard (Barry) Baumel",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Bernard (Barry) Baumel (investigator)",
       "origins": [
         "website lead"
       ],
@@ -8593,6 +8851,19 @@
     },
     {
       "company": "ChenXiaoChun",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "ChenXiaoChun (investigator)",
       "origins": [
         "website lead"
       ],
@@ -9017,6 +9288,19 @@
     },
     {
       "company": "Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Fundación FLS",
       "origins": [
         "website lead"
       ],
@@ -9557,6 +9841,19 @@
       "candidates": []
     },
     {
+      "company": "Jasmohan Bajaj (investigator)",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Jeff Burns, MD",
       "origins": [
         "website lead"
@@ -9844,19 +10141,6 @@
     },
     {
       "company": "Ludwig-Maximilians - University of Munich",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "Lundbeck",
       "origins": [
         "website lead"
       ],
@@ -10272,6 +10556,19 @@
       "candidates": []
     },
     {
+      "company": "Nelly Pitteloud (investigator)",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Neurological Associates of West Los Angeles",
       "origins": [
         "website lead"
@@ -10389,19 +10686,6 @@
       "candidates": []
     },
     {
-      "company": "OTSUKA",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
       "company": "Oregon Health & Science University",
       "origins": [
         "website lead"
@@ -10494,6 +10778,19 @@
     },
     {
       "company": "Paul E Schulz",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Paul E Schulz (investigator)",
       "origins": [
         "website lead"
       ],
@@ -10623,6 +10920,19 @@
       "candidates": []
     },
     {
+      "company": "Qiang Zhang (investigator)",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Queen's University",
       "origins": [
         "website lead"
@@ -10675,6 +10985,19 @@
       "candidates": []
     },
     {
+      "company": "Rong Zhang (investigator)",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Ruijin Hospital",
       "origins": [
         "website lead"
@@ -10689,6 +11012,19 @@
     },
     {
       "company": "Rune Skovgaard Rasmussen",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
+      "company": "Rune Skovgaard Rasmussen (investigator)",
       "origins": [
         "website lead"
       ],
@@ -11182,6 +11518,19 @@
       "candidates": []
     },
     {
+      "company": "Tamir Ben-Hur (investigator)",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Tammie L. S. Benzinger, MD, PhD",
       "origins": [
         "website lead"
@@ -11411,7 +11760,7 @@
       "candidates": []
     },
     {
-      "company": "University College, London",
+      "company": "University College London",
       "origins": [
         "website lead"
       ],
@@ -12308,6 +12657,19 @@
       "candidates": []
     },
     {
+      "company": "Wake Forest University",
+      "origins": [
+        "website lead"
+      ],
+      "tickers": [],
+      "classification": "",
+      "listing": "",
+      "parent": "",
+      "status": "review",
+      "reason": "no exact SEC identity",
+      "candidates": []
+    },
+    {
       "company": "Wake Forest University Health Sciences",
       "origins": [
         "website lead"
@@ -12553,44 +12915,17 @@
       "status": "review",
       "reason": "no exact SEC identity",
       "candidates": []
-    },
-    {
-      "company": "academia",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
-    },
-    {
-      "company": "academic",
-      "origins": [
-        "website lead"
-      ],
-      "tickers": [],
-      "classification": "",
-      "listing": "",
-      "parent": "",
-      "status": "review",
-      "reason": "no exact SEC identity",
-      "candidates": []
     }
   ],
   "metrics": {
-    "organizations": 872,
+    "organizations": 896,
     "monitored": 122,
     "monitored_matched": 37,
     "distinct_issuers": 37,
-    "review_entries": 835,
+    "review_entries": 859,
     "current_issuers": 31,
     "retrieval_failures": 0
   },
   "index": "https://www.sec.gov/files/company_tickers.json",
-  "preview": false,
-  "financial_status_checked": "2026-12-29"
+  "preview": false
 }

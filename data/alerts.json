@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T18:27:53.340284+00:00",
-  "total_records": 330,
+  "last_updated": "2026-12-31T18:55:09.200677+00:00",
+  "total_records": 331,
   "records": [
     {
       "id": "ad3bee4e634d987a832d",
@@ -9454,6 +9454,23 @@
         "c5883af582464424b3504c16"
       ],
       "related_primary_source": null,
+      "priority": "Review promptly; not confirmed"
+    },
+    {
+      "id": "7ac10a4708e2d8498542",
+      "title": "Trends and Variations in Prescribing FDA-approved Medications for Alzheimer's Disease: A Multi-Source Cohort Study from 2015-2025.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43259854/",
+      "source_type": "PubMed",
+      "company": null,
+      "date": "2026 Dec 3",
+      "first_detected": "2026-12-31T18:55:09.200677+00:00",
+      "categories": [
+        "Potential regulatory event"
+      ],
+      "possible_program_ids": [],
+      "review_status": "Pending scientific review",
+      "method": "Title and available summary keyword screening; candidate/NCT links are unverified",
+      "match_scope": "summary or unresolved",
       "priority": "Review promptly; not confirmed"
     }
   ],

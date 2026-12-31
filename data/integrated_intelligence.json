@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:27:59.397324+00:00",
+  "last_updated": "2026-12-31T18:55:16.281860+00:00",
   "profiles": [
     {
       "id": "AD-0001",
@@ -2802,6 +2802,12 @@
           "source": "https://pubmed.ncbi.nlm.nih.gov/43167116/",
           "date": "2026 Nov 19",
           "review_status": "Name match; review required"
+        },
+        {
+          "title": "[(125)I]Donanemab, [(125)I]Lecanemab, and [(125)I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [(125)I]Trontinemab.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+          "date": "2026 Dec 15",
+          "review_status": "Name match; review required"
         }
       ],
       "company_leads": [
@@ -3730,6 +3736,12 @@
           "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
           "source": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
           "date": "2026",
+          "review_status": "Name match; review required"
+        },
+        {
+          "title": "[(125)I]Donanemab, [(125)I]Lecanemab, and [(125)I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [(125)I]Trontinemab.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+          "date": "2026 Dec 15",
           "review_status": "Name match; review required"
         }
       ],
@@ -6422,7 +6434,14 @@
           "source": "https://clinicaltrials.gov/study/NCT07717411"
         }
       ],
-      "publication_leads": [],
+      "publication_leads": [
+        {
+          "title": "[(125)I]Donanemab, [(125)I]Lecanemab, and [(125)I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [(125)I]Trontinemab.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+          "date": "2026 Dec 15",
+          "review_status": "Name match; review required"
+        }
+      ],
       "company_leads": [],
       "deal_leads": [],
       "review_status": "Drug-level verification required",
@@ -11497,7 +11516,14 @@
           "source": "https://clinicaltrials.gov/study/NCT07058688"
         }
       ],
-      "publication_leads": [],
+      "publication_leads": [
+        {
+          "title": "Safety and pharmacokinetics of the cannabinoid type 2 receptor agonist NTRX-07.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43255771/",
+          "date": "2027 Jan-Mar",
+          "review_status": "Name match; review required"
+        }
+      ],
       "company_leads": [],
       "deal_leads": [],
       "review_status": "Drug-level verification required",
@@ -13477,7 +13503,14 @@
           "source": "https://clinicaltrials.gov/study/NCT04629547"
         }
       ],
-      "publication_leads": [],
+      "publication_leads": [
+        {
+          "title": "Midlife Insomnia, Suvorexant Treatment, Risk of Dementia and Mild Cognitive Impairment: Sex-Specific Associations with Time to ADRD Diagnosis.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43259696/",
+          "date": "2026 Dec 8",
+          "review_status": "Name match; review required"
+        }
+      ],
       "company_leads": [],
       "deal_leads": [],
       "review_status": "Drug-level verification required",
@@ -24316,71 +24349,46 @@
     "clinical_trials.json": {
       "status": "available",
       "count": 1745,
-      "timestamp": "2026-12-29T22:31:48.215374+00:00"
+      "timestamp": "2026-12-31T18:47:03.801122+00:00"
     },
     "company_news.json": {
       "status": "available",
       "count": 498,
-      "timestamp": "2026-12-29T22:35:30.853781+00:00"
+      "timestamp": "2026-12-31T18:48:46.439330+00:00"
     },
     "pubmed.json": {
       "status": "available",
-      "count": 1851,
-      "timestamp": "2026-12-29T22:31:55.429672+00:00"
+      "count": 1889,
+      "timestamp": "2026-12-31T18:47:21.581065+00:00"
     },
     "deal_intelligence.json": {
       "status": "available",
       "count": 6,
-      "timestamp": "2026-12-29T22:39:55.009645+00:00"
+      "timestamp": "2026-12-31T18:52:55.859929+00:00"
     },
     "alerts.json": {
       "status": "available",
-      "count": 330,
-      "timestamp": "2026-12-30T18:27:53.340284+00:00"
+      "count": 331,
+      "timestamp": "2026-12-31T18:55:09.200677+00:00"
     },
     "latest_changes.json": {
       "status": "available",
-      "count": 2,
+      "count": 0,
       "timestamp": null
     },
     "fite_intelligence.json": {
       "status": "available",
       "count": 303,
-      "timestamp": "2026-12-30T18:27:59.304751+00:00"
+      "timestamp": "2026-12-31T18:55:16.170487+00:00"
     },
     "company_universe.json": {
       "status": "available",
-      "count": 501,
-      "timestamp": "2026-12-29T00:23:21.166797+00:00"
+      "count": 521,
+      "timestamp": "2026-12-31T18:47:03.991713+00:00"
     }
   },
-  "registry_changes": [
-    {
-      "nct_id": "NCT06417086",
-      "field": "primary_completion",
-      "old": {
-        "date": "2026-11-30",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2027-11-30",
-        "type": "ESTIMATED"
-      }
-    },
-    {
-      "nct_id": "NCT05336695",
-      "field": "primary_completion",
-      "old": {
-        "date": "2026-09-28",
-        "type": "ESTIMATED"
-      },
-      "new": {
-        "date": "2027-09-28",
-        "type": "ESTIMATED"
-      }
-    }
-  ],
-  "company_count": 501,
+  "registry_changes": [],
+  "company_count": 521,
   "review_status": "Screened links only; no curated stage changes",
   "results_errors": []
 }
